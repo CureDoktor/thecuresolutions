@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Work · The Cure Solutions</title>
+<title>Nikola Curcic · CV</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMwYjBjMGUiLz48cGF0aCBkPSJNMjQgMjAgMTIgMzJsMTIgMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmM2IyZSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDAgMjBsMTIgMTItMTIgMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmM2IyZSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzUgMTYgMjkgNDgiIHN0cm9rZT0iI2YxZjBlZSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjE0IiByPSI1IiBmaWxsPSIjM2RkYzk3Ii8+PC9zdmc+Cg==">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -36,6 +37,12 @@ nav ul a{text-decoration:none;display:inline-block;padding:12px 0}
 .line{display:block;overflow:hidden;padding-bottom:.05em}
 .w{display:inline-block;transform:translateY(105%);filter:blur(8px);opacity:0;animation:rise 900ms var(--ease-out) var(--d,0ms) both}
 @keyframes rise{to{transform:none;filter:blur(0);opacity:1}}
+.who{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:clamp(24px,4vw,40px);opacity:0;animation:rise 800ms var(--ease-out) 450ms both}
+.who b{display:block;font:800 clamp(20px,2vw,26px)/1.2 Archivo,sans-serif;font-stretch:112%}
+.who span{font:13px var(--mono);color:#8d8d93}
+.up{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #3a3a3e;text-decoration:none;font-weight:600;font-size:15px;transition:background 200ms var(--ease-out),color 200ms var(--ease-out),transform 160ms var(--ease-out)}
+.up:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){.up:hover{background:#f1f0ee;color:#0b0c0e}}
 .cmd{font:15px/1.8 var(--mono);color:#c9cad0;margin-top:clamp(24px,4vw,48px);min-height:5.4em}
 .cmd .ok{color:var(--mint)}
 .caret{display:inline-block;width:.6em;height:1.15em;background:var(--red);vertical-align:-.2em;margin-left:2px;animation:blink 1s steps(1) infinite}
@@ -118,7 +125,7 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
 
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:1ms!important}
-  .w,.rv{opacity:1!important;transform:none!important;filter:none!important}
+  .w,.rv,.who{opacity:1!important;transform:none!important;filter:none!important}
   .float{display:none}
 }
 </style>
@@ -132,6 +139,7 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
 <header id="top" class="band">
   <div class="wrap">
     <h1 class="disp split"><span class="line">Shipped</span><span class="line"><span class="red">work.</span></span></h1>
+    <div class="who"><div><b>Nikola Curcic</b><span>Founder, The Cure Solutions · CV</span></div><a class="up" href="https://www.upwork.com/freelancers/curcicnikola" target="_blank" rel="noopener">Upwork profile ↗</a></div>
     <pre class="cmd" id="cmd"></pre>
     <div class="kpis">
       <div class="kpi"><div class="v" data-count="projects">0</div><div class="l">projects live</div></div>
@@ -157,7 +165,7 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
     <a class="btn mag" href="index.html#contact"><span>Get a Website Audit →</span></a>
   </div>
 </section>
-<footer><span>© 2026 The Cure Solutions. All rights reserved.</span><span>nikola@thecuresolutions.com</span></footer>
+<footer><span>© 2026 Nikola Curcic · The Cure Solutions</span><span><a href="https://www.upwork.com/freelancers/curcicnikola" target="_blank" rel="noopener">Upwork</a> · nikola@thecuresolutions.com</span></footer>
 
 <script>
 {
@@ -189,7 +197,7 @@ const P = [
   ['Deluxe Cleaning Services', 'https://deluxe-cleaning-services.vercel.app/', 'corp', 'Website for a cleaning company with 25 years of experience.', 'business website', 'Hire us and consider it clean.', '#e9f6ff', '#0b2233', '#1a8fe0'],
   ['Daniel International', 'https://daniel-international.vercel.app/', 'corp', 'Learning academy with video courses and IQ training levels.', 'web app · learning', 'Academy: sharpen your IQ', '#151515', '#fafafa', '#ff6a3d'],
   ['Animation One', 'https://animation-one-ten.vercel.app/', 'corp', 'Animated careers landing page built around motion.', 'creative · animation', 'Career opportunities', '#0d0d0d', '#ffffff', '#ffd23f'],
-  ['The Cure Solutions', 'https://thecuresolutions.com/', 'agency', 'Our own agency site: high-end digital systems that bring clients.', 'agency · web · ai automation', 'More clients. More calls. More meetings.', '#0b0c0e', '#f1f0ee', '#ff3b2e']
+  ['The Cure Solutions', 'https://thecuresolutions.com/', 'agency', 'Our own agency: web development, AI integration, AI automation and product.', 'agency · web · ai · product', 'Web. AI. Product. Shipped.', '#0b0c0e', '#f1f0ee', '#ff3b2e']
 ];
 // short decorative commit ids derived from the name
 const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0).toString(16).padStart(8, '0').slice(0, 7); };

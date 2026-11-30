@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Cure Solutions</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMwYjBjMGUiLz48cGF0aCBkPSJNMjQgMjAgMTIgMzJsMTIgMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmM2IyZSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDAgMjBsMTIgMTItMTIgMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmM2IyZSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzUgMTYgMjkgNDgiIHN0cm9rZT0iI2YxZjBlZSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjE0IiByPSI1IiBmaWxsPSIjM2RkYzk3Ii8+PC9zdmc+Cg==">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -141,8 +142,8 @@ nav ul a{text-decoration:none;display:inline-block;padding:12px 0}
 @media(max-width:800px){#system{height:auto}#system .pin{position:static;height:auto;padding:80px 0}.track{flex-direction:column;transform:none!important}.phase{width:100%}.git{display:none}#system .head{flex-direction:column;align-items:start}}
 
 /* services */
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:56px}
-.card{--x:50%;--y:50%;position:relative;background:var(--soft);border-radius:28px;padding:32px;min-height:440px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;overflow:hidden;isolation:isolate}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:56px}
+.card{--x:50%;--y:50%;position:relative;background:var(--soft);border-radius:28px;padding:32px;min-height:400px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;overflow:hidden;isolation:isolate}
 .card.rv{transition:opacity 800ms var(--ease-out) var(--d,0ms),filter 800ms var(--ease-out) var(--d,0ms),transform 500ms var(--ease-out)}
 .card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(420px circle at var(--x) var(--y),rgba(255,59,46,.2),transparent 60%);opacity:0;transition:opacity 300ms var(--ease-out)}
 @media(hover:hover) and (pointer:fine){.card:hover::before{opacity:1}}
@@ -150,7 +151,7 @@ nav ul a{text-decoration:none;display:inline-block;padding:12px 0}
 .card p{margin:0;color:var(--mute)}
 .snip{background:var(--code-bg);color:var(--code-ink);border-radius:14px;font:12.5px/1.75 var(--mono);height:170px;overflow:hidden;position:relative;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}
 .snip pre{margin:0;padding:14px 16px;white-space:pre;font:inherit;animation:up 18s linear infinite}
-.card:nth-child(2) .snip pre{animation-duration:22s}.card:nth-child(3) .snip pre{animation-duration:26s}
+.card:nth-child(2) .snip pre{animation-duration:22s}.card:nth-child(3) .snip pre{animation-duration:26s}.card:nth-child(4) .snip pre{animation-duration:20s}
 @media(hover:hover) and (pointer:fine){.card:hover .snip pre{animation-play-state:paused}}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .tags span{font:500 12.5px var(--mono);padding:6px 12px;border-radius:999px;border:1px solid var(--line)}
@@ -230,7 +231,7 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
       </div>
     </div>
   </div>
-  <div class="hero-foot fade" style="--d:950ms"><span>// high-end digital systems</span><span>web · ai automation · design</span></div>
+  <div class="hero-foot fade" style="--d:950ms"><span>// high-end digital systems</span><span>web · ai integration · ai automation · product</span></div>
 </header>
 
 <section id="problem" class="band">
@@ -240,7 +241,7 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
       <div class="bar"><i></i><i></i><i></i><b>console · your-website.com</b></div>
       <div class="row"><div class="ico"><span class="x">✖</span><span class="y">✓</span></div><div class="big"><span class="count" data-to="53">0</span>%</div><div class="txt"><h3>Slow load times</h3><p>of mobile users abandon a site that takes longer than 3 seconds to load.</p></div></div>
       <div class="row"><div class="ico"><span class="x">✖</span><span class="y">✓</span></div><div class="big">404</div><div class="txt"><h3>No SEO architecture</h3><p>Not found. Invisible to high-intent local and global search traffic.</p></div></div>
-      <div class="row"><div class="ico"><span class="x">✖</span><span class="y">✓</span></div><div class="big">↓</div><div class="txt"><h3>Low conversion rate</h3><p>Traffic arrives and leaves. Friction and poor UX quietly kill every lead.</p></div></div>
+      <div class="row"><div class="ico"><span class="x">✖</span><span class="y">✓</span></div><div class="big">↓</div><div class="txt"><h3>Low conversion rate</h3><p>Traffic arrives and leaves. Friction and poor UX quietly kill every sale.</p></div></div>
       <pre class="fixline" id="fixline"></pre>
     </div>
   </div>
@@ -261,8 +262,8 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
   </div>
 </section>
 
-<div class="mq" aria-hidden="true"><div class="row2" data-dir="-1"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind</span><span>AI Automation</span><span>DevOps</span><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind</span><span>AI Automation</span><span>DevOps</span></div></div>
-<div class="mq alt" aria-hidden="true"><div class="row2" data-dir="1"><span>git push</span><span>more clients</span><span>more calls</span><span>git push</span><span>more clients</span><span>more calls</span><span>git push</span><span>more clients</span><span>more calls</span></div></div>
+<div class="mq" aria-hidden="true"><div class="row2" data-dir="-1"><span>Web Development</span><span>AI Integration</span><span>AI Automation</span><span>Product</span><span>Next.js</span><span>Web Development</span><span>AI Integration</span><span>AI Automation</span><span>Product</span><span>Next.js</span></div></div>
+<div class="mq alt" aria-hidden="true"><div class="row2" data-dir="1"><span>git push</span><span>ship it</span><span>build with AI</span><span>git push</span><span>ship it</span><span>build with AI</span><span>git push</span><span>ship it</span><span>build with AI</span></div></div>
 
 <section id="proof" class="band">
   <div class="wrap">
@@ -275,8 +276,9 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
       <div class="stat rv" style="--d:190ms"><div class="v">$<span class="count" data-to="5">0</span>K+</div><div class="l">minimum project size</div></div>
     </div>
     <div class="badges rv"><span>Rising Talent</span><span>Web Development</span><span>DevOps &amp; Solution Architecture</span><span>Email Development</span></div>
-    <p class="src">Figures from our Upwork agency profile.</p>
-    <a class="btn mag rv" href="work.html" style="margin-top:32px"><span>See all 16 projects <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <p class="src">Figures from our <a href="https://www.upwork.com/agencies/thecuresolutions/" target="_blank" rel="noopener">Upwork agency profile ↗</a>.</p>
+    <a class="btn mag rv" href="work.html" style="margin-top:32px;margin-right:12px"><span>See all 16 projects <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="ghost rv" href="https://www.upwork.com/agencies/thecuresolutions/" target="_blank" rel="noopener" style="margin-top:32px">Hire us on Upwork ↗</a>
   </div>
 </section>
 
@@ -293,7 +295,7 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
     <div class="win term rv" style="--d:120ms"><div class="bar"><i></i><i></i><i></i><b>terminal</b></div><pre id="cta"></pre></div>
   </div>
 </section>
-<footer><span>© 2026 The Cure Solutions. All rights reserved.</span><span>// built, not templated</span></footer>
+<footer><span>© 2026 The Cure Solutions. All rights reserved.</span><span><a href="https://www.upwork.com/agencies/thecuresolutions/" target="_blank" rel="noopener">Upwork</a> · <a href="work.html">Founder’s CV</a></span></footer>
 
 <script>
 {
@@ -346,22 +348,22 @@ $$('.split').forEach(h => { let i = 0;
   $$('.line', h).forEach(walk); });
 
 // code rain
-const RAIN = ['import { cure } from "@thecure/solutions"', 'const leads = await capture(form)', 'qualify(leads).then(followUp)', 'export default function Page() {', '  return <Hero cta="Book a call" />', '}', 'await deploy({ edge: true })', 'seo.index(routes)', 'const score = lighthouse(site)', 'automate("follow-ups")', '// ship it', 'npm run build', 'git push origin main'];
+const RAIN = ['import { cure } from "@thecure/solutions"', 'const answer = await ai.complete(prompt)', 'pipeline.run(automations)', 'export default function Page() {', '  return <Hero cta="Book a call" />', '}', 'await deploy({ edge: true })', 'seo.index(routes)', 'const score = lighthouse(site)', 'integrate("openai", "claude")', '// ship it', 'npm run build', 'git push origin main'];
 $$('.rain pre').forEach((p, i) => { const s = RAIN.slice(i * 3).concat(RAIN, RAIN.slice(0, i * 3)).join('\n'); p.textContent = (s + '\n').repeat(8); });
 
 // hero story
 const HERO = `import { cure } from "@thecure/solutions";
 
 const site = await cure.diagnose("your-company.com");
-// slow, invisible, leaking leads
+// slow, outdated, no AI
 
 await cure.build(site, {
   stack: ["Next.js", "React", "AI"],
-  goal: "more booked meetings",
+  ship: "fast, scalable, automated",
 });
 
 cure.scale(site);`;
-const OUT = ['<span class="red">$</span> npm run deploy', '<span class="ok">✓</span> compiled', '<span class="ok">✓</span> seo architecture indexed', '<span class="ok">✓</span> lead capture automated', '<span class="ok">✓</span> follow-ups running', '<span class="red">→</span> new meeting booked<span class="caret"></span>'];
+const OUT = ['<span class="red">$</span> npm run deploy', '<span class="ok">✓</span> compiled', '<span class="ok">✓</span> ai integrated', '<span class="ok">✓</span> automations running', '<span class="ok">✓</span> deployed to edge', '<span class="red">→</span> product live<span class="caret"></span>'];
 const heroStory = async () => { await wait(900); await type($('#code'), HERO, { speed: 22 }); await lines($('#out'), OUT, 360); };
 
 // preloader
@@ -383,8 +385,8 @@ const PH = [
   ['Discover', 'discover.ts', 'We map your market and find the opportunities your current site misses.', `export const discover = {\n  scan: "competitors + market",\n  keywords: "high-intent",\n  sizing: "revenue opportunity",\n  dataPoints: "2,000+",\n};`],
   ['Diagnose', 'diagnose.ts', 'A full examination of what is costing you clients right now.', `const report = audit(site, [\n  "speed + core web vitals",\n  "seo structure",\n  "conversion friction",\n]);`],
   ['Prescribe', 'prescribe.ts', 'A clear plan: what to build, in what order, and why it pays.', `const plan = prescribe(report);\nplan.architecture; // sitemap\nplan.messaging;    // offer\nplan.automation;   // blueprint`],
-  ['Build', 'build.tsx', 'Conversion-first design and engineering, fast by default.', `export default function Site() {\n  return <Next stack="React + AI"\n    ux="psychological"\n    leads="captured" />;\n}`],
-  ['Scale', 'scale.ts', 'Measure, iterate and automate, so growth doesn’t need more headcount.', `cron("daily", () => {\n  analytics.track();\n  abTest.iterate();\n  automate("follow-ups");\n});`]
+  ['Build', 'build.tsx', 'Conversion-first design and engineering, fast by default.', `export default function Site() {\n  return <Next stack="React + AI"\n    ux="psychological"\n    ai="integrated" />;\n}`],
+  ['Scale', 'scale.ts', 'Measure, iterate and automate, so growth doesn’t need more headcount.', `cron("daily", () => {\n  analytics.track();\n  abTest.iterate();\n  automate("workflows");\n});`]
 ];
 const track = $('#track'), git = $('#git');
 track.innerHTML = PH.map(([k, f, p]) => `<article class="phase"><div class="win"><div class="bar"><i></i><i></i><i></i><b>${f}</b></div><div class="body"><div class="k">${k}<b>.</b></div><p>${p}</p></div><pre></pre></div></article>`).join('');
@@ -395,11 +397,12 @@ const typePhase = ph => { if (ph._typed) return; ph._typed = true; type(ph._pre,
 
 // services
 const SV = [
-  ['Web Development', 'Conversion-first architecture. Fast, scalable, and built to drive action.', ['Next.js', 'React', 'TypeScript', 'SCSS'], `export async function getLeads() {\n  const res = await fetch("/api/leads");\n  return res.json();\n}\n\nexport default function Home() {\n  return (\n    <main>\n      <Hero />\n      <Proof />\n      <BookCall />\n    </main>\n  );\n}`],
-  ['AI Automation', 'We automate lead capture, qualification and follow-ups, so you scale without adding headcount.', ['Lead capture', 'Qualification', 'Follow-ups'], `on("form.submit", async (lead) => {\n  const score = await ai.qualify(lead);\n  if (score > 80) {\n    calendar.offer(lead);\n  }\n  crm.save(lead, score);\n  followUp(lead, "24h");\n});\n// runs while you sleep`],
-  ['Design', 'Premium aesthetics combined with psychological UX to build brand authority.', ['Figma', 'Adobe XD', 'Photoshop'], `const brand = {\n  type: "confident",\n  motion: "purposeful",\n  hierarchy: "one clear action",\n};\n\ndesign(brand)\n  .wireframe()\n  .prototype()\n  .test("real users");`]
+  ['Web Development', 'Fast, scalable websites and web apps in Next.js and React, built to perform.', ['Next.js', 'React', 'TypeScript', 'Tailwind'], `export default async function Page() {\n  const data = await getData();\n  return (\n    <main>\n      <Hero />\n      <Features data={data} />\n      <Contact />\n    </main>\n  );\n}`],
+  ['AI Integration', 'We plug LLMs into your product: chat, search, content and smart features your users actually use.', ['OpenAI', 'Claude', 'RAG', 'Embeddings'], `const reply = await ai.chat({\n  model: "latest",\n  context: await search(docs, query),\n  messages,\n});\n\nstream(reply).to(ui);`],
+  ['AI Automation', 'Workflows that run themselves, so your team scales without adding headcount.', ['Workflows', 'Agents', 'Integrations'], `on("new.request", async (req) => {\n  const task = await ai.classify(req);\n  await crm.update(task);\n  await slack.notify(task.owner);\n  schedule(task, "24h");\n});\n// runs while you sleep`],
+  ['Product & Design', 'From idea to shipped product: UX, UI and engineering under one roof.', ['Product', 'Figma', 'UX', 'MVP'], `const product = {\n  idea: "validated",\n  ux: "one clear action",\n  ui: "premium",\n};\n\nbuild(product)\n  .prototype()\n  .test("real users")\n  .ship();`]
 ];
-$('#svc').innerHTML = SV.map(([h, p, tags, code], i) => `<article class="card rv tilt" style="--d:${[0, 90, 160][i]}ms"><div class="snip"><pre>${paint(code)}\n\n${paint(code)}\n\n</pre></div><div><h3>${h}</h3><p>${p}</p><div class="tags">${tags.map(t => `<span>${t}</span>`).join('')}</div></div></article>`).join('');
+$('#svc').innerHTML = SV.map(([h, p, tags, code], i) => `<article class="card rv tilt" style="--d:${[0, 80, 140, 190][i]}ms"><div class="snip"><pre>${paint(code)}\n\n${paint(code)}\n\n</pre></div><div><h3>${h}</h3><p>${p}</p><div class="tags">${tags.map(t => `<span>${t}</span>`).join('')}</div></div></article>`).join('');
 
 // scrub words
 const scrub = $('.scrub');
