@@ -55,8 +55,13 @@ nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;jus
 nav.hide{transform:translateY(-110%)}
 .logo{display:flex;align-items:center;gap:8px;font:900 18px/1 Archivo,sans-serif;font-stretch:125%;text-decoration:none;letter-spacing:-.01em}
 .logo code{font:700 17px/1 var(--mono);letter-spacing:-.04em}
-nav ul{display:flex;gap:clamp(12px,2.4vw,32px);list-style:none;margin:0;padding:0;font-weight:500;font-size:15px}
-nav ul a{text-decoration:none;display:inline-block;padding:12px 0}
+nav ul{display:flex;gap:clamp(14px,2.6vw,34px);list-style:none;margin:0;padding:0;font:500 13.5px/1 var(--mono);letter-spacing:-.01em;text-transform:lowercase}
+nav ul a{text-decoration:none;display:inline-flex;align-items:center;padding:14px 0;position:relative}
+nav ul a::before{content:"/";opacity:.45;margin-right:1px}
+.roll{display:inline-flex;overflow:hidden;line-height:1.25}
+.roll .ch{display:inline-block;white-space:pre;text-shadow:0 1.25em currentColor;transition:transform 420ms var(--ease-out);transition-delay:calc(var(--i) * 16ms)}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform 400ms var(--ease-out)}
+@media(hover:hover) and (pointer:fine){nav ul a:hover .ch{transform:translateY(-1.25em)}nav ul a:hover::after{transform:scaleX(1);transform-origin:left}}
 @media(max-width:700px){nav ul li:not(:last-child){display:none}}
 
 /* buttons */
@@ -299,6 +304,10 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
 
 <script>
 {
+// nav: rolling letters on hover
+document.querySelectorAll('nav ul a').forEach(a => { const t = a.textContent.trim(); a.setAttribute('aria-label', t);
+  a.innerHTML = '<span class="roll" aria-hidden="true">' + [...t].map((c, i) => `<span class="ch" style="--i:${i}">${c.replace(/[&<>]/g, x => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[x]))}</span>`).join('') + '</span>'; });
+
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
