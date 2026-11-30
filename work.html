@@ -184,6 +184,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const CATS = [
+  ['redesign', 'Redesigned', 'feature/redesign'],
   ['health', 'Healthcare & E-commerce', 'feature/healthcare-ecommerce'],
   ['saas', 'SaaS & Product', 'feature/saas-product'],
   ['corp', 'Corporate & Creative', 'feature/corporate-creative'],
@@ -191,18 +192,18 @@ const CATS = [
 ];
 // [name, url, cat, description, stack/role line, preview headline, bg, ink, accent]
 const P = [
+  ['DeliCure', 'https://www.delicure.rs/', 'redesign', 'Hand-built charcuterie boxes from Novi Sad. Full redesign with ordering, ingredient showcase and scroll animations.', 'e-commerce · redesign · animations', 'U svakom zalogaju krije se svet bogatih aroma', '#fbf7f1', '#1e1712', '#9b2d2a'],
+  ['Kareya Holdings', 'https://kareyaholdings.com/', 'redesign', 'Family office in Chatham, New Jersey. Brutalist redesign with a pinned, scroll-driven approach section and portfolio marquee.', 'corporate · redesign · animations', 'Climb higher, together', '#05070d', '#eef2f7', '#8fb0ff'],
+  ['Deluxe Cleaning Services', 'https://deluxe-cleaning-services.vercel.app/', 'redesign', 'Website for a cleaning company with 25 years of experience.', 'business website', 'Hire us and consider it clean.', '#e9f6ff', '#0b2233', '#1a8fe0'],
   ['PureBlue', 'https://www.trypureblue.com/', 'health', 'Online portal for men’s prescription medication, branded and generic.', 'telehealth · e-commerce', 'Your trusted source for branded and generic medication', '#0e2a5c', '#ffffff', '#4fa3ff'],
   ['TotalMaleRx', 'https://www.totalmalerx.com/', 'health', 'All-in-one telehealth service for affordable men’s healthcare.', 'telehealth · e-commerce', 'Let’s make men’s health simple.', '#101418', '#f4f4f4', '#2fd0a2'],
   ['AlphaMale Pharmacy', 'https://www.alphamalepharmacy.com/', 'health', 'Online destination for men’s prescription health needs.', 'pharmacy · e-commerce', 'Elevate your health & confidence', '#1b1b1f', '#ffffff', '#e0a83a'],
   ['Lions Pride Rx', 'https://www.lionspriderx.com/', 'health', 'Premier online portal for men’s prescription needs, 100% online.', 'pharmacy · e-commerce', 'Real solutions made simple', '#2a1608', '#fff6ea', '#ff9a3c'],
-  ['DeliCure', 'https://www.delicure.rs/', 'health', 'Hand-built charcuterie boxes from Novi Sad. Full redesign with ordering, ingredient showcase and scroll animations.', 'e-commerce · redesign · animations', 'U svakom zalogaju krije se svet bogatih aroma', '#fbf7f1', '#1e1712', '#9b2d2a'],
   ['Circle', 'https://circle.so/', 'saas', 'AI platform for community, learning and coaching businesses.', 'saas · product engineering', 'The #1 AI platform for community and coaching', '#f6f4ff', '#14112b', '#5b4bff'],
   ['Intellect Labs', 'https://intellect-labs.vercel.app/', 'saas', 'AI-powered IQ test with real-time results and in-depth reports.', 'saas · funnel · payments', 'Take the world’s #1 AI-powered IQ test', '#0b1630', '#eef3ff', '#6d8bff'],
   ['Genius Finder', 'https://genius-finder.vercel.app/', 'saas', 'IQ test product: 30 questions, results in under 10 minutes.', 'saas · funnel', 'Are you a genius? Test your IQ now', '#170d2e', '#f5efff', '#b06bff'],
   ['IQ Official', 'https://iq-official.vercel.app/', 'saas', 'IQ test product with 30 expertly crafted questions and official results.', 'saas · funnel', 'Take the official IQ test', '#07261f', '#eafff7', '#29d39a'],
-  ['Kareya Holdings', 'https://kareyaholdings.com/', 'corp', 'Family office in Chatham, New Jersey. Brutalist redesign with a pinned, scroll-driven approach section and portfolio marquee.', 'corporate · redesign · animations', 'Climb higher, together', '#05070d', '#eef2f7', '#8fb0ff'],
   ['My Grey', 'https://my-grey.com/', 'corp', 'Corporate website.', 'corporate website', 'My Grey', '#2b2b2e', '#f2f2f2', '#b8b8c0'],
-  ['Deluxe Cleaning Services', 'https://deluxe-cleaning-services.vercel.app/', 'corp', 'Website for a cleaning company with 25 years of experience.', 'business website', 'Hire us and consider it clean.', '#e9f6ff', '#0b2233', '#1a8fe0'],
   ['Daniel International', 'https://daniel-international.vercel.app/', 'corp', 'Learning academy with video courses and IQ training levels.', 'web app · learning', 'Academy: sharpen your IQ', '#151515', '#fafafa', '#ff6a3d'],
   ['The Cure Solutions', 'https://thecuresolutions.com/', 'agency', 'Our own agency: web development, AI integration, AI automation and product.', 'agency · web · ai · product', 'Web. AI. Product. Shipped.', '#0b0c0e', '#f1f0ee', '#ff3b2e']
 ];
