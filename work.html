@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Work · The Cure Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a CV that reads like a repository. Proof, not adjectives.
+   IDEA: `git log` of everything shipped. Each project is a commit, each category a branch.
+   PICTURE: a live preview window that follows the cursor and rolls to the project you point at.
+   COLOUR and TYPE: same system as the home page. Ink, white, signal red, mint for passing output.
+   LAYOUT: typed hero, branch filter, huge commit rows, floating preview, terminal CTA. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0c0e);--ink:light-dark(#0b0c0e,#f1f0ee);--mute:light-dark(#5d5d62,#9a9aa0);--line:light-dark(#e4e4e6,#232326);--slab:light-dark(#0b0c0e,#121316);--red:#ff3b2e;--mint:#3ddc97;--soft:light-dark(#f4f4f5,#131417);--code-bg:#121318;
+  --ease-out:cubic-bezier(.23,1,.32,1);--ease-io:cubic-bezier(.77,0,.175,1);--ease-drawer:cubic-bezier(.32,.72,0,1);--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.band{padding:clamp(56px,8vw,120px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.disp{font-family:Archivo,Impact,sans-serif;font-stretch:125%;font-weight:900;line-height:.92;letter-spacing:-.02em;margin:0}
+.red{color:var(--red)}
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);color:#f1f0ee;mix-blend-mode:difference;transition:transform 400ms var(--ease-drawer)}
+nav.hide{transform:translateY(-110%)}
+.logo{display:flex;align-items:center;gap:8px;font:900 18px/1 Archivo,sans-serif;font-stretch:125%;text-decoration:none}
+.logo code{font:700 17px/1 var(--mono);letter-spacing:-.04em}
+nav ul{display:flex;gap:clamp(12px,2.4vw,32px);list-style:none;margin:0;padding:0;font-weight:500;font-size:15px}
+nav ul a{text-decoration:none;display:inline-block;padding:12px 0}
+@media(max-width:600px){nav ul li:first-child{display:none}}
+
+/* hero */
+#top{background:var(--slab);color:#f1f0ee;padding-top:140px;position:relative;overflow:hidden}
+#top h1{font-size:clamp(56px,13vw,210px);line-height:.84}
+.line{display:block;overflow:hidden;padding-bottom:.05em}
+.w{display:inline-block;transform:translateY(105%);filter:blur(8px);opacity:0;animation:rise 900ms var(--ease-out) var(--d,0ms) both}
+@keyframes rise{to{transform:none;filter:blur(0);opacity:1}}
+.cmd{font:15px/1.8 var(--mono);color:#c9cad0;margin-top:clamp(24px,4vw,48px);min-height:5.4em}
+.cmd .ok{color:var(--mint)}
+.caret{display:inline-block;width:.6em;height:1.15em;background:var(--red);vertical-align:-.2em;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.kpis{display:flex;gap:clamp(24px,5vw,72px);flex-wrap:wrap;margin-top:28px;padding-top:28px;border-top:1px solid #2a2b30}
+.kpi .v{font:900 clamp(40px,5vw,72px)/1 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.kpi .l{font:13px var(--mono);color:#8d8d93;margin-top:6px}
+
+/* filters */
+.filters{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+.filters .in{max-width:1240px;margin:0 auto;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.chip{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 13.5px var(--mono);cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background 200ms var(--ease-out),color 200ms var(--ease-out),border-color 200ms var(--ease-out),transform 160ms var(--ease-out)}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip b{font-weight:500;opacity:.55}
+.chip:focus-visible,.row:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+/* list */
+.branch{font:500 13px var(--mono);color:var(--mute);padding:40px 0 12px;display:flex;align-items:center;gap:10px}
+.branch::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid var(--red)}
+.row{display:grid;grid-template-columns:88px minmax(0,1fr) minmax(0,.9fr) 40px;gap:24px;align-items:center;padding:26px 0;border-top:1px solid var(--line);text-decoration:none;position:relative}
+.row:last-child{border-bottom:1px solid var(--line)}
+.hash{font:500 13px var(--mono);color:var(--red)}
+.name{font:900 clamp(30px,4.6vw,64px)/1 Archivo,sans-serif;font-stretch:118%;letter-spacing:-.03em;transition:transform 400ms var(--ease-out),color 300ms var(--ease-out);display:block}
+.meta{color:var(--mute);font-size:15px;transition:transform 400ms var(--ease-out)}
+.meta small{display:block;font:12.5px var(--mono);margin-top:6px;color:var(--mute);opacity:.8}
+.arr{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff;transform:scale(.6) rotate(-45deg);opacity:0;transition:transform 300ms var(--ease-out),opacity 200ms var(--ease-out)}
+.row::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform 500ms var(--ease-out)}
+@media(hover:hover) and (pointer:fine){
+  .row:hover .name{transform:translateX(14px)}
+  .row:hover .meta{transform:translateX(6px)}
+  .row:hover .arr{opacity:1;transform:none}
+  .row:hover::after{transform:scaleX(1)}
+  .list:hover .row:not(:hover) .name{color:color-mix(in srgb,var(--ink) 28%,transparent)}
+}
+.row .pvi{display:none}
+.rv{opacity:0;transform:translateY(24px);filter:blur(6px);transition:opacity 700ms var(--ease-out) var(--d,0ms),transform 700ms var(--ease-out) var(--d,0ms),filter 700ms var(--ease-out) var(--d,0ms)}
+.rv.in{opacity:1;transform:none;filter:none}
+.row.gone{display:none}
+@media(max-width:800px){
+  .row{grid-template-columns:minmax(0,1fr) 40px;gap:8px 16px}
+  .hash{grid-column:1/-1}.meta{grid-column:1/-1;grid-row:3}.arr{opacity:1;transform:none;grid-row:2;grid-column:2}
+  .row .pvi{display:block;grid-column:1/-1;margin-top:12px}
+}
+
+/* floating preview */
+.float{position:fixed;left:0;top:0;width:420px;height:280px;z-index:30;pointer-events:none;opacity:0;transform-origin:center;transition:opacity 250ms var(--ease-out)}
+.float.on{opacity:1}
+.float .sc{width:100%;height:100%;transform:scale(.85);transition:transform 400ms var(--ease-out)}
+.float.on .sc{transform:scale(1)}
+.float .mask{width:100%;height:100%;overflow:hidden;border-radius:16px;box-shadow:0 40px 80px -24px rgba(0,0,0,.45)}
+.float .stack{transition:transform 600ms var(--ease-drawer)}
+.float .pv{height:280px}
+@media not ((hover:hover) and (pointer:fine)){.float{display:none}}
+@media(max-width:800px){.float{display:none}}
+
+/* preview mock */
+.pv{position:relative;display:flex;flex-direction:column;background:var(--pbg);color:var(--pink);border-radius:16px;overflow:hidden;height:240px;font-family:Inter,sans-serif}
+.pv .b{display:flex;align-items:center;gap:6px;padding:9px 12px;background:rgba(0,0,0,.18);font:11px var(--mono);color:inherit;opacity:.9}
+.pv .b i{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.35}
+.pv .b span{margin-left:8px;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.14)}
+.pv .c{flex:1;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:center}
+.pv h4{margin:0;font:800 clamp(18px,2vw,24px)/1.08 Archivo,sans-serif;font-stretch:110%;letter-spacing:-.02em;text-wrap:balance}
+.pv .btnm{display:inline-block;margin-top:14px;padding:7px 14px;border-radius:999px;background:var(--pacc);color:var(--pbg);font:600 11px Inter,sans-serif}
+.pv .art{height:100%;min-height:120px;border-radius:12px;background:linear-gradient(140deg,var(--pacc),transparent 120%);position:relative;overflow:hidden}
+.pv .art::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;right:-15%;bottom:-25%;background:rgba(255,255,255,.18)}
+.pv .art::after{content:"";position:absolute;left:12%;top:16%;width:46%;height:10px;border-radius:5px;background:rgba(255,255,255,.5);box-shadow:0 18px 0 -2px rgba(255,255,255,.35),0 36px 0 -2px rgba(255,255,255,.25)}
+
+/* cta */
+#cta{background:var(--slab);color:#f1f0ee;text-align:center}
+#cta h2{font-size:clamp(48px,10vw,160px);line-height:.86}
+#cta p{color:#b9b9be;margin:24px auto 36px;max-width:44ch;font-size:clamp(17px,1.5vw,20px)}
+.btn{--mx:0px;--my:0px;display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 28px;border-radius:999px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;position:relative;overflow:hidden;transform:translate(var(--mx),var(--my));transition:transform 160ms var(--ease-out)}
+.btn span{position:relative;z-index:1}
+.btn::before{content:"";position:absolute;inset:0;background:#f1f0ee;clip-path:inset(100% 0 0 0 round 999px);transition:clip-path 320ms var(--ease-out)}
+.btn:active{transform:translate(var(--mx),var(--my)) scale(.97)}
+@media(hover:hover) and (pointer:fine){.btn:hover::before{clip-path:inset(0 0 0 0 round 999px)}.btn:hover{color:#0b0c0e}}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px max(5vw,16px);font:13px var(--mono);color:#8d8d93;background:var(--slab);border-top:1px solid #232326}
+.note{font-size:13px;color:var(--mute);margin-top:28px}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:1ms!important}
+  .w,.rv{opacity:1!important;transform:none!important;filter:none!important}
+  .float{display:none}
+}
+</style>
+</head>
+<body>
+<nav id="nav">
+  <a class="logo" href="index.html"><code>&lt;/&gt;</code>The Cure</a>
+  <ul><li><a href="index.html#system">The System</a></li><li><a href="index.html">Home</a></li><li><a href="index.html#contact">Get an audit</a></li></ul>
+</nav>
+
+<header id="top" class="band">
+  <div class="wrap">
+    <h1 class="disp split"><span class="line">Shipped</span><span class="line"><span class="red">work.</span></span></h1>
+    <pre class="cmd" id="cmd"></pre>
+    <div class="kpis">
+      <div class="kpi"><div class="v" data-count="projects">0</div><div class="l">projects live</div></div>
+      <div class="kpi"><div class="v" data-count="branches">0</div><div class="l">industries</div></div>
+      <div class="kpi"><div class="v">100%</div><div class="l">job success on Upwork</div></div>
+    </div>
+  </div>
+</header>
+
+<div class="filters"><div class="in" id="filters" role="toolbar" aria-label="Filter projects"></div></div>
+
+<main class="band" style="padding-top:8px">
+  <div class="wrap list" id="list"></div>
+  <p class="note wrap">Previews are stylised. Every row opens the live site.</p>
+</main>
+
+<div class="float" id="float" aria-hidden="true"><div class="sc"><div class="mask"><div class="stack" id="stack"></div></div></div></div>
+
+<section id="cta" class="band">
+  <div class="wrap">
+    <h2 class="disp">Your project<br><span class="red">is next.</span></h2>
+    <p>Send us your URL and we’ll send back a free audit: what’s broken, what to fix first, and what it’s worth.</p>
+    <a class="btn mag" href="index.html#contact"><span>Get a Website Audit →</span></a>
+  </div>
+</section>
+<footer><span>© 2026 The Cure Solutions. All rights reserved.</span><span>nikola@thecuresolutions.com</span></footer>
+
+<script>
+{
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const CATS = [
+  ['health', 'Healthcare & E-commerce', 'feature/healthcare-ecommerce'],
+  ['saas', 'SaaS & Product', 'feature/saas-product'],
+  ['corp', 'Corporate & Creative', 'feature/corporate-creative'],
+  ['agency', 'Our agency', 'main']
+];
+// [name, url, cat, description, stack/role line, preview headline, bg, ink, accent]
+const P = [
+  ['PureBlue', 'https://www.trypureblue.com/', 'health', 'Online portal for men’s prescription medication, branded and generic.', 'telehealth · e-commerce', 'Your trusted source for branded and generic medication', '#0e2a5c', '#ffffff', '#4fa3ff'],
+  ['TotalMaleRx', 'https://www.totalmalerx.com/', 'health', 'All-in-one telehealth service for affordable men’s healthcare.', 'telehealth · e-commerce', 'Let’s make men’s health simple.', '#101418', '#f4f4f4', '#2fd0a2'],
+  ['AlphaMale Pharmacy', 'https://www.alphamalepharmacy.com/', 'health', 'Online destination for men’s prescription health needs.', 'pharmacy · e-commerce', 'Elevate your health & confidence', '#1b1b1f', '#ffffff', '#e0a83a'],
+  ['Lions Pride Rx', 'https://www.lionspriderx.com/', 'health', 'Premier online portal for men’s prescription needs, 100% online.', 'pharmacy · e-commerce', 'Real solutions made simple', '#2a1608', '#fff6ea', '#ff9a3c'],
+  ['DeliCure', 'https://www.delicure.rs/', 'health', 'E-commerce for luxury charcuterie boxes with fine cheeses and cured delicacies.', 'e-commerce · Serbia', 'Svet bogatih aroma u svakom zalogaju', '#3b1220', '#fff2e6', '#e8b07a'],
+  ['Circle', 'https://circle.so/', 'saas', 'AI platform for community, learning and coaching businesses.', 'saas · product engineering', 'The #1 AI platform for community and coaching', '#f6f4ff', '#14112b', '#5b4bff'],
+  ['Intellect Labs', 'https://intellect-labs.vercel.app/', 'saas', 'AI-powered IQ test with real-time results and in-depth reports.', 'saas · funnel · payments', 'Take the world’s #1 AI-powered IQ test', '#0b1630', '#eef3ff', '#6d8bff'],
+  ['Genius Finder', 'https://genius-finder.vercel.app/', 'saas', 'IQ test product: 30 questions, results in under 10 minutes.', 'saas · funnel', 'Are you a genius? Test your IQ now', '#170d2e', '#f5efff', '#b06bff'],
+  ['Questionnaire', 'https://questionnaire-ashen.vercel.app/', 'saas', 'Clinical pain-description questionnaire (SBLS / SBLA 2015) as a web app.', 'web app · forms', 'Wie empfinden Sie Ihre Schmerzen?', '#eef4f3', '#0f2a27', '#1f9e8a'],
+  ['IQ Official', 'https://iq-official.vercel.app/', 'saas', 'IQ test product with 30 expertly crafted questions and official results.', 'saas · funnel', 'Take the official IQ test', '#07261f', '#eafff7', '#29d39a'],
+  ['Kareya Holdings', 'https://kareyaholdings.com/', 'corp', 'Family office in Chatham, New Jersey, investing from VC-backed startups to PE co-investments.', 'corporate website', 'Climb higher, together', '#0f1d17', '#f1f5ef', '#a7c957'],
+  ['My Grey', 'https://my-grey.com/', 'corp', 'Corporate website.', 'corporate website', 'My Grey', '#2b2b2e', '#f2f2f2', '#b8b8c0'],
+  ['Deluxe Cleaning Services', 'https://deluxe-cleaning-services.vercel.app/', 'corp', 'Website for a cleaning company with 25 years of experience.', 'business website', 'Hire us and consider it clean.', '#e9f6ff', '#0b2233', '#1a8fe0'],
+  ['Daniel International', 'https://daniel-international.vercel.app/', 'corp', 'Learning academy with video courses and IQ training levels.', 'web app · learning', 'Academy: sharpen your IQ', '#151515', '#fafafa', '#ff6a3d'],
+  ['Animation One', 'https://animation-one-ten.vercel.app/', 'corp', 'Animated careers landing page built around motion.', 'creative · animation', 'Career opportunities', '#0d0d0d', '#ffffff', '#ffd23f'],
+  ['The Cure Solutions', 'https://thecuresolutions.com/', 'agency', 'Our own agency site: high-end digital systems that bring clients.', 'agency · web · ai automation', 'More clients. More calls. More meetings.', '#0b0c0e', '#f1f0ee', '#ff3b2e']
+];
+// short decorative commit ids derived from the name
+const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0).toString(16).padStart(8, '0').slice(0, 7); };
+const host = u => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+const pv = p => `<div class="pv" style="--pbg:${p[6]};--pink:${p[7]};--pacc:${p[8]}"><div class="b"><i></i><i></i><i></i><span>${esc(host(p[1]))}</span></div><div class="c"><div><h4>${esc(p[5])}</h4><span class="btnm">Get started</span></div><div class="art"></div></div></div>`;
+
+// render list grouped by branch
+const list = $('#list');
+let idx = 0;
+list.innerHTML = CATS.map(([k, , br]) => {
+  const items = P.filter(p => p[2] === k);
+  return `<div class="grp" data-cat="${k}"><div class="branch rv">${esc(br)} · ${items.length} ${items.length === 1 ? 'commit' : 'commits'}</div>` +
+    items.map(p => `<a class="row rv" href="${esc(p[1])}" target="_blank" rel="noopener" data-i="${P.indexOf(p)}"><span class="hash">${hash(p[0])}</span><span class="name">${esc(p[0])}</span><span class="meta">${esc(p[3])}<small>${esc(p[4])} · ${esc(host(p[1]))}</small></span><span class="arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="pvi">${pv(p)}</div></a>`).join('') + '</div>';
+}).join('');
+$('#stack').innerHTML = P.map(pv).join('');
+
+// filters
+const F = $('#filters');
+F.innerHTML = `<button class="chip" aria-pressed="true" data-f="all">all <b>${P.length}</b></button>` + CATS.map(([k, l]) => `<button class="chip" aria-pressed="false" data-f="${k}">${esc(l.toLowerCase())} <b>${P.filter(p => p[2] === k).length}</b></button>`).join('');
+const groups = $$('.grp', list);
+F.addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b || b.getAttribute('aria-pressed') === 'true') return;
+  $$('.chip', F).forEach(c => c.setAttribute('aria-pressed', c === b));
+  const f = b.dataset.f;
+  // FLIP: first
+  const first = new Map(groups.map(g => [g, g.getBoundingClientRect().top]));
+  const leaving = groups.filter(g => !(f === 'all' || g.dataset.cat === f) && !g.hidden);
+  const entering = groups.filter(g => (f === 'all' || g.dataset.cat === f) && g.hidden);
+  const apply = () => {
+    groups.forEach(g => { g.hidden = !(f === 'all' || g.dataset.cat === f); });
+    if (RM) return;
+    groups.forEach(g => { if (g.hidden || entering.includes(g)) return;
+      const dy = first.get(g) - g.getBoundingClientRect().top;
+      if (dy) g.animate([{ transform: `translateY(${dy}px)` }, { transform: 'none' }], { duration: 450, easing: 'cubic-bezier(.23,1,.32,1)' }); });
+    entering.forEach((g, i) => $$('.branch,.row', g).forEach((el, j) => el.animate([{ opacity: 0, transform: 'translateY(16px)', filter: 'blur(6px)' }, { opacity: 1, transform: 'none', filter: 'blur(0)' }], { duration: 500, delay: Math.min(j, 5) * 45, easing: 'cubic-bezier(.23,1,.32,1)', fill: 'backwards' })));
+  };
+  if (RM || !leaving.length) { apply(); return; }
+  // exits are fast and simultaneous
+  Promise.all(leaving.map(g => g.animate([{ opacity: 1, filter: 'blur(0)' }, { opacity: 0, filter: 'blur(4px)' }], { duration: 160, easing: 'ease-out' }).finished)).then(apply);
+  scrollTo({ top: Math.min(scrollY, $('.filters').offsetTop), behavior: RM ? 'auto' : 'smooth' });
+});
+
+// hero: split words, type command, count
+$$('.split').forEach(h => { let i = 0; $$('.line', h).forEach(line => {
+  const walk = n => [...n.childNodes].forEach(c => { if (c.nodeType === 3) { const fr = document.createDocumentFragment();
+    c.textContent.split(/(\s+)/).forEach(t => { if (!t) return; if (/^\s+$/.test(t)) { fr.append(t); return; }
+      const s = document.createElement('span'); s.className = 'w'; s.textContent = t; s.style.setProperty('--d', (i++ * 140) + 'ms'); fr.append(s); });
+    c.replaceWith(fr); } else walk(c); });
+  walk(line); }); });
+const cmd = $('#cmd');
+const OUT = `<span class="ok">✓</span> ${P.length} projects on ${CATS.length} branches\n<span class="ok">✓</span> all live, all clickable`;
+const countUp = (el, to) => { if (RM) { el.textContent = to; return; } const t0 = performance.now();
+  const f = t => { const p = Math.min(1, (t - t0) / 1200); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 4))); if (p < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
+const runHero = () => {
+  const src = '$ git log --oneline --all --projects';
+  const kp = () => { countUp($('[data-count=projects]'), P.length); countUp($('[data-count=branches]'), 3); };
+  if (RM) { cmd.innerHTML = esc(src) + '\n' + OUT; kp(); return; }
+  let i = 0; const cur = '<span class="caret"></span>';
+  const step = () => { cmd.innerHTML = esc(src.slice(0, i)) + cur;
+    if (i++ < src.length) setTimeout(step, 28 + Math.random() * 30);
+    else setTimeout(() => { cmd.innerHTML = esc(src) + '\n' + OUT.split('\n')[0]; kp();
+      setTimeout(() => { cmd.innerHTML = esc(src) + '\n' + OUT + cur; }, 260); }, 300); };
+  setTimeout(step, 500);
+};
+runHero();
+
+// reveal on scroll with short, shrinking stagger per batch
+const io = new IntersectionObserver(es => { let n = 0;
+  es.forEach(e => { if (!e.isIntersecting) return; e.target.style.setProperty('--d', Math.round(60 * Math.pow(n++, .8)) + 'ms'); e.target.classList.add('in'); io.unobserve(e.target); });
+}, { rootMargin: '0px 0px -8% 0px' });
+$$('.rv').forEach(el => io.observe(el));
+
+// floating preview follows the cursor, rolls to the hovered project
+if (fine && !RM) {
+  const fl = $('#float'), stack = $('#stack');
+  let tx = 0, ty = 0, x = 0, y = 0, on = false, raf = 0;
+  const loop = () => { x += (tx - x) * .14; y += (ty - y) * .14;
+    const rot = Math.max(-6, Math.min(6, (tx - x) * .04));
+    fl.style.transform = `translate3d(${x - 210}px,${y - 140}px,0) rotate(${rot}deg)`;
+    raf = (on || Math.abs(tx - x) > .5) ? requestAnimationFrame(loop) : 0; };
+  list.addEventListener('pointermove', e => { tx = e.clientX + 40; ty = e.clientY;
+    if (!raf) { if (!on) { x = tx; y = ty; } raf = requestAnimationFrame(loop); } });
+  list.addEventListener('pointerover', e => { const r = e.target.closest('.row'); if (!r) return;
+    stack.style.transform = `translateY(${-r.dataset.i * 280}px)`; on = true; fl.classList.add('on'); });
+  list.addEventListener('pointerleave', () => { on = false; fl.classList.remove('on'); });
+  list.addEventListener('pointerout', e => { if (!e.relatedTarget || !e.relatedTarget.closest('.row')) { on = false; fl.classList.remove('on'); } });
+  // magnetic CTA
+  $$('.mag').forEach(b => { b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect();
+    b.style.setProperty('--mx', (e.clientX - r.left - r.width / 2) * .25 + 'px'); b.style.setProperty('--my', (e.clientY - r.top - r.height / 2) * .35 + 'px'); });
+    b.addEventListener('pointerleave', () => { b.style.setProperty('--mx', '0px'); b.style.setProperty('--my', '0px'); }); });
+}
+
+// nav hides on scroll down
+const nav = $('#nav'); let lastY = scrollY;
+addEventListener('scroll', () => { const yy = scrollY; nav.classList.toggle('hide', yy > lastY && yy > 200); lastY = yy; }, { passive: true });
+}
+</script>
+</body>
+</html>
