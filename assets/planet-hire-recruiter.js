@@ -68,7 +68,7 @@ const planet = enhanceGlobe(globe, { el, reduce, countries, keepStill: () => doc
 } });
 const drawerShift = () => (mobile.matches ? 0 : Math.min(440, innerWidth * 0.4) / 2);
 const ctl = globe.controls();
-ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.35; ctl.enableDamping = true; ctl.dampingFactor = 0.08; ctl.minDistance = 103; ctl.maxDistance = 600;
+ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.35; ctl.enableDamping = true; ctl.dampingFactor = 0.08; ctl.minDistance = 105; ctl.maxDistance = 600;
 globe.pointOfView({ lat: 30, lng: 18, altitude: mobile.matches ? 2.8 : 2.2 }, 0);
 setTimeout(() => body.classList.add("ready"), reduce ? 0 : 120);
 
