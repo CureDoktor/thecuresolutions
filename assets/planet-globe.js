@@ -66,7 +66,7 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
       return;
     }
     const radius = Math.min(60, pov.altitude * 42);
-    const minSep = pov.altitude * 5.5;
+    const minSep = pov.altitude * 3.6;
     const max = pov.altitude < 0.5 ? 45 : 28;
     const picked = [];
     for (const c of cities) {
