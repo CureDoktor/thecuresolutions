@@ -225,11 +225,11 @@ header>*{pointer-events:auto}
 
   <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
 
-  <label class="consent" id="consentL"><input type="checkbox" id="consent" name="consent" value="yes"><span>I agree that The Cure Solutions stores my name, email and CV to contact me about work, for up to 24 months. Only my approximate city is shown on the globe. I can ask for deletion anytime at <a href="mailto:hello@thecuresolutions.com">hello@thecuresolutions.com</a>.</span></label>
+  <label class="consent" id="consentL"><input type="checkbox" id="consent" name="consent" value="yes"><span>I agree that The Cure Solutions stores my name, email and CV to contact me about work, for up to 24 months. Only my approximate city is shown on the globe. I can ask for deletion anytime at <a href="mailto:nikola@thecuresolutions.com">nikola@thecuresolutions.com</a>.</span></label>
 
   <button class="submit" id="submit" type="submit" data-state="idle">
     <span class="st on" data-s="idle">Join the planet <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-    <span class="st" data-s="loading"><span class="spin" aria-hidden="true"></span>Sending</span>
+    <span class="st" data-s="loading"><span class="spin" aria-hidden="true"><i style="transform:rotate(0deg);animation-delay:-800ms"></i><i style="transform:rotate(45deg);animation-delay:-700ms"></i><i style="transform:rotate(90deg);animation-delay:-600ms"></i><i style="transform:rotate(135deg);animation-delay:-500ms"></i><i style="transform:rotate(180deg);animation-delay:-400ms"></i><i style="transform:rotate(225deg);animation-delay:-300ms"></i><i style="transform:rotate(270deg);animation-delay:-200ms"></i><i style="transform:rotate(315deg);animation-delay:-100ms"></i></span>Sending</span>
     <span class="st" data-s="done"><svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>You're on the map</span>
   </button>
 </form>
@@ -342,13 +342,14 @@ function pointData() {
 function render() {
   if (!globe) return;
   globe.pointsData(pointData());
-  globe.ringsData(rings.slice());
+  // a soft constant pulse on every spot, plus a bright burst on new arrivals
+  globe.ringsData(pointData().map((g) => ({ lat: g.lat, lng: g.lng })).concat(rings));
   updateStats();
 }
 function addPin(p, fly) {
   if (pins.some((x) => x.id === p.id)) return;
   pins.push(p);
-  const r = { lat: +p.lat, lng: +p.lng };
+  const r = { lat: +p.lat, lng: +p.lng, burst: true };
   rings.push(r);
   setTimeout(() => { rings.splice(rings.indexOf(r), 1); render(); }, 6000);
   render();
@@ -378,7 +379,7 @@ globe = new Globe(el, { animateIn: false })
   .hexPolygonColor(() => "rgba(241,240,238,0.55)")
   .hexPolygonLabel(() => "")
   .pointAltitude((d) => 0.02 + Math.min(d.n, 25) * 0.012)
-  .pointRadius((d) => 0.32 + Math.min(d.n, 10) * 0.04)
+  .pointRadius((d) => 0.55 + Math.min(d.n, 10) * 0.05)
   .pointColor(() => "#ff3b2e")
   .pointsTransitionDuration(reduce ? 0 : 900)
   .pointLabel((d) => {
@@ -386,8 +387,8 @@ globe = new Globe(el, { animateIn: false })
     const c = d.country ? `<small>${escapeHtml(d.country)}</small>` : "";
     return `<div class="glabel">${city} · ${d.n} ${d.n === 1 ? "person" : "people"}${c}</div>`;
   })
-  .ringColor(() => (t) => `rgba(255,59,46,${1 - t})`)
-  .ringMaxRadius(5).ringPropagationSpeed(2.4).ringRepeatPeriod(900);
+  .ringColor((d) => (t) => `rgba(255,59,46,${(d.burst ? 1 : 0.55) * (1 - t)})`)
+  .ringMaxRadius((d) => (d.burst ? 6 : 2.2)).ringPropagationSpeed((d) => (d.burst ? 2.6 : 0.9)).ringRepeatPeriod((d) => (d.burst ? 700 : 2400));
 
 const mat = globe.globeMaterial();
 mat.color.set("#141519"); mat.emissive && mat.emissive.set("#0b0c0e"); mat.shininess = 6;
