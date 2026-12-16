@@ -192,7 +192,7 @@ body:not(.authed) .tools{pointer-events:none}
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mName">
     <div class="top">
       <div class="av" id="mAv"></div>
-      <div class="who2"><b id="mName"></b><div class="em"><a id="mEmail"></a></div></div>
+      <div class="who2"><b id="mName"></b><div class="em"><a id="mEmail"></a><a id="mPhone"></a></div></div>
       <a class="pill" id="mDl" target="_blank" rel="noopener">Download</a>
       <button class="x" id="mClose" type="button" aria-label="Close"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     </div>
@@ -302,7 +302,7 @@ function render() {
 }
 async function loadPeople() {
   const { data, error } = await sb.from("planet_hire_applicants")
-    .select("id,first_name,last_name,email,cv_path,city,country,created_at,pin:planet_hire_pins(lat,lng,city,country)")
+    .select("id,first_name,last_name,email,phone,address,cv_path,city,country,created_at,pin:planet_hire_pins(lat,lng,city,country)")
     .order("created_at", { ascending: false }).limit(5000);
   if (error) { toast("err", "Couldn't load candidates", error.message); return; }
   people = data; render();
@@ -323,7 +323,8 @@ function showList(rows, title, sub, eyebrow = "candidates in") {
     r.innerHTML = `<div class="av">${esc(initials(p))}</div>
       <div class="who2"><b>${esc(p.first_name)} ${esc(p.last_name)}</b>
         <div class="em"><a href="mailto:${esc(p.email)}">${esc(p.email)}</a><button class="copy" type="button" aria-label="Copy email"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
-        <div class="meta">${esc(p.pin?.city || p.city || "—")} · ${fmtDate(p.created_at)}</div></div>
+        ${p.phone ? `<div class="em"><a href="tel:${esc(p.phone.replace(/[^\d+]/g, ""))}">${esc(p.phone)}</a></div>` : ""}
+        <div class="meta">${esc(p.address ? p.address + ", " : "")}${esc(p.pin?.city || p.city || "—")} · ${fmtDate(p.created_at)}</div></div>
       <button class="cvbtn" type="button">CV <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>`;
     r.querySelector(".copy").addEventListener("click", async () => { await navigator.clipboard.writeText(p.email); toast("ok", "Email copied", p.email, 2200); });
     r.querySelector(".cvbtn").addEventListener("click", () => openCv(p));
@@ -355,7 +356,7 @@ $("#q").addEventListener("input", (e) => {
     const q = e.target.value.trim().toLowerCase();
     if (!q) { if (mode === "search") closeDrawer(); return; }
     mode = "search";
-    const hits = people.filter((p) => [p.first_name, p.last_name, p.email, p.city, p.country, p.pin?.city, p.pin?.country].join(" ").toLowerCase().includes(q));
+    const hits = people.filter((p) => [p.first_name, p.last_name, p.email, p.phone, p.address, p.city, p.country, p.pin?.city, p.pin?.country].join(" ").toLowerCase().includes(q));
     showList(hits, `“${e.target.value.trim()}”`, "", "search");
   }, 150);
 });
@@ -366,6 +367,7 @@ async function openCv(p) {
   $("#mAv").textContent = initials(p);
   $("#mName").textContent = `${p.first_name} ${p.last_name}`;
   const a = $("#mEmail"); a.textContent = p.email; a.href = `mailto:${p.email}`;
+  const ph = $("#mPhone"); ph.textContent = p.phone ? "· " + p.phone : ""; ph.href = p.phone ? `tel:${p.phone.replace(/[^\d+]/g, "")}` : "#"; ph.hidden = !p.phone;
   mBody.innerHTML = `<div class="msg"><span class="spin">${Array.from({ length: 8 }, (_, i) => `<i style="transform:rotate(${i * 45}deg);animation-delay:${-800 + i * 100}ms"></i>`).join("")}</span></div>`;
   $("#mDl").removeAttribute("href");
   modal.classList.add("open"); modal.setAttribute("aria-hidden", "false");
