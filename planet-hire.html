@@ -49,6 +49,7 @@ header>*{pointer-events:auto}
 .logo code{font:700 16px/1 var(--mono);letter-spacing:-.04em;color:var(--red)}
 .back{font:500 13px/1 var(--mono);color:var(--mute);text-decoration:none;padding:12px 0;transition:color 200ms var(--ease-out)}
 @media(hover:hover){.back:hover{color:var(--ink)}}
+@media(max-width:420px){.back{font-size:0}.back::before{content:"← back";font-size:13px}}
 
 .intro{position:fixed;left:max(4vw,16px);bottom:max(5vh,24px);z-index:5;pointer-events:none;max-width:min(560px,52vw)}
 .eyebrow{font:500 12px/1 var(--mono);color:var(--mute);letter-spacing:.02em;display:flex;align-items:center;gap:10px;margin-bottom:18px}
@@ -128,6 +129,7 @@ header>*{pointer-events:auto}
 .fab{display:none}
 .scrim{display:none}
 @media(max-width:860px){
+  #globe{top:190px}
   .intro{top:76px;bottom:auto;max-width:92vw}
   .intro h1{font-size:clamp(44px,13vw,72px)}
   .stats{margin-top:14px}
@@ -399,7 +401,7 @@ size(); addEventListener("resize", size);
 const ctl = globe.controls();
 ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.45; ctl.enableDamping = true; ctl.dampingFactor = 0.08;
 ctl.minDistance = 160; ctl.maxDistance = 600;
-const homeAlt = mobile.matches ? 3.1 : 2.15;
+const homeAlt = mobile.matches ? 3.4 : 2.15;
 globe.pointOfView({ lat: 30, lng: 18, altitude: homeAlt }, 0);
 
 function escapeHtml(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
