@@ -1,4 +1,7 @@
 {
   "cleanUrls": true,
-  "rewrites": [{ "source": "/planet-hire/recruiter", "destination": "/planet-hire-recruiter" }]
+  "rewrites": [
+    { "source": "/planet-hire/recruiter", "destination": "/planet-hire-recruiter" },
+    { "source": "/planet-hire/admin", "destination": "/planet-hire-admin" }
+  ]
 }

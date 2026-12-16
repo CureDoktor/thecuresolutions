@@ -40,7 +40,8 @@ body:not(.authed) .tools{pointer-events:none}
 .search input{width:min(280px,44vw);height:40px;padding:0 12px 0 34px;border-radius:999px;border:1px solid var(--line);background:rgba(22,23,27,.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);outline:none;font-size:14px;transition:border-color 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
 .search input:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(255,59,46,.18)}
 .search svg{position:absolute;left:12px;top:12px;color:var(--mute)}
-.pill{height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:rgba(22,23,27,.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-size:13.5px;font-weight:500;display:inline-flex;align-items:center;gap:8px;transition:transform 160ms var(--ease-out),border-color 160ms var(--ease-out)}
+.pill[hidden]{display:none}
+.pill{text-decoration:none;height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:rgba(22,23,27,.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-size:13.5px;font-weight:500;display:inline-flex;align-items:center;gap:8px;transition:transform 160ms var(--ease-out),border-color 160ms var(--ease-out)}
 .pill:active{transform:scale(.97)}
 @media(hover:hover){.pill:hover{border-color:#3a3b40}}
 .pill b{font:700 12px/1 var(--mono);color:var(--red)}
@@ -155,6 +156,7 @@ body:not(.authed) .tools{pointer-events:none}
   <div class="tools">
     <label class="search"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search name, email, city…" autocomplete="off" aria-label="Search candidates"></label>
     <button class="pill" id="all" type="button">All <b id="allN">0</b></button>
+    <a class="pill" id="adminLink" href="/planet-hire/admin" hidden>Admin</a>
     <button class="pill" id="out" type="button" title="Sign out"><span class="who" id="who"></span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg></button>
   </div>
 </header>
@@ -391,6 +393,7 @@ async function enter(session) {
     return;
   }
   $("#who").textContent = session.user.email;
+  sb.rpc("planet_hire_is_admin").then(({ data }) => { $("#adminLink").hidden = !data; });
   body.classList.remove("locked"); body.classList.add("authed");
   await loadPeople();
   channel = sb.channel("recruiter-pins")
