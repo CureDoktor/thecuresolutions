@@ -29,10 +29,11 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
   }).catch(() => {});
 
   // flat land underneath the dots, so land still reads when dots shrink on zoom
+  let capMat = null;
   if (countries) {
     // Lifted clear of the globe surface and never writing depth, so it can't
     // z-fight with the sphere or hide the dots (that showed up as flickering holes).
-    const capMat = globe.globeMaterial().clone();
+    capMat = globe.globeMaterial().clone();
     capMat.color.set("#000000");
     capMat.emissive && capMat.emissive.set("#f1f0ee");
     capMat.specular && capMat.specular.set("#000000");
@@ -45,7 +46,9 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
   let margin = globe.hexPolygonMargin();
   const baseMargin = margin;
   function dots(pov) {
-    const m = pov.altitude < 0.55 ? 0.86 : pov.altitude < 1.1 ? 0.72 : baseMargin;
+    const a = pov.altitude;
+    const m = a < 0.12 ? 0.96 : a < 0.25 ? 0.92 : a < 0.55 ? 0.86 : a < 1.1 ? 0.72 : baseMargin;
+    if (capMat) capMat.opacity = a < 0.25 ? 0.08 : 0.045; // land reads better up close
     if (m === margin) return;
     margin = m;
     globe.hexPolygonsTransitionDuration(reduce ? 0 : 400).hexPolygonMargin(m);
@@ -108,7 +111,7 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
   // pins shrink as you zoom in so a city stays a city
   let lastK = 1;
   function scale(pov) {
-    const k = Math.max(0.07, Math.min(1.15, pov.altitude / homeAltitude));
+    const k = Math.max(0.02, Math.min(1.15, pov.altitude / homeAltitude));
     if (Math.abs(k - lastK) / lastK < 0.06) return;
     lastK = k;
     onScale && onScale(k);
@@ -124,12 +127,22 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
     cam.updateProjectionMatrix();
   }
 
+  // the idle spin is an angle per second, so slow it down as you zoom in
+  let baseSpin = 0, lastSpin = null;
+  function spin(pov) {
+    const c = globe.controls();
+    if (lastSpin === null || Math.abs(c.autoRotateSpeed - lastSpin) > 1e-9) baseSpin = c.autoRotateSpeed; // page changed it
+    lastSpin = baseSpin * Math.max(0.06, Math.min(1, pov.altitude / homeAltitude));
+    c.autoRotateSpeed = lastSpin;
+  }
+
   let raf = 0;
   function update() {
     cancelAnimationFrame(raf);
     raf = requestAnimationFrame(() => {
       const pov = globe.pointOfView();
       near(pov);
+      spin(pov);
       scale(pov);
       dots(pov);
       showCities(pov);
