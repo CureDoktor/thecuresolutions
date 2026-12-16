@@ -60,7 +60,7 @@ const mat = globe.globeMaterial(); mat.color.set("#141519"); mat.shininess = 6;
 const size = () => globe.width(el.clientWidth).height(el.clientHeight);
 size(); addEventListener("resize", () => setTimeout(size, 0));
 const A0 = { alt: globe.pointAltitude(), rad: globe.pointRadius(), ring: globe.ringMaxRadius(), speed: globe.ringPropagationSpeed() };
-const planet = enhanceGlobe(globe, { el, reduce, countries, homeAltitude: mobile.matches ? 2.8 : 2.2, onScale: (k) => {
+const planet = enhanceGlobe(globe, { el, reduce, countries, keepStill: () => document.body.classList.contains("drawer-open"), homeAltitude: mobile.matches ? 2.8 : 2.2, onScale: (k) => {
   K = k;
   globe.pointsTransitionDuration(0).pointAltitude((d) => A0.alt(d)).pointRadius((d) => A0.rad(d))
     .ringMaxRadius((d) => A0.ring(d)).ringPropagationSpeed((d) => A0.speed(d));

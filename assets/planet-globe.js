@@ -16,7 +16,7 @@ function angDist(lat1, lng1, lat2, lng2) {
   return 2 * Math.asin(Math.min(1, Math.sqrt(a))) / toRad;
 }
 
-export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).href, reduce = false, homeAltitude = 2.2, onScale, countries } = {}) {
+export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).href, reduce = false, homeAltitude = 2.2, onScale, countries, keepStill } = {}) {
   const style = document.createElement("style");
   style.textContent = CSS;
   document.head.appendChild(style);
@@ -24,14 +24,21 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
   // borders (thin 1px lines)
   fetch(base + "borders.json").then((r) => r.json()).then((lines) => {
     globe.pathsData(lines)
-      .pathPointLat((p) => p[0]).pathPointLng((p) => p[1]).pathPointAlt(0.0015)
+      .pathPointLat((p) => p[0]).pathPointLng((p) => p[1]).pathPointAlt(0.003)
       .pathColor(() => "rgba(241,240,238,0.22)").pathStroke(null).pathTransitionDuration(0);
   }).catch(() => {});
 
   // flat land underneath the dots, so land still reads when dots shrink on zoom
   if (countries) {
-    globe.polygonsData(countries).polygonCapColor(() => "rgba(241,240,238,0.045)").polygonSideColor(() => "rgba(0,0,0,0)")
-      .polygonStrokeColor(() => false).polygonAltitude(0.0006).polygonsTransitionDuration(0).polygonLabel(() => "");
+    // Lifted clear of the globe surface and never writing depth, so it can't
+    // z-fight with the sphere or hide the dots (that showed up as flickering holes).
+    const capMat = globe.globeMaterial().clone();
+    capMat.color.set("#000000");
+    capMat.emissive && capMat.emissive.set("#f1f0ee");
+    capMat.specular && capMat.specular.set("#000000");
+    Object.assign(capMat, { transparent: true, opacity: 0.045, depthWrite: false });
+    globe.polygonsData(countries).polygonCapMaterial(() => capMat).polygonSideColor(() => "rgba(0,0,0,0)")
+      .polygonStrokeColor(() => false).polygonAltitude(0.004).polygonsTransitionDuration(0).polygonLabel(() => "");
   }
 
   // dots get finer as you zoom in (bigger margin = smaller dot)
@@ -47,39 +54,55 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
   // city names: only when zoomed in, only the biggest ones in view, spaced apart
   let cities = [];
   fetch(base + "cities.json").then((r) => r.json()).then((c) => { cities = c; update(); }).catch(() => {});
-  const nodes = new Map();
-  function node(c) {
-    let n = nodes.get(c[0] + c[1]);
-    if (!n) {
-      n = document.createElement("div");
+  // One stable datum + element per city, so the globe keeps existing labels
+  // in place instead of rebuilding (and re-fading) all of them on every move.
+  const data = new Map();
+  function datum(c) {
+    const k = c[0] + c[1] + c[2];
+    let d = data.get(k);
+    if (!d) {
+      const n = document.createElement("div");
       n.className = "gcity" + (c[3] > 1e6 ? " big" : "");
       n.innerHTML = "<i></i><span></span>";
       n.lastChild.textContent = c[0];
-      nodes.set(c[0] + c[1], n);
+      d = { lat: c[1], lng: c[2], c, n };
+      data.set(k, d);
     }
-    return n;
+    return d;
   }
+  globe.htmlElement((d) => d.n).htmlAltitude(0.004).htmlTransitionDuration(0);
+  let shown = [];
   let shownKey = "";
   function showCities(pov) {
     if (!cities.length || pov.altitude > 1.15) {
-      if (shownKey) { globe.htmlElementsData([]); shownKey = ""; }
+      if (shownKey) { globe.htmlElementsData([]); shownKey = ""; shown = []; }
       return;
     }
     const radius = Math.min(60, pov.altitude * 42);
     const minSep = pov.altitude * 3.6;
     const max = pov.altitude < 0.5 ? 45 : 28;
     const picked = [];
-    for (const c of cities) {
+    // keep labels that are already on screen first, so the set barely changes while spinning
+    for (const d of shown) {
+      const c = d.c;
       if (angDist(pov.lat, pov.lng, c[1], c[2]) > radius) continue;
       if (picked.some((p) => angDist(p[1], p[2], c[1], c[2]) < minSep)) continue;
       picked.push(c);
       if (picked.length >= max) break;
     }
-    const key = picked.map((c) => c[0]).join("|");
+    for (const c of cities) {
+      if (picked.length >= max) break;
+      if (picked.includes(c)) continue;
+      if (angDist(pov.lat, pov.lng, c[1], c[2]) > radius) continue;
+      if (picked.some((p) => angDist(p[1], p[2], c[1], c[2]) < minSep)) continue;
+      picked.push(c);
+      if (picked.length >= max) break;
+    }
+    const key = picked.map((c) => c[0] + c[1]).sort().join("|");
     if (key === shownKey) return;
     shownKey = key;
-    globe.htmlElementsData(picked.map((c) => ({ lat: c[1], lng: c[2], c })))
-      .htmlElement((d) => node(d.c)).htmlAltitude(0.002).htmlTransitionDuration(0);
+    shown = picked.map(datum);
+    globe.htmlElementsData(shown);
   }
 
   // pins shrink as you zoom in so a city stays a city
@@ -91,11 +114,22 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
     onScale && onScale(k);
   }
 
+  // Keep the camera's near plane close to the surface: much finer depth
+  // precision, so thin layers (dots, borders, land) stop flickering.
+  const cam = globe.camera();
+  function near(pov) {
+    const n = Math.max(0.5, Math.min(40, pov.altitude * 100 * 0.4));
+    if (Math.abs(cam.near - n) / n < 0.1) return;
+    cam.near = n;
+    cam.updateProjectionMatrix();
+  }
+
   let raf = 0;
   function update() {
     cancelAnimationFrame(raf);
     raf = requestAnimationFrame(() => {
       const pov = globe.pointOfView();
+      near(pov);
       scale(pov);
       dots(pov);
       showCities(pov);
@@ -103,8 +137,17 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
   }
   globe.onZoom(update);
 
+  // stop the slow spin while the pointer is on a pin, resume when it leaves
+  let hovering = false, resume = false;
+  globe.onPointHover((d) => {
+    const c = globe.controls();
+    el.style.cursor = d ? "pointer" : "";
+    if (d && !hovering) { resume = c.autoRotate; c.autoRotate = false; }
+    if (!d && hovering && resume && !(keepStill && keepStill())) c.autoRotate = !reduce;
+    hovering = !!d;
+  });
+
   // smooth horizontal shift of the rendered globe (for a side drawer), no canvas resize
-  const cam = globe.camera();
   let shift = 0, shiftAnim = 0;
   function applyShift(x) {
     const w = el.clientWidth, h = el.clientHeight;
@@ -133,5 +176,6 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
     followT = setInterval(() => { update(); if (performance.now() > end) clearInterval(followT); }, 90);
   }
 
-  return { update, shiftTo, follow, get scaleK() { return lastK; } };
+  update();
+  return { update, shiftTo, follow, get scaleK() { return lastK; }, get hovering() { return hovering; } };
 }

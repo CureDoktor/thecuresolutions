@@ -118,7 +118,7 @@ function addPin(p, fly) {
     globe.controls().autoRotate = false;
     globe.pointOfView({ lat: +p.lat, lng: +p.lng, altitude: mobile.matches ? 2.4 : 1.9 }, reduce ? 0 : 1600);
     planet.follow(reduce ? 0 : 1600);
-    setTimeout(() => { if (globe) globe.controls().autoRotate = !reduce; }, 6000);
+    setTimeout(() => { if (globe && !planet.hovering) globe.controls().autoRotate = !reduce; }, 6000);
   }
 }
 
