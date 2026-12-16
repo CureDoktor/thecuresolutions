@@ -11,6 +11,8 @@ const supabase = createClient(
 const BUCKET = "planet-hire-cvs";
 const MAX_BYTES = 5 * 1024 * 1024;
 const PER_IP_PER_HOUR = 3;
+const PER_EMAIL_PER_DAY = 2;
+const ALL_PER_HOUR = 100; // site-wide cap, holds even if a client fakes its IP
 const SALT = Deno.env.get("PLANET_HIRE_SALT") ?? "planet-hire";
 
 const ORIGINS = [
@@ -146,6 +148,18 @@ Deno.serve(async (req) => {
       .select("id", { count: "exact", head: true })
       .eq("ip_hash", ipHash).gte("created_at", since);
     if ((count ?? 0) >= PER_IP_PER_HOUR) return json({ error: "rate_limited" }, 429, origin);
+  }
+
+  const hourAgo = new Date(Date.now() - 3600_000).toISOString();
+  const dayAgo = new Date(Date.now() - 86400_000).toISOString();
+  const [byEmail, all] = await Promise.all([
+    supabase.from("planet_hire_applicants").select("id", { count: "exact", head: true })
+      .eq("email", email).gte("created_at", dayAgo),
+    supabase.from("planet_hire_applicants").select("id", { count: "exact", head: true })
+      .gte("created_at", hourAgo),
+  ]);
+  if ((byEmail.count ?? 0) >= PER_EMAIL_PER_DAY || (all.count ?? 0) >= ALL_PER_HOUR) {
+    return json({ error: "rate_limited" }, 429, origin);
   }
 
   const geo = (await geoFromCity(city)) ?? (await geoFromIp(ip));
