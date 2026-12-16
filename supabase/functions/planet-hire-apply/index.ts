@@ -119,11 +119,16 @@ Deno.serve(async (req) => {
   const last = clean(form.get("last_name"), 80);
   const email = clean(form.get("email"), 254).toLowerCase();
   const city = clean(form.get("city"), 120);
+  const phoneRaw = clean(form.get("phone"), 32);
+  const phone = phoneRaw.replace(/[^\d+]/g, "");
+  const address = clean(form.get("address"), 200) || null;
   const consent = form.get("consent") === "yes";
   const cv = form.get("cv");
 
   if (!first || !last) return json({ error: "name_required" }, 400, origin);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json({ error: "email_invalid" }, 400, origin);
+  if (!/^\+?\d{6,15}$/.test(phone)) return json({ error: "phone_invalid" }, 400, origin);
+  if (!city) return json({ error: "city_required" }, 400, origin);
   if (!consent) return json({ error: "consent_required" }, 400, origin);
   if (!(cv instanceof File) || cv.size === 0) return json({ error: "cv_required" }, 400, origin);
   if (cv.size > MAX_BYTES) return json({ error: "cv_too_large" }, 400, origin);
@@ -168,6 +173,8 @@ Deno.serve(async (req) => {
     first_name: first,
     last_name: last,
     email,
+    phone: phoneRaw,
+    address,
     cv_path: path,
     city: city || geo?.city || null,
     country: geo?.country ?? null,

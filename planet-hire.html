@@ -69,6 +69,7 @@ header>*{pointer-events:auto}
 .card{position:fixed;z-index:20;right:max(4vw,16px);top:50%;width:min(400px,92vw);transform:translateY(-50%);background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:26px;box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
 .card{opacity:0;filter:blur(10px);transform:translateY(calc(-50% + 18px)) scale(.97);transition:opacity 700ms var(--ease-out) 450ms,transform 700ms var(--ease-out) 450ms,filter 700ms var(--ease-out) 450ms}
 .ready .card{opacity:1;filter:none;transform:translateY(-50%)}
+@media(min-width:861px){.card{max-height:calc(100svh - 32px);overflow:auto}}
 .card h2{font:900 26px/1 Archivo,sans-serif;font-stretch:125%;margin:0 0 6px;letter-spacing:-.01em}
 .card p.sub{margin:0 0 20px;color:var(--mute);font-size:14px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -214,9 +215,12 @@ header>*{pointer-events:auto}
     <div class="f"><input id="last" name="last_name" placeholder=" " autocomplete="family-name" maxlength="80" required><label for="last">Last name</label></div>
   </div>
   <div class="f"><input id="email" name="email" type="email" placeholder=" " autocomplete="email" maxlength="254" required><label for="email">Email</label></div>
+  <div class="grid2">
+  <div class="f"><input id="phone" name="phone" type="tel" placeholder=" " title="Include country code, e.g. +381 64 123 4567" autocomplete="tel" inputmode="tel" maxlength="32" required><label for="phone">Phone</label></div>
   <div class="f" id="cityF">
-    <input id="city" name="city" placeholder=" " autocomplete="off" maxlength="120" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sug"><label for="city">City (optional)</label>
+    <input id="city" name="city" placeholder=" " autocomplete="off" maxlength="120" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sug"><label for="city">City</label>
     <ul class="sug" id="sug" role="listbox"></ul>
+  </div>
   </div>
 
   <label class="drop" id="drop">
@@ -227,7 +231,7 @@ header>*{pointer-events:auto}
 
   <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
 
-  <label class="consent" id="consentL"><input type="checkbox" id="consent" name="consent" value="yes"><span>I agree that The Cure Solutions stores my name, email and CV for up to 24 months and shares them with approved recruiters so they can contact me about work. Only my approximate city is shown on the globe. See the <a href="/planet-hire/privacy" target="_blank">privacy notice</a>; I can withdraw consent anytime.</span></label>
+  <label class="consent" id="consentL"><input type="checkbox" id="consent" name="consent" value="yes"><span>I agree that The Cure Solutions stores my name, email, phone, city and CV for up to 24 months and shares them with approved recruiters so they can contact me about work. Only my approximate city is shown on the globe. See the <a href="/planet-hire/privacy" target="_blank">privacy notice</a>; I can withdraw consent anytime.</span></label>
 
   <button class="submit" id="submit" type="submit" data-state="idle">
     <span class="st on" data-s="idle">Join the planet <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
@@ -358,6 +362,7 @@ function addPin(p, fly) {
   if (fly && globe) {
     globe.controls().autoRotate = false;
     globe.pointOfView({ lat: +p.lat, lng: +p.lng, altitude: mobile.matches ? 2.4 : 1.9 }, reduce ? 0 : 1600);
+    planet.follow(reduce ? 0 : 1600);
     setTimeout(() => { if (globe) globe.controls().autoRotate = !reduce; }, 6000);
   }
 }
@@ -365,10 +370,12 @@ function addPin(p, fly) {
 // ---- globe ------------------------------------------------------------------
 const loadCountries = () => fetch("/assets/countries.geojson").then((r) => { if (!r.ok) throw 0; return r.json(); })
   .catch(() => fetch("https://cdn.jsdelivr.net/gh/vasturiano/globe.gl@v2.46.2/example/datasets/ne_110m_admin_0_countries.geojson").then((r) => r.json()));
-const [{ default: Globe }, world, supa] = await Promise.all([
+let K = 1;
+const [{ default: Globe }, world, supa, { enhanceGlobe }] = await Promise.all([
   import("https://esm.sh/globe.gl@2.46.2").then((m) => (setProgress(55), m)),
   loadCountries().then((j) => (setProgress(75), j)),
   configured ? import("https://esm.sh/@supabase/supabase-js@2.120.1") : Promise.resolve(null),
+  import("/assets/planet-globe.js"),
 ]);
 
 const countries = world.features.filter((f) => (f.properties.name || f.properties.ADMIN) !== "Antarctica");
@@ -380,8 +387,8 @@ globe = new Globe(el, { animateIn: false })
   .hexPolygonResolution(3).hexPolygonMargin(0.42).hexPolygonUseDots(true)
   .hexPolygonColor(() => "rgba(241,240,238,0.55)")
   .hexPolygonLabel(() => "")
-  .pointAltitude((d) => 0.02 + Math.min(d.n, 25) * 0.012)
-  .pointRadius((d) => 0.55 + Math.min(d.n, 10) * 0.05)
+  .pointAltitude((d) => (0.02 + Math.min(d.n, 25) * 0.012) * K)
+  .pointRadius((d) => (0.55 + Math.min(d.n, 10) * 0.05) * K)
   .pointColor(() => "#ff3b2e")
   .pointsTransitionDuration(reduce ? 0 : 900)
   .pointLabel((d) => {
@@ -390,7 +397,7 @@ globe = new Globe(el, { animateIn: false })
     return `<div class="glabel">${city} · ${d.n} ${d.n === 1 ? "person" : "people"}${c}</div>`;
   })
   .ringColor((d) => (t) => `rgba(255,59,46,${(d.burst ? 1 : 0.55) * (1 - t)})`)
-  .ringMaxRadius((d) => (d.burst ? 6 : 2.2)).ringPropagationSpeed((d) => (d.burst ? 2.6 : 0.9)).ringRepeatPeriod((d) => (d.burst ? 700 : 2400));
+  .ringMaxRadius((d) => (d.burst ? 6 : 2.2) * K).ringPropagationSpeed((d) => (d.burst ? 2.6 : 0.9) * K).ringRepeatPeriod((d) => (d.burst ? 700 : 2400));
 
 const mat = globe.globeMaterial();
 mat.color.set("#141519"); mat.emissive && mat.emissive.set("#0b0c0e"); mat.shininess = 6;
@@ -398,6 +405,13 @@ mat.color.set("#141519"); mat.emissive && mat.emissive.set("#0b0c0e"); mat.shini
 function size() { globe.width(el.clientWidth).height(el.clientHeight); }
 size(); addEventListener("resize", size);
 
+const A0 = { alt: globe.pointAltitude(), rad: globe.pointRadius(), ring: globe.ringMaxRadius(), speed: globe.ringPropagationSpeed() };
+const planet = enhanceGlobe(globe, { el, reduce, countries, homeAltitude: mobile.matches ? 2.8 : 2.15, onScale: (k) => {
+  K = k;
+  globe.pointsTransitionDuration(0).pointAltitude((d) => A0.alt(d)).pointRadius((d) => A0.rad(d))
+    .ringMaxRadius((d) => A0.ring(d)).ringPropagationSpeed((d) => A0.speed(d));
+  setTimeout(() => globe.pointsTransitionDuration(reduce ? 0 : 900), 0);
+} });
 const ctl = globe.controls();
 ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.45; ctl.enableDamping = true; ctl.dampingFactor = 0.08;
 ctl.minDistance = 160; ctl.maxDistance = 600;
@@ -535,6 +549,8 @@ function flagBad(el) { el.classList.remove("bad"); void el.offsetWidth; el.class
 const errors = {
   name_required: ["Add your name", "First and last name are required."],
   email_invalid: ["Check your email", "That address doesn't look right."],
+  phone_invalid: ["Check your phone", "Add a number with country code, e.g. +381 64 123 4567."],
+  city_required: ["Add your city", "We use it to put you on the map."],
   consent_required: ["One more tick", "We need your consent to store your CV."],
   cv_required: ["Attach your CV", "A PDF or Word file, up to 5 MB."],
   cv_too_large: ["File is too large", "Keep your CV under 5 MB."],
@@ -550,11 +566,13 @@ card.addEventListener("submit", async (e) => {
   if (!f.get("first_name").trim()) bad.push($("#first").parentElement);
   if (!f.get("last_name").trim()) bad.push($("#last").parentElement);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.get("email").trim())) bad.push($("#email").parentElement);
+  if (!/^\+?\d{6,15}$/.test(f.get("phone").replace(/[^\d+]/g, ""))) bad.push($("#phone").parentElement);
+  if (!f.get("city").trim()) bad.push($("#cityF"));
   if (!file) bad.push(drop);
   if (!$("#consent").checked) bad.push($("#consentL"));
   if (bad.length) {
     bad.forEach(flagBad);
-    const k = bad[0] === drop ? "cv_required" : bad[0].id === "consentL" ? "consent_required" : bad[0].querySelector("#email") ? "email_invalid" : "name_required";
+    const k = bad[0] === drop ? "cv_required" : bad[0].id === "consentL" ? "consent_required" : bad[0].id === "cityF" ? "city_required" : bad[0].querySelector("#phone") ? "phone_invalid" : bad[0].querySelector("#email") ? "email_invalid" : "name_required";
     return toast("err", ...errors[k]);
   }
   f.set("cv", file);
