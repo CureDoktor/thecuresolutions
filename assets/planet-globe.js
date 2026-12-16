@@ -108,7 +108,7 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
   // pins shrink as you zoom in so a city stays a city
   let lastK = 1;
   function scale(pov) {
-    const k = Math.max(0.07, Math.min(1.15, pov.altitude / homeAltitude));
+    const k = Math.max(0.02, Math.min(1.15, pov.altitude / homeAltitude));
     if (Math.abs(k - lastK) / lastK < 0.06) return;
     lastK = k;
     onScale && onScale(k);
@@ -124,12 +124,22 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
     cam.updateProjectionMatrix();
   }
 
+  // the idle spin is an angle per second, so slow it down as you zoom in
+  let baseSpin = 0, lastSpin = null;
+  function spin(pov) {
+    const c = globe.controls();
+    if (lastSpin === null || Math.abs(c.autoRotateSpeed - lastSpin) > 1e-9) baseSpin = c.autoRotateSpeed; // page changed it
+    lastSpin = baseSpin * Math.max(0.06, Math.min(1, pov.altitude / homeAltitude));
+    c.autoRotateSpeed = lastSpin;
+  }
+
   let raf = 0;
   function update() {
     cancelAnimationFrame(raf);
     raf = requestAnimationFrame(() => {
       const pov = globe.pointOfView();
       near(pov);
+      spin(pov);
       scale(pov);
       dots(pov);
       showCities(pov);
