@@ -17,3 +17,18 @@ Deploy: import this repo on Vercel with framework preset **Other**; no build com
 - Edge function `planet-hire-apply` (source in `supabase/functions/`): validates, rate-limits (3/hour per IP), geocodes the city (Open-Meteo) or falls back to IP, stores everything.
 
 Read applications in the Supabase dashboard (Table editor → `planet_hire_applicants`, Storage → `planet-hire-cvs`). To honour a deletion request, delete the applicant row (its pin goes with it) and the CV file.
+
+### Recruiters (`/planet-hire/recruiter`)
+
+Recruiters sign in with email and password, explore the same globe, click a city to list its candidates, and preview CVs (short-lived signed links). Access is limited to emails in the `planet_hire_recruiters` table; every CV open is logged in `planet_hire_cv_views`.
+
+To add a recruiter: Supabase dashboard → Authentication → Users → Add user (email + password, auto-confirm), then add the same email (lowercase) to `planet_hire_recruiters`. Remove the row to revoke access.
+
+### Admin (`/planet-hire/admin`)
+
+For recruiters with `is_admin = true`. Shows every recruiter with last sign-in and how many CVs they opened, a CV activity feed, and lets you add a recruiter (creates their account with the password you choose) or remove one (deletes their account). Uses the `planet-hire-admin` edge function.
+
+### Privacy and retention
+
+- Privacy notice: `/planet-hire/privacy` (`planet-hire-privacy.html`), linked from the consent checkbox.
+- Retention: pg_cron job `planet-hire-retention` runs nightly at 02:30 UTC and calls the `planet-hire-retention` edge function, which deletes applicants older than 24 months together with their CV files and pins. The function takes no input and can only delete data that is already due, so it is public.

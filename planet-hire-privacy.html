@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy · Planet Hire · The Cure Solutions</title>
+<meta name="description" content="How Planet Hire by The Cure Solutions handles your name, email and CV.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0c0e;--ink:#f1f0ee;--mute:#9a9aa0;--line:#232326;--red:#ff3b2e;--mint:#3ddc97;--ease-out:cubic-bezier(.23,1,.32,1);--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px max(5vw,16px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:8px;font:900 17px/1 Archivo,sans-serif;font-stretch:125%;text-decoration:none}
+.logo code{font:700 16px/1 var(--mono);letter-spacing:-.04em;color:var(--red)}
+.back{font:500 13px/1 var(--mono);color:var(--mute);text-decoration:none}
+main{max-width:720px;margin:0 auto;padding:clamp(40px,7vw,96px) max(5vw,16px) 96px}
+h1{font:900 clamp(42px,7vw,80px)/.92 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em;margin:0 0 16px}
+.meta{font:500 13px/1.5 var(--mono);color:var(--mute);margin:0 0 48px}
+h2{font:900 22px/1.1 Archivo,sans-serif;font-stretch:125%;margin:44px 0 12px}
+p,li{color:#d4d4d8}
+ul{padding-left:1.2em}
+li{margin:6px 0}
+.box{border:1px solid var(--line);border-radius:16px;padding:18px 20px;background:#121316}
+.box p{margin:0}
+.red{color:var(--red)}
+main>*{opacity:0;transform:translateY(10px);animation:rise 600ms var(--ease-out) forwards}
+main>*:nth-child(-n+4){animation-delay:calc(var(--n,0) * 60ms)}
+@keyframes rise{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){main>*{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/"><code>&lt;/&gt;</code>The Cure</a>
+  <a class="back" href="/planet-hire">← Planet Hire</a>
+</header>
+<main>
+  <h1 style="--n:0">Privacy <span class="red">notice.</span></h1>
+  <p class="meta" style="--n:1">Planet Hire · last updated 16 December 2026</p>
+
+  <div class="box" style="--n:2"><p>In short: we keep your name, email and CV so recruiters working with us can contact you about jobs. Only your approximate city is public. We delete everything after 24 months, or sooner if you ask.</p></div>
+
+  <h2>Who is responsible</h2>
+  <p>The data controller is <b>The Cure Solutions</b>, Boška Petrovića, Novi Sad, Serbia. Contact: <a href="mailto:nikola@thecuresolutions.com">nikola@thecuresolutions.com</a>.</p>
+
+  <h2>What we collect</h2>
+  <ul>
+    <li>Your first and last name, email address and the CV you upload.</li>
+    <li>Your city, if you type it. If you don't, we estimate your city from your IP address at the moment you apply.</li>
+    <li>A one-way hash of your IP address, used only to block spam (it cannot be turned back into your IP).</li>
+    <li>The time you gave consent.</li>
+  </ul>
+
+  <h2>Why, and on what basis</h2>
+  <p>We use your data to match you with job opportunities and to let recruiters contact you about work. The legal basis is your consent (Article 6(1)(a) GDPR and the Serbian Law on Personal Data Protection). You can withdraw consent at any time; this does not affect anything done before you withdrew.</p>
+
+  <h2>Who can see it</h2>
+  <ul>
+    <li><b>Everyone:</b> only a dot on the globe at your city, rounded to about 10 km, with the city and country name. No name, email or CV.</li>
+    <li><b>Recruiters we approve:</b> your name, email, city and CV. They must sign in, and every time a CV is opened it is logged.</li>
+    <li><b>Our service providers:</b> Supabase (database and file storage, hosted in the EU, Frankfurt) and Vercel (website hosting). City lookups are done with Open-Meteo; IP lookups with ipwho.is or ipapi.co. They process data only to provide their service.</li>
+  </ul>
+  <p>We do not sell your data and we do not use it for advertising.</p>
+
+  <h2>How long we keep it</h2>
+  <p>Your application, including the CV file, is deleted automatically 24 months after you submit it. If you ask us to delete it earlier, we do so within 30 days.</p>
+
+  <h2>Your rights</h2>
+  <p>You can ask us to access, correct or delete your data, to restrict or object to its use, to receive a copy of it, or to withdraw your consent. Email <a href="mailto:nikola@thecuresolutions.com">nikola@thecuresolutions.com</a> from the address you applied with. You can also complain to the Serbian Commissioner for Information of Public Importance and Personal Data Protection (<a href="https://www.poverenik.rs" rel="noopener">poverenik.rs</a>) or, if you live in the EU, to your local data protection authority.</p>
+
+  <h2>Security</h2>
+  <p>CVs are stored privately and can only be opened through short-lived links by signed-in recruiters. Connections are encrypted. Access is limited to people who need it.</p>
+
+  <h2>Changes</h2>
+  <p>If we change this notice, we will update the date above. If a change affects how your data is shared, we will ask for your consent again.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Planet Hire · Admin</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0c0e;--ink:#f1f0ee;--mute:#8d8d93;--line:#232326;--panel:#121316;--field:#16171b;--red:#ff3b2e;--mint:#3ddc97;
+  --ease-out:cubic-bezier(.23,1,.32,1);--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;min-height:100svh}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+.red{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.disp{font-family:Archivo,Impact,sans-serif;font-stretch:125%;font-weight:900;letter-spacing:-.02em;line-height:.95;margin:0}
+
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(4vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,12,14,.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);z-index:10}
+.logo{display:flex;align-items:center;gap:8px;font:900 17px/1 Archivo,sans-serif;font-stretch:125%;text-decoration:none;white-space:nowrap}
+.logo code{font:700 16px/1 var(--mono);letter-spacing:-.04em;color:var(--red)}
+.logo small{font:500 12px/1 var(--mono);color:var(--mute);font-stretch:100%;margin-left:6px}
+.nav{display:flex;gap:8px;align-items:center}
+.pill{height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--field);font-size:13.5px;font-weight:500;display:inline-flex;align-items:center;gap:8px;text-decoration:none;transition:transform 160ms var(--ease-out),border-color 160ms var(--ease-out)}
+.pill:active{transform:scale(.97)}
+@media(hover:hover){.pill:hover{border-color:#3a3b40}}
+@media(max-width:600px){.who{display:none}}
+
+main{max-width:1180px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px) 80px}
+.hide{display:none!important}
+.rise{opacity:0;transform:translateY(12px);filter:blur(6px);animation:rise 600ms var(--ease-out) var(--d,0ms) forwards}
+@keyframes rise{to{opacity:1;transform:none;filter:none}}
+h1.disp{font-size:clamp(40px,6vw,76px);margin-bottom:28px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.tile b{display:block;font:900 clamp(30px,3.4vw,44px)/1 Archivo,sans-serif;font-stretch:125%;font-variant-numeric:tabular-nums;margin-bottom:8px}
+.tile span{font:500 12px/1.3 var(--mono);color:var(--mute)}
+@media(max-width:800px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:960px){.grid{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.panel h2{font:900 20px/1 Archivo,sans-serif;font-stretch:125%;margin:0;padding:20px 20px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.panel h2 small{font:500 12px/1 var(--mono);color:var(--mute);font-stretch:100%}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font:500 11.5px/1 var(--mono);color:var(--mute);text-align:left;padding:10px 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:14px 20px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td .em{color:var(--mute);font-size:13px}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font:600 10.5px/1 var(--mono);padding:4px 7px;border-radius:6px;margin-left:6px;vertical-align:2px}
+.tag.admin{background:rgba(255,59,46,.14);color:var(--red)}
+.tag.noacc{background:rgba(255,198,109,.14);color:#ffc66d}
+.dotlive{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mint);margin-right:6px;vertical-align:1px}
+.rm{border:1px solid var(--line);background:transparent;height:30px;padding:0 10px;border-radius:999px;font-size:12.5px;color:var(--mute);transition:color 160ms,border-color 160ms,transform 160ms var(--ease-out)}
+.rm:active{transform:scale(.96)}
+@media(hover:hover){.rm:hover{color:var(--red);border-color:var(--red)}}
+.rm.sure{color:#fff;background:var(--red);border-color:var(--red)}
+.scroll{overflow-x:auto}
+@media(max-width:700px){.hide-sm{display:none}}
+
+.feed{list-style:none;margin:0;padding:0 8px 8px;max-height:560px;overflow:auto}
+.feed li{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:12px;border-radius:12px;font-size:14px}
+@media(hover:hover){.feed li:hover{background:rgba(255,255,255,.03)}}
+.feed .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(61,220,151,.12);color:var(--mint)}
+.feed small{display:block;font:500 11.5px/1.4 var(--mono);color:var(--mute);margin-top:2px}
+.empty{padding:28px 20px;color:var(--mute);font-size:14px;text-align:center}
+
+form.add{padding:4px 20px 20px;display:grid;gap:10px}
+.f{position:relative}
+.f input{width:100%;height:46px;padding:17px 14px 4px;border-radius:12px;border:1px solid var(--line);background:var(--field);outline:none;transition:border-color 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+.f label{position:absolute;left:14px;top:14px;color:var(--mute);font-size:14px;pointer-events:none;transform-origin:left top;transition:transform 200ms var(--ease-out)}
+.f input:focus{box-shadow:0 0 0 3px rgba(255,59,46,.18);border-color:var(--red)}
+.f input:focus+label,.f input:not(:placeholder-shown)+label{transform:translateY(-9px) scale(.78)}
+.f.bad input{border-color:var(--red);animation:shake 360ms var(--ease-out)}
+@keyframes shake{20%{transform:translateX(-4px)}40%{transform:translateX(4px)}60%{transform:translateX(-2px)}80%{transform:translateX(2px)}}
+.f .gen{position:absolute;right:6px;top:6px;height:34px;padding:0 10px;border-radius:9px;border:1px solid #2a2b30;background:#1c1d22;font:600 12px/1 var(--mono);color:var(--mute);transition:color 160ms,transform 160ms var(--ease-out)}
+.f .gen:active{transform:scale(.96)}
+@media(hover:hover){.f .gen:hover{color:var(--ink)}}
+.f.pw input{padding-right:150px;font-family:var(--mono);font-size:14px}
+.chk{display:flex;gap:10px;align-items:center;font-size:13.5px;color:var(--mute);cursor:pointer}
+.chk input{accent-color:var(--red);width:16px;height:16px}
+.note{font-size:12.5px;color:var(--mute);margin:0}
+
+.submit{position:relative;width:100%;height:48px;border:0;border-radius:999px;background:var(--red);color:#fff;font-weight:600;overflow:hidden;transition:transform 160ms var(--ease-out),background 300ms var(--ease-out)}
+.submit:active{transform:scale(.97)}
+.submit .st{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;transition:opacity 220ms var(--ease-out),transform 220ms var(--ease-out),filter 220ms var(--ease-out)}
+.submit .st:not(.on){opacity:0;transform:translateY(14px);filter:blur(4px)}
+.submit .st.up:not(.on){transform:translateY(-14px)}
+.submit[data-state=done]{background:var(--mint);color:#0b0c0e}
+.spin{width:18px;height:18px;position:relative;display:inline-block}
+.spin i{position:absolute;left:50%;top:0;width:2px;height:5px;margin-left:-1px;border-radius:2px;background:currentColor;transform-origin:1px 9px;animation:fadebar 800ms linear infinite}
+@keyframes fadebar{from{opacity:1}to{opacity:.15}}
+
+/* login */
+.login{width:min(380px,100%);margin:10vh auto 0;padding:28px;border-radius:22px;background:var(--panel);border:1px solid var(--line);box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
+.login h1{font-size:30px;margin-bottom:6px}
+.login p{margin:0 0 20px;color:var(--mute);font-size:14px}
+.login .f{margin-bottom:10px}
+.login .submit{margin-top:6px}
+
+/* toasts */
+#toasts{position:fixed;z-index:60;right:max(4vw,16px);bottom:24px;width:min(360px,calc(100vw - 32px));pointer-events:none}
+.toast{position:absolute;left:0;right:0;bottom:0;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:#17181c;border:1px solid #2a2b30;box-shadow:0 12px 32px -8px rgba(0,0,0,.6);font-size:14px;pointer-events:auto;
+  --i:0;opacity:0;transform:translateY(100%);transition:transform 400ms var(--ease-out),opacity 400ms var(--ease-out),filter 300ms var(--ease-out)}
+.toast.in{opacity:1;transform:translateY(calc(var(--i) * -12px)) scale(calc(1 - var(--i) * .05))}
+.toast.in.hidden{opacity:0}
+.toast.out{opacity:0;transform:translateY(calc(var(--i) * -12px + 20px)) scale(.96);filter:blur(4px);transition-duration:220ms}
+.toast .dot{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;margin-top:1px}
+.toast.ok .dot{background:rgba(61,220,151,.16);color:var(--mint)}
+.toast.err .dot{background:rgba(255,59,46,.16);color:var(--red)}
+.toast b{display:block;font-weight:600}
+.toast span{color:var(--mute);font-size:13px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:1ms!important;animation-delay:0ms!important;transition-duration:1ms!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/planet-hire"><code>&lt;/&gt;</code>Planet Hire<small>admin</small></a>
+  <nav class="nav hide" id="nav">
+    <a class="pill" href="/planet-hire/recruiter">Open the planet</a>
+    <button class="pill" id="out" type="button" title="Sign out"><span class="who" id="who"></span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg></button>
+  </nav>
+</header>
+
+<main>
+  <form class="login rise hide" id="login" novalidate>
+    <h1 class="disp">Admin <span class="red">login.</span></h1>
+    <p>Recruiters, logins and CV activity.</p>
+    <div class="f"><input id="lemail" type="email" placeholder=" " autocomplete="username" required><label for="lemail">Email</label></div>
+    <div class="f"><input id="lpass" type="password" placeholder=" " autocomplete="current-password" required><label for="lpass">Password</label></div>
+    <button class="submit" id="lbtn" type="submit" data-state="idle">
+      <span class="st on" data-s="idle">Sign in</span><span class="st" data-s="loading"><span class="spin"></span>Signing in</span><span class="st" data-s="done">Welcome</span>
+    </button>
+  </form>
+
+  <section id="dash" class="hide">
+    <h1 class="disp rise">Who's <span class="red">looking.</span></h1>
+    <div class="tiles">
+      <div class="tile rise" style="--d:60ms"><b id="tRec">0</b><span>recruiters</span></div>
+      <div class="tile rise" style="--d:110ms"><b id="tActive">0</b><span>signed in, last 7 days</span></div>
+      <div class="tile rise" style="--d:160ms"><b id="tViews">0</b><span>CVs opened, last 7 days</span></div>
+      <div class="tile rise" style="--d:210ms"><b id="tCand">0</b><span>candidates on the planet</span></div>
+    </div>
+    <div class="grid">
+      <div style="display:grid;gap:16px">
+        <div class="panel rise" style="--d:260ms">
+          <h2>Recruiters <small id="recSub"></small></h2>
+          <div class="scroll"><table>
+            <thead><tr><th>Recruiter</th><th>Last sign-in</th><th class="hide-sm">CVs opened</th><th></th></tr></thead>
+            <tbody id="recRows"></tbody>
+          </table></div>
+        </div>
+        <div class="panel rise" style="--d:320ms">
+          <h2>Add a recruiter</h2>
+          <form class="add" id="add" novalidate>
+            <div class="f"><input id="aName" placeholder=" " maxlength="80" autocomplete="off"><label for="aName">Name</label></div>
+            <div class="f"><input id="aEmail" type="email" placeholder=" " autocomplete="off" required><label for="aEmail">Email</label></div>
+            <div class="f pw"><input id="aPass" placeholder=" " autocomplete="new-password" minlength="10"><label for="aPass">Password (min 10)</label><button class="gen" id="gen" type="button">generate + copy</button></div>
+            <label class="chk"><input type="checkbox" id="aAdmin"> Can also see this admin page</label>
+            <p class="note">Send the email and password to the recruiter yourself. If the email already has an account, it keeps its password and just gets access.</p>
+            <button class="submit" id="abtn" type="submit" data-state="idle">
+              <span class="st on" data-s="idle">Give access</span><span class="st" data-s="loading"><span class="spin"></span>Saving</span><span class="st" data-s="done">Added</span>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="panel rise" style="--d:300ms">
+        <h2>CV activity <small>newest first</small></h2>
+        <ul class="feed" id="feed"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="toasts" aria-live="polite"></div>
+
+<script type="module">
+const SUPABASE_URL = "https://dzjszztjnqsaehpvvipn.supabase.co";
+const SUPABASE_KEY = "sb_publishable_M9J7X3XXJcMEa-krDcZyiQ_HixyOC0M";
+const { createClient } = await import("https://esm.sh/@supabase/supabase-js@2.120.1");
+const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+document.querySelectorAll(".spin").forEach((s) => s.innerHTML = Array.from({ length: 8 }, (_, i) => `<i style="transform:rotate(${i * 45}deg);animation-delay:${-800 + i * 100}ms"></i>`).join(""));
+
+const stack = $("#toasts");
+function layoutToasts() { [...stack.querySelectorAll(".toast:not(.out)")].reverse().forEach((t, i) => { t.style.setProperty("--i", i); t.style.zIndex = 100 - i; t.classList.toggle("hidden", i > 2); }); }
+function toast(kind, title, text = "", ms = 4000) {
+  const t = document.createElement("div");
+  t.className = `toast ${kind}`; t.setAttribute("role", kind === "err" ? "alert" : "status");
+  const ic = kind === "ok" ? '<path d="M5 12.5l4.5 4.5L19 7.5"/>' : '<path d="M12 7v6M12 17h.01"/>';
+  t.innerHTML = `<div class="dot"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">${ic}</svg></div><div><b>${esc(title)}</b>${text ? `<span>${esc(text)}</span>` : ""}</div>`;
+  stack.appendChild(t); layoutToasts();
+  requestAnimationFrame(() => requestAnimationFrame(() => t.classList.add("in")));
+  const close = () => { t.classList.add("out"); layoutToasts(); setTimeout(() => { t.remove(); layoutToasts(); }, 260); };
+  t.addEventListener("click", close); setTimeout(close, ms);
+}
+function btnState(btn, s) {
+  btn.dataset.state = s; btn.disabled = s !== "idle";
+  const order = ["idle", "loading", "done"];
+  btn.querySelectorAll(".st").forEach((x) => { x.classList.toggle("on", x.dataset.s === s); x.classList.toggle("up", order.indexOf(x.dataset.s) < order.indexOf(s)); });
+}
+function flag(el) { el.classList.remove("bad"); void el.offsetWidth; el.classList.add("bad"); }
+
+const rtf = new Intl.RelativeTimeFormat(undefined, { numeric: "auto" });
+function ago(s) {
+  if (!s) return "never";
+  const sec = (new Date(s) - Date.now()) / 1000, a = Math.abs(sec);
+  if (a < 60) return rtf.format(Math.round(sec), "second");
+  if (a < 3600) return rtf.format(Math.round(sec / 60), "minute");
+  if (a < 86400) return rtf.format(Math.round(sec / 3600), "hour");
+  if (a < 86400 * 30) return rtf.format(Math.round(sec / 86400), "day");
+  return new Date(s).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+}
+const week = Date.now() - 7 * 86400e3;
+
+let me = "";
+async function load() {
+  const [rec, views, cand] = await Promise.all([
+    sb.rpc("planet_hire_admin_recruiters"),
+    sb.rpc("planet_hire_admin_views", { max_rows: 200 }),
+    sb.from("planet_hire_pins").select("id", { count: "exact", head: true }),
+  ]);
+  if (rec.error) return toast("err", "Couldn't load recruiters", rec.error.message);
+  const rows = rec.data || [], vs = views.data || [];
+  $("#tRec").textContent = rows.length;
+  $("#tActive").textContent = rows.filter((r) => r.last_sign_in_at && new Date(r.last_sign_in_at) > week).length;
+  $("#tViews").textContent = vs.filter((v) => new Date(v.viewed_at) > week).length;
+  $("#tCand").textContent = cand.count ?? 0;
+  $("#recSub").textContent = `${rows.length} with access`;
+  const tb = $("#recRows"); tb.innerHTML = "";
+  rows.forEach((r) => {
+    const tr = document.createElement("tr");
+    const recent = r.last_sign_in_at && Date.now() - new Date(r.last_sign_in_at) < 3600e3;
+    tr.innerHTML = `<td><b>${esc(r.name || r.email.split("@")[0])}</b>${r.is_admin ? '<span class="tag admin">admin</span>' : ""}${r.has_account ? "" : '<span class="tag noacc">no account</span>'}<div class="em">${esc(r.email)}</div></td>
+      <td class="num">${recent ? '<span class="dotlive"></span>' : ""}${esc(ago(r.last_sign_in_at))}</td>
+      <td class="num hide-sm">${r.cv_views}${r.last_view_at ? `<div class="em">last ${esc(ago(r.last_view_at))}</div>` : ""}</td>
+      <td style="text-align:right">${r.email === me ? "" : '<button class="rm" type="button">Remove</button>'}</td>`;
+    const rm = tr.querySelector(".rm");
+    if (rm) {
+      let t;
+      rm.addEventListener("click", async () => {
+        if (!rm.classList.contains("sure")) { rm.classList.add("sure"); rm.textContent = "Sure?"; clearTimeout(t); t = setTimeout(() => { rm.classList.remove("sure"); rm.textContent = "Remove"; }, 3000); return; }
+        rm.disabled = true; rm.textContent = "Removing…";
+        const res = await callAdmin({ action: "remove", email: r.email });
+        if (res.ok) { toast("ok", "Access removed", `${r.email} can no longer sign in.`); load(); }
+        else { rm.disabled = false; rm.classList.remove("sure"); rm.textContent = "Remove"; toast("err", "Couldn't remove", res.error); }
+      });
+    }
+    tb.appendChild(tr);
+  });
+  const feed = $("#feed"); feed.innerHTML = vs.length ? "" : '<li class="empty" style="display:block">No CVs opened yet.</li>';
+  vs.forEach((v) => {
+    const li = document.createElement("li");
+    li.innerHTML = `<div class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></div>
+      <div><b>${esc(v.recruiter_email)}</b> opened <b>${esc(v.first_name)} ${esc(v.last_name)}</b>'s CV<small>${esc(v.city || "—")} · ${esc(ago(v.viewed_at))}</small></div>`;
+    feed.appendChild(li);
+  });
+}
+
+async function callAdmin(payload) {
+  const { data: { session } } = await sb.auth.getSession();
+  try {
+    const r = await fetch(SUPABASE_URL + "/functions/v1/planet-hire-admin", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY, Authorization: `Bearer ${session?.access_token}` },
+      body: JSON.stringify(payload),
+    });
+    const d = await r.json().catch(() => ({}));
+    const msg = { email_invalid: "That email doesn't look right.", password_short: "Password needs at least 10 characters.", cannot_remove_self: "You can't remove yourself.", forbidden: "Admins only." };
+    return r.ok ? { ok: true, ...d } : { ok: false, error: msg[d.error] || d.detail || d.error || "Server error" };
+  } catch { return { ok: false, error: "Network error" }; }
+}
+
+// add recruiter
+$("#gen").addEventListener("click", async () => {
+  const abc = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789";
+  const pw = Array.from(crypto.getRandomValues(new Uint32Array(14)), (n) => abc[n % abc.length]).join("");
+  $("#aPass").value = pw;
+  try { await navigator.clipboard.writeText(pw); toast("ok", "Password copied", "Paste it into your message to the recruiter."); } catch {}
+});
+$("#add").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const email = $("#aEmail").value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return flag($("#aEmail").parentElement);
+  const btn = $("#abtn"); btnState(btn, "loading");
+  const res = await callAdmin({ action: "add", email, name: $("#aName").value.trim(), password: $("#aPass").value, is_admin: $("#aAdmin").checked });
+  if (!res.ok) { btnState(btn, "idle"); if (/password/i.test(res.error)) flag($("#aPass").parentElement); return toast("err", "Couldn't add recruiter", res.error); }
+  btnState(btn, "done");
+  toast("ok", "Recruiter added", res.created ? `${email} can sign in now.` : `${email} already had an account and now has access.`);
+  $("#add").reset(); load();
+  setTimeout(() => btnState(btn, "idle"), 1400);
+});
+
+// auth
+async function enter(session) {
+  const { data: ok } = await sb.rpc("planet_hire_is_admin");
+  if (!ok) {
+    await sb.auth.signOut(); showLogin();
+    return toast("err", "Admins only", "This account can't open the admin page.");
+  }
+  me = session.user.email.toLowerCase();
+  $("#who").textContent = me;
+  $("#login").classList.add("hide"); $("#nav").classList.remove("hide"); $("#dash").classList.remove("hide");
+  await load();
+}
+function showLogin() { $("#dash").classList.add("hide"); $("#nav").classList.add("hide"); $("#login").classList.remove("hide"); }
+$("#login").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const email = $("#lemail").value.trim(), password = $("#lpass").value;
+  if (!email) return flag($("#lemail").parentElement);
+  if (!password) return flag($("#lpass").parentElement);
+  const btn = $("#lbtn"); btnState(btn, "loading");
+  const { data, error } = await sb.auth.signInWithPassword({ email, password });
+  if (error) { btnState(btn, "idle"); flag($("#lpass").parentElement); return toast("err", "Couldn't sign in", error.message === "Invalid login credentials" ? "Wrong email or password." : error.message); }
+  btnState(btn, "done"); $("#lpass").value = "";
+  await enter(data.session); btnState(btn, "idle");
+});
+$("#out").addEventListener("click", async () => { await sb.auth.signOut(); showLogin(); });
+document.querySelectorAll("button.submit").forEach((b) => btnState(b, "idle"));
+
+const { data: { session } } = await sb.auth.getSession();
+if (session) enter(session); else showLogin();
+</script>
+</body>
+</html>
