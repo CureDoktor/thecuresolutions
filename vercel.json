@@ -1,1 +1,4 @@
-{ "cleanUrls": true }
+{
+  "cleanUrls": true,
+  "rewrites": [{ "source": "/planet-hire/recruiter", "destination": "/planet-hire-recruiter" }]
+}
