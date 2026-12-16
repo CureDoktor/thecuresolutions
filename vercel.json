@@ -1,8 +1,103 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/planet-hire/recruiter", "destination": "/planet-hire-recruiter" },
-    { "source": "/planet-hire/admin", "destination": "/planet-hire-admin" },
-    { "source": "/planet-hire/privacy", "destination": "/planet-hire-privacy" }
+    {
+      "source": "/planet-hire/recruiter",
+      "destination": "/planet-hire-recruiter"
+    },
+    {
+      "source": "/planet-hire/admin",
+      "destination": "/planet-hire-admin"
+    },
+    {
+      "source": "/planet-hire/privacy",
+      "destination": "/planet-hire-privacy"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/planet-hire",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://dzjszztjnqsaehpvvipn.supabase.co wss://dzjszztjnqsaehpvvipn.supabase.co https://geocoding-api.open-meteo.com; frame-src https://dzjszztjnqsaehpvvipn.supabase.co; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        }
+      ]
+    },
+    {
+      "source": "/planet-hire/:path*",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://dzjszztjnqsaehpvvipn.supabase.co wss://dzjszztjnqsaehpvvipn.supabase.co https://geocoding-api.open-meteo.com; frame-src https://dzjszztjnqsaehpvvipn.supabase.co; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        }
+      ]
+    },
+    {
+      "source": "/planet-hire-(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://dzjszztjnqsaehpvvipn.supabase.co wss://dzjszztjnqsaehpvvipn.supabase.co https://geocoding-api.open-meteo.com; frame-src https://dzjszztjnqsaehpvvipn.supabase.co; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        }
+      ]
+    },
+    {
+      "source": "/assets/vendor/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
   ]
 }
