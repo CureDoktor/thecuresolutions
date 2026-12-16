@@ -401,7 +401,7 @@ size(); addEventListener("resize", size);
 const ctl = globe.controls();
 ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.45; ctl.enableDamping = true; ctl.dampingFactor = 0.08;
 ctl.minDistance = 160; ctl.maxDistance = 600;
-const homeAlt = mobile.matches ? 3.4 : 2.15;
+const homeAlt = mobile.matches ? 2.8 : 2.15;
 globe.pointOfView({ lat: 30, lng: 18, altitude: homeAlt }, 0);
 
 function escapeHtml(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
