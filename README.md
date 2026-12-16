@@ -17,3 +17,9 @@ Deploy: import this repo on Vercel with framework preset **Other**; no build com
 - Edge function `planet-hire-apply` (source in `supabase/functions/`): validates, rate-limits (3/hour per IP), geocodes the city (Open-Meteo) or falls back to IP, stores everything.
 
 Read applications in the Supabase dashboard (Table editor → `planet_hire_applicants`, Storage → `planet-hire-cvs`). To honour a deletion request, delete the applicant row (its pin goes with it) and the CV file.
+
+### Recruiters (`/planet-hire/recruiter`)
+
+Recruiters sign in with email and password, explore the same globe, click a city to list its candidates, and preview CVs (short-lived signed links). Access is limited to emails in the `planet_hire_recruiters` table; every CV open is logged in `planet_hire_cv_views`.
+
+To add a recruiter: Supabase dashboard → Authentication → Users → Add user (email + password, auto-confirm), then add the same email (lowercase) to `planet_hire_recruiters`. Remove the row to revoke access.
