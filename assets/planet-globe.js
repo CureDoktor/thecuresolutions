@@ -16,7 +16,7 @@ function angDist(lat1, lng1, lat2, lng2) {
   return 2 * Math.asin(Math.min(1, Math.sqrt(a))) / toRad;
 }
 
-export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).href, reduce = false, homeAltitude = 2.2, onScale } = {}) {
+export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).href, reduce = false, homeAltitude = 2.2, onScale, countries } = {}) {
   const style = document.createElement("style");
   style.textContent = CSS;
   document.head.appendChild(style);
@@ -27,6 +27,22 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
       .pathPointLat((p) => p[0]).pathPointLng((p) => p[1]).pathPointAlt(0.0015)
       .pathColor(() => "rgba(241,240,238,0.22)").pathStroke(null).pathTransitionDuration(0);
   }).catch(() => {});
+
+  // flat land underneath the dots, so land still reads when dots shrink on zoom
+  if (countries) {
+    globe.polygonsData(countries).polygonCapColor(() => "rgba(241,240,238,0.045)").polygonSideColor(() => "rgba(0,0,0,0)")
+      .polygonStrokeColor(() => false).polygonAltitude(0.0006).polygonsTransitionDuration(0).polygonLabel(() => "");
+  }
+
+  // dots get finer as you zoom in (bigger margin = smaller dot)
+  let margin = globe.hexPolygonMargin();
+  const baseMargin = margin;
+  function dots(pov) {
+    const m = pov.altitude < 0.55 ? 0.86 : pov.altitude < 1.1 ? 0.72 : baseMargin;
+    if (m === margin) return;
+    margin = m;
+    globe.hexPolygonsTransitionDuration(reduce ? 0 : 400).hexPolygonMargin(m);
+  }
 
   // city names: only when zoomed in, only the biggest ones in view, spaced apart
   let cities = [];
@@ -81,6 +97,7 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
     raf = requestAnimationFrame(() => {
       const pov = globe.pointOfView();
       scale(pov);
+      dots(pov);
       showCities(pov);
     });
   }
@@ -108,5 +125,13 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
   }
   addEventListener("resize", () => requestAnimationFrame(() => applyShift(shift)));
 
-  return { update, shiftTo, get scaleK() { return lastK; } };
+  // keep labels/pins in sync during programmatic camera moves (pointOfView tweens)
+  let followT = 0;
+  function follow(ms) {
+    clearInterval(followT);
+    const end = performance.now() + ms + 100;
+    followT = setInterval(() => { update(); if (performance.now() > end) clearInterval(followT); }, 90);
+  }
+
+  return { update, shiftTo, follow, get scaleK() { return lastK; } };
 }

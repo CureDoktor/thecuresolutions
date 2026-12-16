@@ -266,7 +266,7 @@ const mat = globe.globeMaterial(); mat.color.set("#141519"); mat.shininess = 6;
 const size = () => globe.width(el.clientWidth).height(el.clientHeight);
 size(); addEventListener("resize", () => setTimeout(size, 0));
 const A0 = { alt: globe.pointAltitude(), rad: globe.pointRadius(), ring: globe.ringMaxRadius(), speed: globe.ringPropagationSpeed() };
-const planet = enhanceGlobe(globe, { el, reduce, homeAltitude: mobile.matches ? 2.8 : 2.2, onScale: (k) => {
+const planet = enhanceGlobe(globe, { el, reduce, countries, homeAltitude: mobile.matches ? 2.8 : 2.2, onScale: (k) => {
   K = k;
   globe.pointsTransitionDuration(0).pointAltitude((d) => A0.alt(d)).pointRadius((d) => A0.rad(d))
     .ringMaxRadius((d) => A0.ring(d)).ringPropagationSpeed((d) => A0.speed(d));
@@ -330,6 +330,7 @@ function showList(rows, title, sub, eyebrow = "candidates in") {
     if (mode !== "spot" && p.pin) r.querySelector(".meta").addEventListener("click", () => flyTo(p.pin));
     list.appendChild(r);
   });
+  ctl.autoRotate = false;
   if (!body.classList.contains("drawer-open")) planet.shiftTo(drawerShift());
   body.classList.add("drawer-open");
 }
@@ -338,7 +339,7 @@ function closeDrawer() {
   body.classList.remove("drawer-open"); mode = null; selected = null;
   globe.pointsData(spots); ctl.autoRotate = !reduce;
 }
-function flyTo(pin) { globe.pointOfView({ lat: +pin.lat, lng: +pin.lng - (mobile.matches ? 0 : 0), altitude: 0.45 }, reduce ? 0 : 1400); }
+function flyTo(pin) { ctl.autoRotate = false; globe.pointOfView({ lat: +pin.lat, lng: +pin.lng, altitude: 0.45 }, reduce ? 0 : 1400); planet.follow(reduce ? 0 : 1400); }
 function openSpot(d) {
   mode = "spot"; selected = d; ctl.autoRotate = false;
   globe.pointsData(spots);
@@ -434,6 +435,7 @@ $("#out").addEventListener("click", async () => {
   people = []; render(); closeDrawer();
   body.classList.remove("authed"); body.classList.add("locked");
   globe.pointOfView({ lat: 30, lng: 18, altitude: mobile.matches ? 2.8 : 2.2 }, reduce ? 0 : 1000);
+  planet.follow(reduce ? 0 : 1000);
 });
 
 const { data: { session } } = await sb.auth.getSession();
