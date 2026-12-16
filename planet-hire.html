@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Planet Hire · The Cure Solutions</title>
+<meta name="description" content="Join the planet. Drop your CV and become a light on our globe of talent.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://esm.sh" crossorigin><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Planet Hire: the globe is the page. One signal red for people, mint for success.
+   Motion: short, ease-out, interruptible. Enter with blur + rise, exit faster than enter. */
+:root{color-scheme:dark;--bg:#0b0c0e;--ink:#f1f0ee;--mute:#8d8d93;--line:#232326;--card:rgba(18,19,22,.72);--field:#16171b;--red:#ff3b2e;--mint:#3ddc97;
+  --ease-out:cubic-bezier(.23,1,.32,1);--ease-io:cubic-bezier(.77,0,.175,1);--ease-drawer:cubic-bezier(.32,.72,0,1);
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+.disp{font-family:Archivo,Impact,sans-serif;font-stretch:125%;font-weight:900;line-height:.9;letter-spacing:-.02em;margin:0}
+.red{color:var(--red)}
+
+/* globe */
+#globe{position:fixed;inset:0;cursor:grab;opacity:0;transform:scale(.86);filter:blur(14px);transition:opacity 1100ms var(--ease-out),transform 1400ms var(--ease-out),filter 1100ms var(--ease-out)}
+#globe:active{cursor:grabbing}
+@media(min-width:861px){#globe{left:-14vw;right:14vw}}
+.ready #globe{opacity:1;transform:none;filter:none}
+.vignette{position:fixed;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(11,12,14,.85) 100%)}
+
+/* loader */
+#load{position:fixed;inset:0;z-index:40;display:grid;place-items:center;pointer-events:none}
+#load .box{font:13px/1.8 var(--mono);color:#c9cad0;width:min(86vw,320px);transition:opacity 400ms var(--ease-out),transform 400ms var(--ease-out),filter 400ms var(--ease-out)}
+#load .ln{opacity:0;transform:translateY(6px);filter:blur(4px);transition:opacity 320ms var(--ease-out),transform 320ms var(--ease-out),filter 320ms var(--ease-out)}
+#load .ln.on{opacity:1;transform:none;filter:none}
+#load .prog{height:2px;background:#24262d;margin-top:14px;border-radius:2px;overflow:hidden}
+#load .prog i{display:block;height:100%;background:var(--red);transform-origin:left;transform:scaleX(0);transition:transform 500ms var(--ease-out)}
+#load .n{position:absolute;right:5vw;bottom:4vh;font:900 clamp(44px,9vw,120px)/1 Archivo,sans-serif;font-stretch:125%;font-variant-numeric:tabular-nums;color:#f1f0ee;transition:opacity 400ms var(--ease-out),transform 500ms var(--ease-out)}
+.ready #load .box{opacity:0;transform:translateY(-8px);filter:blur(6px)}
+.ready #load .n{opacity:0;transform:translateY(20px)}
+
+/* chrome */
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px max(4vw,16px);pointer-events:none}
+header>*{pointer-events:auto}
+.logo{display:flex;align-items:center;gap:8px;font:900 17px/1 Archivo,sans-serif;font-stretch:125%;text-decoration:none}
+.logo code{font:700 16px/1 var(--mono);letter-spacing:-.04em;color:var(--red)}
+.back{font:500 13px/1 var(--mono);color:var(--mute);text-decoration:none;padding:12px 0;transition:color 200ms var(--ease-out)}
+@media(hover:hover){.back:hover{color:var(--ink)}}
+
+.intro{position:fixed;left:max(4vw,16px);bottom:max(5vh,24px);z-index:5;pointer-events:none;max-width:min(560px,52vw)}
+.eyebrow{font:500 12px/1 var(--mono);color:var(--mute);letter-spacing:.02em;display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.live{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:ping 2s var(--ease-out) infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
+.intro h1{font-size:clamp(52px,8.4vw,136px)}
+.line{display:block;overflow:hidden;padding-bottom:.05em}
+.w{display:inline-block;transform:translateY(105%);filter:blur(8px);opacity:0}
+.ready .w{animation:rise 900ms var(--ease-out) var(--d,0ms) both}
+.fade{opacity:0;transform:translateY(10px);filter:blur(6px)}
+.ready .fade{animation:rise 700ms var(--ease-out) var(--d,0ms) both}
+@keyframes rise{to{transform:none;filter:blur(0);opacity:1}}
+.stats{display:flex;gap:28px;margin-top:22px;font:500 12px/1.3 var(--mono);color:var(--mute)}
+.stats b{display:block;font:900 clamp(26px,2.6vw,38px)/1 Archivo,sans-serif;font-stretch:125%;color:var(--ink);font-variant-numeric:tabular-nums;margin-bottom:6px}
+
+/* form card */
+.card{position:fixed;z-index:20;right:max(4vw,16px);top:50%;width:min(400px,92vw);transform:translateY(-50%);background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:26px;box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
+.card{opacity:0;filter:blur(10px);transform:translateY(calc(-50% + 18px)) scale(.97);transition:opacity 700ms var(--ease-out) 450ms,transform 700ms var(--ease-out) 450ms,filter 700ms var(--ease-out) 450ms}
+.ready .card{opacity:1;filter:none;transform:translateY(-50%)}
+.card h2{font:900 26px/1 Archivo,sans-serif;font-stretch:125%;margin:0 0 6px;letter-spacing:-.01em}
+.card p.sub{margin:0 0 20px;color:var(--mute);font-size:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f{position:relative;margin-bottom:10px}
+.f input{width:100%;height:48px;padding:18px 14px 4px;border-radius:12px;border:1px solid var(--line);background:var(--field);outline:none;transition:border-color 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+.f label{position:absolute;left:14px;top:15px;color:var(--mute);font-size:14px;pointer-events:none;transform-origin:left top;transition:transform 200ms var(--ease-out),color 200ms var(--ease-out)}
+.f input:focus,.f input:not(:placeholder-shown){border-color:#3a3b40}
+.f input:focus{box-shadow:0 0 0 3px rgba(255,59,46,.18);border-color:var(--red)}
+.f input:focus+label,.f input:not(:placeholder-shown)+label{transform:translateY(-9px) scale(.78)}
+.f.bad input{border-color:var(--red);animation:shake 360ms var(--ease-out)}
+@keyframes shake{20%{transform:translateX(-4px)}40%{transform:translateX(4px)}60%{transform:translateX(-2px)}80%{transform:translateX(2px)}}
+
+/* city suggestions */
+.sug{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:5;background:#16171b;border:1px solid #2a2b30;border-radius:12px;padding:4px;list-style:none;margin:0;box-shadow:0 20px 40px -12px rgba(0,0,0,.6);transform-origin:top;opacity:0;transform:scale(.96) translateY(-4px);pointer-events:none;transition:opacity 150ms var(--ease-out),transform 150ms var(--ease-out)}
+.sug.open{opacity:1;transform:none;pointer-events:auto}
+.sug li{padding:9px 10px;border-radius:8px;cursor:pointer;font-size:14px;display:flex;justify-content:space-between;gap:10px}
+.sug li small{color:var(--mute);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sug li[aria-selected=true],.sug li:hover{background:#222328}
+
+/* dropzone */
+.drop{display:flex;align-items:center;gap:12px;padding:14px;border:1px dashed #34353b;border-radius:12px;cursor:pointer;margin-bottom:12px;transition:border-color 200ms var(--ease-out),background 200ms var(--ease-out),transform 160ms var(--ease-out)}
+.drop:active{transform:scale(.99)}
+.drop.over{border-color:var(--red);background:rgba(255,59,46,.06)}
+.drop.has{border-style:solid;border-color:#34353b;background:#16171b}
+.drop.bad{border-color:var(--red);animation:shake 360ms var(--ease-out)}
+.drop .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#1d1e23;color:var(--mute);flex:none;transition:background 200ms var(--ease-out),color 200ms var(--ease-out)}
+.drop.has .ic{background:rgba(61,220,151,.14);color:var(--mint)}
+.drop .t{font-size:14px;line-height:1.3;overflow:hidden}
+.drop .t b{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.drop .t span{color:var(--mute);font-size:12.5px}
+.drop input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;color:var(--mute);line-height:1.45;margin:4px 0 16px;cursor:pointer}
+.consent input{appearance:none;flex:none;width:18px;height:18px;margin:1px 0 0;border-radius:6px;border:1px solid #3a3b40;background:var(--field);display:grid;place-items:center;cursor:pointer;transition:background 160ms var(--ease-out),border-color 160ms var(--ease-out)}
+.consent input::after{content:"";width:9px;height:5px;border:2px solid #0b0c0e;border-top:0;border-right:0;transform:rotate(-45deg) scale(0);margin-top:-2px;transition:transform 200ms var(--ease-out)}
+.consent input:checked{background:var(--mint);border-color:var(--mint)}
+.consent input:checked::after{transform:rotate(-45deg) scale(1)}
+.consent.bad input{border-color:var(--red);animation:shake 360ms var(--ease-out)}
+.consent a{color:var(--ink)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* submit button: label morphs between idle / loading / done */
+.submit{position:relative;width:100%;height:52px;border:0;border-radius:999px;background:var(--red);color:#fff;font-weight:600;font-size:15.5px;cursor:pointer;overflow:hidden;transition:transform 160ms var(--ease-out),background 300ms var(--ease-out)}
+.submit:active{transform:scale(.97)}
+.submit:focus-visible,.drop:focus-within,.consent input:focus-visible,.fab:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.submit .st{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;transition:opacity 240ms var(--ease-out),transform 240ms var(--ease-out),filter 240ms var(--ease-out)}
+.submit .st:not(.on){opacity:0;transform:translateY(14px);filter:blur(4px)}
+.submit .st.up:not(.on){transform:translateY(-14px)}
+.submit[data-state=done]{background:var(--mint);color:#0b0c0e}
+.submit[disabled]{cursor:default}
+.spin{width:18px;height:18px;position:relative}
+.spin i{position:absolute;left:50%;top:0;width:2px;height:5px;margin-left:-1px;border-radius:2px;background:currentColor;transform-origin:1px 9px;animation:fadebar 800ms linear infinite}
+@keyframes fadebar{from{opacity:1}to{opacity:.15}}
+.check path{stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset 400ms var(--ease-out) 80ms}
+.submit[data-state=done] .check path{stroke-dashoffset:0}
+
+/* mobile: card becomes a bottom sheet */
+.fab{display:none}
+.scrim{display:none}
+@media(max-width:860px){
+  .intro{top:76px;bottom:auto;max-width:92vw}
+  .intro h1{font-size:clamp(44px,13vw,72px)}
+  .stats{margin-top:14px}
+  .card{top:auto;bottom:0;left:0;right:0;width:auto;border-radius:22px 22px 0 0;padding:14px 20px calc(20px + env(safe-area-inset-bottom));max-height:88svh;overflow:auto;transform:translateY(105%);opacity:1;filter:none;transition:transform 500ms var(--ease-drawer)}
+  .ready .card{transform:translateY(105%)}
+  .sheet .card{transform:none}
+  .card .grab{width:40px;height:4px;border-radius:4px;background:#3a3b40;margin:0 auto 16px}
+  .scrim{display:block;position:fixed;inset:0;z-index:15;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity 400ms var(--ease-out)}
+  .sheet .scrim{opacity:1;pointer-events:auto}
+  .fab{display:inline-flex;position:fixed;z-index:12;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;filter:blur(6px);align-items:center;gap:10px;height:54px;padding:0 26px;border:0;border-radius:999px;background:var(--red);color:#fff;font-weight:600;font-size:16px;box-shadow:0 20px 40px -10px rgba(255,59,46,.45);transition:transform 600ms var(--ease-out) 600ms,opacity 600ms var(--ease-out) 600ms,filter 600ms var(--ease-out) 600ms}
+  .ready .fab{transform:translate(-50%,0);opacity:1;filter:none}
+  .fab:active{transform:translate(-50%,0) scale(.97);transition-delay:0ms;transition-duration:160ms}
+}
+@media(min-width:861px){.card .grab{display:none}}
+
+/* toasts (Sonner-style stack) */
+#toasts{position:fixed;z-index:60;left:50%;bottom:24px;width:min(360px,calc(100vw - 32px));transform:translateX(-50%);pointer-events:none}
+@media(min-width:861px){#toasts{left:auto;right:max(4vw,16px);transform:none;width:360px}}
+.toast{position:absolute;left:0;right:0;bottom:0;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:#17181c;border:1px solid #2a2b30;box-shadow:0 12px 32px -8px rgba(0,0,0,.6);font-size:14px;pointer-events:auto;
+  --i:0;opacity:0;transform:translateY(100%) scale(1);transition:transform 400ms var(--ease-out),opacity 400ms var(--ease-out),filter 300ms var(--ease-out)}
+.toast.in{opacity:1;transform:translateY(calc(var(--i) * -12px)) scale(calc(1 - var(--i) * .05))}
+.toast.in.hidden{opacity:0}
+#toasts:hover .toast.in{transform:translateY(calc(var(--y) * -1px))}
+#toasts:hover .toast.in.hidden{opacity:1}
+.toast.out{opacity:0;transform:translateY(calc(var(--i) * -12px + 20px)) scale(.96);filter:blur(4px);transition-duration:220ms}
+.toast .dot{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;margin-top:1px}
+.toast.ok .dot{background:rgba(61,220,151,.16);color:var(--mint)}
+.toast.err .dot{background:rgba(255,59,46,.16);color:var(--red)}
+.toast.info .dot{background:rgba(255,255,255,.08);color:var(--ink)}
+.toast b{display:block;font-weight:600}
+.toast span{color:var(--mute);font-size:13px}
+
+/* hover label on globe */
+.glabel{font:500 12px/1.4 var(--mono);background:#17181c;border:1px solid #2a2b30;border-radius:8px;padding:6px 9px;color:var(--ink)}
+.glabel small{color:var(--mute);display:block}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:1ms!important;animation-delay:0ms!important;transition-duration:1ms!important;transition-delay:0ms!important}
+}
+</style>
+</head>
+<body>
+
+<div id="globe" aria-label="Interactive globe of applicants. Drag to rotate, scroll to zoom." role="img"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<div id="load" aria-hidden="true">
+  <div class="box">
+    <div class="ln"><span class="red">$</span> planet --hire</div>
+    <div class="ln">&nbsp;&nbsp;spinning up earth…</div>
+    <div class="ln" style="color:var(--mint)">&nbsp;&nbsp;✓ continents &nbsp;✓ people</div>
+    <div class="prog"><i id="prog"></i></div>
+  </div>
+  <div class="n" id="pct">0</div>
+</div>
+
+<header>
+  <a class="logo" href="/"><code>&lt;/&gt;</code>The Cure</a>
+  <a class="back" href="/">← thecuresolutions.com</a>
+</header>
+
+<section class="intro">
+  <div class="eyebrow fade" style="--d:200ms"><span class="live"></span>live · planet hire</div>
+  <h1 class="disp"><span class="line"><span class="w" style="--d:250ms">Join</span> <span class="w" style="--d:330ms">the</span></span><span class="line"><span class="w red" style="--d:410ms">planet.</span></span></h1>
+  <div class="stats fade" style="--d:700ms">
+    <div><b id="sPeople">0</b>people</div>
+    <div><b id="sCountries">0</b>countries</div>
+    <div><b id="sCities">0</b>cities</div>
+  </div>
+</section>
+
+<button class="fab" id="fab" type="button" aria-controls="card" aria-expanded="false">Add yourself <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+<div class="scrim" id="scrim"></div>
+
+<form class="card" id="card" novalidate autocomplete="on">
+  <div class="grab" aria-hidden="true"></div>
+  <h2>Put yourself on the map.</h2>
+  <p class="sub">Send your CV and light up your city. We read every one.</p>
+
+  <div class="grid2">
+    <div class="f"><input id="first" name="first_name" placeholder=" " autocomplete="given-name" maxlength="80" required><label for="first">First name</label></div>
+    <div class="f"><input id="last" name="last_name" placeholder=" " autocomplete="family-name" maxlength="80" required><label for="last">Last name</label></div>
+  </div>
+  <div class="f"><input id="email" name="email" type="email" placeholder=" " autocomplete="email" maxlength="254" required><label for="email">Email</label></div>
+  <div class="f" id="cityF">
+    <input id="city" name="city" placeholder=" " autocomplete="off" maxlength="120" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sug"><label for="city">City (optional)</label>
+    <ul class="sug" id="sug" role="listbox"></ul>
+  </div>
+
+  <label class="drop" id="drop">
+    <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 18v-6M9 15l3-3 3 3"/></svg></span>
+    <span class="t"><b id="dropT">Upload your CV</b><span id="dropS">PDF or Word, up to 5 MB · drop it here</span></span>
+    <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+  </label>
+
+  <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+
+  <label class="consent" id="consentL"><input type="checkbox" id="consent" name="consent" value="yes"><span>I agree that The Cure Solutions stores my name, email and CV to contact me about work, for up to 24 months. Only my approximate city is shown on the globe. I can ask for deletion anytime at <a href="mailto:hello@thecuresolutions.com">hello@thecuresolutions.com</a>.</span></label>
+
+  <button class="submit" id="submit" type="submit" data-state="idle">
+    <span class="st on" data-s="idle">Join the planet <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    <span class="st" data-s="loading"><span class="spin" aria-hidden="true"></span>Sending</span>
+    <span class="st" data-s="done"><svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>You're on the map</span>
+  </button>
+</form>
+
+<div id="toasts" aria-live="polite"></div>
+
+<script type="module">
+// ---- config -------------------------------------------------------------
+const SUPABASE_URL = "https://dzjszztjnqsaehpvvipn.supabase.co";
+const SUPABASE_KEY = "sb_publishable_M9J7X3XXJcMEa-krDcZyiQ_HixyOC0M";
+const APPLY_URL = SUPABASE_URL + "/functions/v1/planet-hire-apply";
+// -------------------------------------------------------------------------
+
+const $ = (s) => document.querySelector(s);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const mobile = matchMedia("(max-width: 860px)");
+
+// ---- loader -------------------------------------------------------------
+const lines = [...document.querySelectorAll("#load .ln")];
+lines.forEach((l, i) => setTimeout(() => l.classList.add("on"), 80 + i * 180));
+let shown = 0, target = 0;
+const pct = $("#pct"), prog = $("#prog");
+function setProgress(p) { target = Math.max(target, p); }
+(function tick() {
+  shown += (target - shown) * 0.18;
+  if (target - shown < 0.5) shown = target;
+  pct.textContent = Math.round(shown);
+  prog.style.transform = `scaleX(${shown / 100})`;
+  if (shown < 100) requestAnimationFrame(tick);
+})();
+setProgress(18);
+
+// ---- toasts (sonner-ish) ------------------------------------------------
+const stack = $("#toasts");
+const icons = {
+  ok: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  err: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><path d="M12 7v6M12 17h.01"/></svg>',
+  info: '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="5"/></svg>',
+};
+function layoutToasts() {
+  const ts = [...stack.querySelectorAll(".toast:not(.out)")].reverse();
+  let y = 0;
+  ts.forEach((t, i) => {
+    t.style.setProperty("--i", i);
+    t.style.setProperty("--y", y);
+    t.style.zIndex = 100 - i;
+    t.classList.toggle("hidden", i > 2);
+    y += t.offsetHeight + 10;
+  });
+}
+function toast(kind, title, body = "", ms = 4200) {
+  const t = document.createElement("div");
+  t.className = `toast ${kind}`;
+  t.setAttribute("role", kind === "err" ? "alert" : "status");
+  t.innerHTML = `<div class="dot">${icons[kind]}</div><div><b></b>${body ? "<span></span>" : ""}</div>`;
+  t.querySelector("b").textContent = title;
+  if (body) t.querySelector("span").textContent = body;
+  stack.appendChild(t);
+  layoutToasts();
+  requestAnimationFrame(() => requestAnimationFrame(() => t.classList.add("in")));
+  let timer, left = ms, start, done = false;
+  const run = () => { if (done) return; start = Date.now(); timer = setTimeout(close, left); };
+  const pause = () => { clearTimeout(timer); left -= Date.now() - start; };
+  function close() {
+    done = true;
+    stack.removeEventListener("mouseenter", pause);
+    stack.removeEventListener("mouseleave", run);
+    t.classList.add("out");
+    layoutToasts();
+    setTimeout(() => { t.remove(); layoutToasts(); }, 260);
+  }
+  stack.addEventListener("mouseenter", pause);
+  stack.addEventListener("mouseleave", run);
+  t.addEventListener("click", close);
+  run();
+}
+
+// ---- data -----------------------------------------------------------------
+const configured = !SUPABASE_URL.startsWith("__");
+const pins = [];
+const rings = [];
+let globe;
+
+function countUp(el, to) {
+  const from = +el.textContent || 0;
+  if (reduce || from === to) { el.textContent = to; return; }
+  const t0 = performance.now(), d = 900;
+  (function f(now) {
+    const k = Math.min(1, (now - t0) / d), e = 1 - Math.pow(1 - k, 4);
+    el.textContent = Math.round(from + (to - from) * e);
+    if (k < 1) requestAnimationFrame(f);
+  })(t0);
+}
+function updateStats() {
+  countUp($("#sPeople"), pins.length);
+  countUp($("#sCountries"), new Set(pins.map((p) => p.country).filter(Boolean)).size);
+  countUp($("#sCities"), new Set(pins.map((p) => `${p.city}|${p.country}`).filter((k) => !k.startsWith("null|"))).size);
+}
+
+// group pins on the same coarse spot so a busy city grows taller
+function pointData() {
+  const m = new Map();
+  for (const p of pins) {
+    const k = `${p.lat},${p.lng}`;
+    const g = m.get(k) || { lat: +p.lat, lng: +p.lng, city: p.city, country: p.country, n: 0 };
+    g.n++; m.set(k, g);
+  }
+  return [...m.values()];
+}
+function render() {
+  if (!globe) return;
+  globe.pointsData(pointData());
+  globe.ringsData(rings.slice());
+  updateStats();
+}
+function addPin(p, fly) {
+  if (pins.some((x) => x.id === p.id)) return;
+  pins.push(p);
+  const r = { lat: +p.lat, lng: +p.lng };
+  rings.push(r);
+  setTimeout(() => { rings.splice(rings.indexOf(r), 1); render(); }, 6000);
+  render();
+  if (fly && globe) {
+    globe.controls().autoRotate = false;
+    globe.pointOfView({ lat: +p.lat, lng: +p.lng, altitude: mobile.matches ? 2.4 : 1.9 }, reduce ? 0 : 1600);
+    setTimeout(() => { if (globe) globe.controls().autoRotate = !reduce; }, 6000);
+  }
+}
+
+// ---- globe ------------------------------------------------------------------
+const [{ default: Globe }, topo, world, supa] = await Promise.all([
+  import("https://esm.sh/globe.gl@2.46.2").then((m) => (setProgress(55), m)),
+  import("https://esm.sh/topojson-client@3.1.0"),
+  fetch("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json").then((r) => r.json()).then((j) => (setProgress(75), j)),
+  configured ? import("https://esm.sh/@supabase/supabase-js@2.120.1") : Promise.resolve(null),
+]);
+
+const countries = topo.feature(world, world.objects.countries).features.filter((f) => f.id !== "010"); // drop Antarctica
+const el = $("#globe");
+globe = new Globe(el, { animateIn: false })
+  .backgroundColor("rgba(0,0,0,0)")
+  .showAtmosphere(true).atmosphereColor("#ff3b2e").atmosphereAltitude(0.16)
+  .hexPolygonsData(countries)
+  .hexPolygonResolution(3).hexPolygonMargin(0.42).hexPolygonUseDots(true)
+  .hexPolygonColor(() => "rgba(241,240,238,0.55)")
+  .hexPolygonLabel(() => "")
+  .pointAltitude((d) => 0.02 + Math.min(d.n, 25) * 0.012)
+  .pointRadius((d) => 0.32 + Math.min(d.n, 10) * 0.04)
+  .pointColor(() => "#ff3b2e")
+  .pointsTransitionDuration(reduce ? 0 : 900)
+  .pointLabel((d) => {
+    const city = d.city ? escapeHtml(d.city) : "Somewhere";
+    const c = d.country ? `<small>${escapeHtml(d.country)}</small>` : "";
+    return `<div class="glabel">${city} · ${d.n} ${d.n === 1 ? "person" : "people"}${c}</div>`;
+  })
+  .ringColor(() => (t) => `rgba(255,59,46,${1 - t})`)
+  .ringMaxRadius(5).ringPropagationSpeed(2.4).ringRepeatPeriod(900);
+
+const mat = globe.globeMaterial();
+mat.color.set("#141519"); mat.emissive && mat.emissive.set("#0b0c0e"); mat.shininess = 6;
+
+function size() { globe.width(el.clientWidth).height(el.clientHeight); }
+size(); addEventListener("resize", size);
+
+const ctl = globe.controls();
+ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.45; ctl.enableDamping = true; ctl.dampingFactor = 0.08;
+ctl.minDistance = 160; ctl.maxDistance = 600;
+const homeAlt = mobile.matches ? 3.1 : 2.15;
+globe.pointOfView({ lat: 30, lng: 18, altitude: homeAlt }, 0);
+
+function escapeHtml(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+
+// ---- supabase: initial pins + realtime ---------------------------------------
+let sb = null;
+if (supa) {
+  sb = supa.createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { persistSession: false } });
+  const { data, error } = await sb.from("planet_hire_pins").select("id,city,country,lat,lng,created_at").order("id", { ascending: true }).limit(5000);
+  if (!error && data) data.forEach((p) => pins.push(p));
+  sb.channel("planet-hire-pins")
+    .on("postgres_changes", { event: "INSERT", schema: "public", table: "planet_hire_pins" }, ({ new: p }) => {
+      if (pins.some((x) => x.id === p.id)) return;
+      addPin(p, false);
+      toast("info", `New candidate in ${p.city || p.country || "the world"}`, "Someone just joined the planet.", 3500);
+    })
+    .subscribe();
+}
+
+setProgress(100);
+render();
+setTimeout(() => document.body.classList.add("ready"), reduce ? 0 : 520);
+setTimeout(() => $("#load").remove(), 2000);
+if (!configured) setTimeout(() => toast("info", "Preview mode", "The form isn't connected to the backend yet."), 1400);
+
+// ---- mobile sheet --------------------------------------------------------------
+const fab = $("#fab"), card = $("#card");
+function sheet(open) {
+  document.body.classList.toggle("sheet", open);
+  fab.setAttribute("aria-expanded", open);
+  if (open) setTimeout(() => $("#first").focus({ preventScroll: true }), 350);
+}
+fab.addEventListener("click", () => sheet(true));
+$("#scrim").addEventListener("click", () => sheet(false));
+addEventListener("keydown", (e) => { if (e.key === "Escape") sheet(false); });
+// drag the sheet down to close
+let dragY = null;
+card.querySelector(".grab").parentElement.addEventListener("touchstart", (e) => {
+  if (!mobile.matches || card.scrollTop > 0) return;
+  dragY = e.touches[0].clientY; card.style.transition = "none";
+}, { passive: true });
+card.addEventListener("touchmove", (e) => {
+  if (dragY == null) return;
+  const dy = Math.max(0, e.touches[0].clientY - dragY);
+  card.style.transform = `translateY(${dy}px)`;
+}, { passive: true });
+card.addEventListener("touchend", (e) => {
+  if (dragY == null) return;
+  const dy = e.changedTouches[0].clientY - dragY; dragY = null;
+  card.style.transition = ""; card.style.transform = "";
+  if (dy > 110) sheet(false);
+});
+
+// ---- city typeahead (Open-Meteo geocoding, no key) ------------------------------
+const city = $("#city"), sug = $("#sug");
+let sugItems = [], sugIdx = -1, sugTimer, sugCtl;
+function closeSug() { sug.classList.remove("open"); city.setAttribute("aria-expanded", "false"); sugIdx = -1; }
+function pickSug(i) {
+  const r = sugItems[i]; if (!r) return;
+  city.value = [r.name, r.admin1 && r.admin1 !== r.name ? r.admin1 : null, r.country].filter(Boolean).join(", ");
+  closeSug();
+}
+city.addEventListener("input", () => {
+  clearTimeout(sugTimer);
+  const q = city.value.trim();
+  if (q.length < 2) return closeSug();
+  sugTimer = setTimeout(async () => {
+    sugCtl?.abort(); sugCtl = new AbortController();
+    try {
+      const r = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q.split(",")[0])}&count=5&format=json`, { signal: sugCtl.signal });
+      const d = await r.json();
+      sugItems = d.results || [];
+      sug.innerHTML = "";
+      sugItems.forEach((x, i) => {
+        const li = document.createElement("li");
+        li.setAttribute("role", "option"); li.id = "sug" + i;
+        li.innerHTML = "<span></span><small></small>";
+        li.firstChild.textContent = x.name;
+        li.lastChild.textContent = [x.admin1, x.country].filter(Boolean).join(", ");
+        li.addEventListener("mousedown", (e) => { e.preventDefault(); pickSug(i); });
+        sug.appendChild(li);
+      });
+      const open = sugItems.length > 0 && document.activeElement === city;
+      sug.classList.toggle("open", open); city.setAttribute("aria-expanded", open);
+    } catch {}
+  }, 220);
+});
+city.addEventListener("keydown", (e) => {
+  if (!sug.classList.contains("open")) return;
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault();
+    sugIdx = (sugIdx + (e.key === "ArrowDown" ? 1 : -1) + sugItems.length) % sugItems.length;
+    [...sug.children].forEach((li, i) => li.setAttribute("aria-selected", i === sugIdx));
+    city.setAttribute("aria-activedescendant", "sug" + sugIdx);
+  } else if (e.key === "Enter" && sugIdx >= 0) { e.preventDefault(); pickSug(sugIdx); }
+  else if (e.key === "Escape") { e.stopPropagation(); closeSug(); }
+});
+city.addEventListener("blur", () => setTimeout(closeSug, 100));
+
+// ---- CV dropzone -------------------------------------------------------------------
+const drop = $("#drop"), cv = $("#cv");
+const OK_EXT = /\.(pdf|docx?)$/i;
+let file = null;
+function setFile(f) {
+  drop.classList.remove("bad");
+  if (!f) return;
+  if (!OK_EXT.test(f.name)) { flagBad(drop); return toast("err", "That file won't work", "Please upload a PDF or Word document."); }
+  if (f.size > 5 * 1024 * 1024) { flagBad(drop); return toast("err", "File is too large", "Keep your CV under 5 MB."); }
+  file = f;
+  drop.classList.add("has");
+  $("#dropT").textContent = f.name;
+  $("#dropS").textContent = `${(f.size / 1024 / 1024).toFixed(f.size < 1048576 ? 2 : 1)} MB · click to replace`;
+}
+cv.addEventListener("change", () => setFile(cv.files[0]));
+["dragenter", "dragover"].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", (e) => setFile(e.dataTransfer.files[0]));
+
+// ---- submit ------------------------------------------------------------------------
+const btn = $("#submit");
+function state(s) {
+  btn.dataset.state = s;
+  btn.disabled = s !== "idle";
+  const order = ["idle", "loading", "done"];
+  btn.querySelectorAll(".st").forEach((el) => {
+    el.classList.toggle("on", el.dataset.s === s);
+    el.classList.toggle("up", order.indexOf(el.dataset.s) < order.indexOf(s));
+  });
+}
+function flagBad(el) { el.classList.remove("bad"); void el.offsetWidth; el.classList.add("bad"); }
+const errors = {
+  name_required: ["Add your name", "First and last name are required."],
+  email_invalid: ["Check your email", "That address doesn't look right."],
+  consent_required: ["One more tick", "We need your consent to store your CV."],
+  cv_required: ["Attach your CV", "A PDF or Word file, up to 5 MB."],
+  cv_too_large: ["File is too large", "Keep your CV under 5 MB."],
+  cv_type: ["That file won't work", "Please upload a real PDF or Word document."],
+  rate_limited: ["Slow down a little", "Too many applications from this network. Try again in an hour."],
+};
+
+card.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  if (btn.dataset.state !== "idle") return;
+  const f = new FormData(card);
+  const bad = [];
+  if (!f.get("first_name").trim()) bad.push($("#first").parentElement);
+  if (!f.get("last_name").trim()) bad.push($("#last").parentElement);
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.get("email").trim())) bad.push($("#email").parentElement);
+  if (!file) bad.push(drop);
+  if (!$("#consent").checked) bad.push($("#consentL"));
+  if (bad.length) {
+    bad.forEach(flagBad);
+    const k = bad[0] === drop ? "cv_required" : bad[0].id === "consentL" ? "consent_required" : bad[0].querySelector("#email") ? "email_invalid" : "name_required";
+    return toast("err", ...errors[k]);
+  }
+  f.set("cv", file);
+  if (!configured) return toast("info", "Preview mode", "The backend isn't connected yet, nothing was sent.");
+
+  state("loading");
+  try {
+    const t0 = performance.now();
+    const r = await fetch(APPLY_URL, { method: "POST", body: f, headers: { apikey: SUPABASE_KEY } });
+    const d = await r.json().catch(() => ({}));
+    // keep the loading state on screen long enough to read
+    await new Promise((res) => setTimeout(res, Math.max(0, 700 - (performance.now() - t0))));
+    if (!r.ok || !d.ok) throw Object.assign(new Error(d.error || "server"), { code: d.error });
+    state("done");
+    toast("ok", "You're on the map", "Thanks! We'll be in touch if there's a fit.");
+    if (d.pin) addPin(d.pin, true);
+    setTimeout(() => {
+      sheet(false);
+      card.reset(); file = null; drop.classList.remove("has");
+      $("#dropT").textContent = "Upload your CV"; $("#dropS").textContent = "PDF or Word, up to 5 MB · drop it here";
+      state("idle");
+    }, 2600);
+  } catch (err) {
+    state("idle");
+    const m = errors[err.code] || ["Something went wrong", "Your application wasn't sent. Please try again."];
+    toast("err", ...m);
+  }
+});
+state("idle");
+</script>
+</body>
+</html>
