@@ -365,10 +365,12 @@ function addPin(p, fly) {
 // ---- globe ------------------------------------------------------------------
 const loadCountries = () => fetch("/assets/countries.geojson").then((r) => { if (!r.ok) throw 0; return r.json(); })
   .catch(() => fetch("https://cdn.jsdelivr.net/gh/vasturiano/globe.gl@v2.46.2/example/datasets/ne_110m_admin_0_countries.geojson").then((r) => r.json()));
-const [{ default: Globe }, world, supa] = await Promise.all([
+let K = 1;
+const [{ default: Globe }, world, supa, { enhanceGlobe }] = await Promise.all([
   import("https://esm.sh/globe.gl@2.46.2").then((m) => (setProgress(55), m)),
   loadCountries().then((j) => (setProgress(75), j)),
   configured ? import("https://esm.sh/@supabase/supabase-js@2.120.1") : Promise.resolve(null),
+  import("/assets/planet-globe.js"),
 ]);
 
 const countries = world.features.filter((f) => (f.properties.name || f.properties.ADMIN) !== "Antarctica");
@@ -380,8 +382,8 @@ globe = new Globe(el, { animateIn: false })
   .hexPolygonResolution(3).hexPolygonMargin(0.42).hexPolygonUseDots(true)
   .hexPolygonColor(() => "rgba(241,240,238,0.55)")
   .hexPolygonLabel(() => "")
-  .pointAltitude((d) => 0.02 + Math.min(d.n, 25) * 0.012)
-  .pointRadius((d) => 0.55 + Math.min(d.n, 10) * 0.05)
+  .pointAltitude((d) => (0.02 + Math.min(d.n, 25) * 0.012) * K)
+  .pointRadius((d) => (0.55 + Math.min(d.n, 10) * 0.05) * K)
   .pointColor(() => "#ff3b2e")
   .pointsTransitionDuration(reduce ? 0 : 900)
   .pointLabel((d) => {
@@ -390,7 +392,7 @@ globe = new Globe(el, { animateIn: false })
     return `<div class="glabel">${city} · ${d.n} ${d.n === 1 ? "person" : "people"}${c}</div>`;
   })
   .ringColor((d) => (t) => `rgba(255,59,46,${(d.burst ? 1 : 0.55) * (1 - t)})`)
-  .ringMaxRadius((d) => (d.burst ? 6 : 2.2)).ringPropagationSpeed((d) => (d.burst ? 2.6 : 0.9)).ringRepeatPeriod((d) => (d.burst ? 700 : 2400));
+  .ringMaxRadius((d) => (d.burst ? 6 : 2.2) * K).ringPropagationSpeed((d) => (d.burst ? 2.6 : 0.9) * K).ringRepeatPeriod((d) => (d.burst ? 700 : 2400));
 
 const mat = globe.globeMaterial();
 mat.color.set("#141519"); mat.emissive && mat.emissive.set("#0b0c0e"); mat.shininess = 6;
@@ -398,6 +400,13 @@ mat.color.set("#141519"); mat.emissive && mat.emissive.set("#0b0c0e"); mat.shini
 function size() { globe.width(el.clientWidth).height(el.clientHeight); }
 size(); addEventListener("resize", size);
 
+const A0 = { alt: globe.pointAltitude(), rad: globe.pointRadius(), ring: globe.ringMaxRadius(), speed: globe.ringPropagationSpeed() };
+enhanceGlobe(globe, { el, reduce, homeAltitude: mobile.matches ? 2.8 : 2.15, onScale: (k) => {
+  K = k;
+  globe.pointsTransitionDuration(0).pointAltitude((d) => A0.alt(d)).pointRadius((d) => A0.rad(d))
+    .ringMaxRadius((d) => A0.ring(d)).ringPropagationSpeed((d) => A0.speed(d));
+  setTimeout(() => globe.pointsTransitionDuration(reduce ? 0 : 900), 0);
+} });
 const ctl = globe.controls();
 ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.45; ctl.enableDamping = true; ctl.dampingFactor = 0.08;
 ctl.minDistance = 160; ctl.maxDistance = 600;
