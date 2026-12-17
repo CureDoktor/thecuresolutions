@@ -212,13 +212,13 @@ header>*{pointer-events:auto}
     <div class="f"><input id="first" name="first_name" placeholder=" " autocomplete="given-name" maxlength="80" required><label for="first">First name</label></div>
     <div class="f"><input id="last" name="last_name" placeholder=" " autocomplete="family-name" maxlength="80" required><label for="last">Last name</label></div>
   </div>
-  <div class="f"><input id="email" name="email" type="email" placeholder=" " autocomplete="email" maxlength="254" required><label for="email">Email</label></div>
   <div class="grid2">
+  <div class="f"><input id="email" name="email" type="email" placeholder=" " autocomplete="email" maxlength="254" required><label for="email">Email</label></div>
+  <div class="f"><input id="phone" name="phone" type="tel" placeholder=" " title="Include country code, e.g. +381 64 123 4567" autocomplete="tel" inputmode="tel" maxlength="32" required><label for="phone">Phone</label></div>
+  </div>
   <div class="f" id="cityF">
     <input id="city" name="city" placeholder=" " autocomplete="off" maxlength="120" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sug"><label for="city">City</label>
     <ul class="sug" id="sug" role="listbox"></ul>
-  </div>
-  <div class="f"><input id="phone" name="phone" type="tel" placeholder=" " title="Include country code, e.g. +381 64 123 4567" autocomplete="tel" inputmode="tel" maxlength="32" required><label for="phone">Phone</label></div>
   </div>
 
   <label class="drop" id="drop">

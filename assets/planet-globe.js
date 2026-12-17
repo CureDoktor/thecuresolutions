@@ -116,6 +116,7 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
     if (Math.abs(k - lastK) / lastK < 0.06) return;
     lastK = k;
     onScale && onScale(k);
+    rescaleHits && rescaleHits();
   }
 
   // Keep the camera's near plane close to the surface: much finer depth
@@ -164,15 +165,59 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
   globe.renderer().setPixelRatio(Math.min(devicePixelRatio || 1, 1.5));
   globe.onZoom(update);
 
+  // Bigger invisible hit area around each pin. Pins shrink as you zoom in, so the
+  // drawn dot alone becomes a few pixels wide; this keeps it easy to hover and click.
+  // Classes come from the globe's own scene, so no extra three.js import is needed.
+  // The globe adds its meshes a moment after start-up, so wait for one to borrow from.
+  const hitMeshes = new Set();
+  let rescaleHits = null, hitTries = 0;
+  function setupHits() {
+  let sphereMesh = null;
+  globe.scene().traverse((o) => { if (!sphereMesh && o.isMesh && o.geometry?.type === "SphereGeometry") sphereMesh = o; });
+  if (!sphereMesh) { if (hitTries++ < 300) requestAnimationFrame(setupHits); return; }
+  {
+    const Mesh = sphereMesh.constructor, Geo = sphereMesh.geometry.constructor;
+    const hitGeo = new Geo(1, 10, 8);
+    const hitMat = globe.globeMaterial().clone();
+    Object.assign(hitMat, { colorWrite: false, depthWrite: false, transparent: true, opacity: 0 });
+    // hit radius: a bit bigger than the drawn pin, and never under ~20 px on screen
+    const hitR = (d) => Math.max(r0(d) * 1.745 * 1.6, 2.2 * globe.pointOfView().altitude);
+    const r0 = (d) => { const f = globe.pointRadius(); return (typeof f === "function" ? f(d) : f) || 0.5; };
+    globe.objectLat((d) => d.lat).objectLng((d) => d.lng).objectAltitude(0).objectFacesSurface(false)
+      .objectThreeObject((d) => {
+        const m = new Mesh(hitGeo, hitMat);
+        m.__pin = d;
+        m.scale.setScalar(hitR(d)); // in globe units (globe radius 100)
+        hitMeshes.add(m);
+        return m;
+      })
+      .objectLabel((d) => { const f = globe.pointLabel(); return typeof f === "function" ? f(d) : ""; })
+      .onObjectClick((d, ev, c) => { const f = globe.onPointClick(); if (typeof f === "function") f(d, ev, c); });
+    const setPoints = globe.pointsData.bind(globe);
+    globe.pointsData = function (data) {
+      if (!arguments.length) return setPoints();
+      hitMeshes.clear();
+      globe.objectsData(data);
+      return setPoints(data);
+    };
+    globe.objectsData(setPoints());
+    globe.onObjectHover(onPinHover);
+    // keep hit areas in step with pin size changes on zoom
+    rescaleHits = () => hitMeshes.forEach((m) => { if (m.parent) m.scale.setScalar(hitR(m.__pin)); else hitMeshes.delete(m); });
+  }
+  }
+
   // stop the slow spin while the pointer is on a pin, resume when it leaves
   let hovering = false, resume = false;
-  globe.onPointHover((d) => {
+  const onPinHover = (d) => {
     const c = globe.controls();
     el.style.cursor = d ? "pointer" : "";
     if (d && !hovering) { resume = c.autoRotate; c.autoRotate = false; }
     if (!d && hovering && resume && !(keepStill && keepStill())) c.autoRotate = !reduce;
     hovering = !!d;
-  });
+  };
+  globe.onPointHover(onPinHover);
+  setupHits();
 
   // smooth horizontal shift of the rendered globe (for a side drawer), no canvas resize
   let shift = 0, shiftAnim = 0;
