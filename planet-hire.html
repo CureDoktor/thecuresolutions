@@ -26,7 +26,6 @@ button,input{font:inherit;color:inherit}
 /* globe */
 #globe{position:fixed;inset:0;cursor:grab;opacity:0;transform:scale(.86);filter:blur(14px);transition:opacity 1100ms var(--ease-out),transform 1400ms var(--ease-out),filter 1100ms var(--ease-out)}
 #globe:active{cursor:grabbing}
-@media(min-width:861px){#globe{left:-14vw;right:14vw}}
 .ready #globe{opacity:1;transform:none;filter:none}
 .vignette{position:fixed;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(11,12,14,.85) 100%)}
 
@@ -215,11 +214,11 @@ header>*{pointer-events:auto}
   </div>
   <div class="f"><input id="email" name="email" type="email" placeholder=" " autocomplete="email" maxlength="254" required><label for="email">Email</label></div>
   <div class="grid2">
-  <div class="f"><input id="phone" name="phone" type="tel" placeholder=" " title="Include country code, e.g. +381 64 123 4567" autocomplete="tel" inputmode="tel" maxlength="32" required><label for="phone">Phone</label></div>
   <div class="f" id="cityF">
     <input id="city" name="city" placeholder=" " autocomplete="off" maxlength="120" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sug"><label for="city">City</label>
     <ul class="sug" id="sug" role="listbox"></ul>
   </div>
+  <div class="f"><input id="phone" name="phone" type="tel" placeholder=" " title="Include country code, e.g. +381 64 123 4567" autocomplete="tel" inputmode="tel" maxlength="32" required><label for="phone">Phone</label></div>
   </div>
 
   <label class="drop" id="drop">
