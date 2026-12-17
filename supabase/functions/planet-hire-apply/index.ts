@@ -32,6 +32,11 @@ function cors(origin: string | null) {
   };
 }
 
+const ROLE_AREAS = [
+  "Design engineer", "Frontend / UI engineer", "Creative developer",
+  "Motion & interaction", "Product designer", "Design systems", "Other",
+];
+
 function json(body: unknown, status: number, origin: string | null) {
   return new Response(JSON.stringify(body), {
     status,
@@ -167,6 +172,10 @@ Deno.serve(async (req) => {
   const phoneRaw = clean(form.get("phone"), 32);
   const phone = phoneRaw.replace(/[^\d+]/g, "");
   const address = clean(form.get("address"), 200) || null;
+  const roleArea = clean(form.get("role_area"), 40);
+  const roleTitle = clean(form.get("role_title"), 80);
+  let portfolio = clean(form.get("portfolio_url"), 300) || null;
+  if (portfolio && !/^https?:\/\//i.test(portfolio)) portfolio = "https://" + portfolio;
   const consent = form.get("consent") === "yes";
   const cv = form.get("cv");
 
@@ -174,6 +183,16 @@ Deno.serve(async (req) => {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json({ error: "email_invalid" }, 400, origin);
   if (!/^\+?\d{6,15}$/.test(phone)) return json({ error: "phone_invalid" }, 400, origin);
   if (!city) return json({ error: "city_required" }, 400, origin);
+  if (!ROLE_AREAS.includes(roleArea)) return json({ error: "role_area_required" }, 400, origin);
+  if (roleTitle.length < 2) return json({ error: "role_title_required" }, 400, origin);
+  if (portfolio) {
+    try {
+      const u = new URL(portfolio);
+      if (!/^https?:$/.test(u.protocol) || !u.hostname.includes(".") || portfolio.length > 300) throw 0;
+    } catch {
+      return json({ error: "portfolio_invalid" }, 400, origin);
+    }
+  }
   if (!consent) return json({ error: "consent_required" }, 400, origin);
   if (!(cv instanceof File) || cv.size === 0) return json({ error: "cv_required" }, 400, origin);
   if (cv.size > MAX_BYTES) return json({ error: "cv_too_large" }, 400, origin);
@@ -232,6 +251,9 @@ Deno.serve(async (req) => {
     email,
     phone: phoneRaw,
     address,
+    role_area: roleArea,
+    role_title: roleTitle,
+    portfolio_url: portfolio,
     cv_path: path,
     city: city || geo?.city || null,
     country: geo?.country ?? null,

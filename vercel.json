@@ -2,15 +2,19 @@
   "cleanUrls": true,
   "rewrites": [
     {
-      "source": "/planet-hire/recruiter",
+      "source": "/design-engineer-planet",
+      "destination": "/planet-hire"
+    },
+    {
+      "source": "/design-engineer-planet/recruiter",
       "destination": "/planet-hire-recruiter"
     },
     {
-      "source": "/planet-hire/admin",
+      "source": "/design-engineer-planet/admin",
       "destination": "/planet-hire-admin"
     },
     {
-      "source": "/planet-hire/privacy",
+      "source": "/design-engineer-planet/privacy",
       "destination": "/planet-hire-privacy"
     }
   ],
@@ -78,6 +82,56 @@
         {
           "key": "Content-Security-Policy",
           "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+        }
+      ]
+    },
+    {
+      "source": "/design-engineer-planet",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://dzjszztjnqsaehpvvipn.supabase.co wss://dzjszztjnqsaehpvvipn.supabase.co https://geocoding-api.open-meteo.com; frame-src https://dzjszztjnqsaehpvvipn.supabase.co; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        }
+      ]
+    },
+    {
+      "source": "/design-engineer-planet/:path*",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://dzjszztjnqsaehpvvipn.supabase.co wss://dzjszztjnqsaehpvvipn.supabase.co https://geocoding-api.open-meteo.com; frame-src https://dzjszztjnqsaehpvvipn.supabase.co; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
         }
       ]
     },
@@ -164,6 +218,18 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/planet-hire",
+      "destination": "/design-engineer-planet",
+      "permanent": true
+    },
+    {
+      "source": "/planet-hire/:path*",
+      "destination": "/design-engineer-planet/:path*",
+      "permanent": true
     }
   ]
 }

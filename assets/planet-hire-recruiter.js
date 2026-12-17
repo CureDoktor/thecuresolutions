@@ -7,6 +7,8 @@ const mobile = matchMedia("(max-width: 860px)");
 const body = document.body;
 document.querySelectorAll(".spin").forEach((s) => s.innerHTML = Array.from({ length: 8 }, (_, i) => `<i style="transform:rotate(${i * 45}deg);animation-delay:${-800 + i * 100}ms"></i>`).join(""));
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// Only http(s) links are ever rendered as links (no javascript: etc.).
+const safeUrl = (u) => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : ""; } catch { return ""; } };
 // Hover tooltip: first name + last initial for up to 5 people, then "+N more".
 const shortName = (p) => [p.first_name, p.last_name ? p.last_name.trim()[0] + "." : ""].filter(Boolean).join(" ").trim();
 const hoverNames = (list) => {
@@ -82,10 +84,12 @@ setTimeout(() => body.classList.add("ready"), reduce ? 0 : 120);
 
 // ---- data ---------------------------------------------------------------------
 let people = [], spots = [], selected = null, mode = null; // mode: "spot" | "all" | "search"
+const areaSel = $("#area");
+const shown = () => (areaSel.value ? people.filter((p) => p.role_area === areaSel.value) : people);
 
 function groupSpots() {
   const m = new Map();
-  for (const p of people) {
+  for (const p of shown()) {
     if (!p.pin) continue;
     const k = `${p.pin.lat},${p.pin.lng}`;
     if (!m.has(k)) m.set(k, { lat: +p.pin.lat, lng: +p.pin.lng, city: p.pin.city || p.city, country: p.pin.country || p.country, people: [] });
@@ -97,14 +101,15 @@ function render() {
   spots = groupSpots();
   if (selected) selected = spots.find((s) => s.lat === selected.lat && s.lng === selected.lng) || null;
   globe.pointsData(spots).ringsData(spots.map((s) => ({ lat: s.lat, lng: s.lng })));
-  $("#allN").textContent = people.length;
-  $("#sPeople").textContent = people.length;
+  const vis = shown();
+  $("#allN").textContent = vis.length;
+  $("#sPeople").textContent = vis.length;
   $("#sCities").textContent = spots.length;
-  $("#sCountries").textContent = new Set(people.map((p) => p.pin?.country || p.country).filter(Boolean)).size;
+  $("#sCountries").textContent = new Set(vis.map((p) => p.pin?.country || p.country).filter(Boolean)).size;
 }
 async function loadPeople() {
   const { data, error } = await sb.from("planet_hire_applicants")
-    .select("id,first_name,last_name,email,phone,address,cv_path,city,country,created_at,pin:planet_hire_pins(lat,lng,city,country)")
+    .select("id,first_name,last_name,email,phone,address,role_area,role_title,portfolio_url,cv_path,city,country,created_at,pin:planet_hire_pins(lat,lng,city,country)")
     .order("created_at", { ascending: false }).limit(5000);
   if (error) { toast("err", "Couldn't load candidates", error.message); return; }
   people = data; render();
@@ -125,7 +130,9 @@ function showList(rows, title, sub, eyebrow = "candidates in") {
     r.innerHTML = `<div class="av">${esc(initials(p))}</div>
       <div class="who2"><b>${esc(p.first_name)} ${esc(p.last_name)}</b>
         <div class="em"><a href="mailto:${esc(p.email)}">${esc(p.email)}</a><button class="copy" type="button" aria-label="Copy email"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
-        ${p.phone ? `<div class="em"><a href="tel:${esc(p.phone.replace(/[^\d+]/g, ""))}">${esc(p.phone)}</a></div>` : ""}
+        ${p.role_title || p.role_area ? `<div class="role">${esc(p.role_title || "")}${p.role_area ? `<i>${esc(p.role_area)}</i>` : ""}</div>` : ""}
+    ${safeUrl(p.portfolio_url) ? `<div class="pf"><a href="${esc(safeUrl(p.portfolio_url))}" target="_blank" rel="noopener noreferrer">${esc(p.portfolio_url.replace(/^https?:\/\//i, "").replace(/\/$/, ""))} ↗</a></div>` : ""}
+    ${p.phone ? `<div class="em"><a href="tel:${esc(p.phone.replace(/[^\d+]/g, ""))}">${esc(p.phone)}</a></div>` : ""}
         <div class="meta">${esc(p.address ? p.address + ", " : "")}${esc(p.pin?.city || p.city || "—")} · ${fmtDate(p.created_at)}</div></div>
       <button class="cvbtn" type="button">CV <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>`;
     r.querySelector(".copy").addEventListener("click", async () => { await navigator.clipboard.writeText(p.email); toast("ok", "Email copied", p.email, 2200); });
@@ -150,7 +157,13 @@ function openSpot(d) {
   showList(d.people, d.city || "Unknown", d.country);
 }
 $("#dClose").addEventListener("click", closeDrawer);
-$("#all").addEventListener("click", () => { mode = "all"; ctl.autoRotate = false; showList(people, "Everyone", "newest first", "all candidates"); });
+$("#all").addEventListener("click", () => { mode = "all"; ctl.autoRotate = false; showList(shown(), areaSel.value || "Everyone", "newest first", "all candidates"); });
+areaSel.addEventListener("change", () => {
+  render();
+  if (mode === "all") showList(shown(), areaSel.value || "Everyone", "newest first", "all candidates");
+  else if (mode === "search") $("#q").dispatchEvent(new Event("input"));
+  else if (mode === "spot") { if (selected) showList(selected.people, selected.city || "Unknown", selected.country); else closeDrawer(); }
+});
 let qt;
 $("#q").addEventListener("input", (e) => {
   clearTimeout(qt);
@@ -158,7 +171,7 @@ $("#q").addEventListener("input", (e) => {
     const q = e.target.value.trim().toLowerCase();
     if (!q) { if (mode === "search") closeDrawer(); return; }
     mode = "search";
-    const hits = people.filter((p) => [p.first_name, p.last_name, p.email, p.phone, p.address, p.city, p.country, p.pin?.city, p.pin?.country].join(" ").toLowerCase().includes(q));
+    const hits = shown().filter((p) => [p.first_name, p.last_name, p.email, p.phone, p.address, p.role_area, p.role_title, p.portfolio_url, p.city, p.country, p.pin?.city, p.pin?.country].join(" ").toLowerCase().includes(q));
     showList(hits, `“${e.target.value.trim()}”`, "", "search");
   }, 150);
 });
