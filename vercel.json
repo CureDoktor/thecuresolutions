@@ -2,19 +2,19 @@
   "cleanUrls": true,
   "rewrites": [
     {
-      "source": "/design-engineer-planet",
+      "source": "/developer-planet",
       "destination": "/planet-hire"
     },
     {
-      "source": "/design-engineer-planet/recruiter",
+      "source": "/developer-planet/recruiter",
       "destination": "/planet-hire-recruiter"
     },
     {
-      "source": "/design-engineer-planet/admin",
+      "source": "/developer-planet/admin",
       "destination": "/planet-hire-admin"
     },
     {
-      "source": "/design-engineer-planet/privacy",
+      "source": "/developer-planet/privacy",
       "destination": "/planet-hire-privacy"
     }
   ],
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "source": "/design-engineer-planet",
+      "source": "/developer-planet",
       "headers": [
         {
           "key": "Content-Security-Policy",
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "source": "/design-engineer-planet/:path*",
+      "source": "/developer-planet/:path*",
       "headers": [
         {
           "key": "Content-Security-Policy",
@@ -223,12 +223,22 @@
   "redirects": [
     {
       "source": "/planet-hire",
-      "destination": "/design-engineer-planet",
+      "destination": "/developer-planet",
       "permanent": true
     },
     {
       "source": "/planet-hire/:path*",
-      "destination": "/design-engineer-planet/:path*",
+      "destination": "/developer-planet/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/design-engineer-planet",
+      "destination": "/developer-planet",
+      "permanent": true
+    },
+    {
+      "source": "/design-engineer-planet/:path*",
+      "destination": "/developer-planet/:path*",
       "permanent": true
     }
   ]
