@@ -7,7 +7,9 @@ Static, animated portfolio site (no build step).
 
 Deploy: import this repo on Vercel with framework preset **Other**; no build command, output directory `.`.
 
-## Planet Hire (`/planet-hire`)
+## Design Engineer Planet (`/design-engineer-planet`, internally "Planet Hire")
+
+Public URLs live under `/design-engineer-planet`; old `/planet-hire/*` links redirect there. Files, Supabase project and functions keep the `planet-hire` names.
 
 `planet-hire.html`: full-screen 3D globe (globe.gl) with a CV signup form. Backend is the separate Supabase project **planet-hire** (eu-central-1):
 
@@ -18,13 +20,13 @@ Deploy: import this repo on Vercel with framework preset **Other**; no build com
 
 Read applications in the Supabase dashboard (Table editor → `planet_hire_applicants`, Storage → `planet-hire-cvs`). To honour a deletion request, delete the applicant row (its pin goes with it) and the CV file.
 
-### Recruiters (`/planet-hire/recruiter`)
+### Recruiters (`/design-engineer-planet/recruiter`)
 
 Recruiters sign in with email and password, explore the same globe, click a city to list its candidates, and preview CVs (short-lived signed links). Access is limited to emails in the `planet_hire_recruiters` table; every CV open is logged in `planet_hire_cv_views`.
 
 To add a recruiter: Supabase dashboard → Authentication → Users → Add user (email + password, auto-confirm), then add the same email (lowercase) to `planet_hire_recruiters`. Remove the row to revoke access.
 
-### Admin (`/planet-hire/admin`)
+### Admin (`/design-engineer-planet/admin`)
 
 For recruiters with `is_admin = true`. Shows every recruiter with last sign-in and how many CVs they opened, a CV activity feed, and lets you add a recruiter (creates their account with the password you choose) or remove one (deletes their account). Uses the `planet-hire-admin` edge function.
 

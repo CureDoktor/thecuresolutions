@@ -305,6 +305,7 @@ function state(s) {
     el.classList.toggle("up", order.indexOf(el.dataset.s) < order.indexOf(s));
   });
 }
+for (const ev of ["input", "change"]) card.addEventListener(ev, (e) => e.target.closest(".f, .consent")?.classList.remove("bad"));
 function flagBad(el) { el.classList.remove("bad"); void el.offsetWidth; el.classList.add("bad"); }
 // ---- spam guard: a small proof-of-work, solved quietly while the person types --
 // The server hands out a signed puzzle; finding the answer takes the browser
@@ -334,6 +335,9 @@ const errors = {
   email_invalid: ["Check your email", "That address doesn't look right."],
   phone_invalid: ["Check your phone", "Add a number with country code, e.g. +381 64 123 4567."],
   city_required: ["Add your city", "We use it to put you on the map."],
+  role_area_required: ["Pick your focus", "Choose what kind of work you do."],
+  role_title_required: ["Add a job title", "The role you're after, e.g. Senior design engineer."],
+  portfolio_invalid: ["Check your portfolio link", "Paste a full link, e.g. https://yourname.com."],
   consent_required: ["One more tick", "We need your consent to store your CV."],
   cv_required: ["Attach your CV", "A PDF or Word file, up to 5 MB."],
   cv_too_large: ["File is too large", "Keep your CV under 5 MB."],
@@ -352,11 +356,15 @@ card.addEventListener("submit", async (e) => {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.get("email").trim())) bad.push($("#email").parentElement);
   if (!/^\+?\d{6,15}$/.test(f.get("phone").replace(/[^\d+]/g, ""))) bad.push($("#phone").parentElement);
   if (!f.get("city").trim()) bad.push($("#cityF"));
+  if (!f.get("role_area")) bad.push($("#areaF"));
+  const pf = (f.get("portfolio_url") || "").trim();
+  if (pf && !/^(https?:\/\/)?[^\s/]+\.[^\s]+$/i.test(pf)) bad.push($("#portfolio").parentElement);
+  if ((f.get("role_title") || "").trim().length < 2) bad.push($("#title").parentElement);
   if (!file) bad.push(drop);
   if (!$("#consent").checked) bad.push($("#consentL"));
   if (bad.length) {
     bad.forEach(flagBad);
-    const k = bad[0] === drop ? "cv_required" : bad[0].id === "consentL" ? "consent_required" : bad[0].id === "cityF" ? "city_required" : bad[0].querySelector("#phone") ? "phone_invalid" : bad[0].querySelector("#email") ? "email_invalid" : "name_required";
+    const k = bad[0] === drop ? "cv_required" : bad[0].id === "consentL" ? "consent_required" : bad[0].id === "cityF" ? "city_required" : bad[0].id === "areaF" ? "role_area_required" : bad[0].querySelector("#title") ? "role_title_required" : bad[0].querySelector("#portfolio") ? "portfolio_invalid" : bad[0].querySelector("#phone") ? "phone_invalid" : bad[0].querySelector("#email") ? "email_invalid" : "name_required";
     return toast("err", ...errors[k]);
   }
   f.set("cv", file);
