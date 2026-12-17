@@ -36,4 +36,4 @@ For recruiters with `is_admin = true`. Shows every recruiter with last sign-in a
 ### Planet Hire security notes
 - The page scripts live in `assets/planet-hire-*.js` and the libraries are self-hosted in `assets/vendor/` (globe.gl 2.46.2, supabase-js 2.120.1, bundled with esbuild). No third-party script CDN is used, so a CDN breach can't run code on these pages.
 - `vercel.json` sends a strict Content-Security-Policy (scripts only from this site, network only to Supabase and Open-Meteo), plus `X-Frame-Options: DENY`, `nosniff`, a referrer policy and a permissions policy, on every Planet Hire page. If you add a new external service, add its host to `connect-src`.
-- The apply function limits submissions to 3 per hour per IP, 2 per day per email, and 100 per hour overall.
+- The apply function limits submissions to 3 per hour per IP, 2 per day per email, and 1000 per hour overall.
