@@ -33,8 +33,8 @@ function cors(origin: string | null) {
 }
 
 const ROLE_AREAS = [
-  "Design engineer", "Frontend / UI engineer", "Creative developer",
-  "Motion & interaction", "Product designer", "Design systems", "Other",
+  "Frontend", "Backend", "Full-stack", "Mobile", "DevOps & Cloud", "Data & AI / ML",
+  "QA & Testing", "Security", "Game development", "Embedded & IoT", "Design engineer", "Other",
 ];
 
 function json(body: unknown, status: number, origin: string | null) {
