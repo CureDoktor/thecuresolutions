@@ -87,7 +87,19 @@ function countUp(el, to) {
 function updateStats() {
   countUp($("#sPeople"), pins.length);
   countUp($("#sCountries"), new Set(pins.map((p) => p.country).filter(Boolean)).size);
+  updateGoal();
   countUp($("#sCities"), new Set(pins.map((p) => `${p.city}|${p.country}`).filter((k) => !k.startsWith("null|"))).size);
+}
+
+// progress toward opening the planet to recruiters (real developers only, no demo pins)
+const GOAL = 2000;
+function updateGoal() {
+  const n = pins.filter((p) => !p.is_demo).length;
+  $("#goalBar").style.width = `${Math.min(100, (n / GOAL) * 100)}%`;
+  $("#goalBar").parentElement.setAttribute("aria-valuenow", Math.min(n, GOAL));
+  $("#goalTxt").innerHTML = n >= GOAL
+    ? `<span><b>${n.toLocaleString("en-US")}</b> developers</span><span>recruiters are in</span>`
+    : `<span><b>${n.toLocaleString("en-US")}</b> / ${GOAL.toLocaleString("en-US")} developers</span><span>then recruiters get in</span>`;
 }
 
 // group pins on the same coarse spot so a busy city grows taller
@@ -184,7 +196,7 @@ function escapeHtml(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&a
 let sb = null;
 if (supa) {
   sb = supa.createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { persistSession: false } });
-  const { data, error } = await sb.from("planet_hire_pins").select("id,city,country,lat,lng,created_at").order("id", { ascending: true }).limit(5000);
+  const { data, error } = await sb.from("planet_hire_pins").select("id,city,country,lat,lng,created_at,is_demo").order("id", { ascending: true }).limit(5000);
   if (!error && data) data.forEach((p) => pins.push(p));
   sb.channel("planet-hire-pins")
     .on("postgres_changes", { event: "INSERT", schema: "public", table: "planet_hire_pins" }, ({ new: p }) => {
