@@ -135,68 +135,90 @@ function addPin(p, fly) {
 }
 
 // ---- globe ------------------------------------------------------------------
+// The globe is decoration: if it can't start (old GPU, WebGL off, a slow or failed
+// download), the page still finishes loading and the form keeps working.
 const loadCountries = () => fetch(new URL("./countries.geojson", import.meta.url)).then((r) => { if (!r.ok) throw new Error("countries"); return r.json(); });
-let K = 1;
-const [{ default: Globe }, world, supa, { enhanceGlobe }] = await Promise.all([
-  import(new URL("./vendor/globe.gl-2.46.2.js", import.meta.url).href).then((m) => (setProgress(55), m)),
-  loadCountries().then((j) => (setProgress(75), j)),
-  configured ? import(new URL("./vendor/supabase-js-2.120.1.js", import.meta.url).href) : Promise.resolve(null),
-  import(new URL("./planet-globe.js", import.meta.url).href),
-]);
+const timeout = (ms, what) => new Promise((_, no) => setTimeout(() => no(new Error(`${what} timed out`)), ms));
+let K = 1, planet = null;
+const supaP = configured
+  ? import(new URL("./vendor/supabase-js-2.120.1.js", import.meta.url).href).catch((e) => { console.error("supabase", e); return null; })
+  : Promise.resolve(null);
+async function startGlobe() {
+  const [{ default: Globe }, world, { enhanceGlobe }] = await Promise.race([
+    Promise.all([
+      import(new URL("./vendor/globe.gl-2.46.2.js", import.meta.url).href).then((m) => (setProgress(55), m)),
+      loadCountries().then((j) => (setProgress(75), j)),
+      import(new URL("./planet-globe.js", import.meta.url).href),
+    ]),
+    timeout(25000, "globe download"),
+  ]);
+  setProgress(85);
+  const countries = world.features.filter((f) => (f.properties.name || f.properties.ADMIN) !== "Antarctica");
+  const el = $("#globe");
+  const g = new Globe(el, { animateIn: false })
+    .backgroundColor("rgba(0,0,0,0)")
+    .showAtmosphere(true).atmosphereColor("#ff3b2e").atmosphereAltitude(0.16)
+    .hexPolygonsData(countries)
+    .hexPolygonResolution(3).hexPolygonMargin(0.42).hexPolygonUseDots(true)
+    .hexPolygonColor(() => "rgba(241,240,238,0.55)")
+    .hexPolygonLabel(() => "")
+    .pointAltitude((d) => (0.02 + Math.min(d.n, 25) * 0.012) * K)
+    .pointRadius((d) => (0.55 + Math.min(d.n, 10) * 0.05) * K)
+    .pointColor(() => "#ff3b2e")
+    .pointsTransitionDuration(reduce ? 0 : 900)
+    .pointLabel((d) => {
+      const city = d.city ? escapeHtml(d.city) : "Somewhere";
+      const c = d.country ? `<small>${escapeHtml(d.country)}</small>` : "";
+      return `<div class="glabel">${city} · ${d.n} ${d.n === 1 ? "person" : "people"}${c}</div>`;
+    })
+    .ringColor((d) => (t) => `rgba(255,59,46,${(d.burst ? 1 : 0.55) * (1 - t)})`)
+    .ringMaxRadius((d) => (d.burst ? 6 : 2.2) * K).ringPropagationSpeed((d) => (d.burst ? 2.6 : 0.9) * K).ringRepeatPeriod((d) => (d.burst ? 700 : 2400));
 
-const countries = world.features.filter((f) => (f.properties.name || f.properties.ADMIN) !== "Antarctica");
-const el = $("#globe");
-globe = new Globe(el, { animateIn: false })
-  .backgroundColor("rgba(0,0,0,0)")
-  .showAtmosphere(true).atmosphereColor("#ff3b2e").atmosphereAltitude(0.16)
-  .hexPolygonsData(countries)
-  .hexPolygonResolution(3).hexPolygonMargin(0.42).hexPolygonUseDots(true)
-  .hexPolygonColor(() => "rgba(241,240,238,0.55)")
-  .hexPolygonLabel(() => "")
-  .pointAltitude((d) => (0.02 + Math.min(d.n, 25) * 0.012) * K)
-  .pointRadius((d) => (0.55 + Math.min(d.n, 10) * 0.05) * K)
-  .pointColor(() => "#ff3b2e")
-  .pointsTransitionDuration(reduce ? 0 : 900)
-  .pointLabel((d) => {
-    const city = d.city ? escapeHtml(d.city) : "Somewhere";
-    const c = d.country ? `<small>${escapeHtml(d.country)}</small>` : "";
-    return `<div class="glabel">${city} · ${d.n} ${d.n === 1 ? "person" : "people"}${c}</div>`;
-  })
-  .ringColor((d) => (t) => `rgba(255,59,46,${(d.burst ? 1 : 0.55) * (1 - t)})`)
-  .ringMaxRadius((d) => (d.burst ? 6 : 2.2) * K).ringPropagationSpeed((d) => (d.burst ? 2.6 : 0.9) * K).ringRepeatPeriod((d) => (d.burst ? 700 : 2400));
+  const mat = g.globeMaterial();
+  mat.color.set("#141519"); mat.emissive && mat.emissive.set("#0b0c0e"); mat.shininess = 6;
 
-const mat = globe.globeMaterial();
-mat.color.set("#141519"); mat.emissive && mat.emissive.set("#0b0c0e"); mat.shininess = 6;
+  const size = () => g.width(el.clientWidth).height(el.clientHeight);
+  size(); addEventListener("resize", size);
 
-function size() { globe.width(el.clientWidth).height(el.clientHeight); }
-size(); addEventListener("resize", size);
-
-const A0 = { alt: globe.pointAltitude(), rad: globe.pointRadius(), ring: globe.ringMaxRadius(), speed: globe.ringPropagationSpeed() };
-const planet = enhanceGlobe(globe, { el, reduce, countries, homeAltitude: mobile.matches ? 2.8 : 2.15, onScale: (k) => {
-  K = k;
-  globe.pointsTransitionDuration(0).pointAltitude((d) => A0.alt(d)).pointRadius((d) => A0.rad(d))
-    .ringMaxRadius((d) => A0.ring(d)).ringPropagationSpeed((d) => A0.speed(d));
-  setTimeout(() => globe.pointsTransitionDuration(reduce ? 0 : 900), 0);
-} });
-// Desktop: the canvas fills the whole screen (so the globe also runs under the
-// form), and the camera view is nudged so the globe sits left of the form.
-const desk = matchMedia("(min-width: 861px)");
-const sideShift = () => (desk.matches ? innerWidth * 0.14 : 0);
-planet.shiftTo(sideShift(), 0);
-addEventListener("resize", () => planet.shiftTo(sideShift(), 0));
-const ctl = globe.controls();
-ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.45; ctl.enableDamping = true; ctl.dampingFactor = 0.08;
-ctl.minDistance = 105; ctl.maxDistance = 600;
-const homeAlt = mobile.matches ? 2.8 : 2.15;
-globe.pointOfView({ lat: 30, lng: 18, altitude: homeAlt }, 0);
+  const A0 = { alt: g.pointAltitude(), rad: g.pointRadius(), ring: g.ringMaxRadius(), speed: g.ringPropagationSpeed() };
+  const pl = enhanceGlobe(g, { el, reduce, countries, homeAltitude: mobile.matches ? 2.8 : 2.15, onScale: (k) => {
+    K = k;
+    g.pointsTransitionDuration(0).pointAltitude((d) => A0.alt(d)).pointRadius((d) => A0.rad(d))
+      .ringMaxRadius((d) => A0.ring(d)).ringPropagationSpeed((d) => A0.speed(d));
+    setTimeout(() => g.pointsTransitionDuration(reduce ? 0 : 900), 0);
+  } });
+  // Desktop: the canvas fills the whole screen (so the globe also runs under the
+  // form), and the camera view is nudged so the globe sits left of the form.
+  const desk = matchMedia("(min-width: 861px)");
+  const sideShift = () => (desk.matches ? innerWidth * 0.14 : 0);
+  pl.shiftTo(sideShift(), 0);
+  addEventListener("resize", () => pl.shiftTo(sideShift(), 0));
+  const ctl = g.controls();
+  ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.45; ctl.enableDamping = true; ctl.dampingFactor = 0.08;
+  ctl.minDistance = 105; ctl.maxDistance = 600;
+  g.pointOfView({ lat: 30, lng: 18, altitude: mobile.matches ? 2.8 : 2.15 }, 0);
+  globe = g; planet = pl;
+}
+let globeError = null;
+try {
+  await startGlobe();
+} catch (e) {
+  globeError = e;
+  console.error("globe", e);
+  document.body.classList.add("no-globe");
+}
 
 function escapeHtml(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
 
 // ---- supabase: initial pins + realtime ---------------------------------------
 let sb = null;
+const supa = await Promise.race([supaP, new Promise((r) => setTimeout(() => r(null), 15000))]);
 if (supa) {
   sb = supa.createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { persistSession: false } });
-  const { data, error } = await sb.from("planet_hire_pins").select("id,city,country,lat,lng,created_at").order("id", { ascending: true }).limit(5000);
+  const { data, error } = await Promise.race([
+    sb.from("planet_hire_pins").select("id,city,country,lat,lng,created_at").order("id", { ascending: true }).limit(5000),
+    new Promise((r) => setTimeout(() => r({ error: new Error("pins timed out") }), 12000)),
+  ]);
   if (!error && data) data.forEach((p) => pins.push(p));
   sb.channel("planet-hire-pins")
     .on("postgres_changes", { event: "INSERT", schema: "public", table: "planet_hire_pins" }, ({ new: p }) => {
@@ -209,6 +231,8 @@ if (supa) {
 
 setProgress(100);
 render();
+if (!globe) updateStats();
+if (globeError) setTimeout(() => toast("info", "The 3D globe couldn't start here", `You can still join below. (${String(globeError.message || globeError).slice(0, 90)})`, 9000), 900);
 setTimeout(() => document.body.classList.add("ready"), reduce ? 0 : 520);
 setTimeout(() => $("#load").remove(), 2000);
 if (!configured) setTimeout(() => toast("info", "Preview mode", "The form isn't connected to the backend yet."), 1400);
