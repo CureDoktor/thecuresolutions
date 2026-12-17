@@ -51,7 +51,8 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
     if (capMat) capMat.opacity = a < 0.25 ? 0.08 : 0.045; // land reads better up close
     if (m === margin) return;
     margin = m;
-    globe.hexPolygonsTransitionDuration(reduce ? 0 : 400).hexPolygonMargin(m);
+    // no transition: animating the margin rebuilds every dot's geometry each frame
+    globe.hexPolygonsTransitionDuration(0).hexPolygonMargin(m);
   }
 
   // city names: only when zoomed in, only the biggest ones in view, spaced apart
@@ -136,18 +137,31 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
     c.autoRotateSpeed = lastSpin;
   }
 
-  let raf = 0;
+  // Cheap things follow the camera every frame. Rebuilding the dots and pins is
+  // expensive, so that waits until the zoom settles; city labels refresh at most
+  // every 150 ms while moving.
+  let raf = 0, settleT = 0, lastCities = 0;
+  function settle() {
+    const pov = globe.pointOfView();
+    scale(pov);
+    dots(pov);
+    showCities(pov);
+    lastCities = performance.now();
+  }
   function update() {
     cancelAnimationFrame(raf);
     raf = requestAnimationFrame(() => {
       const pov = globe.pointOfView();
       near(pov);
       spin(pov);
-      scale(pov);
-      dots(pov);
-      showCities(pov);
+      if (performance.now() - lastCities > 150) { showCities(pov); lastCities = performance.now(); }
+      clearTimeout(settleT);
+      settleT = setTimeout(settle, 160);
     });
   }
+
+  // Retina screens draw 4x the pixels; 1.5x looks the same on a moving globe and is far lighter.
+  globe.renderer().setPixelRatio(Math.min(devicePixelRatio || 1, 1.5));
   globe.onZoom(update);
 
   // stop the slow spin while the pointer is on a pin, resume when it leaves
@@ -189,6 +203,6 @@ export function enhanceGlobe(globe, { el, base = new URL(".", import.meta.url).h
     followT = setInterval(() => { update(); if (performance.now() > end) clearInterval(followT); }, 90);
   }
 
-  update();
+  settle();
   return { update, shiftTo, follow, get scaleK() { return lastK; }, get hovering() { return hovering; } };
 }

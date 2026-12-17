@@ -12,7 +12,7 @@ const BUCKET = "planet-hire-cvs";
 const MAX_BYTES = 5 * 1024 * 1024;
 const PER_IP_PER_HOUR = 3;
 const PER_EMAIL_PER_DAY = 2;
-const ALL_PER_HOUR = 100; // site-wide cap, holds even if a client fakes its IP
+const ALL_PER_HOUR = 1000; // site-wide cap, holds even if a client fakes its IP
 // The repo is public, so never fall back to a fixed salt: use a server-only secret.
 const SALT = Deno.env.get("PLANET_HIRE_SALT") ?? Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 
