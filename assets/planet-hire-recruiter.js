@@ -7,6 +7,14 @@ const mobile = matchMedia("(max-width: 860px)");
 const body = document.body;
 document.querySelectorAll(".spin").forEach((s) => s.innerHTML = Array.from({ length: 8 }, (_, i) => `<i style="transform:rotate(${i * 45}deg);animation-delay:${-800 + i * 100}ms"></i>`).join(""));
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// Hover tooltip: first name + last initial for up to 5 people, then "+N more".
+const shortName = (p) => [p.first_name, p.last_name ? p.last_name.trim()[0] + "." : ""].filter(Boolean).join(" ").trim();
+const hoverNames = (list) => {
+  const names = list.map(shortName).filter(Boolean);
+  if (!names.length) return "";
+  const more = names.length > 5 ? ` <span class="more">+${names.length - 5} more</span>` : "";
+  return `<span class="names">${names.slice(0, 5).map(esc).join(", ")}${more}</span>`;
+};
 
 // ---- toasts ----------------------------------------------------------------
 const stack = $("#toasts");
@@ -52,7 +60,7 @@ const globe = new Globe(el, { animateIn: false })
   .pointRadius((d) => ((d === selected ? 0.9 : 0.55) + Math.min(d.people.length, 10) * 0.05) * K)
   .pointColor((d) => (d === selected ? "#3ddc97" : "#ff3b2e"))
   .pointsTransitionDuration(reduce ? 0 : 600)
-  .pointLabel((d) => `<div class="glabel">${esc(d.city || "Unknown")} · ${d.people.length} ${d.people.length === 1 ? "person" : "people"}${d.country ? `<small>${esc(d.country)}</small>` : ""}</div>`)
+  .pointLabel((d) => `<div class="glabel">${esc(d.city || "Unknown")} · ${d.people.length} ${d.people.length === 1 ? "person" : "people"}${d.country ? `<small>${esc(d.country)}</small>` : ""}${hoverNames(d.people)}</div>`)
   .onPointClick((d) => openSpot(d))
   .ringColor(() => (t) => `rgba(255,59,46,${0.5 * (1 - t)})`)
   .ringMaxRadius(() => 2.2 * K).ringPropagationSpeed(() => 0.9 * K).ringRepeatPeriod(2400);
