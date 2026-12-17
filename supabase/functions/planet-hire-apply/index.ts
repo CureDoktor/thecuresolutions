@@ -26,7 +26,7 @@ function cors(origin: string | null) {
   const ok = origin && ORIGINS.some((r) => r.test(origin));
   return {
     "Access-Control-Allow-Origin": ok ? origin! : "https://thecuresolutions.com",
-    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
     "Access-Control-Allow-Headers": "authorization, apikey, content-type, x-client-info",
     "Vary": "Origin",
   };
@@ -103,9 +103,48 @@ function sniff(bytes: Uint8Array): { ext: string; mime: string } | null {
 
 const coarse = (n: number) => Math.round(n * 10) / 10;
 
+// ---- spam guard: proof-of-work puzzle (ALTCHA-style) ----------------------------
+// GET ?challenge=1 returns a puzzle signed with a server-only key. The browser must
+// find `number` so that sha256(salt + number) === challenge. Puzzles expire after
+// 15 minutes and are accepted once.
+const POW_MAX = 120_000;
+const POW_TTL_MS = 15 * 60_000;
+const hmacKey = crypto.subtle.importKey(
+  "raw", new TextEncoder().encode("pow:" + Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")),
+  { name: "HMAC", hash: "SHA-256" }, false, ["sign"],
+);
+const toHex = (b: ArrayBuffer) => Array.from(new Uint8Array(b)).map((x) => x.toString(16).padStart(2, "0")).join("");
+async function hmac(s: string) {
+  return toHex(await crypto.subtle.sign("HMAC", await hmacKey, new TextEncoder().encode(s)));
+}
+async function newChallenge() {
+  const exp = Date.now() + POW_TTL_MS;
+  const salt = toHex(crypto.getRandomValues(new Uint8Array(12)).buffer) + "." + exp + ".";
+  const number = crypto.getRandomValues(new Uint32Array(1))[0] % (POW_MAX + 1);
+  const challenge = await sha256(salt + number);
+  return { algorithm: "SHA-256", salt, challenge, max: POW_MAX, signature: await hmac(challenge) };
+}
+async function checkPow(raw: FormDataEntryValue | null): Promise<boolean> {
+  if (typeof raw !== "string" || raw.length > 600) return false;
+  let p: any;
+  try { p = JSON.parse(raw); } catch { return false; }
+  const { salt, challenge, signature, number } = p ?? {};
+  if (typeof salt !== "string" || typeof challenge !== "string" || typeof signature !== "string") return false;
+  if (!Number.isInteger(number) || number < 0 || number > POW_MAX) return false;
+  const exp = Number(salt.split(".")[1]);
+  if (!exp || exp < Date.now()) return false;
+  if (signature !== await hmac(challenge)) return false;
+  if (await sha256(salt + number) !== challenge) return false;
+  const { error } = await supabase.from("planet_hire_pow_used").insert({ challenge });
+  return !error; // duplicate key = already used
+}
+
 Deno.serve(async (req) => {
   const origin = req.headers.get("origin");
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors(origin) });
+  if (req.method === "GET" && new URL(req.url).searchParams.has("challenge")) {
+    return json(await newChallenge(), 200, origin);
+  }
   if (req.method !== "POST") return json({ error: "method_not_allowed" }, 405, origin);
 
   let form: FormData;
@@ -117,6 +156,9 @@ Deno.serve(async (req) => {
 
   // Honeypot: bots fill every field. Pretend success.
   if (clean(form.get("website"), 200)) return json({ ok: true }, 200, origin);
+
+  // Spam guard first, so nothing else runs for requests without a solved puzzle.
+  if (!(await checkPow(form.get("pow")))) return json({ error: "pow_invalid" }, 400, origin);
 
   const first = clean(form.get("first_name"), 80);
   const last = clean(form.get("last_name"), 80);

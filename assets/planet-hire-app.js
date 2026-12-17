@@ -166,6 +166,12 @@ const planet = enhanceGlobe(globe, { el, reduce, countries, homeAltitude: mobile
     .ringMaxRadius((d) => A0.ring(d)).ringPropagationSpeed((d) => A0.speed(d));
   setTimeout(() => globe.pointsTransitionDuration(reduce ? 0 : 900), 0);
 } });
+// Desktop: the canvas fills the whole screen (so the globe also runs under the
+// form), and the camera view is nudged so the globe sits left of the form.
+const desk = matchMedia("(min-width: 861px)");
+const sideShift = () => (desk.matches ? innerWidth * 0.14 : 0);
+planet.shiftTo(sideShift(), 0);
+addEventListener("resize", () => planet.shiftTo(sideShift(), 0));
 const ctl = globe.controls();
 ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.45; ctl.enableDamping = true; ctl.dampingFactor = 0.08;
 ctl.minDistance = 105; ctl.maxDistance = 600;
@@ -300,6 +306,29 @@ function state(s) {
   });
 }
 function flagBad(el) { el.classList.remove("bad"); void el.offsetWidth; el.classList.add("bad"); }
+// ---- spam guard: a small proof-of-work, solved quietly while the person types --
+// The server hands out a signed puzzle; finding the answer takes the browser
+// about a second, which is nothing for one person and costly for a spam run.
+const hex = (buf) => Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, "0")).join("");
+const enc = new TextEncoder();
+let powJob = null;
+async function solvePow() {
+  const r = await fetch(APPLY_URL + "?challenge=1", { headers: { apikey: SUPABASE_KEY } });
+  if (!r.ok) throw new Error("pow");
+  const c = await r.json();
+  for (let n = 0; n <= c.max; n++) {
+    if (hex(await crypto.subtle.digest("SHA-256", enc.encode(c.salt + n))) === c.challenge) {
+      return JSON.stringify({ ...c, number: n });
+    }
+  }
+  throw new Error("pow");
+}
+function pow(fresh) {
+  if (fresh || !powJob) powJob = solvePow().catch((e) => { powJob = null; throw e; });
+  return powJob;
+}
+if (configured) card.addEventListener("focusin", () => { if (!powJob) pow(); }, { once: true });
+
 const errors = {
   name_required: ["Add your name", "First and last name are required."],
   email_invalid: ["Check your email", "That address doesn't look right."],
@@ -310,6 +339,7 @@ const errors = {
   cv_too_large: ["File is too large", "Keep your CV under 5 MB."],
   cv_type: ["That file won't work", "Please upload a real PDF or Word document."],
   rate_limited: ["Slow down a little", "Too many applications from this network. Try again in an hour."],
+  pow_invalid: ["Please try again", "Your browser check expired. Send the form once more."],
 };
 
 card.addEventListener("submit", async (e) => {
@@ -335,6 +365,8 @@ card.addEventListener("submit", async (e) => {
   state("loading");
   try {
     const t0 = performance.now();
+    f.set("pow", await pow());
+    powJob = null; // each puzzle works once
     const r = await fetch(APPLY_URL, { method: "POST", body: f, headers: { apikey: SUPABASE_KEY } });
     const d = await r.json().catch(() => ({}));
     // keep the loading state on screen long enough to read

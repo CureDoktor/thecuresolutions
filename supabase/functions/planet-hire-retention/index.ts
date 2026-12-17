@@ -25,5 +25,7 @@ Deno.serve(async () => {
   }
   // Pins without an applicant (e.g. left over after a failed save) are removed too.
   await db.rpc("planet_hire_prune_pins");
+  // spent spam-guard puzzles only matter until they expire (15 min)
+  await db.from("planet_hire_pow_used").delete().lt("used_at", new Date(Date.now() - 86400_000).toISOString());
   return Response.json({ ok: true, deleted, cutoff: cutoff.toISOString() });
 });
