@@ -50,7 +50,7 @@ main>*:nth-child(-n+4){animation-delay:calc(var(--n,0) * 60ms)}
 </header>
 <main>
   <h1 style="--n:0">Privacy <span class="red">notice.</span></h1>
-  <p class="meta" style="--n:1">Developer Planet · last updated 16 December 2026</p>
+  <p class="meta" style="--n:1">Developer Planet · last updated 21 December 2026</p>
 
   <div class="box" style="--n:2"><p>In short: we keep your name, email, phone, the role you want, your portfolio link and your CV so recruiters working with us can contact you about jobs. Only your approximate city is public. We delete everything after 24 months, or sooner if you ask.</p></div>
 
@@ -63,6 +63,7 @@ main>*:nth-child(-n+4){animation-delay:calc(var(--n,0) * 60ms)}
     <li>Your city. If we can't find the city you typed, we estimate it from your IP address at the moment you apply.</li>
     <li>A one-way hash of your IP address, used only to block spam (it cannot be turned back into your IP).</li>
     <li>The time you gave consent.</li>
+    <li>Statistics about visits to this site, collected with Google Analytics (see below).</li>
   </ul>
 
   <h2>Why, and on what basis</h2>
@@ -73,8 +74,19 @@ main>*:nth-child(-n+4){animation-delay:calc(var(--n,0) * 60ms)}
     <li><b>Everyone:</b> only a dot on the globe at your city, rounded to about 10 km, with the city and country name. No name, email or CV.</li>
     <li><b>Recruiters we approve:</b> your name, email, phone, city, desired role, portfolio link and CV. They must sign in, and every time a CV is opened it is logged.</li>
     <li><b>Our service providers:</b> Supabase (database and file storage, hosted in the EU, Frankfurt) and Vercel (website hosting). City lookups are done with Open-Meteo; IP lookups with ipwho.is or ipapi.co. They process data only to provide their service.</li>
+    <li><b>Google:</b> visit statistics only, through Google Tag Manager and Google Analytics. We do not send Google your application: not your name, email, phone or CV.</li>
   </ul>
   <p>We do not sell your data and we do not use it for advertising.</p>
+
+  <h2>Google Analytics and cookies</h2>
+  <p>The public pages of this site use Google Tag Manager and Google Analytics so we can see how many people visit and which pages they use. The recruiter and admin pages do not.</p>
+  <ul>
+    <li><b>What Google receives:</b> the pages you open, actions such as scrolling, clicking a link to another site or starting and submitting a form (not what you type in it), the page you came from, your browser and device type, and your approximate location. Your browser also sends Google your IP address when it connects.</li>
+    <li><b>Cookies:</b> <code>_ga</code> and <code>_ga_L6L6PJHC09</code>. They hold a random ID that tells one visit from another and last up to 2 years.</li>
+    <li><b>Where:</b> Google may process this data outside your country, including in the United States.</li>
+    <li><b>How to opt out:</b> block or delete cookies in your browser, or install the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out add-on</a>. The site and the application form work without it.</li>
+  </ul>
+  <p>Read more in <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data from sites that use its services</a>.</p>
 
   <h2>How long we keep it</h2>
   <p>Your application, including the CV file, is deleted automatically 24 months after you submit it. If you ask us to delete it earlier, we do so within 30 days.</p>
