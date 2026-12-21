@@ -7,6 +7,10 @@ Static, animated portfolio site (no build step).
 
 Deploy: import this repo on Vercel with framework preset **Other**; no build command, output directory `.`.
 
+## Google Tag Manager
+
+Container `GTM-KQ86NRK9` is at the top of `<head>` on every public page. Tags that load from or send to a host other than Google Tag Manager / Google Analytics also need that host in the page's Content-Security-Policy in `vercel.json`. The Developer Planet pages allow the inline snippet by its sha256 hash, so update the hash if you edit the snippet.
+
 ## Developer Planet (`/developer-planet`, internally "Planet Hire")
 
 Public URLs live under `/developer-planet`; old `/planet-hire/*` and `/design-engineer-planet/*` links redirect there. Files, Supabase project and functions keep the `planet-hire` names.
@@ -36,6 +40,6 @@ For recruiters with `is_admin = true`. Shows every recruiter with last sign-in a
 - Retention: pg_cron job `planet-hire-retention` runs nightly at 02:30 UTC and calls the `planet-hire-retention` edge function, which deletes applicants older than 24 months together with their CV files and pins. The function takes no input and can only delete data that is already due, so it is public.
 
 ### Planet Hire security notes
-- The page scripts live in `assets/planet-hire-*.js` and the libraries are self-hosted in `assets/vendor/` (globe.gl 2.46.2, supabase-js 2.120.1, bundled with esbuild). No third-party script CDN is used, so a CDN breach can't run code on these pages.
-- `vercel.json` sends a strict Content-Security-Policy (scripts only from this site, network only to Supabase and Open-Meteo), plus `X-Frame-Options: DENY`, `nosniff`, a referrer policy and a permissions policy, on every Planet Hire page. If you add a new external service, add its host to `connect-src`.
+- The page scripts live in `assets/planet-hire-*.js` and the libraries are self-hosted in `assets/vendor/` (globe.gl 2.46.2, supabase-js 2.120.1, bundled with esbuild). The only third-party script is Google Tag Manager on the public globe and privacy pages; the recruiter and admin pages load none.
+- `vercel.json` sends a strict Content-Security-Policy (scripts only from this site, network only to Supabase and Open-Meteo; the globe and privacy pages also allow Google Tag Manager and Google Analytics), plus `X-Frame-Options: DENY`, `nosniff`, a referrer policy and a permissions policy, on every Planet Hire page. If you add a new external service, add its host to `connect-src`.
 - The apply function limits submissions to 3 per hour per IP, 2 per day per email, and 1000 per hour overall.
