@@ -9,7 +9,7 @@ Deploy: import this repo on Vercel with framework preset **Other**; no build com
 
 ## Google Tag Manager
 
-Container `GTM-KQ86NRK9` is at the top of `<head>` on every public page. Tags that load from or send to a host other than Google Tag Manager / Google Analytics also need that host in the page's Content-Security-Policy in `vercel.json`. The Developer Planet pages allow the inline snippet by its sha256 hash, so update the hash if you edit the snippet.
+`assets/consent.js` shows the cookie banner on every public page and loads container `GTM-KQ86NRK9` only after the visitor accepts. Buttons with `data-cookie-settings` reopen the banner. Tags that load from or send to a host other than Google Tag Manager / Google Analytics also need that host in the page's Content-Security-Policy in `vercel.json`.
 
 ## Developer Planet (`/developer-planet`, internally "Planet Hire")
 
