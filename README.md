@@ -4,6 +4,7 @@ Static, animated portfolio site (no build step).
 
 - `index.html` — home page
 - `work.html` — projects
+- `labs.html` — Labs index (`/labs`). Each project shows "Coming soon" until its entry in `LABS` has `live: true`; add its rewrites to `vercel.json` first. Screenshots are in `assets/labs/`.
 
 Deploy: import this repo on Vercel with framework preset **Other**; no build command, output directory `.`.
 

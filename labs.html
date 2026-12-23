@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google Tag Manager, loaded after cookie consent -->
+<script src="/assets/consent.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Labs · The Cure Solutions</title>
+<meta name="description" content="Working experiments by The Cure Solutions: a live globe of natural events, a radar for sudden curiosity, a map of missing businesses and a ranking of developer problems.">
+<link rel="canonical" href="https://www.thecuresolutions.com/labs">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Cure Solutions">
+<meta property="og:url" content="https://www.thecuresolutions.com/labs">
+<meta property="og:title" content="Labs · The Cure Solutions">
+<meta property="og:description" content="Working experiments by The Cure Solutions: a live globe of natural events, a radar for sudden curiosity, a map of missing businesses and a ranking of developer problems.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMwYjBjMGUiLz48cGF0aCBkPSJNMjQgMjAgMTIgMzJsMTIgMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmM2IyZSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDAgMjBsMTIgMTItMTIgMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmM2IyZSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzUgMTYgMjkgNDgiIHN0cm9rZT0iI2YxZjBlZSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjE0IiByPSI1IiBmaWxsPSIjM2RkYzk3Ii8+PC9zdmc+Cg==">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Same system as the home and work pages. Each experiment is a folder in labs/, shown by its real interface. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0c0e);--ink:light-dark(#0b0c0e,#f1f0ee);--mute:light-dark(#5d5d62,#9a9aa0);--line:light-dark(#e4e4e6,#232326);--slab:light-dark(#0b0c0e,#121316);--red:#ff3b2e;--mint:#3ddc97;--soft:light-dark(#f4f4f5,#131417);--code-bg:#121318;
+  --ease-out:cubic-bezier(.23,1,.32,1);--ease-io:cubic-bezier(.77,0,.175,1);--ease-drawer:cubic-bezier(.32,.72,0,1);--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.band{padding:clamp(56px,8vw,120px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.disp{font-family:Archivo,Impact,sans-serif;font-stretch:125%;font-weight:900;line-height:.92;letter-spacing:-.02em;margin:0}
+.red{color:var(--red)}
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);color:#f1f0ee;mix-blend-mode:difference;transition:transform 400ms var(--ease-drawer)}
+nav.hide{transform:translateY(-110%)}
+.logo{display:flex;align-items:center;gap:8px;font:900 18px/1 Archivo,sans-serif;font-stretch:125%;text-decoration:none}
+.logo code{font:700 17px/1 var(--mono);letter-spacing:-.04em}
+nav ul{display:flex;gap:clamp(14px,2.6vw,34px);list-style:none;margin:0;padding:0;font:500 13.5px/1 var(--mono);letter-spacing:-.01em;text-transform:lowercase}
+nav ul a{text-decoration:none;display:inline-flex;align-items:center;padding:14px 0;position:relative}
+nav ul a::before{content:"/";opacity:.45;margin-right:1px}
+.roll{display:inline-flex;overflow:hidden;line-height:1.25}
+.roll .ch{display:inline-block;white-space:pre;text-shadow:0 1.25em currentColor;transition:transform 420ms var(--ease-out);transition-delay:calc(var(--i) * 16ms)}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform 400ms var(--ease-out)}
+@media(hover:hover) and (pointer:fine){nav ul a:hover .ch{transform:translateY(-1.25em)}nav ul a:hover::after{transform:scaleX(1);transform-origin:left}}
+@media(max-width:700px){nav ul li:not(:nth-child(2)):not(:last-child){display:none}}
+.logo{white-space:nowrap;flex:none}
+@media(max-width:380px){nav{gap:10px}nav ul{gap:10px;font-size:13px}.logo{font-size:16px;gap:6px}}
+
+
+/* hero */
+#top{background:var(--slab);color:#f1f0ee;padding-top:140px;overflow:hidden}
+#top h1{font-size:clamp(72px,17vw,270px);line-height:.84;margin-left:-.065em}
+.line{display:block;overflow:hidden;padding-bottom:.05em}
+.w{display:inline-block;transform:translateY(105%);filter:blur(8px);opacity:0;animation:rise 900ms var(--ease-out) var(--d,0ms) both}
+@keyframes rise{to{transform:none;filter:blur(0);opacity:1}}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start;margin-top:clamp(28px,4vw,56px)}
+.intro p{margin:0;max-width:44ch;font-size:clamp(17px,1.5vw,20px);color:#b9b9be}
+.cmd{margin:0;font:15px/1.8 var(--mono);color:#c9cad0;min-height:9em;white-space:pre-wrap}
+.cmd .ok{color:var(--mint)}.cmd .soon{color:#8d8d93}
+.caret{display:inline-block;width:.6em;height:1.15em;background:var(--red);vertical-align:-.2em;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media(max-width:800px){.intro{grid-template-columns:1fr}.cmd{font-size:13.5px}}
+
+/* experiments */
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,5vw,80px);align-items:center;padding:clamp(48px,7vw,104px) 0;border-top:1px solid var(--line)}
+.lab:first-child{border-top:0}
+.lab h2{font-size:clamp(34px,4vw,58px);line-height:.96;text-wrap:balance}
+.ask{font-weight:600;font-size:clamp(18px,1.6vw,21px);line-height:1.4;margin:20px 0 0;text-wrap:balance}
+.lab p.d{color:var(--mute);margin:12px 0 0;max-width:48ch}
+.from{font:13px/1.6 var(--mono);color:var(--mute);margin:20px 0 0}
+.state{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:24px;padding:0 18px;border-radius:999px;border:1px dashed color-mix(in srgb,var(--mute) 60%,transparent);font:500 13.5px var(--mono)}
+.state::before{content:"";width:9px;height:9px;border-radius:50%;border:2px solid var(--mute)}
+.lab .btn{margin-top:24px}
+.shot{margin:0}
+.win{display:block;background:var(--code-bg);border-radius:18px;border:1px solid light-dark(#d4d4d8,#24262d);box-shadow:0 40px 80px -36px rgba(0,0,0,.5);overflow:hidden}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;font:12px var(--mono);color:#a3a6af}
+.bar i{flex:none;width:11px;height:11px;border-radius:50%;background:#2c2e35}
+.bar i:first-child{background:var(--red)}
+.bar b{font-weight:500;margin-left:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.win img{display:block;width:100%;height:auto;aspect-ratio:16/10}
+.shot figcaption{font-size:13px;color:var(--mute);margin-top:14px}
+a:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+@media(max-width:900px){.lab{grid-template-columns:1fr}}
+.rv{opacity:0;transform:translateY(24px);filter:blur(6px);transition:opacity 700ms var(--ease-out) var(--d,0ms),transform 700ms var(--ease-out) var(--d,0ms),filter 700ms var(--ease-out) var(--d,0ms)}
+.rv.in{opacity:1;transform:none;filter:none}
+
+/* cta */
+#cta{background:var(--slab);color:#f1f0ee;text-align:center}
+#cta h2{font-size:clamp(48px,10vw,160px);line-height:.86}
+#cta p{color:#b9b9be;margin:24px auto 36px;max-width:44ch;font-size:clamp(17px,1.5vw,20px)}
+.btn{--mx:0px;--my:0px;display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 28px;border-radius:999px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;position:relative;overflow:hidden;transform:translate(var(--mx),var(--my));transition:transform 160ms var(--ease-out)}
+.btn span{position:relative;z-index:1}
+.btn::before{content:"";position:absolute;inset:0;background:#f1f0ee;clip-path:inset(100% 0 0 0 round 999px);transition:clip-path 320ms var(--ease-out)}
+.btn:active{transform:translate(var(--mx),var(--my)) scale(.97)}
+@media(hover:hover) and (pointer:fine){.btn:hover::before{clip-path:inset(0 0 0 0 round 999px)}.btn:hover{color:#0b0c0e}}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px max(5vw,16px);font:13px var(--mono);color:#8d8d93;background:var(--slab);border-top:1px solid #232326}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:1ms!important}
+  .w,.rv{opacity:1!important;transform:none!important;filter:none!important}
+}
+</style>
+</head>
+<body>
+<nav id="nav">
+  <a class="logo" href="/"><code>&lt;/&gt;</code>The Cure</a>
+  <ul><li><a href="/#services">Services</a></li><li><a href="/work">Work</a></li><li><a href="/developer-planet">Developers</a></li><li><a href="/#contact">Start a project</a></li></ul>
+</nav>
+
+<header id="top" class="band">
+  <div class="wrap">
+    <h1 class="disp split"><span class="line">Labs<span class="red">.</span></span></h1>
+    <div class="intro">
+      <p>Products we build to answer our own questions. Each one takes public data and turns it into something you can explore.</p>
+      <pre class="cmd" id="cmd"></pre>
+    </div>
+  </div>
+</header>
+
+<main class="band" style="padding-block:0">
+  <div class="wrap" id="labs"></div>
+  <noscript><p class="wrap" style="padding:56px 0">Earth Live, Internet Curiosity Radar, Business Gap Finder and SaaS Opportunity Hunter. Turn on JavaScript to see the previews.</p></noscript>
+</main>
+
+<section id="cta" class="band">
+  <div class="wrap">
+    <h2 class="disp">Got a question<br><span class="red">like these?</span></h2>
+    <p>We can build the product that answers it. Tell us what you want to know, and we reply within 24 hours with a plan, a timeline and a price range.</p>
+    <a class="btn" href="/#contact"><span>Start a Project →</span></a>
+  </div>
+</section>
+<footer><span>© 2026 The Cure Solutions. All rights reserved.</span><span><a href="https://www.upwork.com/agencies/thecuresolutions/" target="_blank" rel="noopener">Upwork</a> · <a href="/work">Founder’s CV</a> · <button type="button" data-cookie-settings>Cookie settings</button></span></footer>
+
+<script>
+{
+// To launch a project: add its /labs/<slug> rewrites to vercel.json, then set live: true here.
+// demo: true labels the screenshot as demo data. Remove it when the screenshot shows real data.
+const LABS = [
+  { slug: 'earth-live', name: 'Earth Live', live: false,
+    ask: 'What is happening on the planet right now?',
+    text: 'Earthquakes, wildfires, volcanoes and severe storms on a 3D globe. Replay the last hour, day or week, or switch to a flat map.',
+    from: 'USGS · NASA EONET', alt: 'Earth Live: a dark 3D globe with earthquake markers beside a list of recent events' },
+  { slug: 'internet-curiosity-radar', name: 'Internet Curiosity Radar', live: false,
+    ask: 'What did people suddenly look up on Wikipedia?',
+    text: 'A daily edition of the articles that jumped furthest above their usual traffic, each compared with its previous 28 days.',
+    from: 'Wikimedia pageviews', alt: 'Curiosity Radar: the article Going postal at 553 times its usual daily views, with a bar chart' },
+  { slug: 'business-gap-finder', name: 'Business Gap Finder', live: false, demo: true,
+    ask: 'Where is this business less common?',
+    text: 'US counties with fewer laundromats, or five other kinds of business, per resident than similar counties. It compares supply and does not predict demand.',
+    from: 'US Census Bureau', alt: 'Business Gap Finder: a ranked table of US counties beside a county map' },
+  { slug: 'saas-opportunity-hunter', name: 'SaaS Opportunity Hunter', live: false, demo: true,
+    ask: 'What keeps breaking for developers?',
+    text: 'Recurring developer problems, ranked by how often they come up in public threads. You see the evidence first, then the score.',
+    from: 'GitHub issues · Ask HN', alt: 'SaaS Opportunity Hunter: a ranked list of recurring developer problems with activity charts' }
+];
+
+// nav: rolling letters on hover
+document.querySelectorAll('nav ul a').forEach(a => { const t = a.textContent.trim(); a.setAttribute('aria-label', t);
+  a.innerHTML = '<span class="roll" aria-hidden="true">' + [...t].map((c, i) => `<span class="ch" style="--i:${i}">${c.replace(/[&<>]/g, x => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[x]))}</span>`).join('') + '</span>'; });
+
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// render experiments
+$('#labs').innerHTML = LABS.map((l, i) => {
+  const url = '/labs/' + l.slug;
+  return `<article class="lab" id="${l.slug}"><div class="rv"><h2 class="disp">${esc(l.name)}</h2><p class="ask">${esc(l.ask)}</p><p class="d">${esc(l.text)}</p><p class="from">Data: ${esc(l.from)}</p>` +
+    (l.live ? `<a class="btn" href="${url}"><span>Open ${esc(l.name)} →</span></a>` : '<span class="state">Coming soon</span>') +
+    `</div><figure class="shot rv"><div class="win"><div class="bar"><i></i><i></i><i></i><b>${url}</b></div><img src="/assets/labs/${l.slug}.webp" width="1280" height="800" alt="${esc(l.alt)}"${i ? ' loading="lazy"' : ''}></div>` +
+    (l.demo ? '<figcaption>Preview with demo data.</figcaption>' : '') + '</figure></article>';
+}).join('');
+
+// hero: split words, type command, count
+$$('.split').forEach(h => { let i = 0; $$('.line', h).forEach(line => {
+  const walk = n => [...n.childNodes].forEach(c => { if (c.nodeType === 3) { const fr = document.createDocumentFragment();
+    c.textContent.split(/(\s+)/).forEach(t => { if (!t) return; if (/^\s+$/.test(t)) { fr.append(t); return; }
+      const s = document.createElement('span'); s.className = 'w'; s.textContent = t; s.style.setProperty('--d', (i++ * 140) + 'ms'); fr.append(s); });
+    c.replaceWith(fr); } else walk(c); });
+  walk(line); }); });
+
+// type the command, then list the folders
+const cmd = $('#cmd'), src = '$ ls labs/';
+const out = LABS.map(l => l.live ? `<span class="ok">✓ ${l.slug}</span>` : `<span class="soon">○ ${l.slug}</span>`);
+if (RM) cmd.innerHTML = [src, ...out].join('\n');
+else {
+  let i = 0; const cur = '<span class="caret"></span>';
+  const print = n => { cmd.innerHTML = [src, ...out.slice(0, n)].join('\n') + cur; if (n < out.length) setTimeout(print, 90, n + 1); };
+  const type = () => { cmd.innerHTML = src.slice(0, i) + cur; if (i++ < src.length) setTimeout(type, 45); else setTimeout(print, 250, 1); };
+  setTimeout(type, 500);
+}
+
+// reveal on scroll
+const io = new IntersectionObserver(es => { let n = 0;
+  es.forEach(e => { if (!e.isIntersecting) return; e.target.style.setProperty('--d', n++ * 80 + 'ms'); e.target.classList.add('in'); io.unobserve(e.target); });
+}, { rootMargin: '0px 0px -8% 0px' });
+$$('.rv').forEach(el => io.observe(el));
+
+// nav hides on scroll down
+const nav = $('#nav'); let lastY = scrollY;
+addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('hide', y > lastY && y > 200); lastY = y; }, { passive: true });
+}
+</script>
+</body>
+</html>
