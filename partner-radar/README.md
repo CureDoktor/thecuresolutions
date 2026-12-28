@@ -221,6 +221,12 @@ Set it up:
 
    To remove someone, delete their row; their notes stay, shown as from a former teammate.
 
+   People can also sign in with a username. Supabase knows accounts by email address only,
+   so a username is an account whose address is `<username>@partner-radar.invalid`, a
+   reserved domain that can never receive mail; the sign-in form adds the domain when
+   what is typed has no "@". Such an account cannot reset its own password by email:
+   change it in the dashboard.
+
 It is also worth turning off public sign-ups and turning on leaked-password protection in
 the project's Auth settings. Neither is needed for the rules above to hold.
 

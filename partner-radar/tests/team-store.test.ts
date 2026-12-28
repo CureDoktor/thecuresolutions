@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { TeamBackend } from '@/team/backend';
 import { TeamStore } from '@/team/store';
-import { initials, type Member, type Note, type Session, type Tracking } from '@/team/types';
+import { accountName, initials, signInAddress, type Member, type Note, type Session, type Tracking } from '@/team/types';
 
 const ana: Member = { userId: 'user-ana', name: 'Ana Kovač' };
 const ben: Member = { userId: 'user-ben', name: 'Ben Hart' };
@@ -222,6 +222,44 @@ describe('notes', () => {
     fake.state.failWrites = false;
     await store.deleteNote(note);
     expect(store.getSnapshot().cities.liverpool?.notes['08299867']).toHaveLength(0);
+  });
+});
+
+describe('signing in with a username', () => {
+  it('keeps an email address as typed and turns a username into an address that cannot receive mail', () => {
+    expect(signInAddress(' ana@capzy.example ')).toBe('ana@capzy.example');
+    expect(signInAddress('Admin')).toBe('admin@partner-radar.invalid');
+  });
+
+  it('shows a username account by its username', () => {
+    expect(accountName('admin@partner-radar.invalid')).toBe('admin');
+    expect(accountName('ana@capzy.example')).toBe('ana@capzy.example');
+  });
+
+  it('passes the address, not what was typed, to the auth service', async () => {
+    const seen: string[] = [];
+    const unused = (): never => {
+      throw new Error('not used');
+    };
+    const backend: TeamBackend = {
+      watchSession(onChange) {
+        onChange(null);
+        return () => {};
+      },
+      async signIn(email) {
+        seen.push(email);
+      },
+      async signOut() {},
+      members: async () => [],
+      city: async () => ({ tracking: [], notes: [] }),
+      saveTracking: unused,
+      addNote: unused,
+      deleteNote: unused,
+      watchCity: () => () => {},
+    };
+    const store = new TeamStore(() => backend);
+    await store.signIn('admin', 'secret');
+    expect(seen).toEqual(['admin@partner-radar.invalid']);
   });
 });
 

@@ -61,7 +61,7 @@ export function supabaseBackend(url: string, publishableKey: string): TeamBacken
     async signIn(email, password) {
       const { error } = await db.auth.signInWithPassword({ email, password });
       if (!error) return;
-      throw new Error(error.status === 400 ? 'That email and password do not match an account.' : UNREACHABLE);
+      throw new Error(error.status === 400 ? 'That name and password do not match an account.' : UNREACHABLE);
     },
 
     async signOut() {

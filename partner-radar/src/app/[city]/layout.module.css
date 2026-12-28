@@ -14,13 +14,20 @@
   min-height: 0;
 }
 
+/*
+ * The two columns scroll; the page does not. Each is positioned so that it contains its
+ * absolutely positioned descendants (the visually hidden labels, above all). Left
+ * unpositioned, those escape to the page and make the whole document scroll.
+ */
 .side {
+  position: relative;
   overflow-y: auto;
   border-right: 1px solid var(--line);
   background: var(--shell);
 }
 
 .pane {
+  position: relative;
   overflow-y: auto;
   scroll-padding-top: 16px;
 }

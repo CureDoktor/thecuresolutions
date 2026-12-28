@@ -16,6 +16,23 @@ export interface Session {
   email: string;
 }
 
+/**
+ * The auth service knows people by email address only. A sign-in name with no "@" is a
+ * username, kept as an address at a reserved domain that can never receive mail.
+ */
+export const USERNAME_DOMAIN = 'partner-radar.invalid';
+
+/** The address the auth service holds for what somebody typed into the sign-in form. */
+export function signInAddress(typed: string): string {
+  const name = typed.trim();
+  return name.includes('@') ? name : `${name.toLowerCase()}@${USERNAME_DOMAIN}`;
+}
+
+/** How to show an account's address: a username as the username, an email as it is. */
+export function accountName(email: string): string {
+  return email.endsWith(`@${USERNAME_DOMAIN}`) ? email.slice(0, -USERNAME_DOMAIN.length - 1) : email;
+}
+
 /** Someone allowed to see and record tracking. */
 export interface Member {
   userId: string;
