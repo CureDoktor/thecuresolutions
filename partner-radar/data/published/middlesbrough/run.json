@@ -1,0 +1,3984 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-28T13:54:21.717Z",
+ "city": {
+  "slug": "middlesbrough",
+  "name": "Middlesbrough",
+  "postTown": "MIDDLESBROUGH",
+  "districts": [
+   "TS1",
+   "TS2",
+   "TS3",
+   "TS4",
+   "TS5",
+   "TS6",
+   "TS7",
+   "TS8",
+   "TS9"
+  ],
+  "neighbours": [
+   {
+    "district": "TS10",
+    "postTown": "REDCAR"
+   },
+   {
+    "district": "TS11",
+    "postTown": "REDCAR"
+   },
+   {
+    "district": "TS12",
+    "postTown": "SALTBURN BY THE SEA"
+   },
+   {
+    "district": "TS13",
+    "postTown": "SALTBURN BY THE SEA"
+   },
+   {
+    "district": "TS14",
+    "postTown": "GUISBOROUGH"
+   },
+   {
+    "district": "TS15",
+    "postTown": "YARM"
+   },
+   {
+    "district": "TS16",
+    "postTown": "STOCKTON ON TEES"
+   },
+   {
+    "district": "TS17",
+    "postTown": "STOCKTON ON TEES"
+   },
+   {
+    "district": "TS18",
+    "postTown": "STOCKTON ON TEES"
+   },
+   {
+    "district": "TS19",
+    "postTown": "STOCKTON ON TEES"
+   },
+   {
+    "district": "TS20",
+    "postTown": "STOCKTON ON TEES"
+   },
+   {
+    "district": "TS21",
+    "postTown": "STOCKTON ON TEES"
+   },
+   {
+    "district": "TS22",
+    "postTown": "BILLINGHAM"
+   },
+   {
+    "district": "TS23",
+    "postTown": "BILLINGHAM"
+   },
+   {
+    "district": "TS24",
+    "postTown": "HARTLEPOOL"
+   },
+   {
+    "district": "TS25",
+    "postTown": "HARTLEPOOL"
+   },
+   {
+    "district": "TS26",
+    "postTown": "HARTLEPOOL"
+   },
+   {
+    "district": "TS27",
+    "postTown": "HARTLEPOOL"
+   },
+   {
+    "district": "TS28",
+    "postTown": "WINGATE"
+   },
+   {
+    "district": "TS29",
+    "postTown": "TRIMDON STATION"
+   }
+  ],
+  "review": null
+ },
+ "liveCheck": {
+  "checkedOn": "2026-12-28",
+  "places": 20,
+  "matched": 17,
+  "noRecord": 3,
+  "differences": []
+ },
+ "sources": {
+  "companies": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_output.html",
+   "rows": 5692257,
+   "malformedRows": 2
+  },
+  "ownership": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_pscdata.html",
+   "records": 16289288
+  },
+  "capzy": {
+   "url": "https://capzy.com/partners/apply",
+   "readOn": "2026-12-28"
+  }
+ },
+ "model": {
+  "shortlist": 20,
+  "weights": {
+   "fitBook": 35,
+   "borrowing": 30,
+   "newBusinesses": 15,
+   "practice": 20
+  },
+  "fullMarksAt": {
+   "fitBook": 94,
+   "borrowing": 18,
+   "newBusinesses": 58
+  },
+  "fullMarksRank": 3,
+  "newBusinessMonths": 24,
+  "addressWeights": {
+   "high": 1,
+   "medium": 0.75,
+   "low": 0
+  },
+  "stability": {
+   "runs": 400,
+   "wobble": 0.5
+  }
+ },
+ "funnel": {
+  "areaCompanies": 31371,
+  "cityCompanies": 10686,
+  "accountancyEntries": 59,
+  "practices": 67,
+  "practicesWithBook": 46,
+  "companiesWithVerifiedOwner": 2583,
+  "companiesVerifiedByPractices": 1290
+ },
+ "practices": [
+  {
+   "slug": "carliv-accountancy",
+   "key": "09501727",
+   "rank": 1,
+   "shortlisted": true,
+   "name": "CARLIV ACCOUNTANCY LIMITED",
+   "tradingName": "Carliv Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "ACKLAM HALL",
+    "HALL GARDENS",
+    "TS5 7BJ"
+   ],
+   "district": "TS5",
+   "score": 100,
+   "stability": 1,
+   "book": {
+    "active": 218,
+    "links": {
+     "verified": 207,
+     "named": 0,
+     "address": 11
+    },
+    "fit": 125,
+    "borrowing": 22,
+    "newBusinesses": 74,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 50,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 42,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 37,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 28,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 23,
+      "borrowing": 14
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "218 Middlesbrough companies are tied to it on the register: 125 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "wasley-chapman",
+   "key": "wasley-chapman",
+   "rank": 2,
+   "shortlisted": true,
+   "name": "WASLEY CHAPMAN LLP",
+   "tradingName": "Wasley Chapman",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "7 EGGLESTON COURT",
+    "RIVERSIDE PARK",
+    "TS2 1RU"
+   ],
+   "district": "TS2",
+   "score": 90.7,
+   "stability": 1,
+   "book": {
+    "active": 139,
+    "links": {
+     "verified": 96,
+     "named": 0,
+     "address": 43
+    },
+    "fit": 80,
+    "borrowing": 18,
+    "newBusinesses": 33,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 23,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 18,
+      "borrowing": 11
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 15,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "139 Middlesbrough companies are tied to it on the register: 80 in Capzy’s industries, 18 already borrowing."
+  },
+  {
+   "slug": "fortis-accountancy-services",
+   "key": "07811748",
+   "rank": 3,
+   "shortlisted": true,
+   "name": "FORTIS ACCOUNTANCY SERVICES LIMITED",
+   "tradingName": "Fortis Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "13T QUEENSWAY HOUSE, QUEENSWAY",
+    "TS3 8TF"
+   ],
+   "district": "TS3",
+   "score": 88.4,
+   "stability": 1,
+   "book": {
+    "active": 131,
+    "links": {
+     "verified": 0,
+     "named": 112,
+     "address": 19
+    },
+    "fit": 94,
+    "borrowing": 7,
+    "newBusinesses": 27,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 49,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 17,
+      "borrowing": 4
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "131 Middlesbrough companies are tied to it on the register: 94 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "apc-accountancy-ne",
+   "key": "11600652",
+   "rank": 4,
+   "shortlisted": true,
+   "name": "APC ACCOUNTANCY (NE) LIMITED",
+   "tradingName": "APC Accountancy (NE)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "73 GILKES STREET",
+    "TS1 5EH"
+   ],
+   "district": "TS1",
+   "score": 88.4,
+   "stability": 1,
+   "book": {
+    "active": 100,
+    "links": {
+     "verified": 0,
+     "named": 67,
+     "address": 33
+    },
+    "fit": 55,
+    "borrowing": 11,
+    "newBusinesses": 26,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 27,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 5
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "100 Middlesbrough companies are tied to it on the register: 55 in Capzy’s industries, 11 already borrowing."
+  },
+  {
+   "slug": "leonard-bye",
+   "key": "09116823",
+   "rank": 5,
+   "shortlisted": true,
+   "name": "LEONARD BYE LIMITED",
+   "tradingName": "Leonard BYE",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "80 BOROUGH ROAD",
+    "TS1 2JN"
+   ],
+   "district": "TS1",
+   "score": 88.4,
+   "stability": 1,
+   "book": {
+    "active": 83,
+    "links": {
+     "verified": 18,
+     "named": 0,
+     "address": 65
+    },
+    "fit": 51,
+    "borrowing": 16,
+    "newBusinesses": 11,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 21,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 19,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 12,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "83 Middlesbrough companies are tied to it on the register: 51 in Capzy’s industries, 16 already borrowing."
+  },
+  {
+   "slug": "beaumont-accountancy-services",
+   "key": "beaumont-accountancy-services",
+   "rank": 6,
+   "shortlisted": true,
+   "name": "BEAUMONT ACCOUNTANCY SERVICES",
+   "tradingName": "Beaumont Accountancy Services",
+   "hasCompanyRecord": false,
+   "supervisedBy": [],
+   "address": [
+    "BEAUMONT ACCOUNTANCY SERVICES 1ST FLOOR ENTERPRISE HOUSE",
+    "202-206 LINTHORPE ROAD",
+    "TS1 3QW"
+   ],
+   "district": "TS1",
+   "score": 88,
+   "stability": 1,
+   "book": {
+    "active": 581,
+    "links": {
+     "verified": 324,
+     "named": 4,
+     "address": 253
+    },
+    "fit": 328,
+    "borrowing": 89,
+    "newBusinesses": 97,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 136,
+      "borrowing": 11
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 122,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 80,
+      "borrowing": 9
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 78,
+      "borrowing": 46
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 37,
+      "borrowing": 3
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 35,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 34,
+      "borrowing": 5
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 22,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 16,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "581 Middlesbrough companies are tied to it on the register: 328 in Capzy’s industries, 89 already borrowing."
+  },
+  {
+   "slug": "kash-shah-accountants-uk",
+   "key": "13739334",
+   "rank": 7,
+   "shortlisted": true,
+   "name": "KASH SHAH ACCOUNTANTS UK LTD",
+   "tradingName": "Kash Shah Accountants UK",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "165 CRESCENT ROAD",
+    "TS1 4QT"
+   ],
+   "district": "TS1",
+   "score": 86.4,
+   "stability": 1,
+   "book": {
+    "active": 91,
+    "links": {
+     "verified": 87,
+     "named": 0,
+     "address": 4
+    },
+    "fit": 65,
+    "borrowing": 6,
+    "newBusinesses": 49,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 29,
+      "borrowing": 5
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "91 Middlesbrough companies are tied to it on the register: 65 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "chipchase-manners-nominees",
+   "key": "04157208",
+   "rank": 8,
+   "shortlisted": true,
+   "name": "CHIPCHASE MANNERS NOMINEES LIMITED",
+   "tradingName": "Chipchase Manners Nominees",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "384 LINTHORPE ROAD",
+    "TS5 6HA"
+   ],
+   "district": "TS5",
+   "score": 86.3,
+   "stability": 1,
+   "book": {
+    "active": 147,
+    "links": {
+     "verified": 0,
+     "named": 1,
+     "address": 146
+    },
+    "fit": 68,
+    "borrowing": 15,
+    "newBusinesses": 21,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 33,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 27,
+      "borrowing": 11
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 26,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "147 Middlesbrough companies are tied to it on the register: 68 in Capzy’s industries, 15 already borrowing."
+  },
+  {
+   "slug": "ds-accountancy-services-ne",
+   "key": "15309354",
+   "rank": 9,
+   "shortlisted": true,
+   "name": "DS ACCOUNTANCY SERVICES NE LIMITED",
+   "tradingName": "DS Accountancy Services NE",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "1G BRIGHOUSE ROAD",
+    "TS2 1RT"
+   ],
+   "district": "TS2",
+   "score": 77.2,
+   "stability": 1,
+   "book": {
+    "active": 106,
+    "links": {
+     "verified": 106,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 63,
+    "borrowing": 4,
+    "newBusinesses": 56,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 17,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "106 Middlesbrough companies are tied to it on the register: 63 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "chuhan-singh-partnership",
+   "key": "06063310",
+   "rank": 10,
+   "shortlisted": true,
+   "name": "CHUHAN & SINGH PARTNERSHIP LIMITED",
+   "tradingName": "Chuhan & Singh Partnership",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "81 BOROUGH ROAD",
+    "TS1 3AA"
+   ],
+   "district": "TS1",
+   "score": 77.2,
+   "stability": 1,
+   "book": {
+    "active": 70,
+    "links": {
+     "verified": 61,
+     "named": 0,
+     "address": 9
+    },
+    "fit": 37,
+    "borrowing": 7,
+    "newBusinesses": 8,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "70 Middlesbrough companies are tied to it on the register: 37 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "richmond-brooks-2025",
+   "key": "16532942",
+   "rank": 11,
+   "shortlisted": true,
+   "name": "RICHMOND BROOKS 2025 LTD",
+   "tradingName": "Richmond Brooks 2025",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "242 MARTON ROAD",
+    "TS4 2EZ"
+   ],
+   "district": "TS4",
+   "score": 74.6,
+   "stability": 1,
+   "book": {
+    "active": 118,
+    "links": {
+     "verified": 118,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 76,
+    "borrowing": 5,
+    "newBusinesses": 58,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 20,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 19,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "118 Middlesbrough companies are tied to it on the register: 76 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "swallow-associates-stokesley",
+   "key": "07156755",
+   "rank": 12,
+   "shortlisted": true,
+   "name": "SWALLOW ASSOCIATES (STOKESLEY) LIMITED",
+   "tradingName": "Swallow Associates (Stokesley)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "10 BRIDGE ROAD",
+    "TS9 5AA"
+   ],
+   "district": "TS9",
+   "score": 72.2,
+   "stability": 1,
+   "book": {
+    "active": 44,
+    "links": {
+     "verified": 28,
+     "named": 2,
+     "address": 14
+    },
+    "fit": 18,
+    "borrowing": 10,
+    "newBusinesses": 3,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "44 Middlesbrough companies are tied to it on the register: 18 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "roseberry-finance-accounting",
+   "key": "11579749",
+   "rank": 13,
+   "shortlisted": true,
+   "name": "ROSEBERRY FINANCE & ACCOUNTING LTD",
+   "tradingName": "Roseberry Finance & Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "23 CLOVER FIELD ROAD",
+    "STAINTON",
+    "TS8 9FP"
+   ],
+   "district": "TS8",
+   "score": 70.8,
+   "stability": 1,
+   "book": {
+    "active": 39,
+    "links": {
+     "verified": 36,
+     "named": 0,
+     "address": 3
+    },
+    "fit": 20,
+    "borrowing": 5,
+    "newBusinesses": 11,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "39 Middlesbrough companies are tied to it on the register: 20 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "stuart-hall-co-teesside",
+   "key": "10289368",
+   "rank": 14,
+   "shortlisted": true,
+   "name": "STUART HALL & CO (TEESSIDE) LIMITED",
+   "tradingName": "Stuart Hall & Co (Teesside)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "9 BRIGHOUSE ROAD",
+    "TS2 1RT"
+   ],
+   "district": "TS2",
+   "score": 68.9,
+   "stability": 1,
+   "book": {
+    "active": 46,
+    "links": {
+     "verified": 46,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 22,
+    "borrowing": 3,
+    "newBusinesses": 17,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "46 Middlesbrough companies are tied to it on the register: 22 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "cousins-co",
+   "key": "07278514",
+   "rank": 15,
+   "shortlisted": true,
+   "name": "COUSINS & CO LIMITED",
+   "tradingName": "Cousins & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "18 BRENTNALL STREET",
+    "TS1 5AP"
+   ],
+   "district": "TS1",
+   "score": 65.9,
+   "stability": 1,
+   "book": {
+    "active": 50,
+    "links": {
+     "verified": 0,
+     "named": 39,
+     "address": 11
+    },
+    "fit": 28,
+    "borrowing": 3,
+    "newBusinesses": 4,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "50 Middlesbrough companies are tied to it on the register: 28 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "paul-tranter-company",
+   "key": "paul-tranter-company",
+   "rank": 16,
+   "shortlisted": true,
+   "name": "PAUL TRANTER & COMPANY",
+   "tradingName": "Paul Tranter & Company",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "31 HIGH STREET",
+    "STOKESLEY",
+    "TS9 5AD"
+   ],
+   "district": "TS9",
+   "score": 63.9,
+   "stability": 1,
+   "book": {
+    "active": 47,
+    "links": {
+     "verified": 25,
+     "named": 0,
+     "address": 22
+    },
+    "fit": 25,
+    "borrowing": 5,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "47 Middlesbrough companies are tied to it on the register: 25 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "cosmo-accountancy",
+   "key": "06762021",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "COSMO ACCOUNTANCY LTD",
+   "tradingName": "Cosmo Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "29 UPTON STREET",
+    "TS1 3NE"
+   ],
+   "district": "TS1",
+   "score": 63.3,
+   "stability": 1,
+   "book": {
+    "active": 26,
+    "links": {
+     "verified": 17,
+     "named": 0,
+     "address": 9
+    },
+    "fit": 11,
+    "borrowing": 5,
+    "newBusinesses": 4,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 4
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "26 Middlesbrough companies are tied to it on the register: 11 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "eaccountax",
+   "key": "13567871",
+   "rank": 18,
+   "shortlisted": true,
+   "name": "EACCOUNTAX LIMITED",
+   "tradingName": "Eaccountax",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AIA"
+   ],
+   "address": [],
+   "district": null,
+   "score": 62.4,
+   "stability": 1,
+   "book": {
+    "active": 25,
+    "links": {
+     "verified": 25,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 16,
+    "borrowing": 2,
+    "newBusinesses": 12,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "25 Middlesbrough companies are tied to it on the register: 16 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "accountancy-365",
+   "key": "14171337",
+   "rank": 19,
+   "shortlisted": true,
+   "name": "ACCOUNTANCY 365 LTD",
+   "tradingName": "Accountancy 365",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "2A THE CADCAM CENTRE HIGH FORCE ROAD",
+    "RIVERSIDE PARK INDUSTRIAL ESTATE",
+    "TS2 1RH"
+   ],
+   "district": "TS2",
+   "score": 52.6,
+   "stability": 1,
+   "book": {
+    "active": 27,
+    "links": {
+     "verified": 10,
+     "named": 0,
+     "address": 17
+    },
+    "fit": 16,
+    "borrowing": 2,
+    "newBusinesses": 9,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "27 Middlesbrough companies are tied to it on the register: 16 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "sabre-accountants-ffa",
+   "key": "11422517",
+   "rank": 20,
+   "shortlisted": true,
+   "name": "SABRE ACCOUNTANTS FFA LTD",
+   "tradingName": "Sabre Accountants FFA",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "1 KINGS ROAD",
+    "NORTH ORMESBY",
+    "TS3 6NG"
+   ],
+   "district": "TS3",
+   "score": 49.3,
+   "stability": 0.688,
+   "book": {
+    "active": 23,
+    "links": {
+     "verified": 8,
+     "named": 0,
+     "address": 15
+    },
+    "fit": 8,
+    "borrowing": 1,
+    "newBusinesses": 8,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "23 Middlesbrough companies are tied to it on the register: 8 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "g2s-accountants",
+   "key": "16781857",
+   "rank": 21,
+   "shortlisted": false,
+   "name": "G2S ACCOUNTANTS LTD",
+   "tradingName": "G2S Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "3 ACKLAM ROAD",
+    "TS5 5HE"
+   ],
+   "district": "TS5",
+   "score": 47.4,
+   "stability": 0.313,
+   "book": {
+    "active": 20,
+    "links": {
+     "verified": 13,
+     "named": 0,
+     "address": 7
+    },
+    "fit": 13,
+    "borrowing": 3,
+    "newBusinesses": 6,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 3
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "20 Middlesbrough companies are tied to it on the register: 13 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "am-accountants-tax-advisors",
+   "key": "15359649",
+   "rank": 22,
+   "shortlisted": false,
+   "name": "AM ACCOUNTANTS & TAX ADVISORS LTD",
+   "tradingName": "AM Accountants & Tax Advisors",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "145 ALBERT ROAD",
+    "TS1 2PP"
+   ],
+   "district": "TS1",
+   "score": 45.3,
+   "stability": 0,
+   "book": {
+    "active": 25,
+    "links": {
+     "verified": 11,
+     "named": 0,
+     "address": 14
+    },
+    "fit": 11,
+    "borrowing": 1,
+    "newBusinesses": 3,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "25 Middlesbrough companies are tied to it on the register: 11 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "accounting-direct",
+   "key": "13423177",
+   "rank": 23,
+   "shortlisted": false,
+   "name": "ACCOUNTING DIRECT LTD",
+   "tradingName": "Accounting Direct",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "77 CAMBRIDGE ROAD",
+    "TS5 5NL"
+   ],
+   "district": "TS5",
+   "score": 36,
+   "stability": 0,
+   "book": {
+    "active": 3,
+    "links": {
+     "verified": 1,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 2,
+    "borrowing": 1,
+    "newBusinesses": 1,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "3 Middlesbrough companies are tied to it on the register: 2 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "elixir-business-services",
+   "key": "08173348",
+   "rank": 24,
+   "shortlisted": false,
+   "name": "ELIXIR BUSINESS SERVICES LIMITED",
+   "tradingName": "Elixir Business Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "146 PARLIAMENT ROAD",
+    "TS1 4JQ"
+   ],
+   "district": "TS1",
+   "score": 33.4,
+   "stability": 0,
+   "book": {
+    "active": 4,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 4
+    },
+    "fit": 1,
+    "borrowing": 1,
+    "newBusinesses": 2,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "4 Middlesbrough companies are tied to it on the register: 1 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "imaan-consultants-ne",
+   "key": "16376710",
+   "rank": 25,
+   "shortlisted": false,
+   "name": "IMAAN CONSULTANTS NE LIMITED",
+   "tradingName": "Imaan Consultants NE",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "39 AYRESOME STREET",
+    "TS1 4NL"
+   ],
+   "district": "TS1",
+   "score": 31.6,
+   "stability": 0,
+   "book": {
+    "active": 4,
+    "links": {
+     "verified": 4,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 3,
+    "borrowing": 1,
+    "newBusinesses": 4,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "4 Middlesbrough companies are tied to it on the register: 3 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "gillian-duffy-co",
+   "key": "12444129",
+   "rank": 26,
+   "shortlisted": false,
+   "name": "GILLIAN DUFFY & CO LTD",
+   "tradingName": "Gillian Duffy & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "1 THE BEECHES",
+    "STOKESLEY",
+    "TS9 5PR"
+   ],
+   "district": "TS9",
+   "score": 31,
+   "stability": 0,
+   "book": {
+    "active": 6,
+    "links": {
+     "verified": 6,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 2,
+    "borrowing": 0,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "6 Middlesbrough companies are tied to it on the register: 2 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "well-placed",
+   "key": "10222987",
+   "rank": 27,
+   "shortlisted": false,
+   "name": "WELL PLACED LIMITED",
+   "tradingName": "Well Placed",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "93 AINSWORTH WAY",
+    "ORMESBY",
+    "TS7 9QD"
+   ],
+   "district": "TS7",
+   "score": 30.4,
+   "stability": 0,
+   "book": {
+    "active": 3,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 3
+    },
+    "fit": 2,
+    "borrowing": 0,
+    "newBusinesses": 2,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "3 Middlesbrough companies are tied to it on the register: 2 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "persona-finance",
+   "key": "12341055",
+   "rank": 28,
+   "shortlisted": false,
+   "name": "PERSONA FINANCE LTD",
+   "tradingName": "Persona Finance",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [],
+   "district": null,
+   "score": 29.6,
+   "stability": 0,
+   "book": {
+    "active": 8,
+    "links": {
+     "verified": 8,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 1,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": null,
+   "headline": "8 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "wine-co",
+   "key": "wine-co",
+   "rank": 29,
+   "shortlisted": false,
+   "name": "WINE & CO",
+   "tradingName": "Wine & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "237 ACKLAM ROAD",
+    "ACKLAM",
+    "TS5 7AB"
+   ],
+   "district": "TS5",
+   "score": 29.5,
+   "stability": 0,
+   "book": {
+    "active": 6,
+    "links": {
+     "verified": 6,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 2,
+    "borrowing": 1,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "6 Middlesbrough companies are tied to it on the register: 2 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "farhaj",
+   "key": "13678262",
+   "rank": 30,
+   "shortlisted": false,
+   "name": "FARHAJ LTD",
+   "tradingName": "Farhaj",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "111 SURREY STREET",
+    "TS1 4QA"
+   ],
+   "district": "TS1",
+   "score": 29.3,
+   "stability": 0,
+   "book": {
+    "active": 2,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 0,
+    "borrowing": 2,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 2
+     }
+    ]
+   },
+   "leadProduct": null,
+   "headline": "2 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "auxilium-finance",
+   "key": "13171707",
+   "rank": 31,
+   "shortlisted": false,
+   "name": "AUXILIUM FINANCE LIMITED",
+   "tradingName": "Auxilium Finance",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "ACKLAM",
+    "TS5 7BJ"
+   ],
+   "district": "TS5",
+   "score": 28.4,
+   "stability": 0,
+   "book": {
+    "active": 2,
+    "links": {
+     "verified": 0,
+     "named": 2,
+     "address": 0
+    },
+    "fit": 2,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "2 Middlesbrough companies are tied to it on the register: 2 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "nathomi-proffessional-services",
+   "key": "10523471",
+   "rank": 32,
+   "shortlisted": false,
+   "name": "NATHOMI PROFFESSIONAL SERVICES LIMITED",
+   "tradingName": "Nathomi Proffessional Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [],
+   "district": null,
+   "score": 25.3,
+   "stability": 0,
+   "book": {
+    "active": 1,
+    "links": {
+     "verified": 1,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "1 Middlesbrough companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "alder-partners",
+   "key": "16682522",
+   "rank": 33,
+   "shortlisted": false,
+   "name": "ALDER & PARTNERS LTD",
+   "tradingName": "Alder & Partners",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "50 SCHOFIELD WAY",
+    "TS4 3BA"
+   ],
+   "district": "TS4",
+   "score": 25.1,
+   "stability": 0,
+   "book": {
+    "active": 7,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 7
+    },
+    "fit": 2,
+    "borrowing": 1,
+    "newBusinesses": 3,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "7 Middlesbrough companies are tied to it on the register: 2 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "roseworth-accountancy",
+   "key": "05741406",
+   "rank": 34,
+   "shortlisted": false,
+   "name": "ROSEWORTH ACCOUNTANCY LTD",
+   "tradingName": "Roseworth Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "9 ROSEWORTH",
+    "GREAT BROUGHTON",
+    "TS9 7EN"
+   ],
+   "district": "TS9",
+   "score": 24.3,
+   "stability": 0,
+   "book": {
+    "active": 1,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 1
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "1 Middlesbrough companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "accountax-tees",
+   "key": "14297857",
+   "rank": 35,
+   "shortlisted": false,
+   "name": "ACCOUNTAX TEES LTD",
+   "tradingName": "Accountax Tees",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "39 PARLIAMENT ROAD",
+    "TS1 4JP"
+   ],
+   "district": "TS1",
+   "score": 22.7,
+   "stability": 0,
+   "book": {
+    "active": 3,
+    "links": {
+     "verified": 1,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 2,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "3 Middlesbrough companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "woodford-accountancy",
+   "key": "17063677",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "WOODFORD ACCOUNTANCY LIMITED",
+   "tradingName": "Woodford Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "THE OLD T A CENTRE",
+    "TERRITORIAL STREET",
+    "TS3 8DR"
+   ],
+   "district": "TS3",
+   "score": 22.4,
+   "stability": 0,
+   "book": {
+    "active": 5,
+    "links": {
+     "verified": 5,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 2,
+    "borrowing": 0,
+    "newBusinesses": 4,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "5 Middlesbrough companies are tied to it on the register: 2 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "ventus-accountancy",
+   "key": "14673609",
+   "rank": 37,
+   "shortlisted": false,
+   "name": "VENTUS ACCOUNTANCY LTD",
+   "tradingName": "Ventus Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "SUITE 6 CADCAM BUSINESS CENTRE",
+    "HIGH FORCE ROAD",
+    "TS2 1RH"
+   ],
+   "district": "TS2",
+   "score": 20.4,
+   "stability": 0,
+   "book": {
+    "active": 2,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 1,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "2 Middlesbrough companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "zetla",
+   "key": "15239862",
+   "rank": 38,
+   "shortlisted": false,
+   "name": "ZETLA LTD",
+   "tradingName": "Zetla",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "5 HOLEY CLOSE",
+    "HEMLINGTON",
+    "TS8 9RD"
+   ],
+   "district": "TS8",
+   "score": 20.4,
+   "stability": 0,
+   "book": {
+    "active": 1,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 1
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 1,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "1 Middlesbrough companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "archurst",
+   "key": "06669279",
+   "rank": 39,
+   "shortlisted": false,
+   "name": "ARCHURST LIMITED",
+   "tradingName": "Archurst",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "22 COOKGATE",
+    "NUNTHORPE",
+    "TS7 0LP"
+   ],
+   "district": "TS7",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "bellwether-consultancy",
+   "key": "09797549",
+   "rank": 40,
+   "shortlisted": false,
+   "name": "BELLWETHER CONSULTANCY LIMITED",
+   "tradingName": "Bellwether Consultancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "3B BRIGHOUSE BUSINESS VILLAGE, BRIGHOUSE ROAD",
+    "RIVERSIDE PARK",
+    "TS2 1RT"
+   ],
+   "district": "TS2",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "consult-ask",
+   "key": "09061891",
+   "rank": 41,
+   "shortlisted": false,
+   "name": "CONSULT ASK LIMITED",
+   "tradingName": "Consult ASK",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "4 WILLOWBANK",
+    "COULBY NEWHAM",
+    "TS8 0SW"
+   ],
+   "district": "TS8",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "eb-monahan",
+   "key": "09506093",
+   "rank": 42,
+   "shortlisted": false,
+   "name": "EB MONAHAN LTD",
+   "tradingName": "EB Monahan",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "ELHAMS MARKET GARDEN",
+    "GREAT BUSBY",
+    "TS9 5LD"
+   ],
+   "district": "TS9",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "ferret-consultants",
+   "key": "02411478",
+   "rank": 43,
+   "shortlisted": false,
+   "name": "FERRET CONSULTANTS LIMITED",
+   "tradingName": "Ferret Consultants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "9 CLAIRVILLE ROAD",
+    "CLAIRVILLE ROAD",
+    "TS4 2HN"
+   ],
+   "district": "TS4",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "fortis-accountancy-services-2",
+   "key": "07811748",
+   "rank": 44,
+   "shortlisted": false,
+   "name": "FORTIS ACCOUNTANCY SERVICES LIMITED",
+   "tradingName": "Fortis Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "SKIPPERS LANE INDUSTRIAL ESTATE",
+    "TS6 6UT"
+   ],
+   "district": "TS6",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "horizons-accounting",
+   "key": "12842005",
+   "rank": 45,
+   "shortlisted": false,
+   "name": "HORIZONS ACCOUNTING LIMITED",
+   "tradingName": "Horizons Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "15 CEREMONY WYND",
+    "TS4 2WG"
+   ],
+   "district": "TS4",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 3,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 3
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": null,
+   "headline": "3 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "m-willis-accountancy-services",
+   "key": "10307008",
+   "rank": 46,
+   "shortlisted": false,
+   "name": "M WILLIS ACCOUNTANCY SERVICES LTD.",
+   "tradingName": "M Willis Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "COMMERCE HOUSE",
+    "1 EXCHANGE SQUARE",
+    "TS1 1DE"
+   ],
+   "district": "TS1",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "neil-walton",
+   "key": "04770180",
+   "rank": 47,
+   "shortlisted": false,
+   "name": "NEIL WALTON LIMITED",
+   "tradingName": "Neil Walton",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "THE STABLE OFFICE",
+    "BANK FOOT FARM INGLEBY",
+    "TS9 6LP"
+   ],
+   "district": "TS9",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "outsource-your-finance",
+   "key": "06443950",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "OUTSOURCE YOUR FINANCE LIMITED",
+   "tradingName": "Outsource Your Finance",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "8 PEACOCKS CLOSE",
+    "STOKESLEY",
+    "TS9 5QD"
+   ],
+   "district": "TS9",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "peter-solomon-bookkeeping-services",
+   "key": "08855886",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "PETER SOLOMON BOOKKEEPING SERVICES LTD",
+   "tradingName": "Peter Solomon Bookkeeping Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "15 WYCHERLEY AVENUE",
+    "TS5 5HH"
+   ],
+   "district": "TS5",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "simon-norman",
+   "key": "07590835",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "SIMON NORMAN LIMITED",
+   "tradingName": "Simon Norman",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "261 HIGH STREET",
+    "ESTON",
+    "TS6 8DA"
+   ],
+   "district": "TS6",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 0,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "low",
+    "sectors": []
+   },
+   "leadProduct": null,
+   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  }
+ ],
+ "setAside": [],
+ "unconfirmedHubs": [
+  {
+   "party": "PARKER BARRAS THE QUBE",
+   "companies": 13,
+   "postcode": "TS2 1QG"
+  }
+ ],
+ "unplacedProviders": [
+  {
+   "provider": "TIDE PLATFORM LTD",
+   "supervisoryBodies": [
+    "Financial Conduct Authority (FCA)"
+   ],
+   "companiesInCity": 445,
+   "companiesNationally": 98138,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "GRESHAM AND GALE",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 55,
+   "companiesNationally": 317,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MILNER SMEATON LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 50,
+   "companiesNationally": 393,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ANNA ADMIN LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 29,
+   "companiesNationally": 5990,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "KFKY LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 27,
+   "companiesNationally": 1210,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MADE SIMPLE GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 24,
+   "companiesNationally": 19835,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ABSOLUTELY NO NONSENSE ADMIN LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 22,
+   "companiesNationally": 6303,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "DRAYCOTT & KIRK LLP",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 102,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BENSON WOOD LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 17,
+   "companiesNationally": 160,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "DEBERE LIMITED",
+   "supervisoryBodies": [
+    "Chartered Institute of Taxation (CIOT)"
+   ],
+   "companiesInCity": 16,
+   "companiesNationally": 367,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "AACSL ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 7679,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CFS INTERNATIONAL FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 4074,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "RAPID FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 7157,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ICON OFFICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 13592,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ACCOUNT LINKS",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 11,
+   "companiesNationally": 467,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "CHRIS FRATER ACCOUNTANCY SERVICES",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 11,
+   "companiesNationally": 144,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "FORWARD EDGE LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 11,
+   "companiesNationally": 97,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ONLINE FILINGS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 9,
+   "companiesNationally": 4184,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PAUL DENNY ACCOUNTANCY SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 9,
+   "companiesNationally": 46,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PULSE ACCOUNTANTS & TAX ADVISERS LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 9,
+   "companiesNationally": 260,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "RS ACCOUNTING",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 9,
+   "companiesNationally": 37,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "WELLS BUSINESS SERVICES",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 9,
+   "companiesNationally": 37,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "1ST FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 8,
+   "companiesNationally": 25024,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "GOSTLING LIGHTHOUSE LLP",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 8,
+   "companiesNationally": 395,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "LDF ACCOUNTANCY SERVICES LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 8,
+   "companiesNationally": 49,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MINT FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 8,
+   "companiesNationally": 5188,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PAYSTREAM ACCOUNTING SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 8,
+   "companiesNationally": 2584,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "C P WAITES",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 7,
+   "companiesNationally": 27,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "LJW ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 7,
+   "companiesNationally": 680,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "NOTARYSHOP",
+   "supervisoryBodies": [
+    "Faculty Office of the Archbishop of Canterbury (FO)"
+   ],
+   "companiesInCity": 7,
+   "companiesNationally": 40,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SMARTLEDGER SOLUTIONS LTD",
+   "supervisoryBodies": [
+    "Institute of Certified Bookkeepers (ICB)"
+   ],
+   "companiesInCity": 7,
+   "companiesNationally": 4918,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BAINES JEWITT LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 69,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "EPCOT & CO GLOBAL LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 1812,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "JMJ ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 17,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "T R DIXON & CO LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 113,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "TOTAL TAX SOLUTIONS LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 64,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "XEINADIN GROUP LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 8274,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ABACUSBEAN LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 5,
+   "companiesNationally": 66,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BRWA ACCOUNTING LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 5,
+   "companiesNationally": 716,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "EXEL ACCOUNTANCY LIMITED",
+   "supervisoryBodies": [
+    "Chartered Institute of Management Accountants (CIMA)"
+   ],
+   "companiesInCity": 5,
+   "companiesNationally": 86,
+   "reason": "mostly-elsewhere"
+  }
+ ],
+ "audit": {
+  "passed": true,
+  "checks": [
+   {
+    "name": "Companies exist",
+    "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
+    "checked": 2217,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Companies are in the city",
+    "detail": "Every company shown is registered in one of the city’s postcode districts.",
+    "checked": 2217,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Verified links are on the PSC register",
+    "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
+    "checked": 2217,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named links are in the address",
+    "detail": "Every “care of” company carries the practice’s name in its own registered address.",
+    "checked": 2217,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Sectors follow SIC codes",
+    "detail": "Every company’s sector is the one its first SIC code maps to.",
+    "checked": 2217,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Charges match the register",
+    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
+    "checked": 2217,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Counts recompute",
+    "detail": "Each practice’s headline counts equal a fresh count over its listed companies.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Practice records exist",
+    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "No record overlooked",
+    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named people are current owners",
+    "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
+    "checked": 58,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Scores add up",
+    "detail": "Each score is the sum of its components, and no component exceeds its maximum.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Ranking is consistent",
+    "detail": "Ranks run 1, 2, 3 … in score order, and exactly the top of the list is marked as the shortlist.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Briefs say only what the record says",
+    "detail": "Every figure in every drafted line is a figure from that practice’s record.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   }
+  ]
+ }
+}

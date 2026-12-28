@@ -121,6 +121,17 @@
   "reviewedPlaces": 5
  },
  {
+  "slug": "middlesbrough",
+  "name": "Middlesbrough",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T13:54:21.717Z",
+  "shortlisted": 20,
+  "companies": 10686,
+  "practices": 67,
+  "first": "Carliv Accountancy",
+  "reviewedPlaces": 20
+ },
+ {
   "slug": "newcastle",
   "name": "Newcastle upon Tyne",
   "snapshotDate": "2026-12-28",
