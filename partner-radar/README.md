@@ -27,6 +27,9 @@ charge outstanding, when it was incorporated) and the question "which accountant
 
 - **A choice of cities.** The front page lists every city that has been run; pick one,
   or switch from the menu in the top bar.
+- **A button that runs another city.** Fifty-three more are described and ready. A team
+  member presses Run, the real pipeline runs on a GitHub machine for a few minutes, and
+  the city appears once it has passed the audit.
 - **The 20**, ranked, with a bench of 30 behind them and a marker on the close calls.
 - **A dossier for each practice**: why it is on the list, who the register names as its
   owner, which product to lead with, an opening line for the phone, an email draft,
@@ -81,23 +84,35 @@ calibrates itself to the city.
 npm run radar -- --city leeds
 ```
 
-The cities in `cities/` are the ones the app offers. Add a file and run the pipeline to
-offer another; delete a file and its folder in `data/published` to drop one.
+`cities/` holds every city the app offers: 65 of them. Twelve have been run and are
+published; the rest wait on the front page with a Run button. Each of the 65 was checked
+against the register before it was added: its post town is spelt the way companies there
+write it, and it resolves to at least two districts. Add a file to offer another city.
 
-| City | File | Postcode area |
-| --- | --- | --- |
-| Belfast | `cities/belfast.json` | BT |
-| Birmingham | `cities/birmingham.json` | B |
-| Bristol | `cities/bristol.json` | BS |
-| Cardiff | `cities/cardiff.json` | CF |
-| Edinburgh | `cities/edinburgh.json` | EH |
-| Glasgow | `cities/glasgow.json` | G |
-| Leeds | `cities/leeds.json` | LS |
-| Liverpool | `cities/liverpool.json` | L |
-| Manchester | `cities/manchester.json` | M |
-| Newcastle upon Tyne | `cities/newcastle.json` | NE |
-| Nottingham | `cities/nottingham.json` | NG |
-| Sheffield | `cities/sheffield.json` | S |
+### Running a city from the app
+
+The Run button starts `.github/workflows/run-city.yml` on a GitHub machine. That
+workflow does what the command above does: downloads the two bulk files, ranks the city,
+audits the result, and commits it only if every check passed. The site then redeploys
+from the commit. A run takes about three minutes of work plus the machine's start-up and
+the redeploy. The page shows the steps the machine reports and how long it has been;
+nothing about the wait is staged.
+
+- Only a signed-in team member can start a run. The server checks the person's own
+  Supabase session and the team list, the same way the team panel does.
+- One run at a time, because every run ends with a commit to the same files.
+- A run that fails the audit publishes nothing, and the page links to its log.
+
+To switch it on, the site needs a GitHub token that may start workflows:
+
+1. On GitHub: Settings, Developer settings, Fine-grained tokens, Generate new token.
+   Repository access: only this repository. Permissions: **Actions: Read and write**.
+2. On Vercel, in the `partner-radar` project: Settings, Environment Variables, add
+   `RADAR_GITHUB_TOKEN` with that token, then redeploy.
+
+The repository is read from the deployment's own Git settings. Outside Vercel, set
+`RADAR_GITHUB_REPOSITORY` (`owner/name`) as well. Without the token the cities are still
+listed, with the command to run one by hand.
 
 A new city starts unreviewed. When somebody has compared its list with the live register,
 they record it in the city file, and the app shows it. The record names the register
@@ -136,7 +151,7 @@ scanned costs one more pass. Cities are ranked one at a time, so a run over a do
 holds only one city's companies in memory.
 
 ```bash
-npm test          # 53 tests over the model, the brief, the audit and the team store
+npm test          # 74 tests over the model, the brief, the audit, the team store and runs
 npm run typecheck
 npm run lint
 npm run format
@@ -271,9 +286,13 @@ Stated plainly in the app as well:
 - A practice that verifies no identities and whose clients register at their own
   addresses shows a smaller book than it has. The counts are a floor.
 - It cannot tell whose clients the companies at a shared address are. A small accountancy
-  company registered at a larger firm's office, or at a formation agent's, can be read as
-  the occupier. Such a book is marked "Address only" in the list, carries a warning in
-  its dossier, and is the first thing to check by hand in a new city.
+  company registered at a larger firm's office can look like the occupier. So a busy
+  address where no company states a link to the practice is counted only on evidence
+  that points at that practice: it is in a suite of its own, or its neighbours' accounts
+  are prepared the way its own are. Leicester's first run put a one-person bookkeeping
+  company third on the strength of 525 companies at Park House, where one of them writes
+  "c/o" another firm; the rule came from that. What still rests on an address alone is
+  marked "Address only" in the list and carries a warning in its dossier.
 - A practice is tied to its own register entry by an accountancy SIC code or by its exact
   registered name. A limited liability partnership files no SIC code, so one that
   verifies no identities, and that nobody writes "c/o", is not found at all.

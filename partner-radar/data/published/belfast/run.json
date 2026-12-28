@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T10:31:34.438Z",
+ "generatedAt": "2026-12-28T11:38:36.938Z",
  "city": {
   "slug": "belfast",
   "name": "Belfast",
@@ -321,10 +321,10 @@
   "areaCompanies": 90138,
   "cityCompanies": 26276,
   "accountancyEntries": 210,
-  "practices": 224,
-  "practicesWithBook": 148,
+  "practices": 227,
+  "practicesWithBook": 145,
   "companiesWithVerifiedOwner": 5438,
-  "companiesVerifiedByPractices": 3184
+  "companiesVerifiedByPractices": 3171
  },
  "practices": [
   {
@@ -1670,7 +1670,7 @@
    ],
    "district": "BT1",
    "score": 75.7,
-   "stability": 0.973,
+   "stability": 0.978,
    "book": {
     "active": 106,
     "links": {
@@ -1977,13 +1977,13 @@
    ],
    "district": "BT9",
    "score": 74.2,
-   "stability": 0.945,
+   "stability": 0.968,
    "book": {
     "active": 95,
     "links": {
-     "verified": 68,
+     "verified": 66,
      "named": 0,
-     "address": 27
+     "address": 29
     },
     "fit": 24,
     "borrowing": 33,
@@ -2081,7 +2081,7 @@
    ],
    "district": "BT1",
    "score": 73.2,
-   "stability": 0.995,
+   "stability": 0.998,
    "book": {
     "active": 79,
     "links": {
@@ -2185,7 +2185,7 @@
    ],
    "district": "BT9",
    "score": 70.5,
-   "stability": 0.69,
+   "stability": 0.725,
    "book": {
     "active": 63,
     "links": {
@@ -2277,7 +2277,7 @@
    ],
    "district": "BT7",
    "score": 70.3,
-   "stability": 0.64,
+   "stability": 0.685,
    "book": {
     "active": 88,
     "links": {
@@ -2483,7 +2483,7 @@
    ],
    "district": "BT1",
    "score": 68.8,
-   "stability": 0.182,
+   "stability": 0.188,
    "book": {
     "active": 51,
     "links": {
@@ -2553,105 +2553,9 @@
    "headline": "51 Belfast companies are tied to it on the register: 23 in Capzy’s industries, 11 already borrowing."
   },
   {
-   "slug": "mccourt-tax-consulting",
-   "key": "NI682134",
-   "rank": 22,
-   "shortlisted": false,
-   "name": "MCCOURT TAX CONSULTING LIMITED",
-   "tradingName": "McCourt Tax Consulting",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "3 WELLINGTON PARK",
-    "BT9 6DJ"
-   ],
-   "district": "BT9",
-   "score": 68.6,
-   "stability": 0.31,
-   "book": {
-    "active": 98,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 98
-    },
-    "fit": 48,
-    "borrowing": 5,
-    "newBusinesses": 33,
-    "confidenceLevel": "medium",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 31,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 17,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 13,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 10,
-      "borrowing": 4
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 9,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 7,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "98 Belfast companies are tied to it on the register: 48 in Capzy’s industries, 5 already borrowing."
-  },
-  {
    "slug": "rwca",
    "key": "NI615109",
-   "rank": 23,
+   "rank": 22,
    "shortlisted": false,
    "name": "RWCA LTD",
    "tradingName": "Rwca",
@@ -2744,7 +2648,7 @@
   {
    "slug": "dnt-chartered-accountants-ormeau-house",
    "key": "dnt-chartered-accountants-ormeau-house",
-   "rank": 24,
+   "rank": 23,
    "shortlisted": false,
    "name": "DNT CHARTERED ACCOUNTANTS ORMEAU HOUSE",
    "tradingName": "DNT Chartered Accountants Ormeau House",
@@ -2756,7 +2660,7 @@
    ],
    "district": "BT7",
    "score": 67.8,
-   "stability": 0.323,
+   "stability": 0.328,
    "book": {
     "active": 144,
     "links": {
@@ -2846,7 +2750,7 @@
   {
    "slug": "slmd",
    "key": "NI603848",
-   "rank": 25,
+   "rank": 24,
    "shortlisted": false,
    "name": "SLMD LIMITED",
    "tradingName": "SLMD",
@@ -2861,7 +2765,7 @@
    ],
    "district": "BT8",
    "score": 67.7,
-   "stability": 0.048,
+   "stability": 0.185,
    "book": {
     "active": 52,
     "links": {
@@ -2939,7 +2843,7 @@
   {
    "slug": "ic-books",
    "key": "NI668240",
-   "rank": 26,
+   "rank": 25,
    "shortlisted": false,
    "name": "IC BOOKS LTD",
    "tradingName": "IC Books",
@@ -2952,7 +2856,7 @@
    ],
    "district": "BT10",
    "score": 66.9,
-   "stability": 0.285,
+   "stability": 0.307,
    "book": {
     "active": 79,
     "links": {
@@ -3042,7 +2946,7 @@
   {
    "slug": "mooney-matthews",
    "key": "NI603178",
-   "rank": 27,
+   "rank": 26,
    "shortlisted": false,
    "name": "MOONEY MATTHEWS LTD",
    "tradingName": "Mooney Matthews",
@@ -3122,7 +3026,7 @@
   {
    "slug": "zakelin",
    "key": "NI637489",
-   "rank": 28,
+   "rank": 27,
    "shortlisted": false,
    "name": "ZAKELIN LIMITED",
    "tradingName": "Zakelin",
@@ -3200,7 +3104,7 @@
   {
    "slug": "sumer-accountants-ni",
    "key": "NI055558",
-   "rank": 29,
+   "rank": 28,
    "shortlisted": false,
    "name": "SUMER ACCOUNTANTS NI LTD",
    "tradingName": "Sumer Accountants NI",
@@ -3293,7 +3197,7 @@
   {
    "slug": "broad-street-advisory",
    "key": "NI646092",
-   "rank": 30,
+   "rank": 29,
    "shortlisted": false,
    "name": "BROAD STREET ADVISORY LIMITED",
    "tradingName": "Broad Street Advisory",
@@ -3306,7 +3210,7 @@
    ],
    "district": "BT17",
    "score": 65.2,
-   "stability": 0,
+   "stability": 0.007,
    "book": {
     "active": 61,
     "links": {
@@ -3390,7 +3294,7 @@
   {
    "slug": "dmw-accountants-2011",
    "key": "NI610127",
-   "rank": 31,
+   "rank": 30,
    "shortlisted": false,
    "name": "DMW ACCOUNTANTS (2011) LIMITED",
    "tradingName": "DMW Accountants (2011)",
@@ -3403,7 +3307,7 @@
    ],
    "district": "BT13",
    "score": 65.2,
-   "stability": 0.007,
+   "stability": 0.022,
    "book": {
     "active": 59,
     "links": {
@@ -3493,7 +3397,7 @@
   {
    "slug": "mckendry-co-accountants-and-tax-advisors",
    "key": "mckendry-co-accountants-and-tax-advisors",
-   "rank": 32,
+   "rank": 31,
    "shortlisted": false,
    "name": "MCKENDRY & CO ACCOUNTANTS AND TAX ADVISORS",
    "tradingName": "McKendry & Co Accountants and Tax Advisors",
@@ -3508,7 +3412,7 @@
    ],
    "district": "BT17",
    "score": 64.3,
-   "stability": 0.003,
+   "stability": 0.01,
    "book": {
     "active": 106,
     "links": {
@@ -3598,7 +3502,7 @@
   {
    "slug": "mckeague-morgan-company",
    "key": "NI647161",
-   "rank": 33,
+   "rank": 32,
    "shortlisted": false,
    "name": "MCKEAGUE MORGAN & COMPANY LTD",
    "tradingName": "McKeague Morgan & Company",
@@ -3702,7 +3606,7 @@
   {
    "slug": "mcilveen-howard",
    "key": "NI044849",
-   "rank": 34,
+   "rank": 33,
    "shortlisted": false,
    "name": "MCILVEEN HOWARD LIMITED",
    "tradingName": "McIlveen Howard",
@@ -3792,118 +3696,9 @@
    "headline": "41 Belfast companies are tied to it on the register: 17 in Capzy’s industries, 11 already borrowing."
   },
   {
-   "slug": "tc-audit-ireland",
-   "key": "NI059660",
-   "rank": 35,
-   "shortlisted": false,
-   "name": "TC AUDIT IRELAND LIMITED",
-   "tradingName": "TC Audit Ireland",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "ALFRED HOUSE",
-    "19 ALFRED STREET",
-    "BT2 8EQ"
-   ],
-   "district": "BT2",
-   "score": 63.1,
-   "stability": 0,
-   "book": {
-    "active": 71,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 71
-    },
-    "fit": 21,
-    "borrowing": 11,
-    "newBusinesses": 8,
-    "confidenceLevel": "medium",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 22,
-      "borrowing": 2
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 17,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 11,
-      "borrowing": 4
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
-      "borrowing": 2
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 1
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "71 Belfast companies are tied to it on the register: 21 in Capzy’s industries, 11 already borrowing."
-  },
-  {
    "slug": "moore-braniff",
    "key": "moore-braniff",
-   "rank": 36,
+   "rank": 34,
    "shortlisted": false,
    "name": "MOORE BRANIFF",
    "tradingName": "Moore Braniff",
@@ -4002,7 +3797,7 @@
   {
    "slug": "rbca",
    "key": "NI648325",
-   "rank": 37,
+   "rank": 35,
    "shortlisted": false,
    "name": "RBCA LIMITED",
    "tradingName": "Rbca",
@@ -4100,7 +3895,7 @@
   {
    "slug": "hill-vellacott-chartered-accountants-chamber-of-commerce-house",
    "key": "hill-vellacott-chartered-accountants-chamber-of-commerce-house",
-   "rank": 38,
+   "rank": 36,
    "shortlisted": false,
    "name": "HILL VELLACOTT CHARTERED ACCOUNTANTS CHAMBER OF COMMERCE HOUSE",
    "tradingName": "Hill Vellacott Chartered Accountants Chamber of Commerce House",
@@ -4203,7 +3998,7 @@
   {
    "slug": "mccrory-co-chartered-accountants",
    "key": "NI039544",
-   "rank": 39,
+   "rank": 37,
    "shortlisted": false,
    "name": "MCCRORY & CO CHARTERED ACCOUNTANTS LTD",
    "tradingName": "McCrory & Co Chartered Accountants",
@@ -4301,7 +4096,7 @@
   {
    "slug": "cleaver-black",
    "key": "cleaver-black",
-   "rank": 40,
+   "rank": 38,
    "shortlisted": false,
    "name": "CLEAVER BLACK",
    "tradingName": "Cleaver Black",
@@ -4400,7 +4195,7 @@
   {
    "slug": "hedi-lee-services-uk",
    "key": "12775902",
-   "rank": 41,
+   "rank": 39,
    "shortlisted": false,
    "name": "HEDI LEE SERVICES UK LIMITED",
    "tradingName": "Hedi Lee Services UK",
@@ -4460,7 +4255,7 @@
   {
    "slug": "miscampbell-bethel-ca",
    "key": "NI687454",
-   "rank": 42,
+   "rank": 40,
    "shortlisted": false,
    "name": "MISCAMPBELL BETHEL CA LIMITED",
    "tradingName": "Miscampbell Bethel CA",
@@ -4550,7 +4345,7 @@
   {
    "slug": "baxterworld",
    "key": "NI608411",
-   "rank": 43,
+   "rank": 41,
    "shortlisted": false,
    "name": "BAXTERWORLD LIMITED",
    "tradingName": "Baxterworld",
@@ -4649,7 +4444,7 @@
   {
    "slug": "allen-fleming-ca",
    "key": "NI664040",
-   "rank": 44,
+   "rank": 42,
    "shortlisted": false,
    "name": "ALLEN FLEMING CA LIMITED",
    "tradingName": "Allen Fleming CA",
@@ -4754,7 +4549,7 @@
   {
    "slug": "finegan-gibson",
    "key": "NI613810",
-   "rank": 45,
+   "rank": 43,
    "shortlisted": false,
    "name": "FINEGAN GIBSON LTD",
    "tradingName": "Finegan Gibson",
@@ -4847,7 +4642,7 @@
   {
    "slug": "errigal-accountants",
    "key": "NI699139",
-   "rank": 46,
+   "rank": 44,
    "shortlisted": false,
    "name": "ERRIGAL ACCOUNTANTS LTD",
    "tradingName": "Errigal Accountants",
@@ -4950,7 +4745,7 @@
   {
    "slug": "rathmore-house",
    "key": "rathmore-house",
-   "rank": 47,
+   "rank": 45,
    "shortlisted": false,
    "name": "RATHMORE HOUSE LTD",
    "tradingName": "Rathmore House",
@@ -5031,7 +4826,7 @@
   {
    "slug": "h-downey-and-company",
    "key": "h-downey-and-company",
-   "rank": 48,
+   "rank": 46,
    "shortlisted": false,
    "name": "H DOWNEY AND COMPANY",
    "tradingName": "H Downey and Company",
@@ -5117,7 +4912,7 @@
   {
    "slug": "time-is",
    "key": "09980911",
-   "rank": 49,
+   "rank": 47,
    "shortlisted": false,
    "name": "TIME IS LTD",
    "tradingName": "Time Is",
@@ -5198,7 +4993,7 @@
   {
    "slug": "noel-conn-company",
    "key": "NI044426",
-   "rank": 50,
+   "rank": 48,
    "shortlisted": false,
    "name": "NOEL CONN & COMPANY LIMITED",
    "tradingName": "Noel Conn & Company",
@@ -5286,6 +5081,175 @@
     "label": "Business loans"
    },
    "headline": "24 Belfast companies are tied to it on the register: 9 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "m-glover-co",
+   "key": "m-glover-co",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "M GLOVER & CO",
+   "tradingName": "M Glover & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAI"
+   ],
+   "address": [
+    "3 SHREWSBURY GARDENS",
+    "BT9 6PJ"
+   ],
+   "district": "BT9",
+   "score": 51.3,
+   "stability": 0,
+   "book": {
+    "active": 24,
+    "links": {
+     "verified": 16,
+     "named": 1,
+     "address": 7
+    },
+    "fit": 15,
+    "borrowing": 4,
+    "newBusinesses": 4,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "24 Belfast companies are tied to it on the register: 15 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "joseph-quinn",
+   "key": "joseph-quinn",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "JOSEPH QUINN",
+   "tradingName": "Joseph Quinn",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [],
+   "district": null,
+   "score": 50.8,
+   "stability": 0,
+   "book": {
+    "active": 38,
+    "links": {
+     "verified": 38,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 19,
+    "borrowing": 2,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "38 Belfast companies are tied to it on the register: 19 in Capzy’s industries, 2 already borrowing."
   }
  ],
  "setAside": [
@@ -5837,12 +5801,12 @@
    "reason": "mostly-elsewhere"
   },
   {
-   "provider": "LYNN, DRAKE & CO. LIMITED",
+   "provider": "EASTSIDE ACCOUNTANCY SERVICES",
    "supervisoryBodies": [
-    "Institute of Chartered Accountants in Ireland (ICAI)"
+    "HMRC"
    ],
    "companiesInCity": 11,
-   "companiesNationally": 111,
+   "companiesNationally": 31,
    "reason": "mostly-elsewhere"
   }
  ],
@@ -5852,42 +5816,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 5115,
+    "checked": 5008,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 5115,
+    "checked": 5008,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 5115,
+    "checked": 5008,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 5115,
+    "checked": 5008,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 5115,
+    "checked": 5008,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 5115,
+    "checked": 5008,
     "failures": 0,
     "examples": []
    },
@@ -5915,7 +5879,7 @@
    {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 67,
+    "checked": 64,
     "failures": 0,
     "examples": []
    },

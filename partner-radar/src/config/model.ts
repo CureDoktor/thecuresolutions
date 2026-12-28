@@ -46,6 +46,13 @@ export const MODEL = {
      */
     verifiedCoverage: 0.5,
     verifiedCoverageMinCompanies: 20,
+    /**
+     * An address this busy where no company states a link to the practice (none verified
+     * through it, none writes its name) is read as the practice's only on evidence that
+     * points at this practice in particular. A small accountancy company registered at a
+     * larger firm's office would otherwise be handed the whole building.
+     */
+    unlinkedBusyMin: 30,
     /** A provider with no company record in the city is local when this share of the companies it verified is in the city. */
     localProviderShare: 0.5,
     /** A "c/o" naming this many companies, and this share of the address, makes the link explicit. */

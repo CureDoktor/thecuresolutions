@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T10:31:50.571Z",
+ "generatedAt": "2026-12-28T11:38:53.023Z",
  "city": {
   "slug": "glasgow",
   "name": "Glasgow",
@@ -122,10 +122,10 @@
   "areaCompanies": 83433,
   "cityCompanies": 79671,
   "accountancyEntries": 727,
-  "practices": 721,
-  "practicesWithBook": 408,
+  "practices": 727,
+  "practicesWithBook": 399,
   "companiesWithVerifiedOwner": 16069,
-  "companiesVerifiedByPractices": 10807
+  "companiesVerifiedByPractices": 10803
  },
  "practices": [
   {
@@ -1072,7 +1072,7 @@
    ],
    "district": "G2",
    "score": 87.1,
-   "stability": 0.99,
+   "stability": 0.998,
    "book": {
     "active": 516,
     "links": {
@@ -1618,111 +1618,9 @@
    "headline": "305 Glasgow companies are tied to it on the register: 166 in Capzy’s industries, 22 already borrowing."
   },
   {
-   "slug": "ogilvie-munro-corporate-finance",
-   "key": "SC226791",
-   "rank": 14,
-   "shortlisted": true,
-   "name": "OGILVIE MUNRO CORPORATE FINANCE LIMITED",
-   "tradingName": "Ogilvie Munro Corporate Finance",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "14 NEWTON PLACE",
-    "G3 7PY"
-   ],
-   "district": "G3",
-   "score": 83.5,
-   "stability": 1,
-   "book": {
-    "active": 256,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 256
-    },
-    "fit": 102,
-    "borrowing": 41,
-    "newBusinesses": 66,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 60,
-      "borrowing": 27
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 51,
-      "borrowing": 3
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 43,
-      "borrowing": 3
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 34,
-      "borrowing": 3
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 28,
-      "borrowing": 4
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 10,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 9,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 7,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 2,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "256 Glasgow companies are tied to it on the register: 102 in Capzy’s industries, 41 already borrowing."
-  },
-  {
    "slug": "mclay-mcalister-mcgibbon",
    "key": "SO300796",
-   "rank": 15,
+   "rank": 14,
    "shortlisted": true,
    "name": "MCLAY MCALISTER & MCGIBBON LLP",
    "tradingName": "McLay McAlister & McGibbon",
@@ -1832,7 +1730,7 @@
   {
    "slug": "curle-co-scotland",
    "key": "SC766122",
-   "rank": 16,
+   "rank": 15,
    "shortlisted": true,
    "name": "CURLE & CO (SCOTLAND) LTD",
    "tradingName": "Curle & Co (Scotland)",
@@ -1847,7 +1745,7 @@
    ],
    "district": "G65",
    "score": 82.1,
-   "stability": 0.765,
+   "stability": 0.85,
    "book": {
     "active": 380,
     "links": {
@@ -1949,7 +1847,7 @@
   {
    "slug": "armstrong-watson-scotland",
    "key": "SC735788",
-   "rank": 17,
+   "rank": 16,
    "shortlisted": true,
    "name": "ARMSTRONG WATSON (SCOTLAND) LIMITED",
    "tradingName": "Armstrong Watson (Scotland)",
@@ -1964,7 +1862,7 @@
    ],
    "district": "G41",
    "score": 81.4,
-   "stability": 0.618,
+   "stability": 0.665,
    "book": {
     "active": 362,
     "links": {
@@ -2060,7 +1958,7 @@
   {
    "slug": "a-and-a-accounting",
    "key": "SC199199",
-   "rank": 18,
+   "rank": 17,
    "shortlisted": true,
    "name": "A AND A ACCOUNTING LTD.",
    "tradingName": "A and A Accounting",
@@ -2074,7 +1972,7 @@
    ],
    "district": "G3",
    "score": 80.9,
-   "stability": 0.897,
+   "stability": 0.965,
    "book": {
     "active": 214,
     "links": {
@@ -2164,7 +2062,7 @@
   {
    "slug": "accelerate-accountants",
    "key": "SC649401",
-   "rank": 19,
+   "rank": 18,
    "shortlisted": true,
    "name": "ACCELERATE ACCOUNTANTS LTD",
    "tradingName": "Accelerate Accountants",
@@ -2177,7 +2075,7 @@
    ],
    "district": "G1",
    "score": 80.9,
-   "stability": 0.66,
+   "stability": 0.752,
    "book": {
     "active": 277,
     "links": {
@@ -2267,7 +2165,7 @@
   {
    "slug": "key-professional-partnership",
    "key": "SC407164",
-   "rank": 20,
+   "rank": 19,
    "shortlisted": true,
    "name": "KEY PROFESSIONAL PARTNERSHIP LTD",
    "tradingName": "Key Professional Partnership",
@@ -2282,7 +2180,7 @@
    ],
    "district": "G5",
    "score": 80.7,
-   "stability": 0.912,
+   "stability": 0.993,
    "book": {
     "active": 231,
     "links": {
@@ -2384,8 +2282,8 @@
   {
    "slug": "thp-glasgow",
    "key": "SC596861",
-   "rank": 21,
-   "shortlisted": false,
+   "rank": 20,
+   "shortlisted": true,
    "name": "THP GLASGOW LIMITED",
    "tradingName": "THP Glasgow",
    "hasCompanyRecord": true,
@@ -2398,7 +2296,7 @@
    ],
    "district": "G3",
    "score": 80.2,
-   "stability": 0.393,
+   "stability": 0.797,
    "book": {
     "active": 369,
     "links": {
@@ -2494,7 +2392,7 @@
   {
    "slug": "dains-accountants-scotland",
    "key": "SC461079",
-   "rank": 22,
+   "rank": 21,
    "shortlisted": false,
    "name": "DAINS ACCOUNTANTS (SCOTLAND) LIMITED",
    "tradingName": "Dains Accountants (Scotland)",
@@ -2509,7 +2407,7 @@
    ],
    "district": "G2",
    "score": 80,
-   "stability": 0.44,
+   "stability": 0.512,
    "book": {
     "active": 200,
     "links": {
@@ -2599,7 +2497,7 @@
   {
    "slug": "business-edge-solutions",
    "key": "SC483458",
-   "rank": 23,
+   "rank": 22,
    "shortlisted": false,
    "name": "BUSINESS EDGE SOLUTIONS LTD",
    "tradingName": "Business Edge Solutions",
@@ -2613,7 +2511,7 @@
    ],
    "district": "G51",
    "score": 78.7,
-   "stability": 0.25,
+   "stability": 0.338,
    "book": {
     "active": 205,
     "links": {
@@ -2709,7 +2607,7 @@
   {
    "slug": "khokhar-mcadam",
    "key": "SC427256",
-   "rank": 24,
+   "rank": 23,
    "shortlisted": false,
    "name": "KHOKHAR MCADAM LTD",
    "tradingName": "Khokhar McAdam",
@@ -2723,7 +2621,7 @@
    ],
    "district": "G4",
    "score": 77.2,
-   "stability": 0,
+   "stability": 0.018,
    "book": {
     "active": 165,
     "links": {
@@ -2807,7 +2705,7 @@
   {
    "slug": "gilliland-company",
    "key": "gilliland-company",
-   "rank": 25,
+   "rank": 24,
    "shortlisted": false,
    "name": "GILLILAND & COMPANY",
    "tradingName": "Gilliland & Company",
@@ -2821,7 +2719,7 @@
    ],
    "district": "G2",
    "score": 76.7,
-   "stability": 0.055,
+   "stability": 0.07,
    "book": {
     "active": 254,
     "links": {
@@ -2917,7 +2815,7 @@
   {
    "slug": "avid-accountants",
    "key": "SC463459",
-   "rank": 26,
+   "rank": 25,
    "shortlisted": false,
    "name": "AVID ACCOUNTANTS LTD",
    "tradingName": "Avid Accountants",
@@ -2931,7 +2829,7 @@
    ],
    "district": "G2",
    "score": 76,
-   "stability": 0.02,
+   "stability": 0.043,
    "book": {
     "active": 221,
     "links": {
@@ -3027,7 +2925,7 @@
   {
    "slug": "haris-co-uk",
    "key": "SC260778",
-   "rank": 27,
+   "rank": 26,
    "shortlisted": false,
    "name": "HARIS & CO (UK) LTD.",
    "tradingName": "Haris & Co (UK)",
@@ -3131,7 +3029,7 @@
   {
    "slug": "oak-accountancy-solutions",
    "key": "SC396479",
-   "rank": 28,
+   "rank": 27,
    "shortlisted": false,
    "name": "OAK ACCOUNTANCY SOLUTIONS LTD",
    "tradingName": "Oak Accountancy Solutions",
@@ -3242,7 +3140,7 @@
   {
    "slug": "pmb-taxation-services",
    "key": "SC247712",
-   "rank": 29,
+   "rank": 28,
    "shortlisted": false,
    "name": "PMB TAXATION SERVICES LIMITED",
    "tradingName": "PMB Taxation Services",
@@ -3341,7 +3239,7 @@
   {
    "slug": "wbg-services",
    "key": "SO301911",
-   "rank": 30,
+   "rank": 29,
    "shortlisted": false,
    "name": "WBG SERVICES LLP",
    "tradingName": "WBG Services",
@@ -3445,7 +3343,7 @@
   {
    "slug": "nelson-gilmour-smith",
    "key": "SC412217",
-   "rank": 31,
+   "rank": 30,
    "shortlisted": false,
    "name": "NELSON GILMOUR SMITH LIMITED",
    "tradingName": "Nelson Gilmour Smith",
@@ -3562,7 +3460,7 @@
   {
    "slug": "burgoyne-carey-chartered-accountants",
    "key": "burgoyne-carey-chartered-accountants",
-   "rank": 32,
+   "rank": 31,
    "shortlisted": false,
    "name": "BURGOYNE CAREY CHARTERED ACCOUNTANTS",
    "tradingName": "Burgoyne Carey Chartered Accountants",
@@ -3672,7 +3570,7 @@
   {
    "slug": "kilbryde-accounting-and-taxation-services",
    "key": "SC455656",
-   "rank": 33,
+   "rank": 32,
    "shortlisted": false,
    "name": "KILBRYDE ACCOUNTING AND TAXATION SERVICES LTD.",
    "tradingName": "Kilbryde Accounting and Taxation Services",
@@ -3781,7 +3679,7 @@
   {
    "slug": "clarity-accounting-scotland",
    "key": "SC758900",
-   "rank": 34,
+   "rank": 33,
    "shortlisted": false,
    "name": "CLARITY ACCOUNTING (SCOTLAND) LIMITED",
    "tradingName": "Clarity Accounting (Scotland)",
@@ -3897,7 +3795,7 @@
   {
    "slug": "robertson-craig",
    "key": "SO307688",
-   "rank": 35,
+   "rank": 34,
    "shortlisted": false,
    "name": "ROBERTSON CRAIG LLP",
    "tradingName": "Robertson Craig",
@@ -4013,7 +3911,7 @@
   {
    "slug": "thomas-barrie-co",
    "key": "SO302635",
-   "rank": 36,
+   "rank": 35,
    "shortlisted": false,
    "name": "THOMAS BARRIE & CO. LLP",
    "tradingName": "Thomas Barrie & Co.",
@@ -4123,7 +4021,7 @@
   {
    "slug": "hawthorn-tax",
    "key": "SC712744",
-   "rank": 37,
+   "rank": 36,
    "shortlisted": false,
    "name": "HAWTHORN TAX LTD",
    "tradingName": "Hawthorn Tax",
@@ -4227,7 +4125,7 @@
   {
    "slug": "dm-mcnaught-co",
    "key": "SC318943",
-   "rank": 38,
+   "rank": 37,
    "shortlisted": false,
    "name": "DM MCNAUGHT & CO LTD.",
    "tradingName": "DM McNaught & Co",
@@ -4329,7 +4227,7 @@
   {
    "slug": "narplan",
    "key": "SO302526",
-   "rank": 39,
+   "rank": 38,
    "shortlisted": false,
    "name": "NARPLAN LLP",
    "tradingName": "Narplan",
@@ -4434,7 +4332,7 @@
   {
    "slug": "gerber-landa-gee",
    "key": "SC585518",
-   "rank": 40,
+   "rank": 39,
    "shortlisted": false,
    "name": "GERBER LANDA & GEE LIMITED",
    "tradingName": "Gerber Landa & GEE",
@@ -4539,7 +4437,7 @@
   {
    "slug": "n-k-accounts",
    "key": "SC461582",
-   "rank": 41,
+   "rank": 40,
    "shortlisted": false,
    "name": "N K ACCOUNTS LTD",
    "tradingName": "N K Accounts",
@@ -4650,7 +4548,7 @@
   {
    "slug": "t-b-dunn-co",
    "key": "t-b-dunn-co",
-   "rank": 42,
+   "rank": 41,
    "shortlisted": false,
    "name": "T B DUNN & CO",
    "tradingName": "T B Dunn & Co",
@@ -4755,7 +4653,7 @@
   {
    "slug": "gondal-yousaf-co",
    "key": "SC727035",
-   "rank": 43,
+   "rank": 42,
    "shortlisted": false,
    "name": "GONDAL YOUSAF & CO LTD",
    "tradingName": "Gondal Yousaf & Co",
@@ -4847,7 +4745,7 @@
   {
    "slug": "k-malik-co",
    "key": "SC203159",
-   "rank": 44,
+   "rank": 43,
    "shortlisted": false,
    "name": "K. MALIK & CO LTD.",
    "tradingName": "K. Malik & Co",
@@ -4957,7 +4855,7 @@
   {
    "slug": "independent-accountants-in-scotland",
    "key": "SC267054",
-   "rank": 45,
+   "rank": 44,
    "shortlisted": false,
    "name": "INDEPENDENT ACCOUNTANTS IN SCOTLAND LIMITED",
    "tradingName": "Independent Accountants in Scotland",
@@ -5060,7 +4958,7 @@
   {
    "slug": "kerr-accountancy-glasgow",
    "key": "SC694254",
-   "rank": 46,
+   "rank": 45,
    "shortlisted": false,
    "name": "KERR ACCOUNTANCY (GLASGOW) LIMITED",
    "tradingName": "Kerr Accountancy (Glasgow)",
@@ -5165,7 +5063,7 @@
   {
    "slug": "borland-co",
    "key": "SC391842",
-   "rank": 47,
+   "rank": 46,
    "shortlisted": false,
    "name": "BORLAND & CO LIMITED",
    "tradingName": "Borland & Co",
@@ -5261,7 +5159,7 @@
   {
    "slug": "amins-consultancy",
    "key": "SC453032",
-   "rank": 48,
+   "rank": 47,
    "shortlisted": false,
    "name": "AMIN'S CONSULTANCY LTD",
    "tradingName": "Amin's Consultancy",
@@ -5365,7 +5263,7 @@
   {
    "slug": "taxkings",
    "key": "SC346205",
-   "rank": 49,
+   "rank": 48,
    "shortlisted": false,
    "name": "TAXKINGS LIMITED",
    "tradingName": "Taxkings",
@@ -5468,7 +5366,7 @@
   {
    "slug": "ro5-accountants",
    "key": "SC717863",
-   "rank": 50,
+   "rank": 49,
    "shortlisted": false,
    "name": "RO5 ACCOUNTANTS LIMITED",
    "tradingName": "RO5 Accountants",
@@ -5567,6 +5465,108 @@
     "label": "Asset finance"
    },
    "headline": "77 Glasgow companies are tied to it on the register: 34 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "callanders",
+   "key": "SC273437",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "CALLANDERS LIMITED",
+   "tradingName": "Callanders",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "4 ROYAL CRESCENT",
+    "G3 7SL"
+   ],
+   "district": "G3",
+   "score": 66.5,
+   "stability": 0,
+   "book": {
+    "active": 80,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 80
+    },
+    "fit": 32,
+    "borrowing": 15,
+    "newBusinesses": 15,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 25,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 10,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "80 Glasgow companies are tied to it on the register: 32 in Capzy’s industries, 15 already borrowing."
   }
  ],
  "setAside": [
@@ -6121,42 +6121,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 13560,
+    "checked": 13384,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 13560,
+    "checked": 13384,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 13560,
+    "checked": 13384,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 13560,
+    "checked": 13384,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 13560,
+    "checked": 13384,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 13560,
+    "checked": 13384,
     "failures": 0,
     "examples": []
    },

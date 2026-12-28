@@ -24,6 +24,9 @@ function fakeBackend(options: { members?: Member[] } = {}) {
     async signOut() {
       report(null);
     },
+    async accessToken() {
+      return null;
+    },
     async members() {
       return options.members ?? [ana, ben];
     },
@@ -250,6 +253,7 @@ describe('signing in with a username', () => {
         seen.push(email);
       },
       async signOut() {},
+      accessToken: async () => null,
       members: async () => [],
       city: async () => ({ tracking: [], notes: [] }),
       saveTracking: unused,

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T10:32:03.399Z",
+ "generatedAt": "2026-12-28T11:39:08.681Z",
  "city": {
   "slug": "nottingham",
   "name": "Nottingham",
@@ -128,8 +128,8 @@
   "areaCompanies": 70828,
   "cityCompanies": 49260,
   "accountancyEntries": 467,
-  "practices": 453,
-  "practicesWithBook": 277,
+  "practices": 458,
+  "practicesWithBook": 271,
   "companiesWithVerifiedOwner": 9051,
   "companiesVerifiedByPractices": 4976
  },
@@ -2706,118 +2706,9 @@
    "headline": "243 Nottingham companies are tied to it on the register: 158 in Capzy’s industries, 29 already borrowing."
   },
   {
-   "slug": "hicloud-accounting",
-   "key": "11475884",
-   "rank": 24,
-   "shortlisted": false,
-   "name": "HICLOUD ACCOUNTING LIMITED",
-   "tradingName": "Hicloud Accounting",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "UNIT 7 LANDMERE LANE",
-    "EDWALTON",
-    "NG12 4DG"
-   ],
-   "district": "NG12",
-   "score": 78.3,
-   "stability": 0,
-   "book": {
-    "active": 152,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 152
-    },
-    "fit": 78,
-    "borrowing": 19,
-    "newBusinesses": 14,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 48,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 24,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 23,
-      "borrowing": 15
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 15,
-      "borrowing": 2
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 12,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 10,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 6,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "152 Nottingham companies are tied to it on the register: 78 in Capzy’s industries, 19 already borrowing."
-  },
-  {
    "slug": "jta-accountants",
    "key": "10923422",
-   "rank": 25,
+   "rank": 24,
    "shortlisted": false,
    "name": "JTA ACCOUNTANTS LIMITED",
    "tradingName": "JTA Accountants",
@@ -2922,7 +2813,7 @@
   {
    "slug": "newtons-accountants",
    "key": "03652939",
-   "rank": 26,
+   "rank": 25,
    "shortlisted": false,
    "name": "NEWTONS ACCOUNTANTS LIMITED",
    "tradingName": "Newtons Accountants",
@@ -3026,7 +2917,7 @@
   {
    "slug": "cramar",
    "key": "04204684",
-   "rank": 27,
+   "rank": 26,
    "shortlisted": false,
    "name": "CRAMAR LIMITED",
    "tradingName": "Cramar",
@@ -3137,7 +3028,7 @@
   {
    "slug": "blake-landa-co",
    "key": "06918137",
-   "rank": 28,
+   "rank": 27,
    "shortlisted": false,
    "name": "BLAKE LANDA & CO LIMITED",
    "tradingName": "Blake Landa & Co",
@@ -3240,7 +3131,7 @@
   {
    "slug": "p-j-hamson-co",
    "key": "05405924",
-   "rank": 29,
+   "rank": 28,
    "shortlisted": false,
    "name": "P J HAMSON & CO. LIMITED",
    "tradingName": "P J Hamson & Co.",
@@ -3339,7 +3230,7 @@
   {
    "slug": "evans-accountants",
    "key": "04072462",
-   "rank": 30,
+   "rank": 29,
    "shortlisted": false,
    "name": "EVANS ACCOUNTANTS LIMITED",
    "tradingName": "Evans Accountants",
@@ -3450,7 +3341,7 @@
   {
    "slug": "wright-vigar",
    "key": "04521280",
-   "rank": 31,
+   "rank": 30,
    "shortlisted": false,
    "name": "WRIGHT VIGAR LIMITED",
    "tradingName": "Wright Vigar",
@@ -3567,7 +3458,7 @@
   {
    "slug": "d-k-rumsby-co",
    "key": "03941558",
-   "rank": 32,
+   "rank": 31,
    "shortlisted": false,
    "name": "D.K. RUMSBY & CO LIMITED",
    "tradingName": "D.K. Rumsby & Co",
@@ -3672,7 +3563,7 @@
   {
    "slug": "girlings-co-accountants",
    "key": "17073543",
-   "rank": 33,
+   "rank": 32,
    "shortlisted": false,
    "name": "GIRLINGS & CO ACCOUNTANTS LTD",
    "tradingName": "Girlings & Co Accountants",
@@ -3789,7 +3680,7 @@
   {
    "slug": "harrisons-accounting-services",
    "key": "04549935",
-   "rank": 34,
+   "rank": 33,
    "shortlisted": false,
    "name": "HARRISONS ACCOUNTING SERVICES LIMITED",
    "tradingName": "Harrisons Accounting Services",
@@ -3894,7 +3785,7 @@
   {
    "slug": "lemans",
    "key": "lemans",
-   "rank": 35,
+   "rank": 34,
    "shortlisted": false,
    "name": "LEMANS",
    "tradingName": "Lemans",
@@ -4004,7 +3895,7 @@
   {
    "slug": "keith-willis-associates",
    "key": "03159651",
-   "rank": 36,
+   "rank": 35,
    "shortlisted": false,
    "name": "KEITH WILLIS ASSOCIATES LIMITED",
    "tradingName": "Keith Willis Associates",
@@ -4114,7 +4005,7 @@
   {
    "slug": "bexons-accountants",
    "key": "07221131",
-   "rank": 37,
+   "rank": 36,
    "shortlisted": false,
    "name": "BEXONS ACCOUNTANTS LIMITED",
    "tradingName": "Bexons Accountants",
@@ -4219,7 +4110,7 @@
   {
    "slug": "coalesco-accountants",
    "key": "05460026",
-   "rank": 38,
+   "rank": 37,
    "shortlisted": false,
    "name": "COALESCO ACCOUNTANTS LIMITED",
    "tradingName": "Coalesco Accountants",
@@ -4327,7 +4218,7 @@
   {
    "slug": "ash-accounting-bingham",
    "key": "10085910",
-   "rank": 39,
+   "rank": 38,
    "shortlisted": false,
    "name": "ASH ACCOUNTING (BINGHAM) LIMITED",
    "tradingName": "ASH Accounting (Bingham)",
@@ -4424,7 +4315,7 @@
   {
    "slug": "global-payroll-services",
    "key": "04096543",
-   "rank": 40,
+   "rank": 39,
    "shortlisted": false,
    "name": "GLOBAL PAYROLL SERVICES LTD",
    "tradingName": "Global Payroll Services",
@@ -4513,6 +4404,115 @@
     "label": "Business loans"
    },
    "headline": "184 Nottingham companies are tied to it on the register: 86 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "hicloud-accounting",
+   "key": "11475884",
+   "rank": 40,
+   "shortlisted": false,
+   "name": "HICLOUD ACCOUNTING LIMITED",
+   "tradingName": "Hicloud Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "UNIT 7 LANDMERE LANE",
+    "EDWALTON",
+    "NG12 4DG"
+   ],
+   "district": "NG12",
+   "score": 73.7,
+   "stability": 0,
+   "book": {
+    "active": 152,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 152
+    },
+    "fit": 78,
+    "borrowing": 19,
+    "newBusinesses": 14,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 48,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 24,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 23,
+      "borrowing": 15
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "152 Nottingham companies are tied to it on the register: 78 in Capzy’s industries, 19 already borrowing."
   },
   {
    "slug": "smiths-bookeeping-accountancy-services",
@@ -5133,106 +5133,9 @@
    "headline": "70 Nottingham companies are tied to it on the register: 31 in Capzy’s industries, 10 already borrowing."
   },
   {
-   "slug": "9ine-accounting",
-   "key": "05186723",
-   "rank": 47,
-   "shortlisted": false,
-   "name": "9INE ACCOUNTING LIMITED",
-   "tradingName": "9INE Accounting",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "76 BRIDGFORD ROAD",
-    "WEST BRIDGFORD",
-    "NG2 6AX"
-   ],
-   "district": "NG2",
-   "score": 67.1,
-   "stability": 0,
-   "book": {
-    "active": 81,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 81
-    },
-    "fit": 30,
-    "borrowing": 10,
-    "newBusinesses": 10,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 21,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 14,
-      "borrowing": 7
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 13,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 12,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "81 Nottingham companies are tied to it on the register: 30 in Capzy’s industries, 10 already borrowing."
-  },
-  {
    "slug": "solutions-accountants-and-financial-services",
    "key": "07963164",
-   "rank": 48,
+   "rank": 47,
    "shortlisted": false,
    "name": "SOLUTIONS ACCOUNTANTS AND FINANCIAL SERVICES LTD",
    "tradingName": "Solutions Accountants and Financial Services",
@@ -5334,7 +5237,7 @@
   {
    "slug": "immediate-accounting-solutions",
    "key": "09890538",
-   "rank": 49,
+   "rank": 48,
    "shortlisted": false,
    "name": "IMMEDIATE ACCOUNTING SOLUTIONS LIMITED",
    "tradingName": "Immediate Accounting Solutions",
@@ -5436,7 +5339,7 @@
   {
    "slug": "gregory-priestley-stewart",
    "key": "03692298",
-   "rank": 50,
+   "rank": 49,
    "shortlisted": false,
    "name": "GREGORY PRIESTLEY & STEWART LIMITED",
    "tradingName": "Gregory Priestley & Stewart",
@@ -5531,6 +5434,99 @@
     "label": "Asset finance"
    },
    "headline": "60 Nottingham companies are tied to it on the register: 33 in Capzy’s industries, 16 already borrowing."
+  },
+  {
+   "slug": "m-ahmed-co-accountants",
+   "key": "13090947",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "M AHMED & CO ACCOUNTANTS LTD",
+   "tradingName": "M Ahmed & Co Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "83 PARK ROAD",
+    "BEESTON",
+    "NG9 4DE"
+   ],
+   "district": "NG9",
+   "score": 65.8,
+   "stability": 0,
+   "book": {
+    "active": 63,
+    "links": {
+     "verified": 51,
+     "named": 0,
+     "address": 12
+    },
+    "fit": 31,
+    "borrowing": 7,
+    "newBusinesses": 15,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 13,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "63 Nottingham companies are tied to it on the register: 31 in Capzy’s industries, 7 already borrowing."
   }
  ],
  "setAside": [
@@ -5999,42 +5995,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 9813,
+    "checked": 9795,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 9813,
+    "checked": 9795,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 9813,
+    "checked": 9795,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 9813,
+    "checked": 9795,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 9813,
+    "checked": 9795,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 9813,
+    "checked": 9795,
     "failures": 0,
     "examples": []
    },

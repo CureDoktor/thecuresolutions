@@ -110,6 +110,11 @@ export class TeamStore {
     await this.backend?.signOut();
   }
 
+  /** The signed-in person's token, to send to this site's own server. */
+  async accessToken(): Promise<string | null> {
+    return (await this.backend?.accessToken()) ?? null;
+  }
+
   /** Keeps a city's tracking loaded and live while something on screen needs it. Returns a function to stop. */
   watch(city: string): () => void {
     const entry = this.watched.get(city) ?? { count: 0, stop: null };

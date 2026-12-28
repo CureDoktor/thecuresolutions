@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { RunCities } from '@/components/RunCities';
 import { AccountMenu } from '@/components/team/AccountMenu';
+import { listCatalogue } from '@/server/catalogue';
 import { listCities } from '@/server/repository';
 import { formatDate, formatNumber } from './format';
 import styles from './page.module.css';
@@ -9,7 +11,9 @@ export const metadata: Metadata = { title: 'Cities' };
 
 /** The front page: every city that has a published run. Choosing one opens its list. */
 export default async function CitiesPage() {
-  const cities = await listCities();
+  const [cities, catalogue] = await Promise.all([listCities(), listCatalogue()]);
+  const published = new Set(cities.map((c) => c.slug));
+  const notRun = catalogue.filter((c) => !published.has(c.slug)).map((c) => ({ slug: c.slug, name: c.name, areas: c.postcodeAreas.join(', ') }));
   const snapshot = cities[0]?.snapshotDate;
 
   return (
@@ -70,9 +74,11 @@ export default async function CitiesPage() {
           Every list passed the automatic checks against the register rows it was built from. The last column is how many places, from the top, were then
           compared one by one with the live Companies House site: name, status, postcode and owners.
         </p>
+        <RunCities cities={notRun} />
+
         <p className={styles.note}>
-          A city is added by describing it in four lines and running the pipeline; the method page of any city explains how. The cities here are the ones
-          somebody has chosen to run, not the only ones that can be.
+          A city is four lines in a file: its name, its post town and its postcode area. Its districts are worked out from the register, and its list is
+          unreviewed until somebody compares it with the live site.
         </p>
       </main>
     </div>

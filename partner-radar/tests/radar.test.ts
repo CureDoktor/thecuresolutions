@@ -116,6 +116,34 @@ describe('reading an address as a client list', () => {
     expect(harbour.footprint.links).toEqual({ verified: 46, named: 0, address: 0 });
   });
 
+  it('does not hand a busy address to a practice that no company there states a link to', () => {
+    const at = { line1: 'Park House', line2: '37 Clarence Street', postcode: 'L1 2AB' };
+    const firm = company({ name: 'HARBOUR BOOKKEEPING LIMITED', sicCodes: ['69202'], address: at });
+    const others = times(60, (i) => company({ address: at, accounts: { category: i % 2 ? 'MICRO ENTITY' : 'TOTAL EXEMPTION FULL' } }));
+    const result = radar([firm, ...others]);
+    expect(result.ranked.find((c) => c.name === 'HARBOUR BOOKKEEPING LIMITED')?.footprint.active ?? 0).toBe(0);
+
+    // A suite is held by one occupier, so the same crowd in a suite is still read as the practice's...
+    const suite = { line1: 'Suite 4, Park House', line2: '37 Clarence Street', postcode: 'L1 2AB' };
+    const inSuite = company({ name: 'HARBOUR BOOKKEEPING LIMITED', sicCodes: ['69202'], address: suite });
+    const suiteCompanies = times(60, (i) => company({ address: suite, accounts: { category: i % 2 ? 'MICRO ENTITY' : 'TOTAL EXEMPTION FULL' } }));
+    expect(practiceNamed(radar([inSuite, ...suiteCompanies]), 'HARBOUR BOOKKEEPING LIMITED').footprint.links.address).toBe(60);
+
+    // ...unless one of them says whose office it is.
+    const tenant = company({ address: { ...suite, careOf: 'Torr Waterfield' } });
+    expect(radar([inSuite, tenant, ...suiteCompanies]).ranked.find((c) => c.name === 'HARBOUR BOOKKEEPING LIMITED')?.footprint.active ?? 0).toBe(0);
+  });
+
+  it('reads one filing type as the practice’s work only when the practice files the same way', () => {
+    const at = { line1: '17 Hawthorne Drive', postcode: 'L1 2AB' };
+    const neighbours = () => times(60, () => company({ address: at, accounts: { category: 'TOTAL EXEMPTION FULL' } }));
+    const same = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: at, accounts: { category: 'TOTAL EXEMPTION FULL' } });
+    expect(practiceNamed(radar([same, ...neighbours()]), 'HARBOUR ACCOUNTANTS LIMITED').practice.sites[0]?.assessment.level).toBe('high');
+
+    const different = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: at, accounts: { category: 'MICRO ENTITY' } });
+    expect(radar([different, ...neighbours()]).ranked.find((c) => c.name === 'HARBOUR ACCOUNTANTS LIMITED')?.footprint.active ?? 0).toBe(0);
+  });
+
   it('leaves companies verified by another practice out of the book', () => {
     const neighbours = times(10, () => company({ address: { line1: '5 Castle Street', postcode: 'L1 2AB' } }));
     const rival = company({ name: 'TIDE ROW ACCOUNTANCY LIMITED', sicCodes: ['69201'], address: { line1: '80 Bold Street', postcode: 'L1 6JK' } });
@@ -235,6 +263,23 @@ describe('finding a practice’s own register entry', () => {
     const { clients, owners } = clientsOf('Harbour Chartered Accountants');
     const result = radar([firm, ...clients], owners, [{ provider: 'Harbour Chartered Accountants', supervisoryBodies: [acca], companiesNationally: 12 }]);
     expect(practiceNamed(result, 'HARBOUR ACCOUNTANTS LIMITED').footprint.links.verified).toBe(12);
+  });
+
+  it('does not credit a practice with what a namesake working mostly elsewhere verified', () => {
+    const firm = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
+    const mine = clientsOf('HARBOUR ACCOUNTANTS LIMITED');
+    const stray = times(2, (i) => company({ address: { line1: `${i + 40} Oak Road`, postcode: 'L1 3CD' } }));
+    const result = radar(
+      [firm, ...mine.clients, ...stray],
+      [...mine.owners, ...stray.map((c) => owner(c.number, { verification: verifiedBy('Harbour Accountancy') }))],
+      [
+        { provider: 'HARBOUR ACCOUNTANTS LIMITED', supervisoryBodies: [acca], companiesNationally: 12 },
+        { provider: 'Harbour Accountancy', supervisoryBodies: [acca], companiesNationally: 34 },
+      ],
+    );
+    const harbour = practiceNamed(result, 'HARBOUR ACCOUNTANTS LIMITED');
+    expect(harbour.footprint.links.verified).toBe(12);
+    expect(harbour.practice.providers.map((p) => p.provider)).toEqual(['HARBOUR ACCOUNTANTS LIMITED']);
   });
 
   it('leaves a name alone when two active entries hold it', () => {

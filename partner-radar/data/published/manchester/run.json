@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T10:31:59.091Z",
+ "generatedAt": "2026-12-28T11:39:04.183Z",
  "city": {
   "slug": "manchester",
   "name": "Manchester",
@@ -120,9 +120,9 @@
   "cityCompanies": 121670,
   "accountancyEntries": 1206,
   "practices": 1144,
-  "practicesWithBook": 622,
+  "practicesWithBook": 608,
   "companiesWithVerifiedOwner": 25197,
-  "companiesVerifiedByPractices": 12964
+  "companiesVerifiedByPractices": 12935
  },
  "practices": [
   {
@@ -4022,121 +4022,9 @@
    "headline": "117 Manchester companies are tied to it on the register: 60 in Capzy’s industries, 21 already borrowing."
   },
   {
-   "slug": "hsa-associates",
-   "key": "03685282",
-   "rank": 36,
-   "shortlisted": false,
-   "name": "HSA ASSOCIATES LIMITED",
-   "tradingName": "HSA Associates",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AAT",
-    "ICAEW"
-   ],
-   "address": [
-    "89 CHORLEY ROAD",
-    "SWINTON",
-    "M27 4AA"
-   ],
-   "district": "M27",
-   "score": 73.1,
-   "stability": 0,
-   "book": {
-    "active": 161,
-    "links": {
-     "verified": 97,
-     "named": 0,
-     "address": 64
-    },
-    "fit": 89,
-    "borrowing": 20,
-    "newBusinesses": 18,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 48,
-      "borrowing": 3
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 35,
-      "borrowing": 3
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 13,
-      "borrowing": 3
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 13,
-      "borrowing": 2
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 13,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 11,
-      "borrowing": 5
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 10,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 5,
-      "borrowing": 1
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 4,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 3,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "161 Manchester companies are tied to it on the register: 89 in Capzy’s industries, 20 already borrowing."
-  },
-  {
    "slug": "topping-partnership-accountants",
    "key": "11359154",
-   "rank": 37,
+   "rank": 36,
    "shortlisted": false,
    "name": "TOPPING PARTNERSHIP (ACCOUNTANTS) LIMITED",
    "tradingName": "Topping Partnership (Accountants)",
@@ -4242,6 +4130,117 @@
     "label": "Asset finance"
    },
    "headline": "183 Manchester companies are tied to it on the register: 58 in Capzy’s industries, 30 already borrowing."
+  },
+  {
+   "slug": "hsa-associates",
+   "key": "03685282",
+   "rank": 37,
+   "shortlisted": false,
+   "name": "HSA ASSOCIATES LIMITED",
+   "tradingName": "HSA Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "89 CHORLEY ROAD",
+    "SWINTON",
+    "M27 4AA"
+   ],
+   "district": "M27",
+   "score": 73,
+   "stability": 0,
+   "book": {
+    "active": 160,
+    "links": {
+     "verified": 96,
+     "named": 0,
+     "address": 64
+    },
+    "fit": 89,
+    "borrowing": 20,
+    "newBusinesses": 17,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 47,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 35,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "160 Manchester companies are tied to it on the register: 89 in Capzy’s industries, 20 already borrowing."
   },
   {
    "slug": "lloyd-michael-accountants",
@@ -6161,42 +6160,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 15435,
+    "checked": 15434,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 15435,
+    "checked": 15434,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 15435,
+    "checked": 15434,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 15435,
+    "checked": 15434,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 15435,
+    "checked": 15434,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 15435,
+    "checked": 15434,
     "failures": 0,
     "examples": []
    },
