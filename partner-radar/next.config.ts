@@ -3,8 +3,8 @@ import type { NextConfig } from 'next';
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
-  // The published JSON is read from disk when no database is configured; make sure it ships with the server.
-  outputFileTracingIncludes: { '/**': ['./data/published/**/*'] },
+  // The published runs and the city files are read from disk; make sure they ship with the server.
+  outputFileTracingIncludes: { '/**': ['./data/published/**/*', './cities/*.json'] },
   poweredByHeader: false,
   async headers() {
     return [

@@ -56,6 +56,11 @@ master and detail, like a mail client: the list stays put and scrolls on its own
 the pane changes. Under 900px it becomes one column, the list on the city page and the
 dossier on its own.
 
+Below the table of cities, the front page lists the cities that are described but not
+run, each with a Run button for team members. A run shows as one white card above the
+list: the steps the machine reports, the one under way, and a clock. It never shows more
+certainty than it has.
+
 The city menu in the top bar is the one overlay. It drops from its button and grows from
 that corner; on a phone it hangs from the bar and spans it. Closed, it is out of reach of
 the pointer and the keyboard as well as the eye. Escape closes it and returns focus.
@@ -72,6 +77,7 @@ practices is instant because it is done dozens of times.
 | "Copied" | The two labels cross-fade with 2px of blur and 4px of travel, 150ms |
 | Highlighting the book | Opacity, 150ms |
 | City menu | Opacity and `scale(0.97)` from the button's corner, 150ms, `--ease-out`; opacity only under reduced motion |
+| A run in progress | The step under way turns (900ms, linear); done steps fill. No bar and no percentage: the page does not know how much is left. Static under reduced motion |
 | Team changes | Applied at once and undone if the database refuses; no animation |
 | Loading | Skeleton blocks shaped like the content; a slow pulse, off under reduced motion |
 

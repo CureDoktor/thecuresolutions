@@ -57,6 +57,10 @@ export interface SiteLead {
   verifiedByAnyone: number;
   /** Companies registered at the site, accountancy entries aside. */
   siteCompanies: number;
+  /** Companies here whose address is "care of" somebody other than the lead. */
+  careOfOthers: number;
+  /** How the lead's own register entry here files its accounts ("MICRO ENTITY"). Null when it has no entry here. */
+  ownAccounts: string | null;
 }
 
 export type SiteAssessor = (site: Site, clients: Company[], named: Company[], lead: SiteLead) => SiteAssessment;
@@ -380,13 +384,23 @@ function linkProviders(args: {
     const link: ProviderLink = { provider, bodies, supervisoryBodies, companiesNationally, companiesInCity: numbers.size };
     const brand = brandOf(provider, { cityName });
 
+    // Local means most of what it verified is in the city, or several of them share one city address.
+    const atSites = countTexts(
+      [...numbers].flatMap((n) => {
+        const company = byNumber.get(n);
+        return (company && siteKeyOf(company)) || [];
+      }),
+    );
+    const local = numbers.size / companiesNationally >= input.localShare || (atSites[0]?.count ?? 0) >= input.hub.min;
+
     let draft = byCoreName.get(coreName(provider));
     if (!draft) {
       const sameBrand = byBrand.get(brand) ?? [];
       if (legalForm(provider) === null) {
-        // A provider known by a trading name ("Harbour & Co") joins the one practice with its brand.
+        // A provider known by a trading name ("Harbour & Co") joins the one practice with its brand,
+        // if it is local: a namesake that works mostly elsewhere is somebody else's firm.
         // A one-word brand can belong to two firms in different districts; only an unambiguous match joins.
-        if (sameBrand.length === 1) draft = sameBrand[0];
+        if (local && sameBrand.length === 1) draft = sameBrand[0];
       } else {
         // One named as a registered body ("Harbour Tax Ltd") is a different entry from any the
         // practice holds, and a shared word does not make two bodies one firm. It joins only
@@ -397,13 +411,6 @@ function linkProviders(args: {
       }
     }
     if (!draft) {
-      const atSites = countTexts(
-        [...numbers].flatMap((n) => {
-          const company = byNumber.get(n);
-          return (company && siteKeyOf(company)) || [];
-        }),
-      );
-      const local = numbers.size / companiesNationally >= input.localShare || (atSites[0]?.count ?? 0) >= input.hub.min;
       const national = input.nationalAccountancy.get(coreName(provider));
       const isAccountancy = bodies.length > 0 || nameSaysAccountancy(provider) !== null || national !== undefined;
       if (!local || !isAccountancy) {
@@ -572,6 +579,8 @@ function claimSites(args: {
       verifiedByLead: lead.verified.length,
       verifiedByAnyone: verifiedAt(site),
       siteCompanies: clientsAt(site).length,
+      careOfOthers: clientsAt(site).filter((c) => careOfSomeone.has(c.number) && !lead.named.includes(c)).length,
+      ownAccounts: [...lead.entities].sort((a, b) => strength(b) - strength(a))[0]?.company.accounts.category ?? null,
     });
     const attributable = assessment.level !== 'low';
 

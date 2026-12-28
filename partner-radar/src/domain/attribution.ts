@@ -51,6 +51,9 @@ const pct = (share: number) => `${Math.round(share * 100)}%`;
  * The register never states that relationship, so the answer is a confidence level with
  * the facts behind it — never a claim.
  */
+/** Filing types that say how a small company's accounts were prepared, and so can be compared with its neighbours'. */
+const OWN_STYLES = new Set(['MICRO ENTITY', 'TOTAL EXEMPTION FULL', 'UNAUDITED ABRIDGED', 'DORMANT', 'NO ACCOUNTS FILED']);
+
 export function siteAssessor(baseline: FilingBaseline, asOf: string, cityVerifiedRate: number, model = MODEL.attribution): SiteAssessor {
   return (site: Site, clients: Company[], named: Company[], lead): SiteAssessment => {
     const active = clients.filter(isActive);
@@ -87,9 +90,15 @@ export function siteAssessor(baseline: FilingBaseline, asOf: string, cityVerifie
     if (named.length >= model.namedMin && named.length / Math.max(1, clients.length) >= model.namedShare) {
       reasons.push(`${named.length} of the ${clients.length} companies here write the practice's name into their registered address`);
     }
+    // No company here states a link to the practice, and there are too many to wave through.
+    const unlinked = lead.verifiedByLead === 0 && named.length === 0 && lead.siteCompanies >= model.unlinkedBusyMin;
     const style = dominantFiling(clients, baseline);
+    // One filing type points to one preparer. With no stated link, it points to this practice only if the practice
+    // files its own accounts the same way; a practice that files none, or is dormant, prepares nobody's.
+    const styleIsNotOwn = unlinked && style !== null && lead.ownAccounts !== null && OWN_STYLES.has(lead.ownAccounts) && lead.ownAccounts !== style.category;
     if (
       style &&
+      !styleIsNotOwn &&
       style.filers >= model.houseStyleMinFilers &&
       style.share >= model.houseStyleShare &&
       style.share - style.cityShare >= model.houseStyleLiftOverCity
@@ -123,6 +132,16 @@ export function siteAssessor(baseline: FilingBaseline, asOf: string, cityVerifie
           `Other companies register at ${site.unitsInBuilding} different suites or units inside this building, so it has several tenants; ${namedOnly}`,
         ],
       };
+    }
+    if (unlinked && (lead.careOfOthers > 0 || site.kind !== 'unit')) {
+      const none = `${lead.siteCompanies} companies are registered here and none states a link to this practice: no owner verified their identity through it, and none writes its name`;
+      const why =
+        lead.careOfOthers > 0
+          ? `${lead.careOfOthers} ${lead.careOfOthers === 1 ? 'gives its' : 'give their'} address as care of somebody else, so another firm works from it`
+          : styleIsNotOwn && style
+            ? `most file “${style.category.toLowerCase()}” accounts while the practice files its own as “${(lead.ownAccounts ?? '').toLowerCase()}”, so nothing shows it prepares them`
+            : 'nothing on the register says which firm they belong to';
+      return { level: 'low', reasons: [`${none}. ${why.charAt(0).toUpperCase()}${why.slice(1)}; ${namedOnly}`] };
     }
     if (site.kind === 'unit') return { level: 'medium', reasons: ['The address names a specific suite, floor or unit, which one occupier normally holds'] };
     if (site.kind === 'street') return { level: 'medium', reasons: ['A street-numbered address with no sign of other tenants on the register'] };

@@ -1,4 +1,4 @@
-import { readdir, readFile } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { CAPZY_SOURCE } from '@/config/capzy';
@@ -21,11 +21,17 @@ const HELP = `Partner Radar: find the accountancy practices to talk to first, fr
   npm run radar -- --all
 
   --city <slug>   A city defined in cities/<slug>.json. Repeat for several; one scan serves them all.
-  --all           Every city in cities/. This is the monthly refresh.
+  --all           Every city that has been run before. This is the monthly refresh.
   --out <dir>     Where to write the published JSON (default: data/published).
   --cache <dir>   Where downloads and extracts are kept between runs (default: .cache).
 
 The radar only reads Companies House bulk files. It contacts nobody.`;
+
+/** The cities with a published run, from the index the publisher keeps. */
+async function publishedSlugs(outDir: string): Promise<string[]> {
+  const index: unknown = await readFile(resolve(outDir, 'index.json'), 'utf8').then(JSON.parse, () => []);
+  return Array.isArray(index) ? index.flatMap((entry: { slug?: unknown }) => (typeof entry.slug === 'string' ? entry.slug : [])).sort() : [];
+}
 
 async function main(): Promise<void> {
   const { values } = parseArgs({
@@ -37,12 +43,8 @@ async function main(): Promise<void> {
       help: { type: 'boolean', short: 'h', default: false },
     },
   });
-  const slugs = values.all
-    ? (await readdir(resolve('cities')))
-        .filter((file) => file.endsWith('.json'))
-        .map((file) => file.slice(0, -'.json'.length))
-        .sort()
-    : (values.city ?? []);
+  // cities/ holds every city on offer; --all refreshes only the ones somebody has chosen to run.
+  const slugs = values.all ? await publishedSlugs(values.out) : (values.city ?? []);
   if (values.help || slugs.length === 0) {
     console.log(HELP);
     return;

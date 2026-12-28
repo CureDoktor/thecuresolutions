@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T10:31:44.797Z",
+ "generatedAt": "2026-12-28T11:38:47.345Z",
  "city": {
   "slug": "cardiff",
   "name": "Cardiff",
@@ -177,10 +177,10 @@
   "areaCompanies": 83216,
   "cityCompanies": 56073,
   "accountancyEntries": 359,
-  "practices": 374,
-  "practicesWithBook": 181,
+  "practices": 376,
+  "practicesWithBook": 180,
   "companiesWithVerifiedOwner": 6749,
-  "companiesVerifiedByPractices": 2395
+  "companiesVerifiedByPractices": 2394
  },
  "practices": [
   {
@@ -1266,105 +1266,9 @@
    "headline": "136 Cardiff companies are tied to it on the register: 76 in Capzy’s industries, 30 already borrowing."
   },
   {
-   "slug": "sivapalan-co",
-   "key": "08791809",
-   "rank": 11,
-   "shortlisted": true,
-   "name": "SIVAPALAN & CO LTD",
-   "tradingName": "Sivapalan & Co",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "168 CITY ROAD",
-    "CF24 3JE"
-   ],
-   "district": "CF24",
-   "score": 81.5,
-   "stability": 1,
-   "book": {
-    "active": 87,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 87
-    },
-    "fit": 33,
-    "borrowing": 17,
-    "newBusinesses": 25,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 19,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 18,
-      "borrowing": 9
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 17,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 10,
-      "borrowing": 1
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 5,
-      "borrowing": 3
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 5,
-      "borrowing": 1
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 3,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "87 Cardiff companies are tied to it on the register: 33 in Capzy’s industries, 17 already borrowing."
-  },
-  {
    "slug": "agnitio-accountants",
    "key": "08580433",
-   "rank": 12,
+   "rank": 11,
    "shortlisted": true,
    "name": "AGNITIO ACCOUNTANTS LTD",
    "tradingName": "Agnitio Accountants",
@@ -1457,7 +1361,7 @@
   {
    "slug": "cooper-healey-coates",
    "key": "09363461",
-   "rank": 13,
+   "rank": 12,
    "shortlisted": true,
    "name": "COOPER HEALEY COATES LIMITED",
    "tradingName": "Cooper Healey Coates",
@@ -1561,7 +1465,7 @@
   {
    "slug": "llewellyns",
    "key": "07006091",
-   "rank": 14,
+   "rank": 13,
    "shortlisted": true,
    "name": "LLEWELLYNS LIMITED",
    "tradingName": "Llewellyns",
@@ -1666,7 +1570,7 @@
   {
    "slug": "chp-accountants",
    "key": "12712445",
-   "rank": 15,
+   "rank": 14,
    "shortlisted": true,
    "name": "CHP ACCOUNTANTS LIMITED",
    "tradingName": "CHP Accountants",
@@ -1753,7 +1657,7 @@
   {
    "slug": "sdp-accountants",
    "key": "16016732",
-   "rank": 16,
+   "rank": 15,
    "shortlisted": true,
    "name": "SDP ACCOUNTANTS LTD",
    "tradingName": "SDP Accountants",
@@ -1767,7 +1671,7 @@
    ],
    "district": "CF5",
    "score": 73.6,
-   "stability": 0.978,
+   "stability": 0.993,
    "book": {
     "active": 89,
     "links": {
@@ -1851,7 +1755,7 @@
   {
    "slug": "m-raza-co",
    "key": "04719050",
-   "rank": 17,
+   "rank": 16,
    "shortlisted": true,
    "name": "M RAZA & CO LTD.",
    "tradingName": "M Raza & Co",
@@ -1937,7 +1841,7 @@
   {
    "slug": "vpa-accounts-tax",
    "key": "15498192",
-   "rank": 18,
+   "rank": 17,
    "shortlisted": true,
    "name": "VPA ACCOUNTS & TAX LIMITED",
    "tradingName": "VPA Accounts & Tax",
@@ -1951,7 +1855,7 @@
    ],
    "district": "CF5",
    "score": 71.4,
-   "stability": 0.99,
+   "stability": 0.995,
    "book": {
     "active": 63,
     "links": {
@@ -2035,7 +1939,7 @@
   {
    "slug": "a-i-associates",
    "key": "12341826",
-   "rank": 19,
+   "rank": 18,
    "shortlisted": true,
    "name": "A & I ASSOCIATES LTD",
    "tradingName": "A & I Associates",
@@ -2047,7 +1951,7 @@
    ],
    "district": "CF14",
    "score": 68,
-   "stability": 0.76,
+   "stability": 0.8,
    "book": {
     "active": 40,
     "links": {
@@ -2107,7 +2011,7 @@
   {
    "slug": "parker-co-accountants",
    "key": "09428236",
-   "rank": 20,
+   "rank": 19,
    "shortlisted": true,
    "name": "PARKER & CO ACCOUNTANTS LIMITED",
    "tradingName": "Parker & Co Accountants",
@@ -2120,7 +2024,7 @@
    ],
    "district": "CF24",
    "score": 65.5,
-   "stability": 0.285,
+   "stability": 0.642,
    "book": {
     "active": 29,
     "links": {
@@ -2180,8 +2084,8 @@
   {
    "slug": "goldstar-accountants",
    "key": "04270811",
-   "rank": 21,
-   "shortlisted": false,
+   "rank": 20,
+   "shortlisted": true,
    "name": "GOLDSTAR ACCOUNTANTS LIMITED",
    "tradingName": "Goldstar Accountants",
    "hasCompanyRecord": true,
@@ -2194,7 +2098,7 @@
    ],
    "district": "CF5",
    "score": 65.4,
-   "stability": 0.378,
+   "stability": 0.47,
    "book": {
     "active": 38,
     "links": {
@@ -2272,7 +2176,7 @@
   {
    "slug": "williams-ross",
    "key": "04703823",
-   "rank": 22,
+   "rank": 21,
    "shortlisted": false,
    "name": "WILLIAMS ROSS LIMITED",
    "tradingName": "Williams Ross",
@@ -2287,7 +2191,7 @@
    ],
    "district": "CF15",
    "score": 65.3,
-   "stability": 0.253,
+   "stability": 0.54,
    "book": {
     "active": 38,
     "links": {
@@ -2365,7 +2269,7 @@
   {
    "slug": "roger-thomas",
    "key": "09172997",
-   "rank": 23,
+   "rank": 22,
    "shortlisted": false,
    "name": "ROGER THOMAS LIMITED",
    "tradingName": "Roger Thomas",
@@ -2378,7 +2282,7 @@
    ],
    "district": "CF23",
    "score": 65,
-   "stability": 0.273,
+   "stability": 0.347,
    "book": {
     "active": 33,
     "links": {
@@ -2432,7 +2336,7 @@
   {
    "slug": "hsj-accountants",
    "key": "09112090",
-   "rank": 24,
+   "rank": 23,
    "shortlisted": false,
    "name": "HSJ ACCOUNTANTS LTD",
    "tradingName": "HSJ Accountants",
@@ -2447,7 +2351,7 @@
    ],
    "district": "CF10",
    "score": 63.5,
-   "stability": 0.013,
+   "stability": 0.028,
    "book": {
     "active": 31,
     "links": {
@@ -2513,7 +2417,7 @@
   {
    "slug": "mwr-accountants-bristol",
    "key": "11065217",
-   "rank": 25,
+   "rank": 24,
    "shortlisted": false,
    "name": "MWR ACCOUNTANTS BRISTOL LIMITED",
    "tradingName": "MWR Accountants Bristol",
@@ -2609,7 +2513,7 @@
   {
    "slug": "grd-accounting-business-services",
    "key": "14868137",
-   "rank": 26,
+   "rank": 25,
    "shortlisted": false,
    "name": "GRD ACCOUNTING & BUSINESS SERVICES LTD",
    "tradingName": "GRD Accounting & Business Services",
@@ -2624,7 +2528,7 @@
    ],
    "district": "CF3",
    "score": 61.9,
-   "stability": 0.063,
+   "stability": 0.102,
    "book": {
     "active": 45,
     "links": {
@@ -2708,7 +2612,7 @@
   {
    "slug": "supreme-consultants",
    "key": "14000780",
-   "rank": 27,
+   "rank": 26,
    "shortlisted": false,
    "name": "SUPREME CONSULTANTS LTD",
    "tradingName": "Supreme Consultants",
@@ -2723,7 +2627,7 @@
    ],
    "district": "CF24",
    "score": 61.7,
-   "stability": 0.007,
+   "stability": 0.063,
    "book": {
     "active": 46,
     "links": {
@@ -2801,7 +2705,7 @@
   {
    "slug": "llama-accounting",
    "key": "10543756",
-   "rank": 28,
+   "rank": 27,
    "shortlisted": false,
    "name": "LLAMA ACCOUNTING LTD",
    "tradingName": "Llama Accounting",
@@ -2899,7 +2803,7 @@
   {
    "slug": "williams-lester-accounting-group",
    "key": "05796983",
-   "rank": 29,
+   "rank": 28,
    "shortlisted": false,
    "name": "WILLIAMS LESTER ACCOUNTING GROUP LIMITED",
    "tradingName": "Williams Lester Accounting Group",
@@ -2980,7 +2884,7 @@
   {
    "slug": "moulani-accountancy",
    "key": "06701224",
-   "rank": 30,
+   "rank": 29,
    "shortlisted": false,
    "name": "MOULANI ACCOUNTANCY LIMITED",
    "tradingName": "Moulani Accountancy",
@@ -3067,7 +2971,7 @@
   {
    "slug": "capital-management-1992",
    "key": "08996204",
-   "rank": 31,
+   "rank": 30,
    "shortlisted": false,
    "name": "CAPITAL MANAGEMENT 1992 LTD",
    "tradingName": "Capital Management 1992",
@@ -3160,7 +3064,7 @@
   {
    "slug": "no-nonsense-accountancy",
    "key": "07163397",
-   "rank": 32,
+   "rank": 31,
    "shortlisted": false,
    "name": "NO NONSENSE ACCOUNTANCY LTD",
    "tradingName": "No Nonsense Accountancy",
@@ -3175,7 +3079,7 @@
    ],
    "district": "CF10",
    "score": 59.1,
-   "stability": 0,
+   "stability": 0.005,
    "book": {
     "active": 36,
     "links": {
@@ -3259,7 +3163,7 @@
   {
    "slug": "clearsight-accounting",
    "key": "15445817",
-   "rank": 33,
+   "rank": 32,
    "shortlisted": false,
    "name": "CLEARSIGHT ACCOUNTING LIMITED",
    "tradingName": "Clearsight Accounting",
@@ -3274,7 +3178,7 @@
    ],
    "district": "CF11",
    "score": 59,
-   "stability": 0.003,
+   "stability": 0.01,
    "book": {
     "active": 64,
     "links": {
@@ -3352,7 +3256,7 @@
   {
    "slug": "pro-tax-and-accounting",
    "key": "04636936",
-   "rank": 34,
+   "rank": 33,
    "shortlisted": false,
    "name": "PRO TAX AND ACCOUNTING LTD",
    "tradingName": "Pro Tax and Accounting",
@@ -3367,7 +3271,7 @@
    ],
    "district": "CF14",
    "score": 58.9,
-   "stability": 0,
+   "stability": 0.005,
    "book": {
     "active": 38,
     "links": {
@@ -3445,7 +3349,7 @@
   {
    "slug": "hls-accounting",
    "key": "13762504",
-   "rank": 35,
+   "rank": 34,
    "shortlisted": false,
    "name": "HLS ACCOUNTING LIMITED",
    "tradingName": "HLS Accounting",
@@ -3537,7 +3441,7 @@
   {
    "slug": "bk-plus",
    "key": "09701168",
-   "rank": 36,
+   "rank": 35,
    "shortlisted": false,
    "name": "BK PLUS LIMITED",
    "tradingName": "BK Plus",
@@ -3615,7 +3519,7 @@
   {
    "slug": "jata-accountants",
    "key": "14325028",
-   "rank": 37,
+   "rank": 36,
    "shortlisted": false,
    "name": "JATA ACCOUNTANTS LIMITED",
    "tradingName": "Jata Accountants",
@@ -3708,7 +3612,7 @@
   {
    "slug": "gs-verde-tax-accountants",
    "key": "07107090",
-   "rank": 38,
+   "rank": 37,
    "shortlisted": false,
    "name": "GS VERDE TAX & ACCOUNTANTS LIMITED",
    "tradingName": "GS Verde Tax & Accountants",
@@ -3768,7 +3672,7 @@
   {
    "slug": "darwin-accounting-financial-services",
    "key": "15912249",
-   "rank": 39,
+   "rank": 38,
    "shortlisted": false,
    "name": "DARWIN ACCOUNTING & FINANCIAL SERVICES LTD",
    "tradingName": "Darwin Accounting & Financial Services",
@@ -3854,7 +3758,7 @@
   {
    "slug": "johns-jones-lo",
    "key": "04102349",
-   "rank": 40,
+   "rank": 39,
    "shortlisted": false,
    "name": "JOHNS JONES & LO LIMITED",
    "tradingName": "Johns Jones & LO",
@@ -3941,7 +3845,7 @@
   {
    "slug": "stas",
    "key": "05799699",
-   "rank": 41,
+   "rank": 40,
    "shortlisted": false,
    "name": "STAS LTD",
    "tradingName": "Stas",
@@ -4025,7 +3929,7 @@
   {
    "slug": "gs-griffiths-accountants",
    "key": "11988332",
-   "rank": 42,
+   "rank": 41,
    "shortlisted": false,
    "name": "GS GRIFFITHS ACCOUNTANTS LTD",
    "tradingName": "GS Griffiths Accountants",
@@ -4109,7 +4013,7 @@
   {
    "slug": "marsh-vision",
    "key": "07897865",
-   "rank": 43,
+   "rank": 42,
    "shortlisted": false,
    "name": "MARSH VISION LIMITED",
    "tradingName": "Marsh Vision",
@@ -4194,7 +4098,7 @@
   {
    "slug": "robert-gooch-co-accountants",
    "key": "06538643",
-   "rank": 44,
+   "rank": 43,
    "shortlisted": false,
    "name": "ROBERT GOOCH & CO ACCOUNTANTS LTD",
    "tradingName": "Robert Gooch & Co Accountants",
@@ -4261,7 +4165,7 @@
   {
    "slug": "a-p-baker-co",
    "key": "09315506",
-   "rank": 45,
+   "rank": 44,
    "shortlisted": false,
    "name": "A.P. BAKER & CO. LIMITED",
    "tradingName": "A.P. Baker & Co.",
@@ -4341,7 +4245,7 @@
   {
    "slug": "criseren-management",
    "key": "08519680",
-   "rank": 46,
+   "rank": 45,
    "shortlisted": false,
    "name": "CRISEREN MANAGEMENT LIMITED",
    "tradingName": "Criseren Management",
@@ -4419,7 +4323,7 @@
   {
    "slug": "nes-accountancy",
    "key": "08027557",
-   "rank": 47,
+   "rank": 46,
    "shortlisted": false,
    "name": "NES ACCOUNTANCY LIMITED",
    "tradingName": "NES Accountancy",
@@ -4506,7 +4410,7 @@
   {
    "slug": "advantage-accountancy-advisory",
    "key": "10708266",
-   "rank": 48,
+   "rank": 47,
    "shortlisted": false,
    "name": "ADVANTAGE ACCOUNTANCY & ADVISORY LTD",
    "tradingName": "Advantage Accountancy & Advisory",
@@ -4579,7 +4483,7 @@
   {
    "slug": "taxassist-accountants",
    "key": "05361812",
-   "rank": 49,
+   "rank": 48,
    "shortlisted": false,
    "name": "TAXASSIST ACCOUNTANTS LIMITED",
    "tradingName": "Taxassist Accountants",
@@ -4657,7 +4561,7 @@
   {
    "slug": "tambi-haj-issa",
    "key": "tambi-haj-issa",
-   "rank": 50,
+   "rank": 49,
    "shortlisted": false,
    "name": "TAMBI HAJ ISSA",
    "tradingName": "Tambi HAJ Issa",
@@ -4718,6 +4622,99 @@
     "label": "Asset finance"
    },
    "headline": "16 Cardiff companies are tied to it on the register: 13 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "mitchell-associates",
+   "key": "15032124",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "MITCHELL ASSOCIATES LIMITED",
+   "tradingName": "Mitchell Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "SUITE 3",
+    "13 CATHEDRAL ROAD",
+    "CF11 9HA"
+   ],
+   "district": "CF11",
+   "score": 47.3,
+   "stability": 0,
+   "book": {
+    "active": 16,
+    "links": {
+     "verified": 4,
+     "named": 1,
+     "address": 11
+    },
+    "fit": 8,
+    "borrowing": 5,
+    "newBusinesses": 3,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "16 Cardiff companies are tied to it on the register: 8 in Capzy’s industries, 5 already borrowing."
   }
  ],
  "setAside": [
@@ -5168,42 +5165,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 3325,
+    "checked": 3254,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 3325,
+    "checked": 3254,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 3325,
+    "checked": 3254,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 3325,
+    "checked": 3254,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 3325,
+    "checked": 3254,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 3325,
+    "checked": 3254,
     "failures": 0,
     "examples": []
    },
@@ -5231,7 +5228,7 @@
    {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 70,
+    "checked": 72,
     "failures": 0,
     "examples": []
    },

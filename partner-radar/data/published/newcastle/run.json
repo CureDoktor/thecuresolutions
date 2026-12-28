@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T10:32:01.225Z",
+ "generatedAt": "2026-12-28T11:39:06.350Z",
  "city": {
   "slug": "newcastle",
   "name": "Newcastle upon Tyne",
@@ -245,9 +245,9 @@
   "cityCompanies": 25828,
   "accountancyEntries": 216,
   "practices": 236,
-  "practicesWithBook": 146,
+  "practicesWithBook": 140,
   "companiesWithVerifiedOwner": 4181,
-  "companiesVerifiedByPractices": 1669
+  "companiesVerifiedByPractices": 1667
  },
  "practices": [
   {
@@ -2920,93 +2920,9 @@
    "headline": "32 Newcastle upon Tyne companies are tied to it on the register: 17 in Capzy’s industries, 4 already borrowing."
   },
   {
-   "slug": "aam-accountancy",
-   "key": "09973705",
-   "rank": 28,
-   "shortlisted": false,
-   "name": "AAM ACCOUNTANCY LTD",
-   "tradingName": "AAM Accountancy",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "63 WEST ROAD",
-    "NE4 9PX"
-   ],
-   "district": "NE4",
-   "score": 58.3,
-   "stability": 0,
-   "book": {
-    "active": 29,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 29
-    },
-    "fit": 13,
-    "borrowing": 4,
-    "newBusinesses": 9,
-    "confidenceLevel": "medium",
-    "sectors": [
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 5,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "29 Newcastle upon Tyne companies are tied to it on the register: 13 in Capzy’s industries, 4 already borrowing."
-  },
-  {
    "slug": "inspire-your-business",
    "key": "04332017",
-   "rank": 29,
+   "rank": 28,
    "shortlisted": false,
    "name": "INSPIRE YOUR BUSINESS LIMITED",
    "tradingName": "Inspire Your Business",
@@ -3081,7 +2997,7 @@
   {
    "slug": "ask-accountants-ne",
    "key": "14613621",
-   "rank": 30,
+   "rank": 29,
    "shortlisted": false,
    "name": "ASK ACCOUNTANTS NE LIMITED",
    "tradingName": "ASK Accountants NE",
@@ -3165,88 +3081,9 @@
    "headline": "30 Newcastle upon Tyne companies are tied to it on the register: 14 in Capzy’s industries, 3 already borrowing."
   },
   {
-   "slug": "katie-the-accountant",
-   "key": "11372343",
-   "rank": 31,
-   "shortlisted": false,
-   "name": "KATIE THE ACCOUNTANT LIMITED",
-   "tradingName": "Katie the Accountant",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "57 BROOKFIELD",
-    "WEST ALLOTMENT",
-    "NE27 0BJ"
-   ],
-   "district": "NE27",
-   "score": 56.7,
-   "stability": 0,
-   "book": {
-    "active": 31,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 31
-    },
-    "fit": 16,
-    "borrowing": 2,
-    "newBusinesses": 13,
-    "confidenceLevel": "medium",
-    "sectors": [
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 3,
-      "borrowing": 2
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "31 Newcastle upon Tyne companies are tied to it on the register: 16 in Capzy’s industries, 2 already borrowing."
-  },
-  {
    "slug": "one-two-one-accounts",
    "key": "07982988",
-   "rank": 32,
+   "rank": 30,
    "shortlisted": false,
    "name": "ONE TWO ONE ACCOUNTS LIMITED",
    "tradingName": "One Two One Accounts",
@@ -3333,7 +3170,7 @@
   {
    "slug": "vertax-accountants",
    "key": "12068000",
-   "rank": 33,
+   "rank": 31,
    "shortlisted": false,
    "name": "VERTAX ACCOUNTANTS LTD",
    "tradingName": "Vertax Accountants",
@@ -3426,7 +3263,7 @@
   {
    "slug": "forbes-young-accountancy",
    "key": "07351050",
-   "rank": 34,
+   "rank": 32,
    "shortlisted": false,
    "name": "FORBES YOUNG ACCOUNTANCY LTD",
    "tradingName": "Forbes Young Accountancy",
@@ -3493,7 +3330,7 @@
   {
    "slug": "khan-accountants",
    "key": "12612459",
-   "rank": 35,
+   "rank": 33,
    "shortlisted": false,
    "name": "KHAN ACCOUNTANTS LTD",
    "tradingName": "Khan Accountants",
@@ -3578,7 +3415,7 @@
   {
    "slug": "sas-accountancy-services",
    "key": "12576370",
-   "rank": 36,
+   "rank": 34,
    "shortlisted": false,
    "name": "SAS ACCOUNTANCY SERVICES LTD",
    "tradingName": "SAS Accountancy Services",
@@ -3666,70 +3503,9 @@
    "headline": "45 Newcastle upon Tyne companies are tied to it on the register: 23 in Capzy’s industries, 0 already borrowing."
   },
   {
-   "slug": "ribchester-smith-law",
-   "key": "08657367",
-   "rank": 37,
-   "shortlisted": false,
-   "name": "RIBCHESTER SMITH & LAW LIMITED",
-   "tradingName": "Ribchester Smith & Law",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "SUTHERLAND HOUSE",
-    "5-7 THE FRIARS",
-    "NE1 5XE"
-   ],
-   "district": "NE1",
-   "score": 54.8,
-   "stability": 0,
-   "book": {
-    "active": 33,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 33
-    },
-    "fit": 26,
-    "borrowing": 2,
-    "newBusinesses": 0,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 26,
-      "borrowing": 2
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "33 Newcastle upon Tyne companies are tied to it on the register: 26 in Capzy’s industries, 2 already borrowing."
-  },
-  {
    "slug": "s-m-hussain-co",
    "key": "09003630",
-   "rank": 38,
+   "rank": 35,
    "shortlisted": false,
    "name": "S M HUSSAIN & CO LTD",
    "tradingName": "S M Hussain & Co",
@@ -3797,7 +3573,7 @@
   {
    "slug": "pulse-accountants-tax-advisers",
    "key": "12966716",
-   "rank": 39,
+   "rank": 36,
    "shortlisted": false,
    "name": "PULSE ACCOUNTANTS & TAX ADVISERS LIMITED",
    "tradingName": "Pulse Accountants & Tax Advisers",
@@ -3871,7 +3647,7 @@
   {
    "slug": "muhasib-peer",
    "key": "12005472",
-   "rank": 40,
+   "rank": 37,
    "shortlisted": false,
    "name": "MUHASIB PEER LIMITED",
    "tradingName": "Muhasib Peer",
@@ -3942,7 +3718,7 @@
   {
    "slug": "g-d-ohehir-co",
    "key": "04512519",
-   "rank": 41,
+   "rank": 38,
    "shortlisted": false,
    "name": "G. D. O'HEHIR & CO LIMITED",
    "tradingName": "G. D. O'Hehir & Co",
@@ -4023,7 +3799,7 @@
   {
    "slug": "haydon-accountancy-services",
    "key": "11658571",
-   "rank": 42,
+   "rank": 39,
    "shortlisted": false,
    "name": "HAYDON ACCOUNTANCY SERVICES LIMITED",
    "tradingName": "Haydon Accountancy Services",
@@ -4110,7 +3886,7 @@
   {
    "slug": "gunnell-chambers-accountants",
    "key": "13173556",
-   "rank": 43,
+   "rank": 40,
    "shortlisted": false,
    "name": "GUNNELL & CHAMBERS ACCOUNTANTS LIMITED",
    "tradingName": "Gunnell & Chambers Accountants",
@@ -4191,7 +3967,7 @@
   {
    "slug": "harris-twenty-one",
    "key": "12276108",
-   "rank": 44,
+   "rank": 41,
    "shortlisted": false,
    "name": "HARRIS TWENTY ONE LIMITED",
    "tradingName": "Harris Twenty One",
@@ -4264,7 +4040,7 @@
   {
    "slug": "fixed-fee-accountancy",
    "key": "07357883",
-   "rank": 45,
+   "rank": 42,
    "shortlisted": false,
    "name": "FIXED FEE ACCOUNTANCY LIMITED",
    "tradingName": "Fixed FEE Accountancy",
@@ -4337,7 +4113,7 @@
   {
    "slug": "ryecroft-glenton",
    "key": "ryecroft-glenton",
-   "rank": 46,
+   "rank": 43,
    "shortlisted": false,
    "name": "RYECROFT GLENTON",
    "tradingName": "Ryecroft Glenton",
@@ -4411,7 +4187,7 @@
   {
    "slug": "acctax-services",
    "key": "10325482",
-   "rank": 47,
+   "rank": 44,
    "shortlisted": false,
    "name": "ACCTAX SERVICES LTD",
    "tradingName": "Acctax Services",
@@ -4471,7 +4247,7 @@
   {
    "slug": "newcastle-accountancy",
    "key": "08067955",
-   "rank": 48,
+   "rank": 45,
    "shortlisted": false,
    "name": "NEWCASTLE ACCOUNTANCY LIMITED",
    "tradingName": "Newcastle Accountancy",
@@ -4539,7 +4315,7 @@
   {
    "slug": "robson-laidler-accountants",
    "key": "09656732",
-   "rank": 49,
+   "rank": 46,
    "shortlisted": false,
    "name": "ROBSON LAIDLER ACCOUNTANTS LIMITED",
    "tradingName": "Robson Laidler Accountants",
@@ -4606,7 +4382,7 @@
   {
    "slug": "orix-accountants",
    "key": "10056007",
-   "rank": 50,
+   "rank": 47,
    "shortlisted": false,
    "name": "ORIX ACCOUNTANTS LTD",
    "tradingName": "Orix Accountants",
@@ -4666,6 +4442,207 @@
    "leadProduct": {
     "key": "business-loans",
     "label": "Business loans"
+   },
+   "headline": "8 Newcastle upon Tyne companies are tied to it on the register: 5 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "payroll-simple",
+   "key": "10310784",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "PAYROLL SIMPLE LIMITED",
+   "tradingName": "Payroll Simple",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "1 BROADWAY",
+    "NE15 7JY"
+   ],
+   "district": "NE15",
+   "score": 44.3,
+   "stability": 0,
+   "book": {
+    "active": 13,
+    "links": {
+     "verified": 10,
+     "named": 0,
+     "address": 3
+    },
+    "fit": 9,
+    "borrowing": 0,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "13 Newcastle upon Tyne companies are tied to it on the register: 9 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "lawson-2020",
+   "key": "12372711",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "LAWSON 2020 LTD",
+   "tradingName": "Lawson 2020",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "HILLHEADS POULTRY FARM BACKWORTH LANE",
+    "BACKWORTH",
+    "NE27 0BQ"
+   ],
+   "district": "NE27",
+   "score": 43.7,
+   "stability": 0,
+   "book": {
+    "active": 5,
+    "links": {
+     "verified": 5,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 4,
+    "borrowing": 1,
+    "newBusinesses": 3,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "5 Newcastle upon Tyne companies are tied to it on the register: 4 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "tetlow-smith",
+   "key": "07986258",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "TETLOW & SMITH LIMITED",
+   "tradingName": "Tetlow & Smith",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "1 OSBORNE ROAD",
+    "NE2 2AA"
+   ],
+   "district": "NE2",
+   "score": 43.5,
+   "stability": 0,
+   "book": {
+    "active": 8,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 8
+    },
+    "fit": 5,
+    "borrowing": 2,
+    "newBusinesses": 2,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
    },
    "headline": "8 Newcastle upon Tyne companies are tied to it on the register: 5 in Capzy’s industries, 2 already borrowing."
   }
@@ -5165,42 +5142,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 2725,
+    "checked": 2658,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 2725,
+    "checked": 2658,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 2725,
+    "checked": 2658,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 2725,
+    "checked": 2658,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 2725,
+    "checked": 2658,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 2725,
+    "checked": 2658,
     "failures": 0,
     "examples": []
    },
@@ -5228,7 +5205,7 @@
    {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 66,
+    "checked": 65,
     "failures": 0,
     "examples": []
    },

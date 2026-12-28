@@ -68,6 +68,11 @@ export function supabaseBackend(url: string, publishableKey: string): TeamBacken
       await db.auth.signOut();
     },
 
+    async accessToken() {
+      const { data } = await db.auth.getSession();
+      return data.session?.access_token ?? null;
+    },
+
     async members() {
       const { data, error } = await db.from('radar_members').select('user_id, display_name');
       if (error) throw failure(error);

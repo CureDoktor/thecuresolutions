@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T10:32:05.770Z",
+ "generatedAt": "2026-12-28T11:39:10.868Z",
  "city": {
   "slug": "sheffield",
   "name": "Sheffield",
@@ -177,8 +177,8 @@
   "areaCompanies": 75130,
   "cityCompanies": 38704,
   "accountancyEntries": 387,
-  "practices": 368,
-  "practicesWithBook": 211,
+  "practices": 369,
+  "practicesWithBook": 209,
   "companiesWithVerifiedOwner": 7257,
   "companiesVerifiedByPractices": 4159
  },

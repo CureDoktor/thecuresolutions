@@ -12,6 +12,8 @@ export interface TeamBackend {
   watchSession(onChange: (session: Session | null) => void): () => void;
   signIn(email: string, password: string): Promise<void>;
   signOut(): Promise<void>;
+  /** The signed-in person's token, for the site's own server to check who is asking. Null when signed out. */
+  accessToken(): Promise<string | null>;
   /** The team list. Empty for an account that is not on it. */
   members(): Promise<Member[]>;
   city(city: string): Promise<{ tracking: Tracking[]; notes: Note[] }>;
