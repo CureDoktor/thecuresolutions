@@ -1,0 +1,4603 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-28T13:13:17.571Z",
+ "city": {
+  "slug": "brighton",
+  "name": "Brighton",
+  "postTown": "BRIGHTON",
+  "districts": [
+   "BN1",
+   "BN2",
+   "BN41",
+   "BN42"
+  ],
+  "neighbours": [
+   {
+    "district": "BN3",
+    "postTown": "HOVE"
+   },
+   {
+    "district": "BN5",
+    "postTown": "HENFIELD"
+   },
+   {
+    "district": "BN6",
+    "postTown": "HASSOCKS"
+   },
+   {
+    "district": "BN7",
+    "postTown": "LEWES"
+   },
+   {
+    "district": "BN8",
+    "postTown": "LEWES"
+   },
+   {
+    "district": "BN9",
+    "postTown": "NEWHAVEN"
+   },
+   {
+    "district": "BN10",
+    "postTown": "PEACEHAVEN"
+   },
+   {
+    "district": "BN11",
+    "postTown": "WORTHING"
+   },
+   {
+    "district": "BN12",
+    "postTown": "WORTHING"
+   },
+   {
+    "district": "BN13",
+    "postTown": "WORTHING"
+   },
+   {
+    "district": "BN14",
+    "postTown": "WORTHING"
+   },
+   {
+    "district": "BN15",
+    "postTown": "LANCING"
+   },
+   {
+    "district": "BN16",
+    "postTown": "LITTLEHAMPTON"
+   },
+   {
+    "district": "BN17",
+    "postTown": "LITTLEHAMPTON"
+   },
+   {
+    "district": "BN18",
+    "postTown": "ARUNDEL"
+   },
+   {
+    "district": "BN20",
+    "postTown": "EASTBOURNE"
+   },
+   {
+    "district": "BN21",
+    "postTown": "EASTBOURNE"
+   },
+   {
+    "district": "BN22",
+    "postTown": "EASTBOURNE"
+   },
+   {
+    "district": "BN23",
+    "postTown": "EASTBOURNE"
+   },
+   {
+    "district": "BN24",
+    "postTown": "PEVENSEY"
+   },
+   {
+    "district": "BN25",
+    "postTown": "SEAFORD"
+   },
+   {
+    "district": "BN26",
+    "postTown": "POLEGATE"
+   },
+   {
+    "district": "BN27",
+    "postTown": "HAILSHAM"
+   },
+   {
+    "district": "BN43",
+    "postTown": "SHOREHAM BY SEA"
+   },
+   {
+    "district": "BN44",
+    "postTown": "STEYNING"
+   },
+   {
+    "district": "BN99",
+    "postTown": "WORTHING"
+   }
+  ],
+  "review": null
+ },
+ "liveCheck": {
+  "checkedOn": "2026-12-28",
+  "places": 20,
+  "matched": 18,
+  "noRecord": 2,
+  "differences": []
+ },
+ "sources": {
+  "companies": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_output.html",
+   "rows": 5692257,
+   "malformedRows": 2
+  },
+  "ownership": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_pscdata.html",
+   "records": 16289288
+  },
+  "capzy": {
+   "url": "https://capzy.com/partners/apply",
+   "readOn": "2026-12-28"
+  }
+ },
+ "model": {
+  "shortlist": 20,
+  "weights": {
+   "fitBook": 35,
+   "borrowing": 30,
+   "newBusinesses": 15,
+   "practice": 20
+  },
+  "fullMarksAt": {
+   "fitBook": 130,
+   "borrowing": 53,
+   "newBusinesses": 48
+  },
+  "fullMarksRank": 3,
+  "newBusinessMonths": 24,
+  "addressWeights": {
+   "high": 1,
+   "medium": 0.75,
+   "low": 0
+  },
+  "stability": {
+   "runs": 400,
+   "wobble": 0.5
+  }
+ },
+ "funnel": {
+  "areaCompanies": 71270,
+  "cityCompanies": 19777,
+  "accountancyEntries": 169,
+  "practices": 156,
+  "practicesWithBook": 82,
+  "companiesWithVerifiedOwner": 3044,
+  "companiesVerifiedByPractices": 1595
+ },
+ "practices": [
+  {
+   "slug": "feist-hedgethorne",
+   "key": "04662643",
+   "rank": 1,
+   "shortlisted": true,
+   "name": "FEIST HEDGETHORNE LIMITED",
+   "tradingName": "Feist Hedgethorne",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "PRESTON PARK HOUSE",
+    "SOUTH ROAD",
+    "BN1 6SB"
+   ],
+   "district": "BN1",
+   "score": 100,
+   "stability": 1,
+   "book": {
+    "active": 694,
+    "links": {
+     "verified": 68,
+     "named": 0,
+     "address": 626
+    },
+    "fit": 237,
+    "borrowing": 65,
+    "newBusinesses": 88,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 328,
+      "borrowing": 15
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 109,
+      "borrowing": 6
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 82,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 43,
+      "borrowing": 15
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 31,
+      "borrowing": 9
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 29,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 28,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "694 Brighton companies are tied to it on the register: 237 in Capzy’s industries, 65 already borrowing."
+  },
+  {
+   "slug": "lohur-co",
+   "key": "07050640",
+   "rank": 2,
+   "shortlisted": true,
+   "name": "LOHUR & CO LTD",
+   "tradingName": "Lohur & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "35 NEW ENGLAND ROAD",
+    "BN1 4GG"
+   ],
+   "district": "BN1",
+   "score": 96.8,
+   "stability": 1,
+   "book": {
+    "active": 266,
+    "links": {
+     "verified": 79,
+     "named": 31,
+     "address": 156
+    },
+    "fit": 111,
+    "borrowing": 40,
+    "newBusinesses": 48,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 66,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 53,
+      "borrowing": 30
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 32,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 30,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 25,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 24,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "266 Brighton companies are tied to it on the register: 111 in Capzy’s industries, 40 already borrowing."
+  },
+  {
+   "slug": "paddenburg-co",
+   "key": "10656747",
+   "rank": 3,
+   "shortlisted": true,
+   "name": "PADDENBURG & CO LIMITED",
+   "tradingName": "Paddenburg & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "100 CHURCH STREET",
+    "BN1 1UJ"
+   ],
+   "district": "BN1",
+   "score": 95.6,
+   "stability": 1,
+   "book": {
+    "active": 324,
+    "links": {
+     "verified": 24,
+     "named": 0,
+     "address": 300
+    },
+    "fit": 130,
+    "borrowing": 36,
+    "newBusinesses": 32,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 99,
+      "borrowing": 9
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 61,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 47,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 47,
+      "borrowing": 19
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 23,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 17,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "324 Brighton companies are tied to it on the register: 130 in Capzy’s industries, 36 already borrowing."
+  },
+  {
+   "slug": "src-advisory",
+   "key": "10626655",
+   "rank": 4,
+   "shortlisted": true,
+   "name": "SRC ADVISORY LIMITED",
+   "tradingName": "SRC Advisory",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "CIOT"
+   ],
+   "address": [
+    "2ND FLOOR, PRESTON PARK HOUSE",
+    "SOUTH ROAD",
+    "BN1 6SB"
+   ],
+   "district": "BN1",
+   "score": 95.3,
+   "stability": 1,
+   "book": {
+    "active": 301,
+    "links": {
+     "verified": 89,
+     "named": 1,
+     "address": 211
+    },
+    "fit": 120,
+    "borrowing": 36,
+    "newBusinesses": 34,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 105,
+      "borrowing": 7
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 46,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 46,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 27,
+      "borrowing": 15
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 21,
+      "borrowing": 5
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "301 Brighton companies are tied to it on the register: 120 in Capzy’s industries, 36 already borrowing."
+  },
+  {
+   "slug": "lhd-advisory",
+   "key": "08462797",
+   "rank": 5,
+   "shortlisted": true,
+   "name": "LHD ADVISORY LTD",
+   "tradingName": "LHD Advisory",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "GROUND FLOOR",
+    "19 NEW ROAD",
+    "BN1 1UF"
+   ],
+   "district": "BN1",
+   "score": 95.3,
+   "stability": 1,
+   "book": {
+    "active": 304,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 304
+    },
+    "fit": 120,
+    "borrowing": 39,
+    "newBusinesses": 29,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 89,
+      "borrowing": 6
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 58,
+      "borrowing": 7
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 40,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 31,
+      "borrowing": 12
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 28,
+      "borrowing": 5
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 22,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "304 Brighton companies are tied to it on the register: 120 in Capzy’s industries, 39 already borrowing."
+  },
+  {
+   "slug": "chisnall-comer-ismail-co",
+   "key": "chisnall-comer-ismail-co",
+   "rank": 6,
+   "shortlisted": true,
+   "name": "CHISNALL COMER ISMAIL & CO",
+   "tradingName": "Chisnall Comer Ismail & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "MARIA HOUSE",
+    "35 MILLERS ROAD",
+    "BN1 5NP"
+   ],
+   "district": "BN1",
+   "score": 94,
+   "stability": 1,
+   "book": {
+    "active": 602,
+    "links": {
+     "verified": 399,
+     "named": 0,
+     "address": 203
+    },
+    "fit": 233,
+    "borrowing": 94,
+    "newBusinesses": 74,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 125,
+      "borrowing": 59
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 120,
+      "borrowing": 6
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 117,
+      "borrowing": 12
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 110,
+      "borrowing": 9
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 49,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 17,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 17,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "602 Brighton companies are tied to it on the register: 233 in Capzy’s industries, 94 already borrowing."
+  },
+  {
+   "slug": "auguste-and-auguste-accountants",
+   "key": "OC447049",
+   "rank": 7,
+   "shortlisted": true,
+   "name": "AUGUSTE AND AUGUSTE ACCOUNTANTS LLP",
+   "tradingName": "Auguste and Auguste Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "1 DUKES PASSAGE",
+    "BN1 1BS"
+   ],
+   "district": "BN1",
+   "score": 93.1,
+   "stability": 1,
+   "book": {
+    "active": 364,
+    "links": {
+     "verified": 182,
+     "named": 0,
+     "address": 182
+    },
+    "fit": 130,
+    "borrowing": 53,
+    "newBusinesses": 38,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 103,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 67,
+      "borrowing": 33
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 60,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 43,
+      "borrowing": 9
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 30,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 25,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 14,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "364 Brighton companies are tied to it on the register: 130 in Capzy’s industries, 53 already borrowing."
+  },
+  {
+   "slug": "clarke-goodhand-smith",
+   "key": "11437830",
+   "rank": 8,
+   "shortlisted": true,
+   "name": "CLARKE GOODHAND SMITH LIMITED",
+   "tradingName": "Clarke Goodhand Smith",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "12A MARLBOROUGH PLACE",
+    "BN1 1WN"
+   ],
+   "district": "BN1",
+   "score": 90,
+   "stability": 1,
+   "book": {
+    "active": 225,
+    "links": {
+     "verified": 39,
+     "named": 0,
+     "address": 186
+    },
+    "fit": 94,
+    "borrowing": 36,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 66,
+      "borrowing": 10
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 37,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 34,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 32,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 28,
+      "borrowing": 15
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "225 Brighton companies are tied to it on the register: 94 in Capzy’s industries, 36 already borrowing."
+  },
+  {
+   "slug": "paseec",
+   "key": "05165484",
+   "rank": 9,
+   "shortlisted": true,
+   "name": "PASEEC LTD.",
+   "tradingName": "Paseec",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "BANK HOUSE SOUTHWICK SQUARE",
+    "SOUTHWICK",
+    "BN42 4FN"
+   ],
+   "district": "BN42",
+   "score": 87.2,
+   "stability": 1,
+   "book": {
+    "active": 185,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 185
+    },
+    "fit": 75,
+    "borrowing": 24,
+    "newBusinesses": 21,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 58,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 27,
+      "borrowing": 15
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 22,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "185 Brighton companies are tied to it on the register: 75 in Capzy’s industries, 24 already borrowing."
+  },
+  {
+   "slug": "rise-accountants",
+   "key": "12002386",
+   "rank": 10,
+   "shortlisted": true,
+   "name": "RISE ACCOUNTANTS LTD",
+   "tradingName": "Rise Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "SUSSEX INNOVATION CENTRE",
+    "SCIENCE PARK SQUARE",
+    "BN1 9SB"
+   ],
+   "district": "BN1",
+   "score": 85.4,
+   "stability": 1,
+   "book": {
+    "active": 151,
+    "links": {
+     "verified": 31,
+     "named": 0,
+     "address": 120
+    },
+    "fit": 67,
+    "borrowing": 16,
+    "newBusinesses": 35,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 48,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 38,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 25,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "151 Brighton companies are tied to it on the register: 67 in Capzy’s industries, 16 already borrowing."
+  },
+  {
+   "slug": "numbers-studio",
+   "key": "09193965",
+   "rank": 11,
+   "shortlisted": true,
+   "name": "NUMBERS STUDIO LIMITED",
+   "tradingName": "Numbers Studio",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "PROJECTS NILE HOUSE FAO NUMBERS STUDIO",
+    "NILE STREET",
+    "BN1 1HW"
+   ],
+   "district": "BN1",
+   "score": 81.7,
+   "stability": 1,
+   "book": {
+    "active": 127,
+    "links": {
+     "verified": 49,
+     "named": 1,
+     "address": 77
+    },
+    "fit": 49,
+    "borrowing": 17,
+    "newBusinesses": 21,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 53,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 32,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 14,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "127 Brighton companies are tied to it on the register: 49 in Capzy’s industries, 17 already borrowing."
+  },
+  {
+   "slug": "uk-venus",
+   "key": "07803951",
+   "rank": 12,
+   "shortlisted": true,
+   "name": "UK VENUS LTD",
+   "tradingName": "UK Venus",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "1 RIDGESIDE AVENUE",
+    "BN1 8WD"
+   ],
+   "district": "BN1",
+   "score": 80.8,
+   "stability": 1,
+   "book": {
+    "active": 133,
+    "links": {
+     "verified": 48,
+     "named": 0,
+     "address": 85
+    },
+    "fit": 66,
+    "borrowing": 7,
+    "newBusinesses": 48,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 32,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 22,
+      "borrowing": 7
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "133 Brighton companies are tied to it on the register: 66 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "partners-in-enterprise",
+   "key": "06555648",
+   "rank": 13,
+   "shortlisted": true,
+   "name": "PARTNERS IN ENTERPRISE LIMITED",
+   "tradingName": "Partners in Enterprise",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "9 ST GEORGES PLACE",
+    "BN1 4GB"
+   ],
+   "district": "BN1",
+   "score": 79.1,
+   "stability": 1,
+   "book": {
+    "active": 172,
+    "links": {
+     "verified": 115,
+     "named": 30,
+     "address": 27
+    },
+    "fit": 75,
+    "borrowing": 6,
+    "newBusinesses": 32,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 65,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 27,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 23,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "172 Brighton companies are tied to it on the register: 75 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "mcphersons",
+   "key": "03692309",
+   "rank": 14,
+   "shortlisted": true,
+   "name": "MCPHERSONS LIMITED",
+   "tradingName": "McPhersons",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "95 DITCHLING ROAD",
+    "BN1 4ST"
+   ],
+   "district": "BN1",
+   "score": 75.7,
+   "stability": 1,
+   "book": {
+    "active": 89,
+    "links": {
+     "verified": 38,
+     "named": 37,
+     "address": 14
+    },
+    "fit": 36,
+    "borrowing": 16,
+    "newBusinesses": 8,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 29,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 10,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "89 Brighton companies are tied to it on the register: 36 in Capzy’s industries, 16 already borrowing."
+  },
+  {
+   "slug": "chariot-house",
+   "key": "chariot-house",
+   "rank": 15,
+   "shortlisted": true,
+   "name": "CHARIOT HOUSE LIMITED",
+   "tradingName": "Chariot House",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "44 GRAND PARADE",
+    "BN2 9QA"
+   ],
+   "district": "BN2",
+   "score": 75.5,
+   "stability": 1,
+   "book": {
+    "active": 122,
+    "links": {
+     "verified": 38,
+     "named": 0,
+     "address": 84
+    },
+    "fit": 47,
+    "borrowing": 22,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 38,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 22,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 9
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "122 Brighton companies are tied to it on the register: 47 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "vogue-bookkeeping-accountancy",
+   "key": "08793998",
+   "rank": 16,
+   "shortlisted": true,
+   "name": "VOGUE BOOKKEEPING & ACCOUNTANCY LTD",
+   "tradingName": "Vogue Bookkeeping & Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "72 BALSDEAN ROAD",
+    "BN2 6PF"
+   ],
+   "district": "BN2",
+   "score": 72.7,
+   "stability": 1,
+   "book": {
+    "active": 71,
+    "links": {
+     "verified": 49,
+     "named": 0,
+     "address": 22
+    },
+    "fit": 22,
+    "borrowing": 21,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 20,
+      "borrowing": 12
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "71 Brighton companies are tied to it on the register: 22 in Capzy’s industries, 21 already borrowing."
+  },
+  {
+   "slug": "ac-tax-services",
+   "key": "04657631",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "AC TAX SERVICES LIMITED",
+   "tradingName": "AC Tax Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "144 MACKIE AVENUE",
+    "BN1 8SB"
+   ],
+   "district": "BN1",
+   "score": 72.2,
+   "stability": 1,
+   "book": {
+    "active": 104,
+    "links": {
+     "verified": 46,
+     "named": 0,
+     "address": 58
+    },
+    "fit": 61,
+    "borrowing": 4,
+    "newBusinesses": 14,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 36,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "104 Brighton companies are tied to it on the register: 61 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "jda-tax-accountancy-services",
+   "key": "03738737",
+   "rank": 18,
+   "shortlisted": true,
+   "name": "JDA TAX & ACCOUNTANCY SERVICES LIMITED",
+   "tradingName": "JDA Tax & Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ATT"
+   ],
+   "address": [
+    "SUITES 2 & 3 MARINE TRADE CENTRE LOCKSIDE",
+    "BRIGHTON MARINA VILLAGE",
+    "BN2 5HA"
+   ],
+   "district": "BN2",
+   "score": 71.3,
+   "stability": 1,
+   "book": {
+    "active": 67,
+    "links": {
+     "verified": 49,
+     "named": 1,
+     "address": 17
+    },
+    "fit": 28,
+    "borrowing": 7,
+    "newBusinesses": 20,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 10,
+      "borrowing": 7
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "67 Brighton companies are tied to it on the register: 28 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "west-berry",
+   "key": "12018378",
+   "rank": 19,
+   "shortlisted": true,
+   "name": "WEST & BERRY LIMITED",
+   "tradingName": "West & Berry",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "NILE STREET",
+    "BN1 1HW"
+   ],
+   "district": "BN1",
+   "score": 69.3,
+   "stability": 1,
+   "book": {
+    "active": 80,
+    "links": {
+     "verified": 0,
+     "named": 79,
+     "address": 1
+    },
+    "fit": 44,
+    "borrowing": 5,
+    "newBusinesses": 8,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 20,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "80 Brighton companies are tied to it on the register: 44 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "oliver-accountancy",
+   "key": "10085248",
+   "rank": 20,
+   "shortlisted": true,
+   "name": "OLIVER ACCOUNTANCY LTD",
+   "tradingName": "Oliver Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "90 BASEMENT FLOOR",
+    "WESTERN ROAD",
+    "BN1 2LB"
+   ],
+   "district": "BN1",
+   "score": 58.9,
+   "stability": 0.535,
+   "book": {
+    "active": 32,
+    "links": {
+     "verified": 17,
+     "named": 0,
+     "address": 15
+    },
+    "fit": 14,
+    "borrowing": 3,
+    "newBusinesses": 18,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "32 Brighton companies are tied to it on the register: 14 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "friend-james",
+   "key": "03334577",
+   "rank": 21,
+   "shortlisted": false,
+   "name": "FRIEND-JAMES LIMITED",
+   "tradingName": "Friend-James",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "FOURTH FLOOR PARK GATE",
+    "161-163 PRESTON ROAD",
+    "BN1 6AF"
+   ],
+   "district": "BN1",
+   "score": 57.2,
+   "stability": 0.295,
+   "book": {
+    "active": 40,
+    "links": {
+     "verified": 11,
+     "named": 8,
+     "address": 21
+    },
+    "fit": 10,
+    "borrowing": 9,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "40 Brighton companies are tied to it on the register: 10 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "ozkan-accountants",
+   "key": "07229341",
+   "rank": 22,
+   "shortlisted": false,
+   "name": "OZKAN ACCOUNTANTS LTD",
+   "tradingName": "Ozkan Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "NEW ENGLAND ROAD",
+    "BN1 4GW"
+   ],
+   "district": "BN1",
+   "score": 57.1,
+   "stability": 0.17,
+   "book": {
+    "active": 83,
+    "links": {
+     "verified": 2,
+     "named": 81,
+     "address": 0
+    },
+    "fit": 29,
+    "borrowing": 1,
+    "newBusinesses": 6,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 52,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "83 Brighton companies are tied to it on the register: 29 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "dd-accounting",
+   "key": "13495220",
+   "rank": 23,
+   "shortlisted": false,
+   "name": "DD ACCOUNTING LTD",
+   "tradingName": "DD Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "1 WILMINGTON PARADE",
+    "BN1 8JJ"
+   ],
+   "district": "BN1",
+   "score": 56.9,
+   "stability": 0,
+   "book": {
+    "active": 30,
+    "links": {
+     "verified": 22,
+     "named": 0,
+     "address": 8
+    },
+    "fit": 12,
+    "borrowing": 3,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "30 Brighton companies are tied to it on the register: 12 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "watson-associates-professional-services",
+   "key": "08465116",
+   "rank": 24,
+   "shortlisted": false,
+   "name": "WATSON ASSOCIATES (PROFESSIONAL SERVICES) LIMITED",
+   "tradingName": "Watson Associates (Professional Services)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "SUSSEX HOUSE CROWHURST ROAD",
+    "HOLLINGBURY INDUSTRIAL ESTATE",
+    "BN1 8AF"
+   ],
+   "district": "BN1",
+   "score": 53.4,
+   "stability": 0,
+   "book": {
+    "active": 14,
+    "links": {
+     "verified": 12,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 10,
+    "borrowing": 5,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "14 Brighton companies are tied to it on the register: 10 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "saii-ag",
+   "key": "saii-ag",
+   "rank": 25,
+   "shortlisted": false,
+   "name": "SAII AG LLP",
+   "tradingName": "Saii AG",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "146 NORTH STREET",
+    "BN1 1RE"
+   ],
+   "district": "BN1",
+   "score": 50.1,
+   "stability": 0,
+   "book": {
+    "active": 19,
+    "links": {
+     "verified": 19,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 15,
+    "borrowing": 5,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "19 Brighton companies are tied to it on the register: 15 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "acorn-financial-solutions",
+   "key": "03552923",
+   "rank": 26,
+   "shortlisted": false,
+   "name": "ACORN FINANCIAL SOLUTIONS LIMITED",
+   "tradingName": "Acorn Financial Solutions",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "99 BRENTWOOD ROAD",
+    "BN1 7ET"
+   ],
+   "district": "BN1",
+   "score": 47.5,
+   "stability": 0,
+   "book": {
+    "active": 33,
+    "links": {
+     "verified": 24,
+     "named": 0,
+     "address": 9
+    },
+    "fit": 9,
+    "borrowing": 2,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 14,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "33 Brighton companies are tied to it on the register: 9 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "c-t-accountants",
+   "key": "06194977",
+   "rank": 27,
+   "shortlisted": false,
+   "name": "C.T. ACCOUNTANTS LIMITED",
+   "tradingName": "C.T. Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "131 KINGS ROAD",
+    "BN1 2HH"
+   ],
+   "district": "BN1",
+   "score": 46.1,
+   "stability": 0,
+   "book": {
+    "active": 9,
+    "links": {
+     "verified": 8,
+     "named": 0,
+     "address": 1
+    },
+    "fit": 3,
+    "borrowing": 5,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "9 Brighton companies are tied to it on the register: 3 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "cj-accountancy-bookkeeping",
+   "key": "09669877",
+   "rank": 28,
+   "shortlisted": false,
+   "name": "CJ ACCOUNTANCY & BOOKKEEPING LIMITED",
+   "tradingName": "CJ Accountancy & Bookkeeping",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "31 CRESCENT DRIVE NORTH",
+    "BN2 6SP"
+   ],
+   "district": "BN2",
+   "score": 44.8,
+   "stability": 0,
+   "book": {
+    "active": 20,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 20
+    },
+    "fit": 11,
+    "borrowing": 3,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "20 Brighton companies are tied to it on the register: 11 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "simon-peters-associates",
+   "key": "08257897",
+   "rank": 29,
+   "shortlisted": false,
+   "name": "SIMON PETERS ASSOCIATES LIMITED",
+   "tradingName": "Simon Peters Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "23 LOWTHER ROAD",
+    "BN1 6LF"
+   ],
+   "district": "BN1",
+   "score": 43,
+   "stability": 0,
+   "book": {
+    "active": 40,
+    "links": {
+     "verified": 32,
+     "named": 0,
+     "address": 8
+    },
+    "fit": 16,
+    "borrowing": 0,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "40 Brighton companies are tied to it on the register: 16 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "marks-co",
+   "key": "marks-co",
+   "rank": 30,
+   "shortlisted": false,
+   "name": "MARKS & CO",
+   "tradingName": "Marks & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "100 CHURCH STREET",
+    "BN1 1UJ"
+   ],
+   "district": "BN1",
+   "score": 41,
+   "stability": 0,
+   "book": {
+    "active": 19,
+    "links": {
+     "verified": 16,
+     "named": 3,
+     "address": 0
+    },
+    "fit": 9,
+    "borrowing": 3,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "19 Brighton companies are tied to it on the register: 9 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "belver-accounting-and-business-services-babs",
+   "key": "11185604",
+   "rank": 31,
+   "shortlisted": false,
+   "name": "BELVER ACCOUNTING AND BUSINESS SERVICES (BABS) LTD",
+   "tradingName": "Belver Accounting and Business Services (Babs)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "4 PRESTON ROAD",
+    "BN1 4QF"
+   ],
+   "district": "BN1",
+   "score": 37.1,
+   "stability": 0,
+   "book": {
+    "active": 13,
+    "links": {
+     "verified": 8,
+     "named": 0,
+     "address": 5
+    },
+    "fit": 5,
+    "borrowing": 0,
+    "newBusinesses": 2,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "13 Brighton companies are tied to it on the register: 5 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "quantuma-advisory",
+   "key": "12743937",
+   "rank": 32,
+   "shortlisted": false,
+   "name": "QUANTUMA ADVISORY LIMITED",
+   "tradingName": "Quantuma Advisory",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "37 FREDERICK PLACE",
+    "BN1 4EA"
+   ],
+   "district": "BN1",
+   "score": 33.2,
+   "stability": 0,
+   "book": {
+    "active": 3,
+    "links": {
+     "verified": 0,
+     "named": 2,
+     "address": 1
+    },
+    "fit": 1,
+    "borrowing": 2,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "3 Brighton companies are tied to it on the register: 1 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "hodson-co",
+   "key": "hodson-co",
+   "rank": 33,
+   "shortlisted": false,
+   "name": "HODSON & CO",
+   "tradingName": "Hodson & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [],
+   "district": null,
+   "score": 32.8,
+   "stability": 0,
+   "book": {
+    "active": 8,
+    "links": {
+     "verified": 8,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 2,
+    "borrowing": 2,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "8 Brighton companies are tied to it on the register: 2 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "forgue-accounting",
+   "key": "09984828",
+   "rank": 34,
+   "shortlisted": false,
+   "name": "FORGUE ACCOUNTING LTD",
+   "tradingName": "Forgue Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "111 DITCHLING ROAD",
+    "BN1 4SE"
+   ],
+   "district": "BN1",
+   "score": 32,
+   "stability": 0,
+   "book": {
+    "active": 8,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 8
+    },
+    "fit": 3,
+    "borrowing": 0,
+    "newBusinesses": 2,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "8 Brighton companies are tied to it on the register: 3 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "harcourt-accountancy-services",
+   "key": "02916726",
+   "rank": 35,
+   "shortlisted": false,
+   "name": "HARCOURT ACCOUNTANCY SERVICES LIMITED",
+   "tradingName": "Harcourt Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "25 THE GREEN",
+    "SOUTHWICK",
+    "BN42 4DG"
+   ],
+   "district": "BN42",
+   "score": 31.2,
+   "stability": 0,
+   "book": {
+    "active": 6,
+    "links": {
+     "verified": 3,
+     "named": 0,
+     "address": 3
+    },
+    "fit": 4,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "6 Brighton companies are tied to it on the register: 4 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "jo-may-finance",
+   "key": "12382210",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "JO MAY FINANCE LIMITED",
+   "tradingName": "Jo MAY Finance",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "8 BOND STREET ROW",
+    "BN1 1RD"
+   ],
+   "district": "BN1",
+   "score": 30.2,
+   "stability": 0,
+   "book": {
+    "active": 4,
+    "links": {
+     "verified": 0,
+     "named": 4,
+     "address": 0
+    },
+    "fit": 1,
+    "borrowing": 1,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "4 Brighton companies are tied to it on the register: 1 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "secandi-associates",
+   "key": "12930546",
+   "rank": 37,
+   "shortlisted": false,
+   "name": "SECANDI ASSOCIATES LTD",
+   "tradingName": "Secandi Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "34 DUKE STREET",
+    "DUKE STREET",
+    "BN1 1AG"
+   ],
+   "district": "BN1",
+   "score": 30.1,
+   "stability": 0,
+   "book": {
+    "active": 16,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 16
+    },
+    "fit": 2,
+    "borrowing": 0,
+    "newBusinesses": 2,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "16 Brighton companies are tied to it on the register: 2 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "style-accountants",
+   "key": "06542061",
+   "rank": 38,
+   "shortlisted": false,
+   "name": "STYLE ACCOUNTANTS LIMITED",
+   "tradingName": "Style Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "BANK HOUSE",
+    "SOUTHWICK SQUARE",
+    "BN42 4FN"
+   ],
+   "district": "BN42",
+   "score": 30,
+   "stability": 0,
+   "book": {
+    "active": 6,
+    "links": {
+     "verified": 6,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 3,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "6 Brighton companies are tied to it on the register: 3 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "gilmour",
+   "key": "06240291",
+   "rank": 39,
+   "shortlisted": false,
+   "name": "GILMOUR LIMITED",
+   "tradingName": "Gilmour",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [],
+   "district": null,
+   "score": 27.9,
+   "stability": 0,
+   "book": {
+    "active": 3,
+    "links": {
+     "verified": 3,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 2,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "3 Brighton companies are tied to it on the register: 2 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "renaissance-trust-corporation",
+   "key": "04240495",
+   "rank": 40,
+   "shortlisted": false,
+   "name": "RENAISSANCE TRUST CORPORATION LIMITED",
+   "tradingName": "Renaissance Trust Corporation",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "RENAISSANCE TRUST PACIFIC HOUSE",
+    "126 DYKE ROAD",
+    "BN1 3TE"
+   ],
+   "district": "BN1",
+   "score": 27.9,
+   "stability": 0,
+   "book": {
+    "active": 13,
+    "links": {
+     "verified": 7,
+     "named": 0,
+     "address": 6
+    },
+    "fit": 2,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "13 Brighton companies are tied to it on the register: 2 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "the-sussex-tax-shop",
+   "key": "02070477",
+   "rank": 41,
+   "shortlisted": false,
+   "name": "THE SUSSEX TAX SHOP LIMITED",
+   "tradingName": "The Sussex Tax Shop",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "37 COOLHAM DRIVE",
+    "BN2 5HU"
+   ],
+   "district": "BN2",
+   "score": 26.6,
+   "stability": 0,
+   "book": {
+    "active": 3,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 3
+    },
+    "fit": 2,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "3 Brighton companies are tied to it on the register: 2 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "kw-finance-director-services",
+   "key": "07495811",
+   "rank": 42,
+   "shortlisted": false,
+   "name": "KW FINANCE DIRECTOR SERVICES LIMITED",
+   "tradingName": "KW Finance Director Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "168 SPRINGFIELD ROAD",
+    "BN1 6DG"
+   ],
+   "district": "BN1",
+   "score": 26.2,
+   "stability": 0,
+   "book": {
+    "active": 1,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 1
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 1,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "1 Brighton companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "bettsfinance",
+   "key": "08229771",
+   "rank": 43,
+   "shortlisted": false,
+   "name": "BETTSFINANCE LIMITED",
+   "tradingName": "Bettsfinance",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "73 MACKIE AVENUE",
+    "BN1 8RD"
+   ],
+   "district": "BN1",
+   "score": 25,
+   "stability": 0,
+   "book": {
+    "active": 1,
+    "links": {
+     "verified": 1,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "1 Brighton companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "corporate-business-strategies",
+   "key": "08834344",
+   "rank": 44,
+   "shortlisted": false,
+   "name": "CORPORATE BUSINESS STRATEGIES LIMITED",
+   "tradingName": "Corporate Business Strategies",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "35 OVER STREET",
+    "BN1 4EE"
+   ],
+   "district": "BN1",
+   "score": 25,
+   "stability": 0,
+   "book": {
+    "active": 2,
+    "links": {
+     "verified": 2,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "2 Brighton companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "plus-accounting-audit",
+   "key": "12171076",
+   "rank": 45,
+   "shortlisted": false,
+   "name": "PLUS ACCOUNTING (AUDIT) LIMITED",
+   "tradingName": "Plus Accounting (Audit)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "SOUTH ROAD",
+    "BN1 6SB"
+   ],
+   "district": "BN1",
+   "score": 25,
+   "stability": 0,
+   "book": {
+    "active": 2,
+    "links": {
+     "verified": 0,
+     "named": 2,
+     "address": 0
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "2 Brighton companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "accountancy-360",
+   "key": "12430182",
+   "rank": 46,
+   "shortlisted": false,
+   "name": "ACCOUNTANCY 360 LTD",
+   "tradingName": "Accountancy 360",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "7 EAST DRIVE",
+    "BN2 0BQ"
+   ],
+   "district": "BN2",
+   "score": 24.2,
+   "stability": 0,
+   "book": {
+    "active": 2,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 0,
+    "borrowing": 1,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": null,
+   "headline": "2 Brighton companies are tied to it on the register: 0 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "rj-wilco-business-advisors",
+   "key": "11682751",
+   "rank": 47,
+   "shortlisted": false,
+   "name": "RJ WILCO BUSINESS ADVISORS LTD",
+   "tradingName": "RJ Wilco Business Advisors",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "11 PRINCES TERRACE",
+    "BN2 5JS"
+   ],
+   "district": "BN2",
+   "score": 24.2,
+   "stability": 0,
+   "book": {
+    "active": 1,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 1
+    },
+    "fit": 0,
+    "borrowing": 1,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": null,
+   "headline": "1 Brighton companies are tied to it on the register: 0 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "crystal-clear-accounting",
+   "key": "07297140",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "CRYSTAL CLEAR ACCOUNTING LIMITED",
+   "tradingName": "Crystal Clear Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "42 PRESTON ROAD",
+    "BN1 4QF"
+   ],
+   "district": "BN1",
+   "score": 24,
+   "stability": 0,
+   "book": {
+    "active": 1,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 1
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "1 Brighton companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "keith-michael-accounts",
+   "key": "09417018",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "KEITH MICHAEL ACCOUNTS LTD",
+   "tradingName": "Keith Michael Accounts",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "27 DANNY SHELDON HOUSE",
+    "124-126 EASTERN ROAD",
+    "BN2 1JQ"
+   ],
+   "district": "BN2",
+   "score": 24,
+   "stability": 0,
+   "book": {
+    "active": 2,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "2 Brighton companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "mcaccounts",
+   "key": "13063725",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "MCACCOUNTS LTD",
+   "tradingName": "McAccounts",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "72 OLD BARN WAY",
+    "SOUTHWICK",
+    "BN42 4NT"
+   ],
+   "district": "BN42",
+   "score": 24,
+   "stability": 0,
+   "book": {
+    "active": 1,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 1
+    },
+    "fit": 1,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "1 Brighton companies are tied to it on the register: 1 in Capzy’s industries, 0 already borrowing."
+  }
+ ],
+ "setAside": [
+  {
+   "name": "BEGBIES TRAYNOR (CENTRAL) LLP",
+   "network": "BEGBIES TRAYNOR",
+   "activeBook": 23,
+   "address": [
+    "BN1 4BH"
+   ]
+  }
+ ],
+ "unconfirmedHubs": [
+  {
+   "party": "STILES HAROLD WILLIAMS PARTNERSHIP LLP LEES HOUSE",
+   "companies": 46,
+   "postcode": "BN1 3FE"
+  },
+  {
+   "party": "KRESTON REEVES LLP NILE HOUSE",
+   "companies": 30,
+   "postcode": "BN1 1HW"
+  },
+  {
+   "party": "GP FUND SOLUTIONS",
+   "companies": 24,
+   "postcode": "BN1 4DU"
+  },
+  {
+   "party": "PERIOD PROPERTY MANAGEMENT",
+   "companies": 12,
+   "postcode": "BN2 1FJ"
+  },
+  {
+   "party": "CHARIOT HOUSE LTD",
+   "companies": 6,
+   "postcode": "BN2 9QA"
+  }
+ ],
+ "unplacedProviders": [
+  {
+   "provider": "TIDE PLATFORM LTD",
+   "supervisoryBodies": [
+    "Financial Conduct Authority (FCA)"
+   ],
+   "companiesInCity": 200,
+   "companiesNationally": 98138,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "FCLS GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 115,
+   "companiesNationally": 10633,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "BEDIR & CO LIMITED",
+   "supervisoryBodies": [
+    "Institute of Financial Accountants (IFA)"
+   ],
+   "companiesInCity": 31,
+   "companiesNationally": 161,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CLARITY PLUSE ACCOUNTING SERVICES",
+   "supervisoryBodies": [
+    "Institute of Financial Accountants (IFA)"
+   ],
+   "companiesInCity": 29,
+   "companiesNationally": 113,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MADE SIMPLE GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 28,
+   "companiesNationally": 19835,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "UHY HACKER YOUNG (S.E.) LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 27,
+   "companiesNationally": 551,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SHAHRAM MOALLEMI & CO LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 25,
+   "companiesNationally": 267,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ACCOUNTING HUB LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 24,
+   "companiesNationally": 110,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "TASKER OSMAN & CO.",
+   "supervisoryBodies": [
+    "Institute of Financial Accountants (IFA)"
+   ],
+   "companiesInCity": 22,
+   "companiesNationally": 246,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ATKINSONS ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 163,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MARSH & CO ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 18,
+   "companiesNationally": 89,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CLEAR9 LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 118,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ICON OFFICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 13592,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "1ST FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 25024,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ABSOLUTELY NO NONSENSE ADMIN LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 12,
+   "companiesNationally": 6303,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ANNA ADMIN LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 12,
+   "companiesNationally": 5990,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "VINCENT ACCOUNTANCY & TAXATION SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 12,
+   "companiesNationally": 69,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ANKA ACCOUNTANCY LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 9,
+   "companiesNationally": 113,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MOTIF ACCOUNTING LEICS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 9,
+   "companiesNationally": 762,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "YOUR COMPANY FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 9,
+   "companiesNationally": 10567,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ACCOUNTANCY & BUSINESS MATTERS LIMITED",
+   "supervisoryBodies": [
+    "Association of Taxation Technicians (ATT)"
+   ],
+   "companiesInCity": 8,
+   "companiesNationally": 175,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "JOSH BOTHAM TAX & ACCOUNTING SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Association of Taxation Technicians (ATT)"
+   ],
+   "companiesInCity": 8,
+   "companiesNationally": 120,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "TOGETHER WE COUNT LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 8,
+   "companiesNationally": 64,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BUSINESS MANAGEMENT CONSULTATION LTD",
+   "supervisoryBodies": [
+    "Institute of Financial Accountants (IFA)"
+   ],
+   "companiesInCity": 7,
+   "companiesNationally": 24,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "EMB CONSULTING",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 7,
+   "companiesNationally": 20,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "LAQUNA LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 7,
+   "companiesNationally": 106,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MINT FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 7,
+   "companiesNationally": 5188,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "RAPID FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 7,
+   "companiesNationally": 7157,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "XEINADIN GROUP LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 7,
+   "companiesNationally": 8274,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ACCURATE ACCOUNTANT CO LTD",
+   "supervisoryBodies": [
+    "Institute of Financial Accountants (IFA)"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 255,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "EPCOT & CO GLOBAL LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 1812,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "GREEN & CO ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 82,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PHH ACCOUNTANCY LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 369,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "RDA ACCOUNTANTS (UK) LIMITED",
+   "supervisoryBodies": [
+    "HMRC",
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 26,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SEATOWN ACCOUNTANCY SERVICES LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 23,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "WOODSTOCK MANAGEMENT SERVICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 6,
+   "companiesNationally": 69,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ANTHONY & CO LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 5,
+   "companiesNationally": 260,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ARMSTRONG HUNT LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 5,
+   "companiesNationally": 55,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ATOMIC CANYON LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 5,
+   "companiesNationally": 13,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "AVALON ACCOUNTING LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 5,
+   "companiesNationally": 123,
+   "reason": "mostly-elsewhere"
+  }
+ ],
+ "audit": {
+  "passed": true,
+  "checks": [
+   {
+    "name": "Companies exist",
+    "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
+    "checked": 4816,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Companies are in the city",
+    "detail": "Every company shown is registered in one of the city’s postcode districts.",
+    "checked": 4816,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Verified links are on the PSC register",
+    "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
+    "checked": 4816,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named links are in the address",
+    "detail": "Every “care of” company carries the practice’s name in its own registered address.",
+    "checked": 4816,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Sectors follow SIC codes",
+    "detail": "Every company’s sector is the one its first SIC code maps to.",
+    "checked": 4816,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Charges match the register",
+    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
+    "checked": 4816,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Counts recompute",
+    "detail": "Each practice’s headline counts equal a fresh count over its listed companies.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Practice records exist",
+    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "No record overlooked",
+    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named people are current owners",
+    "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
+    "checked": 64,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Scores add up",
+    "detail": "Each score is the sum of its components, and no component exceeds its maximum.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Ranking is consistent",
+    "detail": "Ranks run 1, 2, 3 … in score order, and exactly the top of the list is marked as the shortlist.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Briefs say only what the record says",
+    "detail": "Every figure in every drafted line is a figure from that practice’s record.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   }
+  ]
+ }
+}

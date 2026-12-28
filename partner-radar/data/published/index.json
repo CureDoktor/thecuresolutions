@@ -22,6 +22,17 @@
   "reviewedPlaces": 5
  },
  {
+  "slug": "brighton",
+  "name": "Brighton",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T13:13:17.571Z",
+  "shortlisted": 20,
+  "companies": 19777,
+  "practices": 156,
+  "first": "Feist Hedgethorne",
+  "reviewedPlaces": 20
+ },
+ {
   "slug": "bristol",
   "name": "Bristol",
   "snapshotDate": "2026-12-28",
