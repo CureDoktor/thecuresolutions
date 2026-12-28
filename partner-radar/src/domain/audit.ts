@@ -1,5 +1,5 @@
 import { MODEL } from '@/config/model';
-import { brandOf } from './accountancy';
+import { brandOf, registeredName } from './accountancy';
 import { careOfParty } from './address';
 import { isActive, yearsBetween, type Company } from './company';
 import { isCurrent, type Owner } from './ownership';
@@ -143,6 +143,18 @@ export function audit(input: AuditInput): RunSummary['audit'] {
       const raw = companies.get(p.entity.number);
       return raw !== undefined && isActive(raw) && raw.name === p.entity.name && raw.name === p.name;
     }),
+  );
+
+  // A practice shown without a record must not have one sitting on the snapshot under its own name.
+  const activeNames = new Set<string>();
+  for (const raw of companies.values()) {
+    const key = isActive(raw) ? registeredName(raw.name) : null;
+    if (key) activeNames.add(key);
+  }
+  check(
+    'No record overlooked',
+    'A practice shown without a company record has a name that no active company on the snapshot holds.',
+    each((p) => p.entity !== null || !activeNames.has(registeredName(p.name) ?? '')),
   );
 
   check(

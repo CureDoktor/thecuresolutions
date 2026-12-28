@@ -11,7 +11,46 @@ export const ACCOUNTANCY_SIC: Record<string, string> = {
 const ACCOUNTANCY_WORDS = new Set(['ACCOUNTANT', 'ACCOUNTANTS', 'ACCOUNTANCY', 'ACCOUNTING', 'BOOKKEEPING', 'BOOKKEEPER', 'BOOKKEEPERS']);
 
 /** Why we believe a register entry is an accountancy practice. */
-export type AccountancyEvidence = { kind: 'sic'; primary: boolean; codes: string[] } | { kind: 'name'; word: string };
+/**
+ * Why an entry is treated as a practice's record. `sic` and `name` are read off the
+ * entry itself. `own-name` means the entry holds exactly the name the practice is known
+ * by on the register (as an identity-verification provider, or after "c/o") while
+ * declaring no accountancy code of its own: no limited liability partnership files one.
+ * `bodies` are the accountancy bodies that supervise it as a provider, if any.
+ */
+export type AccountancyEvidence = { kind: 'sic'; primary: boolean; codes: string[] } | { kind: 'name'; word: string } | { kind: 'own-name'; bodies: string[] };
+
+export type LegalForm = 'limited company' | 'limited liability partnership' | 'public limited company';
+
+const FORM_BY_SUFFIX: Readonly<Record<string, LegalForm>> = {
+  LTD: 'limited company',
+  LIMITED: 'limited company',
+  LLP: 'limited liability partnership',
+  PLC: 'public limited company',
+};
+
+/** The legal form a name ends with ("Ltd", "LLP"), or null for a name that carries none. */
+export function legalForm(name: string): LegalForm | null {
+  return FORM_BY_SUFFIX[tokens(name).at(-1) ?? ''] ?? null;
+}
+
+/**
+ * A registered name in one spelling, so that "X LTD" and "X Limited" are equal, or null
+ * for a name with no legal form. No two bodies on the register may hold the same name,
+ * so two names equal in this form are one body.
+ */
+export function registeredName(name: string): string | null {
+  const form = legalForm(name);
+  return form ? `${tokens(name).slice(0, -1).join(' ')} / ${form}` : null;
+}
+
+/** What to say of a practice whose own register entry was not found. It reports what the run saw, not what the practice is. */
+export function unmatchedRecordNote(name: string): string {
+  const form = legalForm(name);
+  return form
+    ? `Not read. Its name says it is a ${form}, which would have its own entry at Companies House, but no active entry of that name was among the companies scanned.`
+    : 'None matched. Its name has no “Ltd” or “LLP”, as with a partnership or sole practitioner, and those are not on the companies register.';
+}
 
 export function nameSaysAccountancy(name: string): string | null {
   return tokens(name).find((t) => ACCOUNTANCY_WORDS.has(t)) ?? null;

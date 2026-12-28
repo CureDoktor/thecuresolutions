@@ -5,7 +5,7 @@ import { inCity, resolveCity, type CityDefinition, type ResolvedCity } from './c
 import type { Company } from './company';
 import type { Owner, Verifier } from './ownership';
 import { buildFootprint, type Footprint } from './footprint';
-import { discoverPractices, type Practice, type UnconfirmedHub, type UnplacedProvider } from './practices';
+import { discoverPractices, indexRegisteredNames, type Practice, type UnconfirmedHub, type UnplacedProvider } from './practices';
 import { calibrate, nationalNetwork, practiceStanding, rankStability, scorePractice, type FullMarks, type PracticeStanding, type Score } from './scoring';
 
 export interface Candidate {
@@ -89,6 +89,7 @@ export function runRadar(input: RadarInput, model = MODEL): RadarResult {
     asOf: input.asOf,
     companies,
     nationalAccountancy: input.nationalAccountancy,
+    registeredEntries: indexRegisteredNames([...input.areaCompanies, ...input.nationalAccountancy.values()]),
     owners: input.owners,
     verifiers: new Map(input.verifiers.map((v) => [v.provider, v])),
     localShare: model.attribution.localProviderShare,
@@ -105,7 +106,7 @@ export function runRadar(input: RadarInput, model = MODEL): RadarResult {
     const footprint = buildFootprint(practice, input.asOf, model);
     const network = nationalNetwork(name, model.nationalNetworks);
     if (network) setAside.push({ name, network, activeBook: footprint.active, address: addressOf(practice) });
-    else unscored.push({ practice, name, footprint, standing: practiceStanding(practice, input.asOf) });
+    else unscored.push({ practice, name, footprint, standing: practiceStanding(practice, name, input.asOf) });
   }
   // National firms often have no SIC code (they are LLPs), so they surface as "c/o" hubs instead.
   const unconfirmedHubs = discovery.unconfirmedHubs.filter((hub) => {

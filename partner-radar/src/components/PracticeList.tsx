@@ -52,6 +52,11 @@ function Row({ city, practice: p }: { city: string; practice: PracticeSummary })
           <span className={styles.meta}>
             <span className={styles.metaText}>{meta}</span>
             {p.shortlisted && p.stability < 0.75 && <span className={styles.close}>Close call</span>}
+            {p.book.links.address > 0 && p.book.links.verified + p.book.links.named === 0 && (
+              <span className={styles.close} title="No company in this book states a link to the practice. All are read from a shared address.">
+                Address only
+              </span>
+            )}
             <StageChip city={city} practiceKey={p.key} />
           </span>
         </span>

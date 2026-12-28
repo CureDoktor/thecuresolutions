@@ -3,7 +3,7 @@ import { MODEL } from '@/config/model';
 import type { CityDefinition } from '@/domain/city';
 import type { Company } from '@/domain/company';
 import type { Owner, Verifier } from '@/domain/ownership';
-import { indexNationalAccountancy } from '@/domain/practices';
+import { indexNationalAccountancy, indexRegisteredNames } from '@/domain/practices';
 import { runRadar } from '@/domain/radar';
 import { calibrate, logPoints, nationalNetwork } from '@/domain/scoring';
 import { company, owner, times, verifiedBy } from './helpers';
@@ -130,6 +130,118 @@ describe('reading an address as a client list', () => {
     const neighbours = times(10, () => company({ address: { line1: '5 Castle Street', postcode: 'L1 2AB' } }));
     const result = radar([consultant, ...neighbours]);
     expect(result.ranked.find((c) => c.name === 'HARBOUR DIGITAL LIMITED')?.footprint.active ?? 0).toBe(0);
+  });
+});
+
+describe('finding a practice’s own register entry', () => {
+  const acca = 'Association of Chartered Certified Accountants (ACCA)';
+  const clientsOf = (provider: string) => {
+    const clients = times(12, (i) => company({ address: { line1: `${i + 1} Elm Road`, postcode: 'L1 3CD' } }));
+    return { clients, owners: clients.map((c) => owner(c.number, { verification: verifiedBy(provider) })) };
+  };
+
+  it('ties a provider to the entry that holds its exact name, though a partnership files no SIC code', () => {
+    const llp = company({
+      name: 'HARBOUR LLP',
+      category: 'Limited Liability Partnership',
+      sicCodes: [],
+      address: { line1: '4 Castle Street', postcode: 'L1 2AB' },
+    });
+    const { clients, owners } = clientsOf('Harbour LLP');
+    const result = radar([llp, ...clients], owners, [{ provider: 'Harbour LLP', supervisoryBodies: [acca], companiesNationally: 12 }]);
+
+    const harbour = practiceNamed(result, 'HARBOUR LLP');
+    expect(harbour.practice.entities.map((e) => [e.company.number, e.evidence.kind])).toEqual([[llp.number, 'own-name']]);
+    expect(harbour.standing.entity?.number).toBe(llp.number);
+    expect(harbour.standing.unreadForm).toBeNull();
+    // Its own entry is its record, not one of its clients.
+    expect(harbour.footprint.links).toEqual({ verified: 12, named: 0, address: 0 });
+  });
+
+  it('treats "Ltd" and "Limited" as one name, and a different legal form as another', () => {
+    const limited = company({ name: 'HARBOUR ADVISERS LIMITED', sicCodes: ['70229'], address: { line1: '4 Castle Street', postcode: 'L1 2AB' } });
+    const { clients, owners } = clientsOf('HARBOUR ADVISERS LTD');
+    const result = radar([limited, ...clients], owners, [{ provider: 'HARBOUR ADVISERS LTD', supervisoryBodies: [acca], companiesNationally: 12 }]);
+    expect(practiceNamed(result, 'HARBOUR ADVISERS LIMITED').standing.entity?.number).toBe(limited.number);
+
+    const other = clientsOf('HARBOUR ADVISERS LLP');
+    const unmatched = radar([limited, ...other.clients], other.owners, [
+      { provider: 'HARBOUR ADVISERS LLP', supervisoryBodies: [acca], companiesNationally: 12 },
+    ]);
+    const llp = practiceNamed(unmatched, 'HARBOUR ADVISERS LLP');
+    expect(llp.standing.entity).toBeNull();
+    expect(llp.standing.unreadForm).toBe('limited liability partnership');
+  });
+
+  it('says a practice has no legal form only when its name carries none', () => {
+    const { clients, owners } = clientsOf('Harbour & Co Chartered Accountants');
+    const result = radar(clients, owners, [{ provider: 'Harbour & Co Chartered Accountants', supervisoryBodies: [acca], companiesNationally: 12 }]);
+    const harbour = practiceNamed(result, 'HARBOUR & CO CHARTERED ACCOUNTANTS');
+    expect(harbour.standing.entity).toBeNull();
+    expect(harbour.standing.unreadForm).toBeNull();
+  });
+
+  it('does not fold two registered bodies into one practice because they share a word', () => {
+    const river = company({ name: 'MERSEY BUSINESS SERVICES LTD', sicCodes: ['69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
+    const other = company({ name: 'MERSEY ACCOUNTING SOLUTIONS LTD', sicCodes: ['70229'], address: { line1: '8 Park Lane', postcode: 'L3 4EF' } });
+    const mine = clientsOf('MERSEY BUSINESS SERVICES LTD');
+    const theirs = clientsOf('MERSEY ACCOUNTING SOLUTIONS LTD');
+    const lawyers = clientsOf('MERSEY & CO LLP');
+    const result = radar(
+      [river, other, ...mine.clients, ...theirs.clients, ...lawyers.clients],
+      [
+        ...mine.owners,
+        ...theirs.owners,
+        ...lawyers.owners.map((o) => ({ ...o, verification: verifiedBy('MERSEY & CO LLP', 'Solicitors Regulation Authority') })),
+      ],
+      [
+        { provider: 'MERSEY BUSINESS SERVICES LTD', supervisoryBodies: [acca], companiesNationally: 12 },
+        { provider: 'MERSEY ACCOUNTING SOLUTIONS LTD', supervisoryBodies: [acca], companiesNationally: 12 },
+        { provider: 'MERSEY & CO LLP', supervisoryBodies: ['Solicitors Regulation Authority'], companiesNationally: 400 },
+      ],
+    );
+
+    expect(practiceNamed(result, 'MERSEY BUSINESS SERVICES LTD').footprint.links.verified).toBe(12);
+    expect(practiceNamed(result, 'MERSEY ACCOUNTING SOLUTIONS LTD').footprint.links.verified).toBe(12);
+    expect(result.ranked.map((c) => c.name)).not.toContain('MERSEY & CO LLP');
+  });
+
+  it('folds a registered provider into a practice with its brand when one owns the other', () => {
+    const local = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
+    const parent = company({
+      name: 'HARBOUR ACCOUNTING LIMITED',
+      sicCodes: ['69201'],
+      address: { line1: '9 Market Place', town: 'BARNSLEY', postcode: 'S72 8BE' },
+    });
+    const mine = clientsOf('HARBOUR ACCOUNTANTS LIMITED');
+    const theirs = clientsOf('HARBOUR ACCOUNTING LIMITED');
+    const result = radar(
+      [local, ...mine.clients, ...theirs.clients],
+      [...mine.owners, ...theirs.owners, owner(local.number, { name: 'Harbour Accounting Limited', kind: 'corporate' })],
+      [
+        { provider: 'HARBOUR ACCOUNTANTS LIMITED', supervisoryBodies: [acca], companiesNationally: 12 },
+        { provider: 'HARBOUR ACCOUNTING LIMITED', supervisoryBodies: [acca], companiesNationally: 400 },
+      ],
+      [parent],
+    );
+
+    const harbour = practiceNamed(result, 'HARBOUR ACCOUNTANTS LIMITED');
+    expect(harbour.footprint.links.verified).toBe(24);
+    expect(harbour.practice.entities.map((e) => e.company.name)).toEqual(['HARBOUR ACCOUNTANTS LIMITED', 'HARBOUR ACCOUNTING LIMITED']);
+  });
+
+  it('still joins a provider known by a trading name to the practice with that brand', () => {
+    const firm = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
+    const { clients, owners } = clientsOf('Harbour Chartered Accountants');
+    const result = radar([firm, ...clients], owners, [{ provider: 'Harbour Chartered Accountants', supervisoryBodies: [acca], companiesNationally: 12 }]);
+    expect(practiceNamed(result, 'HARBOUR ACCOUNTANTS LIMITED').footprint.links.verified).toBe(12);
+  });
+
+  it('leaves a name alone when two active entries hold it', () => {
+    const one = company({ name: 'HARBOUR LLP', sicCodes: [] });
+    const two = company({ name: 'Harbour, LLP', sicCodes: [] });
+    expect(indexRegisteredNames([one, two]).size).toBe(0);
+    expect(indexRegisteredNames([one, { ...two, status: 'insolvency' }]).size).toBe(1);
   });
 });
 

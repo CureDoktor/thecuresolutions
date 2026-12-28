@@ -43,6 +43,7 @@ export default async function CitiesPage() {
                   Practices found
                 </th>
                 <th scope="col">First on its list</th>
+                <th scope="col">Checked against the live site</th>
               </tr>
             </thead>
             <tbody>
@@ -56,12 +57,19 @@ export default async function CitiesPage() {
                   <td className={styles.numeric}>{formatNumber(city.companies)}</td>
                   <td className={styles.numeric}>{formatNumber(city.practices)}</td>
                   <td>{city.first ?? 'Nobody yet'}</td>
+                  <td>
+                    {city.reviewedPlaces >= city.shortlisted ? `All ${city.shortlisted}` : city.reviewedPlaces > 0 ? `First ${city.reviewedPlaces}` : 'Not yet'}
+                  </td>
                 </tr>
               ))}
             </tbody>
           </table>
         )}
 
+        <p className={styles.note}>
+          Every list passed the automatic checks against the register rows it was built from. The last column is how many places, from the top, were then
+          compared one by one with the live Companies House site: name, status, postcode and owners.
+        </p>
         <p className={styles.note}>
           A city is added by describing it in four lines and running the pipeline; the method page of any city explains how. The cities here are the ones
           somebody has chosen to run, not the only ones that can be.

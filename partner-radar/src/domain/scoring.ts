@@ -1,4 +1,5 @@
 import { MODEL } from '@/config/model';
+import { legalForm, type LegalForm } from './accountancy';
 import { yearsBetween, type Company } from './company';
 import type { Footprint } from './footprint';
 import type { Practice } from './practices';
@@ -22,8 +23,14 @@ export interface Score {
 
 /** What the register lets us check about the practice itself. */
 export interface PracticeStanding {
-  /** Null when the practice has no company record (partnerships and sole practitioners have none). */
+  /** Null when no company record was matched to the practice. */
   entity: Company | null;
+  /**
+   * With no record matched: the legal form the practice's own name ends with, if any. A
+   * name with one belongs to a registered body whose entry the run did not find; a name
+   * without one is how a partnership or sole practitioner is known.
+   */
+  unreadForm: LegalForm | null;
   ageYears: number | null;
   /** Accounts not overdue at the snapshot date. Null when there is no record or no due date. */
   accountsUpToDate: boolean | null;
@@ -33,11 +40,12 @@ export interface PracticeStanding {
   isProvider: boolean;
 }
 
-export function practiceStanding(practice: Practice, asOf: string): PracticeStanding {
+export function practiceStanding(practice: Practice, name: string, asOf: string): PracticeStanding {
   const entity = practice.entities[0]?.company ?? null;
   const due = entity?.accounts.nextDue ?? null;
   return {
     entity,
+    unreadForm: entity ? null : legalForm(name),
     ageYears: entity ? yearsBetween(entity.incorporatedOn, asOf) : null,
     accountsUpToDate: entity && due ? due >= asOf : null,
     supervisedBy: [...new Set(practice.providers.flatMap((p) => p.bodies))].sort(),
@@ -68,12 +76,14 @@ export function logPoints(count: number, fullAt: number, max: number): number {
 
 /**
  * Share of the practice component earned, 0–1, with the reasons. A company record can
- * be checked for age and filing; a partnership has none, so its standing rests on the
- * body that supervises it, and scores a little lower because less can be checked.
+ * be checked for age and filing. Without one, standing rests on the body that supervises
+ * the practice, and scores a little lower because less can be checked.
  */
 function practiceShare(standing: PracticeStanding, model: typeof MODEL): { share: number; basis: string } {
   if (!standing.entity) {
-    const none = 'No company record on the register (partnerships and sole practitioners have none)';
+    const none = standing.unreadForm
+      ? `Its own register entry was not read (its name says it is a ${standing.unreadForm}, but no active entry of that name was among the companies scanned)`
+      : 'No company record matched (its name has no “Ltd” or “LLP”, as with a partnership or sole practitioner)';
     if (standing.supervisedBy.length > 0) return { share: 0.7, basis: `${none}; supervised by ${standing.supervisedBy.join(' and ')}` };
     if (standing.isProvider) return { share: 0.4, basis: `${none}; an identity-verification provider supervised by HMRC` };
     return { share: 0.3, basis: `${none}; known from the companies that name it in their address` };

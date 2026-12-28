@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T09:57:01.206Z",
+ "generatedAt": "2026-12-28T10:31:42.299Z",
  "city": {
   "slug": "bristol",
   "name": "Bristol",
@@ -72,7 +72,11 @@
     "district": "BS29",
     "postTown": "BANWELL"
    }
-  ]
+  ],
+  "review": {
+   "checkedOn": "2026-12-28",
+   "places": 5
+  }
  },
  "sources": {
   "companies": {
@@ -101,7 +105,7 @@
   },
   "fullMarksAt": {
    "fitBook": 145.25,
-   "borrowing": 55.5,
+   "borrowing": 58,
    "newBusinesses": 52
   },
   "fullMarksRank": 3,
@@ -120,16 +124,125 @@
   "areaCompanies": 72071,
   "cityCompanies": 62842,
   "accountancyEntries": 681,
-  "practices": 653,
-  "practicesWithBook": 391,
+  "practices": 650,
+  "practicesWithBook": 380,
   "companiesWithVerifiedOwner": 9224,
-  "companiesVerifiedByPractices": 5114
+  "companiesVerifiedByPractices": 5124
  },
  "practices": [
   {
+   "slug": "ma-a-t-services",
+   "key": "09573445",
+   "rank": 1,
+   "shortlisted": true,
+   "name": "MA (A&T) SERVICES LIMITED",
+   "tradingName": "MA (A&T) Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "BRUNEL HOUSE 11 THE PROMENADE",
+    "CLIFTON",
+    "BS8 3NG"
+   ],
+   "district": "BS8",
+   "score": 97.7,
+   "stability": 1,
+   "book": {
+    "active": 348,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 348
+    },
+    "fit": 129,
+    "borrowing": 101,
+    "newBusinesses": 35,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 105,
+      "borrowing": 58
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 58,
+      "borrowing": 4
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 56,
+      "borrowing": 8
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 31,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 29,
+      "borrowing": 7
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 29,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 19,
+      "borrowing": 12
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 4
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "348 Bristol companies are tied to it on the register: 129 in Capzy’s industries, 101 already borrowing."
+  },
+  {
    "slug": "tc-accountants-009",
    "key": "13237256",
-   "rank": 1,
+   "rank": 2,
    "shortlisted": true,
    "name": "TC ACCOUNTANTS 009 LIMITED",
    "tradingName": "TC Accountants 009",
@@ -143,7 +256,7 @@
     "BS16 9JB"
    ],
    "district": "BS16",
-   "score": 97.9,
+   "score": 97.6,
    "stability": 1,
    "book": {
     "active": 381,
@@ -240,7 +353,7 @@
   {
    "slug": "ross-partners-bristol",
    "key": "13668344",
-   "rank": 2,
+   "rank": 3,
    "shortlisted": true,
    "name": "ROSS & PARTNERS (BRISTOL) LIMITED",
    "tradingName": "Ross & Partners (Bristol)",
@@ -254,7 +367,7 @@
     "BS30 8XT"
    ],
    "district": "BS30",
-   "score": 97.8,
+   "score": 97.5,
    "stability": 1,
    "book": {
     "active": 300,
@@ -351,7 +464,7 @@
   {
    "slug": "r-s-porter-co",
    "key": "09065461",
-   "rank": 3,
+   "rank": 4,
    "shortlisted": true,
    "name": "R S PORTER & CO LIMITED",
    "tradingName": "R S Porter & Co",
@@ -462,7 +575,7 @@
   {
    "slug": "pbta-hanham",
    "key": "04864710",
-   "rank": 4,
+   "rank": 5,
    "shortlisted": true,
    "name": "PBTA HANHAM LIMITED",
    "tradingName": "Pbta Hanham",
@@ -476,7 +589,7 @@
     "BS15 3QG"
    ],
    "district": "BS15",
-   "score": 97.2,
+   "score": 96.9,
    "stability": 1,
    "book": {
     "active": 313,
@@ -577,9 +690,126 @@
    "headline": "313 Bristol companies are tied to it on the register: 169 in Capzy’s industries, 46 already borrowing."
   },
   {
+   "slug": "r-a-leslie-co",
+   "key": "OC346841",
+   "rank": 6,
+   "shortlisted": true,
+   "name": "R. A. LESLIE & CO. LLP",
+   "tradingName": "R. A. Leslie & Co.",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "GOWRAN HOUSE 56 BROAD STREET",
+    "CHIPPING SODBURY",
+    "BS37 6AG"
+   ],
+   "district": "BS37",
+   "score": 96.5,
+   "stability": 1,
+   "book": {
+    "active": 339,
+    "links": {
+     "verified": 177,
+     "named": 0,
+     "address": 162
+    },
+    "fit": 130,
+    "borrowing": 46,
+    "newBusinesses": 39,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 116,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 56,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 47,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 34,
+      "borrowing": 20
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 23,
+      "borrowing": 5
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 12,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "339 Bristol companies are tied to it on the register: 130 in Capzy’s industries, 46 already borrowing."
+  },
+  {
    "slug": "dunkley-co",
    "key": "02994930",
-   "rank": 5,
+   "rank": 7,
    "shortlisted": true,
    "name": "DUNKLEY & CO LIMITED",
    "tradingName": "Dunkley & Co",
@@ -697,7 +927,7 @@
   {
    "slug": "pure-professionals",
    "key": "09035041",
-   "rank": 6,
+   "rank": 8,
    "shortlisted": true,
    "name": "PURE PROFESSIONALS LIMITED",
    "tradingName": "Pure Professionals",
@@ -711,7 +941,7 @@
     "BS8 1PD"
    ],
    "district": "BS8",
-   "score": 92.9,
+   "score": 92.6,
    "stability": 1,
    "book": {
     "active": 188,
@@ -814,7 +1044,7 @@
   {
    "slug": "duport-accountants",
    "key": "07441000",
-   "rank": 7,
+   "rank": 9,
    "shortlisted": true,
    "name": "DUPORT ACCOUNTANTS LTD",
    "tradingName": "Duport Accountants",
@@ -826,14 +1056,14 @@
     "BS9 3BY"
    ],
    "district": "BS9",
-   "score": 91.9,
+   "score": 91.7,
    "stability": 1,
    "book": {
-    "active": 1029,
+    "active": 1030,
     "links": {
      "verified": 150,
      "named": 0,
-     "address": 879
+     "address": 880
     },
     "fit": 114,
     "borrowing": 23,
@@ -849,7 +1079,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 274,
+      "count": 275,
       "borrowing": 6
      },
      {
@@ -924,12 +1154,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "1,029 Bristol companies are tied to it on the register: 114 in Capzy’s industries, 23 already borrowing."
+   "headline": "1,030 Bristol companies are tied to it on the register: 114 in Capzy’s industries, 23 already borrowing."
   },
   {
    "slug": "stanley-joseph",
    "key": "03914730",
-   "rank": 8,
+   "rank": 10,
    "shortlisted": true,
    "name": "STANLEY JOSEPH LIMITED",
    "tradingName": "Stanley Joseph",
@@ -943,7 +1173,7 @@
     "BS3 2ST"
    ],
    "district": "BS3",
-   "score": 91.2,
+   "score": 90.9,
    "stability": 1,
    "book": {
     "active": 186,
@@ -1044,126 +1274,9 @@
    "headline": "186 Bristol companies are tied to it on the register: 104 in Capzy’s industries, 27 already borrowing."
   },
   {
-   "slug": "r-a-leslie-co",
-   "key": "r-a-leslie-co",
-   "rank": 9,
-   "shortlisted": true,
-   "name": "R. A. LESLIE & CO. LLP",
-   "tradingName": "R. A. Leslie & Co.",
-   "hasCompanyRecord": false,
-   "supervisedBy": [
-    "ICAEW"
-   ],
-   "address": [
-    "GOWRAN HOUSE 56 BROAD STREET",
-    "CHIPPING SODBURY",
-    "BS37 6AG"
-   ],
-   "district": "BS37",
-   "score": 90.8,
-   "stability": 1,
-   "book": {
-    "active": 339,
-    "links": {
-     "verified": 177,
-     "named": 0,
-     "address": 162
-    },
-    "fit": 130,
-    "borrowing": 46,
-    "newBusinesses": 39,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 116,
-      "borrowing": 4
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 56,
-      "borrowing": 4
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 47,
-      "borrowing": 6
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 34,
-      "borrowing": 20
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 23,
-      "borrowing": 5
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 17,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 12,
-      "borrowing": 2
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 8,
-      "borrowing": 3
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 6,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 4,
-      "borrowing": 1
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 2,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "339 Bristol companies are tied to it on the register: 130 in Capzy’s industries, 46 already borrowing."
-  },
-  {
    "slug": "giraffe-bookkeeping",
    "key": "12318283",
-   "rank": 10,
+   "rank": 11,
    "shortlisted": true,
    "name": "GIRAFFE BOOKKEEPING LTD",
    "tradingName": "Giraffe Bookkeeping",
@@ -1175,14 +1288,14 @@
     "BS9 4PN"
    ],
    "district": "BS9",
-   "score": 87.5,
+   "score": 87.3,
    "stability": 1,
    "book": {
-    "active": 280,
+    "active": 281,
     "links": {
      "verified": 0,
      "named": 0,
-     "address": 280
+     "address": 281
     },
     "fit": 138,
     "borrowing": 18,
@@ -1192,7 +1305,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 101,
+      "count": 102,
       "borrowing": 5
      },
      {
@@ -1273,12 +1386,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "280 Bristol companies are tied to it on the register: 138 in Capzy’s industries, 18 already borrowing."
+   "headline": "281 Bristol companies are tied to it on the register: 138 in Capzy’s industries, 18 already borrowing."
   },
   {
    "slug": "norton-accountancy",
    "key": "04456945",
-   "rank": 11,
+   "rank": 12,
    "shortlisted": true,
    "name": "NORTON ACCOUNTANCY LTD",
    "tradingName": "Norton Accountancy",
@@ -1290,7 +1403,7 @@
     "BS16 4QG"
    ],
    "district": "BS16",
-   "score": 86.4,
+   "score": 86.1,
    "stability": 1,
    "book": {
     "active": 159,
@@ -1381,7 +1494,7 @@
   {
    "slug": "ingle-company",
    "key": "04007437",
-   "rank": 12,
+   "rank": 13,
    "shortlisted": true,
    "name": "INGLE & COMPANY LIMITED",
    "tradingName": "Ingle & Company",
@@ -1395,7 +1508,7 @@
     "BS15 1AN"
    ],
    "district": "BS15",
-   "score": 86,
+   "score": 85.8,
    "stability": 1,
    "book": {
     "active": 150,
@@ -1492,7 +1605,7 @@
   {
    "slug": "yaqub-co",
    "key": "04180140",
-   "rank": 13,
+   "rank": 14,
    "shortlisted": true,
    "name": "YAQUB & CO LIMITED",
    "tradingName": "Yaqub & Co",
@@ -1505,8 +1618,8 @@
     "BS5 6NB"
    ],
    "district": "BS5",
-   "score": 85.6,
-   "stability": 0.98,
+   "score": 85.4,
+   "stability": 0.955,
    "book": {
     "active": 139,
     "links": {
@@ -1584,7 +1697,7 @@
   {
    "slug": "norton-tax-shops",
    "key": "03969436",
-   "rank": 14,
+   "rank": 15,
    "shortlisted": true,
    "name": "NORTON TAX SHOPS LIMITED",
    "tradingName": "Norton Tax Shops",
@@ -1596,7 +1709,7 @@
     "BS15 8JX"
    ],
    "district": "BS15",
-   "score": 85.5,
+   "score": 85.3,
    "stability": 1,
    "book": {
     "active": 122,
@@ -1685,117 +1798,6 @@
    "headline": "122 Bristol companies are tied to it on the register: 77 in Capzy’s industries, 23 already borrowing."
   },
   {
-   "slug": "streets-steele",
-   "key": "10834052",
-   "rank": 15,
-   "shortlisted": true,
-   "name": "STREETS STEELE LIMITED",
-   "tradingName": "Streets Steele",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ICAEW"
-   ],
-   "address": [
-    "STANWAY HOUSE ALMONDSBURY BUSINESS CENTRE",
-    "WOODLANDS",
-    "BS32 4QH"
-   ],
-   "district": "BS32",
-   "score": 84.9,
-   "stability": 1,
-   "book": {
-    "active": 127,
-    "links": {
-     "verified": 86,
-     "named": 0,
-     "address": 41
-    },
-    "fit": 75,
-    "borrowing": 25,
-    "newBusinesses": 14,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 28,
-      "borrowing": 9
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 24,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 16,
-      "borrowing": 11
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 13,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 11,
-      "borrowing": 3
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 11,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 9,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "127 Bristol companies are tied to it on the register: 75 in Capzy’s industries, 25 already borrowing."
-  },
-  {
    "slug": "mhb-accountancy",
    "key": "12338211",
    "rank": 16,
@@ -1811,8 +1813,8 @@
     "BS14 8NW"
    ],
    "district": "BS14",
-   "score": 84.8,
-   "stability": 0.993,
+   "score": 84.6,
+   "stability": 0.968,
    "book": {
     "active": 115,
     "links": {
@@ -1906,9 +1908,120 @@
    "headline": "115 Bristol companies are tied to it on the register: 77 in Capzy’s industries, 14 already borrowing."
   },
   {
+   "slug": "streets-steele",
+   "key": "10834052",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "STREETS STEELE LIMITED",
+   "tradingName": "Streets Steele",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "STANWAY HOUSE ALMONDSBURY BUSINESS CENTRE",
+    "WOODLANDS",
+    "BS32 4QH"
+   ],
+   "district": "BS32",
+   "score": 84.6,
+   "stability": 0.993,
+   "book": {
+    "active": 127,
+    "links": {
+     "verified": 86,
+     "named": 0,
+     "address": 41
+    },
+    "fit": 75,
+    "borrowing": 25,
+    "newBusinesses": 14,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 28,
+      "borrowing": 9
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 24,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 11
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "127 Bristol companies are tied to it on the register: 75 in Capzy’s industries, 25 already borrowing."
+  },
+  {
    "slug": "tyrrell-procter",
    "key": "06603310",
-   "rank": 17,
+   "rank": 18,
    "shortlisted": true,
    "name": "TYRRELL PROCTER LIMITED",
    "tradingName": "Tyrrell Procter",
@@ -1922,8 +2035,8 @@
     "BS3 5QH"
    ],
    "district": "BS3",
-   "score": 84,
-   "stability": 0.99,
+   "score": 83.8,
+   "stability": 0.96,
    "book": {
     "active": 151,
     "links": {
@@ -2025,7 +2138,7 @@
   {
    "slug": "lapin-associates",
    "key": "14441304",
-   "rank": 18,
+   "rank": 19,
    "shortlisted": true,
    "name": "LAPIN ASSOCIATES LIMITED",
    "tradingName": "Lapin Associates",
@@ -2039,8 +2152,8 @@
     "BS20 8DX"
    ],
    "district": "BS20",
-   "score": 83.7,
-   "stability": 0.845,
+   "score": 83.5,
+   "stability": 0.77,
    "book": {
     "active": 197,
     "links": {
@@ -2136,7 +2249,7 @@
   {
    "slug": "charlton-baker",
    "key": "07179787",
-   "rank": 19,
+   "rank": 20,
    "shortlisted": true,
    "name": "CHARLTON BAKER LIMITED",
    "tradingName": "Charlton Baker",
@@ -2150,8 +2263,8 @@
     "BS8 2QX"
    ],
    "district": "BS8",
-   "score": 82.5,
-   "stability": 0.625,
+   "score": 82.2,
+   "stability": 0.52,
    "book": {
     "active": 165,
     "links": {
@@ -2251,12 +2364,12 @@
    "headline": "165 Bristol companies are tied to it on the register: 72 in Capzy’s industries, 28 already borrowing."
   },
   {
-   "slug": "burnside-accounting-solutions",
-   "key": "OC409887",
-   "rank": 20,
-   "shortlisted": true,
-   "name": "BURNSIDE ACCOUNTING SOLUTIONS LLP",
-   "tradingName": "Burnside Accounting Solutions",
+   "slug": "burnside-bristol",
+   "key": "06546125",
+   "rank": 21,
+   "shortlisted": false,
+   "name": "BURNSIDE (BRISTOL) LIMITED",
+   "tradingName": "Burnside (Bristol)",
    "hasCompanyRecord": true,
    "supervisedBy": [
     "ICAEW"
@@ -2266,14 +2379,14 @@
     "BS1 4JZ"
    ],
    "district": "BS1",
-   "score": 81.6,
-   "stability": 0.477,
+   "score": 81.3,
+   "stability": 0.275,
    "book": {
-    "active": 118,
+    "active": 117,
     "links": {
      "verified": 35,
      "named": 1,
-     "address": 82
+     "address": 81
     },
     "fit": 47,
     "borrowing": 24,
@@ -2283,7 +2396,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 33,
+      "count": 32,
       "borrowing": 5
      },
      {
@@ -2352,12 +2465,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "118 Bristol companies are tied to it on the register: 47 in Capzy’s industries, 24 already borrowing."
+   "headline": "117 Bristol companies are tied to it on the register: 47 in Capzy’s industries, 24 already borrowing."
   },
   {
    "slug": "adams-root",
    "key": "15367566",
-   "rank": 21,
+   "rank": 22,
    "shortlisted": false,
    "name": "ADAMS ROOT LIMITED",
    "tradingName": "Adams Root",
@@ -2371,8 +2484,8 @@
     "BS9 2DR"
    ],
    "district": "BS9",
-   "score": 81.4,
-   "stability": 0.427,
+   "score": 81.2,
+   "stability": 0.268,
    "book": {
     "active": 199,
     "links": {
@@ -2468,7 +2581,7 @@
   {
    "slug": "vistra",
    "key": "00865285",
-   "rank": 22,
+   "rank": 23,
    "shortlisted": false,
    "name": "VISTRA LIMITED",
    "tradingName": "Vistra",
@@ -2480,8 +2593,8 @@
     "BS1 6FL"
    ],
    "district": "BS1",
-   "score": 80.6,
-   "stability": 0.098,
+   "score": 80.3,
+   "stability": 0.01,
    "book": {
     "active": 265,
     "links": {
@@ -2565,7 +2678,7 @@
   {
    "slug": "larkos-partners",
    "key": "larkos-partners",
-   "rank": 23,
+   "rank": 24,
    "shortlisted": false,
    "name": "LARKOS & PARTNERS",
    "tradingName": "Larkos & Partners",
@@ -2579,8 +2692,8 @@
     "BS9 3RJ"
    ],
    "district": "BS9",
-   "score": 80.5,
-   "stability": 0.145,
+   "score": 80.3,
+   "stability": 0.035,
    "book": {
     "active": 158,
     "links": {
@@ -2676,7 +2789,7 @@
   {
    "slug": "phillip-j-dolman",
    "key": "11398597",
-   "rank": 24,
+   "rank": 25,
    "shortlisted": false,
    "name": "PHILLIP J DOLMAN LTD",
    "tradingName": "Phillip J Dolman",
@@ -2690,8 +2803,8 @@
     "BS37 6EE"
    ],
    "district": "BS37",
-   "score": 80.4,
-   "stability": 0.045,
+   "score": 80.1,
+   "stability": 0.005,
    "book": {
     "active": 110,
     "links": {
@@ -2781,7 +2894,7 @@
   {
    "slug": "herbert-lewis-williams-associates",
    "key": "11512260",
-   "rank": 25,
+   "rank": 26,
    "shortlisted": false,
    "name": "HERBERT LEWIS WILLIAMS & ASSOCIATES LIMITED",
    "tradingName": "Herbert Lewis Williams & Associates",
@@ -2793,8 +2906,8 @@
     "BS8 3RA"
    ],
    "district": "BS8",
-   "score": 79.4,
-   "stability": 0.26,
+   "score": 79.2,
+   "stability": 0.205,
    "book": {
     "active": 108,
     "links": {
@@ -2876,105 +2989,6 @@
    "headline": "108 Bristol companies are tied to it on the register: 90 in Capzy’s industries, 5 already borrowing."
   },
   {
-   "slug": "sj-accounting",
-   "key": "13613301",
-   "rank": 26,
-   "shortlisted": false,
-   "name": "SJ ACCOUNTING LTD",
-   "tradingName": "SJ Accounting",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AAT"
-   ],
-   "address": [
-    "YEW TREE COTTAGE SCOT LANE",
-    "CHEW STOKE",
-    "BS40 8UW"
-   ],
-   "district": "BS40",
-   "score": 78.7,
-   "stability": 0.05,
-   "book": {
-    "active": 106,
-    "links": {
-     "verified": 1,
-     "named": 0,
-     "address": 105
-    },
-    "fit": 84,
-    "borrowing": 7,
-    "newBusinesses": 23,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 74,
-      "borrowing": 2
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 10,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 8,
-      "borrowing": 5
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "106 Bristol companies are tied to it on the register: 84 in Capzy’s industries, 7 already borrowing."
-  },
-  {
    "slug": "elite-financial-accounting",
    "key": "08659473",
    "rank": 27,
@@ -2989,8 +3003,8 @@
     "BS9 4NE"
    ],
    "district": "BS9",
-   "score": 78.5,
-   "stability": 0.058,
+   "score": 78.3,
+   "stability": 0.035,
    "book": {
     "active": 135,
     "links": {
@@ -3060,82 +3074,74 @@
    "headline": "135 Bristol companies are tied to it on the register: 36 in Capzy’s industries, 45 already borrowing."
   },
   {
-   "slug": "aftab-foroze-consultancies",
-   "key": "05458375",
+   "slug": "sj-accounting",
+   "key": "13613301",
    "rank": 28,
    "shortlisted": false,
-   "name": "AFTAB FOROZE CONSULTANCIES LIMITED",
-   "tradingName": "Aftab Foroze Consultancies",
+   "name": "SJ ACCOUNTING LTD",
+   "tradingName": "SJ Accounting",
    "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AIA"
-   ],
+   "supervisedBy": [],
    "address": [
-    "2ND FLOOR SATELLITE HOUSE",
-    "160 BLACKSWARTH ROAD",
-    "BS5 8AU"
+    "YEW TREE COTTAGE SCOT LANE",
+    "CHEW STOKE",
+    "BS40 8UW"
    ],
-   "district": "BS5",
+   "district": "BS40",
    "score": 77.4,
-   "stability": 0,
+   "stability": 0.003,
    "book": {
-    "active": 75,
+    "active": 105,
     "links": {
-     "verified": 59,
+     "verified": 0,
      "named": 0,
-     "address": 16
+     "address": 105
     },
-    "fit": 49,
-    "borrowing": 9,
-    "newBusinesses": 29,
+    "fit": 84,
+    "borrowing": 6,
+    "newBusinesses": 22,
     "confidenceLevel": "high",
     "sectors": [
      {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 20,
+      "key": "construction",
+      "label": "Construction",
+      "count": 74,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
       "borrowing": 0
      },
      {
       "key": "property",
       "label": "Property",
-      "count": 15,
-      "borrowing": 8
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 10,
-      "borrowing": 0
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
       "count": 7,
-      "borrowing": 1
+      "borrowing": 4
      },
      {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 5,
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
       "borrowing": 0
      },
      {
       "key": "non-trading",
       "label": "Holding or dormant",
-      "count": 3,
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
       "borrowing": 0
      },
      {
@@ -3145,18 +3151,24 @@
       "borrowing": 0
      },
      {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
       "count": 1,
       "borrowing": 0
      }
     ]
    },
    "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
+    "key": "asset-finance",
+    "label": "Asset finance"
    },
-   "headline": "75 Bristol companies are tied to it on the register: 49 in Capzy’s industries, 9 already borrowing."
+   "headline": "105 Bristol companies are tied to it on the register: 84 in Capzy’s industries, 6 already borrowing."
   },
   {
    "slug": "rj-ventures",
@@ -3172,8 +3184,8 @@
     "BS8 2SB"
    ],
    "district": "BS8",
-   "score": 77.3,
-   "stability": 0.007,
+   "score": 77.1,
+   "stability": 0,
    "book": {
     "active": 125,
     "links": {
@@ -3281,7 +3293,7 @@
     "BS31 1TP"
    ],
    "district": "BS31",
-   "score": 77.3,
+   "score": 77,
    "stability": 0,
    "book": {
     "active": 105,
@@ -3385,7 +3397,7 @@
     "BS15 1NT"
    ],
    "district": "BS15",
-   "score": 77.2,
+   "score": 77,
    "stability": 0,
    "book": {
     "active": 81,
@@ -3474,9 +3486,108 @@
    "headline": "81 Bristol companies are tied to it on the register: 39 in Capzy’s industries, 19 already borrowing."
   },
   {
+   "slug": "aftab-foroze-consultancies",
+   "key": "05458375",
+   "rank": 32,
+   "shortlisted": false,
+   "name": "AFTAB FOROZE CONSULTANCIES LIMITED",
+   "tradingName": "Aftab Foroze Consultancies",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AIA"
+   ],
+   "address": [
+    "2ND FLOOR SATELLITE HOUSE",
+    "160 BLACKSWARTH ROAD",
+    "BS5 8AU"
+   ],
+   "district": "BS5",
+   "score": 77,
+   "stability": 0,
+   "book": {
+    "active": 74,
+    "links": {
+     "verified": 59,
+     "named": 0,
+     "address": 15
+    },
+    "fit": 48,
+    "borrowing": 9,
+    "newBusinesses": 28,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 15,
+      "borrowing": 8
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "74 Bristol companies are tied to it on the register: 48 in Capzy’s industries, 9 already borrowing."
+  },
+  {
    "slug": "archelm",
    "key": "archelm",
-   "rank": 32,
+   "rank": 33,
    "shortlisted": false,
    "name": "ARCHELM",
    "tradingName": "Archelm",
@@ -3489,7 +3600,7 @@
     "BS6 6LT"
    ],
    "district": "BS6",
-   "score": 77,
+   "score": 76.8,
    "stability": 0,
    "book": {
     "active": 155,
@@ -3586,7 +3697,7 @@
   {
    "slug": "pje-management-services",
    "key": "05905151",
-   "rank": 33,
+   "rank": 34,
    "shortlisted": false,
    "name": "PJE MANAGEMENT SERVICES LIMITED",
    "tradingName": "PJE Management Services",
@@ -3599,7 +3710,7 @@
     "BS8 2AL"
    ],
    "district": "BS8",
-   "score": 76.5,
+   "score": 76.3,
    "stability": 0,
    "book": {
     "active": 107,
@@ -3702,7 +3813,7 @@
   {
    "slug": "everett-king-inntobookwork",
    "key": "02480286",
-   "rank": 34,
+   "rank": 35,
    "shortlisted": false,
    "name": "EVERETT KING (INNTOBOOKWORK) LTD",
    "tradingName": "Everett King (Inntobookwork)",
@@ -3715,7 +3826,7 @@
     "BS1 4HW"
    ],
    "district": "BS1",
-   "score": 75.8,
+   "score": 75.6,
    "stability": 0,
    "book": {
     "active": 100,
@@ -3806,7 +3917,7 @@
   {
    "slug": "spectrum-accountancy-solutions",
    "key": "09860034",
-   "rank": 35,
+   "rank": 36,
    "shortlisted": false,
    "name": "SPECTRUM ACCOUNTANCY SOLUTIONS LIMITED",
    "tradingName": "Spectrum Accountancy Solutions",
@@ -3820,7 +3931,7 @@
     "BS16 5NX"
    ],
    "district": "BS16",
-   "score": 75.2,
+   "score": 75.1,
    "stability": 0,
    "book": {
     "active": 90,
@@ -3911,7 +4022,7 @@
   {
    "slug": "verinder-powell-associates",
    "key": "12330276",
-   "rank": 36,
+   "rank": 37,
    "shortlisted": false,
    "name": "VERINDER POWELL ASSOCIATES LIMITED",
    "tradingName": "Verinder Powell Associates",
@@ -3925,7 +4036,7 @@
     "BS30 8FJ"
    ],
    "district": "BS30",
-   "score": 74.9,
+   "score": 74.7,
    "stability": 0,
    "book": {
     "active": 73,
@@ -4022,7 +4133,7 @@
   {
    "slug": "cleevewood-accountancy",
    "key": "06984554",
-   "rank": 37,
+   "rank": 38,
    "shortlisted": false,
    "name": "CLEEVEWOOD ACCOUNTANCY LIMITED",
    "tradingName": "Cleevewood Accountancy",
@@ -4036,7 +4147,7 @@
     "BS30 6HP"
    ],
    "district": "BS30",
-   "score": 74.8,
+   "score": 74.6,
    "stability": 0,
    "book": {
     "active": 88,
@@ -4127,7 +4238,7 @@
   {
    "slug": "evans-partners",
    "key": "03270474",
-   "rank": 38,
+   "rank": 39,
    "shortlisted": false,
    "name": "EVANS & PARTNERS LTD.",
    "tradingName": "Evans & Partners",
@@ -4139,7 +4250,7 @@
     "BS15 8LS"
    ],
    "district": "BS15",
-   "score": 74.7,
+   "score": 74.5,
    "stability": 0,
    "book": {
     "active": 80,
@@ -4224,7 +4335,7 @@
   {
    "slug": "godfrey-wilson",
    "key": "04537489",
-   "rank": 39,
+   "rank": 40,
    "shortlisted": false,
    "name": "GODFREY WILSON LIMITED",
    "tradingName": "Godfrey Wilson",
@@ -4236,7 +4347,7 @@
     "BS2 0JA"
    ],
    "district": "BS2",
-   "score": 74,
+   "score": 73.8,
    "stability": 0,
    "book": {
     "active": 155,
@@ -4333,7 +4444,7 @@
   {
    "slug": "mitchell-glanville-bristol",
    "key": "08393953",
-   "rank": 40,
+   "rank": 41,
    "shortlisted": false,
    "name": "MITCHELL GLANVILLE (BRISTOL) LIMITED",
    "tradingName": "Mitchell Glanville (Bristol)",
@@ -4346,7 +4457,7 @@
     "BS9 3HQ"
    ],
    "district": "BS9",
-   "score": 73.4,
+   "score": 73.1,
    "stability": 0,
    "book": {
     "active": 100,
@@ -4431,7 +4542,7 @@
   {
    "slug": "scott-canning-partners",
    "key": "06856269",
-   "rank": 41,
+   "rank": 42,
    "shortlisted": false,
    "name": "SCOTT CANNING & PARTNERS LIMITED",
    "tradingName": "Scott Canning & Partners",
@@ -4443,7 +4554,7 @@
     "BS11 9AR"
    ],
    "district": "BS11",
-   "score": 73.3,
+   "score": 73.1,
    "stability": 0,
    "book": {
     "active": 71,
@@ -4528,7 +4639,7 @@
   {
    "slug": "obsidian-accountancy",
    "key": "09641376",
-   "rank": 42,
+   "rank": 43,
    "shortlisted": false,
    "name": "OBSIDIAN ACCOUNTANCY LIMITED",
    "tradingName": "Obsidian Accountancy",
@@ -4542,7 +4653,7 @@
     "BS30 8FJ"
    ],
    "district": "BS30",
-   "score": 73.1,
+   "score": 72.9,
    "stability": 0,
    "book": {
     "active": 131,
@@ -4631,111 +4742,6 @@
    "headline": "131 Bristol companies are tied to it on the register: 30 in Capzy’s industries, 13 already borrowing."
   },
   {
-   "slug": "easy-accounts-and-tax-sw",
-   "key": "16255396",
-   "rank": 43,
-   "shortlisted": false,
-   "name": "EASY ACCOUNTS AND TAX (SW) LTD",
-   "tradingName": "Easy Accounts and Tax (SW)",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AAT",
-    "ACCA"
-   ],
-   "address": [
-    "COLDHARBOUR LANE",
-    "BS16 1EJ"
-   ],
-   "district": "BS16",
-   "score": 72.2,
-   "stability": 0,
-   "book": {
-    "active": 152,
-    "links": {
-     "verified": 61,
-     "named": 91,
-     "address": 0
-    },
-    "fit": 71,
-    "borrowing": 20,
-    "newBusinesses": 20,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 44,
-      "borrowing": 2
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 28,
-      "borrowing": 4
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 19,
-      "borrowing": 3
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 18,
-      "borrowing": 3
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 16,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 7,
-      "borrowing": 1
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 7,
-      "borrowing": 3
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 2,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "152 Bristol companies are tied to it on the register: 71 in Capzy’s industries, 20 already borrowing."
-  },
-  {
    "slug": "smartbook-accountancy",
    "key": "08854495",
    "rank": 44,
@@ -4748,7 +4754,7 @@
    ],
    "address": [],
    "district": null,
-   "score": 72,
+   "score": 71.9,
    "stability": 0,
    "book": {
     "active": 69,
@@ -4835,7 +4841,7 @@
     "BS37 6DA"
    ],
    "district": "BS37",
-   "score": 71.9,
+   "score": 71.7,
    "stability": 0,
    "book": {
     "active": 53,
@@ -4924,9 +4930,113 @@
    "headline": "53 Bristol companies are tied to it on the register: 31 in Capzy’s industries, 10 already borrowing."
   },
   {
+   "slug": "easy-accounts-and-tax-sw",
+   "key": "16255396",
+   "rank": 46,
+   "shortlisted": false,
+   "name": "EASY ACCOUNTS AND TAX (SW) LTD",
+   "tradingName": "Easy Accounts and Tax (SW)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "COLDHARBOUR LANE",
+    "BS16 1EJ"
+   ],
+   "district": "BS16",
+   "score": 71.6,
+   "stability": 0,
+   "book": {
+    "active": 147,
+    "links": {
+     "verified": 56,
+     "named": 91,
+     "address": 0
+    },
+    "fit": 68,
+    "borrowing": 20,
+    "newBusinesses": 20,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 42,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 27,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 19,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 18,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "147 Bristol companies are tied to it on the register: 68 in Capzy’s industries, 20 already borrowing."
+  },
+  {
    "slug": "west-co-accountants",
    "key": "13139989",
-   "rank": 46,
+   "rank": 47,
    "shortlisted": false,
    "name": "WEST & CO ACCOUNTANTS LIMITED",
    "tradingName": "West & Co Accountants",
@@ -4940,7 +5050,7 @@
     "BS8 3RA"
    ],
    "district": "BS8",
-   "score": 71.7,
+   "score": 71.6,
    "stability": 0,
    "book": {
     "active": 65,
@@ -5025,7 +5135,7 @@
   {
    "slug": "dorrington-mundy",
    "key": "08626146",
-   "rank": 47,
+   "rank": 48,
    "shortlisted": false,
    "name": "DORRINGTON MUNDY LIMITED",
    "tradingName": "Dorrington Mundy",
@@ -5039,7 +5149,7 @@
     "BS3 1PX"
    ],
    "district": "BS3",
-   "score": 71.6,
+   "score": 71.4,
    "stability": 0,
    "book": {
     "active": 83,
@@ -5124,7 +5234,7 @@
   {
    "slug": "causeway-accountancy-bristol",
    "key": "08244950",
-   "rank": 48,
+   "rank": 49,
    "shortlisted": false,
    "name": "CAUSEWAY ACCOUNTANCY BRISTOL LIMITED",
    "tradingName": "Causeway Accountancy Bristol",
@@ -5138,7 +5248,7 @@
     "BS16 3TE"
    ],
    "district": "BS16",
-   "score": 71.6,
+   "score": 71.4,
    "stability": 0,
    "book": {
     "active": 61,
@@ -5217,7 +5327,7 @@
   {
    "slug": "savage-associates-bristol",
    "key": "12815582",
-   "rank": 49,
+   "rank": 50,
    "shortlisted": false,
    "name": "SAVAGE ASSOCIATES (BRISTOL) LIMITED",
    "tradingName": "Savage Associates (Bristol)",
@@ -5229,7 +5339,7 @@
     "BS35 4DE"
    ],
    "district": "BS35",
-   "score": 70.5,
+   "score": 70.3,
    "stability": 0,
    "book": {
     "active": 64,
@@ -5304,115 +5414,6 @@
     "label": "Asset finance"
    },
    "headline": "64 Bristol companies are tied to it on the register: 23 in Capzy’s industries, 11 already borrowing."
-  },
-  {
-   "slug": "zen-accountancy",
-   "key": "09017154",
-   "rank": 50,
-   "shortlisted": false,
-   "name": "ZEN ACCOUNTANCY LIMITED",
-   "tradingName": "Zen Accountancy",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "PARK HOUSE",
-    "10 PARK STREET",
-    "BS1 5HX"
-   ],
-   "district": "BS1",
-   "score": 69.7,
-   "stability": 0,
-   "book": {
-    "active": 171,
-    "links": {
-     "verified": 0,
-     "named": 15,
-     "address": 156
-    },
-    "fit": 33,
-    "borrowing": 9,
-    "newBusinesses": 26,
-    "confidenceLevel": "medium",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 64,
-      "borrowing": 2
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 60,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 19,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 13,
-      "borrowing": 5
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "171 Bristol companies are tied to it on the register: 33 in Capzy’s industries, 9 already borrowing."
   }
  ],
  "setAside": [
@@ -5613,15 +5614,6 @@
    "companiesInCity": 66,
    "companiesNationally": 161,
    "reason": "not-accountancy"
-  },
-  {
-   "provider": "AL ACCOUNTING SOLUTIONS LIMITED",
-   "supervisoryBodies": [
-    "Association of Chartered Certified Accountants (ACCA)"
-   ],
-   "companiesInCity": 58,
-   "companiesNationally": 119,
-   "reason": "mostly-elsewhere"
   },
   {
    "provider": "TAXIM LIMITED",
@@ -5928,6 +5920,15 @@
    "companiesInCity": 12,
    "companiesNationally": 250,
    "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "KINGSCOTT DIX (CHELTENHAM) LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 11,
+   "companiesNationally": 300,
+   "reason": "mostly-elsewhere"
   }
  ],
  "audit": {
@@ -5936,42 +5937,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 8389,
+    "checked": 8560,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 8389,
+    "checked": 8560,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 8389,
+    "checked": 8560,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 8389,
+    "checked": 8560,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 8389,
+    "checked": 8560,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 8389,
+    "checked": 8560,
     "failures": 0,
     "examples": []
    },
@@ -5990,9 +5991,16 @@
     "examples": []
    },
    {
+    "name": "No record overlooked",
+    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 68,
+    "checked": 70,
     "failures": 0,
     "examples": []
    },

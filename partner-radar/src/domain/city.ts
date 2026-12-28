@@ -20,6 +20,27 @@ export interface CityDefinition {
    * where it was checked.
    */
   confirmedAccountants?: Confirmation[];
+  /**
+   * What has been compared with the live register, outside the pipeline and beyond the
+   * automatic checks every run must pass. A new city has none until somebody does it. It
+   * counts only for the register snapshot it was made against: run the city on newer
+   * data and the list is unreviewed again.
+   */
+  review?: CityReview;
+}
+
+export interface CityReview {
+  /** Register snapshot the review was made against (ISO date). */
+  snapshot: string;
+  /** Day the comparison was made (ISO date). */
+  checkedOn: string;
+  /** How many places, from the top, were compared with the live Companies House site: name, status, postcode and owners. */
+  places: number;
+}
+
+/** The review that applies to a run on this snapshot, if any. */
+export function reviewFor(definition: CityDefinition, snapshotDate: string): CityReview | null {
+  return definition.review && definition.review.snapshot === snapshotDate ? definition.review : null;
 }
 
 export interface ResolvedCity {

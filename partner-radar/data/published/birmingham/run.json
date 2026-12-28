@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T09:56:59.460Z",
+ "generatedAt": "2026-12-28T10:31:39.167Z",
  "city": {
   "slug": "birmingham",
   "name": "Birmingham",
@@ -180,7 +180,11 @@
     "district": "B98",
     "postTown": "REDDITCH"
    }
-  ]
+  ],
+  "review": {
+   "checkedOn": "2026-12-28",
+   "places": 5
+  }
  },
  "sources": {
   "companies": {
@@ -228,10 +232,10 @@
   "areaCompanies": 167417,
   "cityCompanies": 100564,
   "accountancyEntries": 1061,
-  "practices": 1027,
-  "practicesWithBook": 610,
+  "practices": 1023,
+  "practicesWithBook": 598,
   "companiesWithVerifiedOwner": 18944,
-  "companiesVerifiedByPractices": 10951
+  "companiesVerifiedByPractices": 10633
  },
  "practices": [
   {
@@ -254,13 +258,13 @@
    "score": 100,
    "stability": 1,
    "book": {
-    "active": 1077,
+    "active": 1078,
     "links": {
      "verified": 711,
      "named": 0,
-     "address": 366
+     "address": 367
     },
-    "fit": 304,
+    "fit": 305,
     "borrowing": 218,
     "newBusinesses": 230,
     "confidenceLevel": "high",
@@ -286,7 +290,7 @@
      {
       "key": "healthcare",
       "label": "Healthcare",
-      "count": 113,
+      "count": 114,
       "borrowing": 9
      },
      {
@@ -349,7 +353,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "1,077 Birmingham companies are tied to it on the register: 304 in Capzy’s industries, 218 already borrowing."
+   "headline": "1,078 Birmingham companies are tied to it on the register: 305 in Capzy’s industries, 218 already borrowing."
   },
   {
    "slug": "langard-lifford-hall",
@@ -371,14 +375,14 @@
    "score": 100,
    "stability": 1,
    "book": {
-    "active": 1059,
+    "active": 1060,
     "links": {
      "verified": 820,
      "named": 0,
-     "address": 239
+     "address": 240
     },
     "fit": 446,
-    "borrowing": 206,
+    "borrowing": 207,
     "newBusinesses": 130,
     "confidenceLevel": "high",
     "sectors": [
@@ -397,8 +401,8 @@
      {
       "key": "property",
       "label": "Property",
-      "count": 133,
-      "borrowing": 64
+      "count": 134,
+      "borrowing": 65
      },
      {
       "key": "construction",
@@ -466,7 +470,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "1,059 Birmingham companies are tied to it on the register: 446 in Capzy’s industries, 206 already borrowing."
+   "headline": "1,060 Birmingham companies are tied to it on the register: 446 in Capzy’s industries, 207 already borrowing."
   },
   {
    "slug": "j-e-johnson",
@@ -605,15 +609,15 @@
    "score": 89.9,
    "stability": 1,
    "book": {
-    "active": 390,
+    "active": 391,
     "links": {
      "verified": 5,
      "named": 0,
-     "address": 385
+     "address": 386
     },
     "fit": 209,
     "borrowing": 51,
-    "newBusinesses": 87,
+    "newBusinesses": 88,
     "confidenceLevel": "high",
     "sectors": [
      {
@@ -631,7 +635,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 71,
+      "count": 72,
       "borrowing": 3
      },
      {
@@ -688,7 +692,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "390 Birmingham companies are tied to it on the register: 209 in Capzy’s industries, 51 already borrowing."
+   "headline": "391 Birmingham companies are tied to it on the register: 209 in Capzy’s industries, 51 already borrowing."
   },
   {
    "slug": "thapers",
@@ -1581,21 +1585,21 @@
    "score": 83.9,
    "stability": 1,
    "book": {
-    "active": 335,
+    "active": 336,
     "links": {
      "verified": 187,
      "named": 0,
-     "address": 148
+     "address": 149
     },
     "fit": 170,
     "borrowing": 18,
-    "newBusinesses": 128,
+    "newBusinesses": 129,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "property",
       "label": "Property",
-      "count": 67,
+      "count": 68,
       "borrowing": 11
      },
      {
@@ -1670,7 +1674,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "335 Birmingham companies are tied to it on the register: 170 in Capzy’s industries, 18 already borrowing."
+   "headline": "336 Birmingham companies are tied to it on the register: 170 in Capzy’s industries, 18 already borrowing."
   },
   {
    "slug": "t-w-accounts",
@@ -2004,9 +2008,126 @@
    "headline": "243 Birmingham companies are tied to it on the register: 105 in Capzy’s industries, 33 already borrowing."
   },
   {
+   "slug": "j-w-hinks",
+   "key": "OC377435",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "J W HINKS LLP",
+   "tradingName": "J W Hinks",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "19 HIGHFIELD ROAD",
+    "EDGBASTON",
+    "B15 3BH"
+   ],
+   "district": "B15",
+   "score": 80.8,
+   "stability": 0.905,
+   "book": {
+    "active": 337,
+    "links": {
+     "verified": 8,
+     "named": 2,
+     "address": 327
+    },
+    "fit": 97,
+    "borrowing": 53,
+    "newBusinesses": 19,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 158,
+      "borrowing": 5
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 41,
+      "borrowing": 10
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 40,
+      "borrowing": 10
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 33,
+      "borrowing": 13
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 27,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 4
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 4
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "337 Birmingham companies are tied to it on the register: 97 in Capzy’s industries, 53 already borrowing."
+  },
+  {
    "slug": "hayers-uk",
    "key": "04714951",
-   "rank": 17,
+   "rank": 18,
    "shortlisted": true,
    "name": "HAYERS UK LIMITED",
    "tradingName": "Hayers UK",
@@ -2116,7 +2237,7 @@
   {
    "slug": "tax-birmingham-sw",
    "key": "11834243",
-   "rank": 18,
+   "rank": 19,
    "shortlisted": true,
    "name": "TAX BIRMINGHAM SW LTD",
    "tradingName": "Tax Birmingham SW",
@@ -2131,7 +2252,7 @@
    ],
    "district": "B32",
    "score": 79.7,
-   "stability": 0.985,
+   "stability": 0.885,
    "book": {
     "active": 291,
     "links": {
@@ -2225,10 +2346,127 @@
    "headline": "291 Birmingham companies are tied to it on the register: 110 in Capzy’s industries, 24 already borrowing."
   },
   {
+   "slug": "hisbah",
+   "key": "OC339313",
+   "rank": 20,
+   "shortlisted": true,
+   "name": "HISBAH LLP",
+   "tradingName": "Hisbah",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "5 GEORGE ROAD",
+    "EDGBASTON",
+    "B15 1NP"
+   ],
+   "district": "B15",
+   "score": 78.4,
+   "stability": 0.475,
+   "book": {
+    "active": 220,
+    "links": {
+     "verified": 166,
+     "named": 0,
+     "address": 54
+    },
+    "fit": 103,
+    "borrowing": 18,
+    "newBusinesses": 58,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 51,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 35,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 28,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 21,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "220 Birmingham companies are tied to it on the register: 103 in Capzy’s industries, 18 already borrowing."
+  },
+  {
    "slug": "vaghela-co",
    "key": "11416179",
-   "rank": 19,
-   "shortlisted": true,
+   "rank": 21,
+   "shortlisted": false,
    "name": "VAGHELA & CO LIMITED",
    "tradingName": "Vaghela & Co",
    "hasCompanyRecord": true,
@@ -2239,7 +2477,7 @@
    ],
    "district": "B1",
    "score": 78.3,
-   "stability": 0.748,
+   "stability": 0.212,
    "book": {
     "active": 148,
     "links": {
@@ -2335,8 +2573,8 @@
   {
    "slug": "mayfields-uk",
    "key": "08409309",
-   "rank": 20,
-   "shortlisted": true,
+   "rank": 22,
+   "shortlisted": false,
    "name": "MAYFIELDS (UK) LTD",
    "tradingName": "Mayfields (UK)",
    "hasCompanyRecord": true,
@@ -2350,7 +2588,7 @@
    ],
    "district": "B12",
    "score": 78,
-   "stability": 0.755,
+   "stability": 0.31,
    "book": {
     "active": 188,
     "links": {
@@ -2446,7 +2684,7 @@
   {
    "slug": "michael-heaven-associates",
    "key": "02956557",
-   "rank": 21,
+   "rank": 23,
    "shortlisted": false,
    "name": "MICHAEL HEAVEN & ASSOCIATES LIMITED",
    "tradingName": "Michael Heaven & Associates",
@@ -2460,7 +2698,7 @@
    ],
    "district": "B15",
    "score": 76.9,
-   "stability": 0.092,
+   "stability": 0,
    "book": {
     "active": 190,
     "links": {
@@ -2550,7 +2788,7 @@
   {
    "slug": "tt-midlands-services",
    "key": "10420386",
-   "rank": 22,
+   "rank": 24,
    "shortlisted": false,
    "name": "TT MIDLANDS SERVICES LIMITED",
    "tradingName": "TT Midlands Services",
@@ -2655,7 +2893,7 @@
   {
    "slug": "ormerod-rutter",
    "key": "04472254",
-   "rank": 23,
+   "rank": 25,
    "shortlisted": false,
    "name": "ORMEROD RUTTER LIMITED",
    "tradingName": "Ormerod Rutter",
@@ -2670,7 +2908,7 @@
    ],
    "district": "B3",
    "score": 75.5,
-   "stability": 0.005,
+   "stability": 0,
    "book": {
     "active": 154,
     "links": {
@@ -2758,9 +2996,119 @@
    "headline": "154 Birmingham companies are tied to it on the register: 60 in Capzy’s industries, 41 already borrowing."
   },
   {
+   "slug": "mbr-accountancy",
+   "key": "13471103",
+   "rank": 26,
+   "shortlisted": false,
+   "name": "MBR ACCOUNTANCY LIMITED",
+   "tradingName": "MBR Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "280-282 CHURCH ROAD",
+    "B26 3YH"
+   ],
+   "district": "B26",
+   "score": 75.4,
+   "stability": 0,
+   "book": {
+    "active": 218,
+    "links": {
+     "verified": 77,
+     "named": 0,
+     "address": 141
+    },
+    "fit": 75,
+    "borrowing": 15,
+    "newBusinesses": 57,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 57,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 51,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 35,
+      "borrowing": 7
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 26,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "218 Birmingham companies are tied to it on the register: 75 in Capzy’s industries, 15 already borrowing."
+  },
+  {
    "slug": "bay-accountants",
    "key": "05029797",
-   "rank": 24,
+   "rank": 27,
    "shortlisted": false,
    "name": "BAY ACCOUNTANTS LTD",
    "tradingName": "Bay Accountants",
@@ -2857,126 +3205,9 @@
    "headline": "123 Birmingham companies are tied to it on the register: 65 in Capzy’s industries, 23 already borrowing."
   },
   {
-   "slug": "j-w-hinks",
-   "key": "j-w-hinks",
-   "rank": 25,
-   "shortlisted": false,
-   "name": "J W HINKS LLP",
-   "tradingName": "J W Hinks",
-   "hasCompanyRecord": false,
-   "supervisedBy": [
-    "ICAEW"
-   ],
-   "address": [
-    "19 HIGHFIELD ROAD",
-    "EDGBASTON",
-    "B15 3BH"
-   ],
-   "district": "B15",
-   "score": 74.9,
-   "stability": 0.065,
-   "book": {
-    "active": 338,
-    "links": {
-     "verified": 8,
-     "named": 2,
-     "address": 328
-    },
-    "fit": 97,
-    "borrowing": 54,
-    "newBusinesses": 19,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 158,
-      "borrowing": 5
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 41,
-      "borrowing": 10
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 40,
-      "borrowing": 10
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 33,
-      "borrowing": 13
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 27,
-      "borrowing": 5
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 12,
-      "borrowing": 4
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 10,
-      "borrowing": 4
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 3,
-      "borrowing": 2
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 2,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "338 Birmingham companies are tied to it on the register: 97 in Capzy’s industries, 54 already borrowing."
-  },
-  {
    "slug": "jackson-accounting-services",
    "key": "15731631",
-   "rank": 26,
+   "rank": 28,
    "shortlisted": false,
    "name": "JACKSON ACCOUNTING SERVICES LIMITED",
    "tradingName": "Jackson Accounting Services",
@@ -2989,13 +3220,13 @@
    ],
    "district": "B1",
    "score": 74.5,
-   "stability": 0.102,
+   "stability": 0.025,
    "book": {
-    "active": 348,
+    "active": 350,
     "links": {
      "verified": 0,
      "named": 0,
-     "address": 348
+     "address": 350
     },
     "fit": 164,
     "borrowing": 20,
@@ -3027,16 +3258,16 @@
       "borrowing": 2
      },
      {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 30,
+      "borrowing": 1
+     },
+     {
       "key": "construction",
       "label": "Construction",
       "count": 28,
       "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 28,
-      "borrowing": 1
      },
      {
       "key": "healthcare",
@@ -3086,12 +3317,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "348 Birmingham companies are tied to it on the register: 164 in Capzy’s industries, 20 already borrowing."
+   "headline": "350 Birmingham companies are tied to it on the register: 164 in Capzy’s industries, 20 already borrowing."
   },
   {
    "slug": "mnsk",
    "key": "04988009",
-   "rank": 27,
+   "rank": 29,
    "shortlisted": false,
    "name": "MNSK LIMITED",
    "tradingName": "MNSK",
@@ -3196,7 +3427,7 @@
   {
    "slug": "barnett-ravenscroft",
    "key": "08733864",
-   "rank": 28,
+   "rank": 30,
    "shortlisted": false,
    "name": "BARNETT RAVENSCROFT LIMITED",
    "tradingName": "Barnett Ravenscroft",
@@ -3313,7 +3544,7 @@
   {
    "slug": "h-c-accountants",
    "key": "12328697",
-   "rank": 29,
+   "rank": 31,
    "shortlisted": false,
    "name": "H&C ACCOUNTANTS LIMITED",
    "tradingName": "H&C Accountants",
@@ -3328,7 +3559,7 @@
    ],
    "district": "B2",
    "score": 74.2,
-   "stability": 0.228,
+   "stability": 0.188,
    "book": {
     "active": 427,
     "links": {
@@ -3394,7 +3625,7 @@
   {
    "slug": "chadsworth",
    "key": "04684879",
-   "rank": 30,
+   "rank": 32,
    "shortlisted": false,
    "name": "CHADSWORTH LTD",
    "tradingName": "Chadsworth",
@@ -3409,7 +3640,7 @@
    ],
    "district": "B7",
    "score": 73.6,
-   "stability": 0.02,
+   "stability": 0,
    "book": {
     "active": 147,
     "links": {
@@ -3493,7 +3724,7 @@
   {
    "slug": "syedain-co",
    "key": "05612961",
-   "rank": 31,
+   "rank": 33,
    "shortlisted": false,
    "name": "SYEDAIN & CO LIMITED",
    "tradingName": "Syedain & Co",
@@ -3595,126 +3826,9 @@
    "headline": "143 Birmingham companies are tied to it on the register: 85 in Capzy’s industries, 9 already borrowing."
   },
   {
-   "slug": "hisbah",
-   "key": "hisbah",
-   "rank": 32,
-   "shortlisted": false,
-   "name": "HISBAH LLP",
-   "tradingName": "Hisbah",
-   "hasCompanyRecord": false,
-   "supervisedBy": [
-    "ACCA"
-   ],
-   "address": [
-    "5 GEORGE ROAD",
-    "EDGBASTON",
-    "B15 1NP"
-   ],
-   "district": "B15",
-   "score": 72.4,
-   "stability": 0,
-   "book": {
-    "active": 220,
-    "links": {
-     "verified": 166,
-     "named": 0,
-     "address": 54
-    },
-    "fit": 103,
-    "borrowing": 18,
-    "newBusinesses": 58,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 51,
-      "borrowing": 4
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 35,
-      "borrowing": 2
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 28,
-      "borrowing": 4
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 22,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 21,
-      "borrowing": 2
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 15,
-      "borrowing": 2
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 14,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 10,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 10,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 7,
-      "borrowing": 2
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "220 Birmingham companies are tied to it on the register: 103 in Capzy’s industries, 18 already borrowing."
-  },
-  {
    "slug": "wright-co-partnership",
    "key": "04492483",
-   "rank": 33,
+   "rank": 34,
    "shortlisted": false,
    "name": "WRIGHT & CO PARTNERSHIP LIMITED",
    "tradingName": "Wright & Co Partnership",
@@ -3818,7 +3932,7 @@
   {
    "slug": "friend-partnership",
    "key": "07746831",
-   "rank": 34,
+   "rank": 35,
    "shortlisted": false,
    "name": "FRIEND PARTNERSHIP LIMITED",
    "tradingName": "Friend Partnership",
@@ -3935,7 +4049,7 @@
   {
    "slug": "fraser-russell",
    "key": "04832383",
-   "rank": 35,
+   "rank": 36,
    "shortlisted": false,
    "name": "FRASER RUSSELL LIMITED",
    "tradingName": "Fraser Russell",
@@ -4038,7 +4152,7 @@
   {
    "slug": "mrm-consulting",
    "key": "04786256",
-   "rank": 36,
+   "rank": 37,
    "shortlisted": false,
    "name": "MRM CONSULTING LIMITED",
    "tradingName": "MRM Consulting",
@@ -4138,9 +4252,120 @@
    "headline": "129 Birmingham companies are tied to it on the register: 62 in Capzy’s industries, 13 already borrowing."
   },
   {
+   "slug": "m-t-manley-co",
+   "key": "04068391",
+   "rank": 38,
+   "shortlisted": false,
+   "name": "M.T. MANLEY & CO. LIMITED",
+   "tradingName": "M.T. Manley & Co.",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "696 YARDLEY WOOD ROAD",
+    "BILLESLEY",
+    "B13 0HY"
+   ],
+   "district": "B13",
+   "score": 70.9,
+   "stability": 0,
+   "book": {
+    "active": 128,
+    "links": {
+     "verified": 78,
+     "named": 0,
+     "address": 50
+    },
+    "fit": 60,
+    "borrowing": 15,
+    "newBusinesses": 20,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 43,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 20,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 10,
+      "borrowing": 5
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "128 Birmingham companies are tied to it on the register: 60 in Capzy’s industries, 15 already borrowing."
+  },
+  {
    "slug": "tenets-accountants",
    "key": "12957255",
-   "rank": 37,
+   "rank": 39,
    "shortlisted": false,
    "name": "TENETS ACCOUNTANTS LTD",
    "tradingName": "Tenets Accountants",
@@ -4250,7 +4475,7 @@
   {
    "slug": "aacsl-accountants",
    "key": "07805744",
-   "rank": 38,
+   "rank": 40,
    "shortlisted": false,
    "name": "AACSL ACCOUNTANTS LTD",
    "tradingName": "Aacsl Accountants",
@@ -4358,98 +4583,92 @@
    "headline": "103 Birmingham companies are tied to it on the register: 55 in Capzy’s industries, 10 already borrowing."
   },
   {
-   "slug": "mbr-accountancy",
-   "key": "mbr-accountancy",
-   "rank": 39,
+   "slug": "makes-sense-uk",
+   "key": "06116773",
+   "rank": 41,
    "shortlisted": false,
-   "name": "MBR ACCOUNTANCY LIMITED",
-   "tradingName": "MBR Accountancy",
-   "hasCompanyRecord": false,
+   "name": "MAKES SENSE (UK) LIMITED",
+   "tradingName": "Makes Sense (UK)",
+   "hasCompanyRecord": true,
    "supervisedBy": [
-    "ACCA"
+    "ICAEW"
    ],
    "address": [
-    "280-282 CHURCH ROAD",
-    "B26 3YH"
+    "12 SUMMER HILL STREET",
+    "B1 2PE"
    ],
-   "district": "B26",
+   "district": "B1",
    "score": 69.4,
    "stability": 0,
    "book": {
-    "active": 219,
+    "active": 103,
     "links": {
-     "verified": 77,
+     "verified": 44,
      "named": 0,
-     "address": 142
+     "address": 59
     },
-    "fit": 75,
-    "borrowing": 15,
-    "newBusinesses": 57,
+    "fit": 52,
+    "borrowing": 13,
+    "newBusinesses": 21,
     "confidenceLevel": "high",
     "sectors": [
      {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 58,
-      "borrowing": 1
-     },
-     {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 51,
-      "borrowing": 4
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 35,
-      "borrowing": 7
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 26,
-      "borrowing": 1
+      "count": 24,
+      "borrowing": 0
      },
      {
       "key": "construction",
       "label": "Construction",
-      "count": 19,
-      "borrowing": 1
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 7,
+      "count": 17,
       "borrowing": 0
      },
      {
-      "key": "retail",
-      "label": "Retail",
-      "count": 6,
-      "borrowing": 0
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 14,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 13,
+      "borrowing": 6
      },
      {
       "key": "healthcare",
       "label": "Healthcare",
-      "count": 5,
-      "borrowing": 0
+      "count": 12,
+      "borrowing": 4
      },
      {
       "key": "hospitality",
       "label": "Hospitality",
-      "count": 4,
-      "borrowing": 1
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
      },
      {
       "key": "transport-logistics",
       "label": "Transport & logistics",
       "count": 4,
-      "borrowing": 0
+      "borrowing": 1
      },
      {
       "key": "manufacturing",
       "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
       "count": 2,
       "borrowing": 0
      },
@@ -4462,15 +4681,15 @@
     ]
    },
    "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
+    "key": "asset-finance",
+    "label": "Asset finance"
    },
-   "headline": "219 Birmingham companies are tied to it on the register: 75 in Capzy’s industries, 15 already borrowing."
+   "headline": "103 Birmingham companies are tied to it on the register: 52 in Capzy’s industries, 13 already borrowing."
   },
   {
    "slug": "sbe-accountants",
    "key": "11494700",
-   "rank": 40,
+   "rank": 42,
    "shortlisted": false,
    "name": "SBE ACCOUNTANTS LIMITED",
    "tradingName": "SBE Accountants",
@@ -4568,7 +4787,7 @@
   {
    "slug": "ragavan-and-co",
    "key": "06416646",
-   "rank": 41,
+   "rank": 43,
    "shortlisted": false,
    "name": "RAGAVAN AND CO LTD",
    "tradingName": "Ragavan and Co",
@@ -4667,7 +4886,7 @@
   {
    "slug": "sonex-consultancy",
    "key": "09641368",
-   "rank": 42,
+   "rank": 44,
    "shortlisted": false,
    "name": "SONEX CONSULTANCY LIMITED",
    "tradingName": "Sonex Consultancy",
@@ -4765,7 +4984,7 @@
   {
    "slug": "erdingsworth-business-tax-advisors",
    "key": "13369057",
-   "rank": 43,
+   "rank": 45,
    "shortlisted": false,
    "name": "ERDINGSWORTH BUSINESS & TAX ADVISORS LTD",
    "tradingName": "Erdingsworth Business & Tax Advisors",
@@ -4876,7 +5095,7 @@
   {
    "slug": "mibsons",
    "key": "04964669",
-   "rank": 44,
+   "rank": 46,
    "shortlisted": false,
    "name": "MIBSONS LIMITED",
    "tradingName": "Mibsons",
@@ -4974,7 +5193,7 @@
   {
    "slug": "md-associates-accounting-taxation",
    "key": "06542121",
-   "rank": 45,
+   "rank": 47,
    "shortlisted": false,
    "name": "MD ASSOCIATES (ACCOUNTING & TAXATION) LTD",
    "tradingName": "MD Associates (Accounting & Taxation)",
@@ -5083,32 +5302,140 @@
    "headline": "98 Birmingham companies are tied to it on the register: 43 in Capzy’s industries, 12 already borrowing."
   },
   {
+   "slug": "niall-deen-baz",
+   "key": "06551276",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "NIALL, DEEN & BAZ LIMITED",
+   "tradingName": "Niall, Deen & BAZ",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "15 LEOPOLD STREET",
+    "B12 0UP"
+   ],
+   "district": "B12",
+   "score": 67.3,
+   "stability": 0,
+   "book": {
+    "active": 129,
+    "links": {
+     "verified": 51,
+     "named": 0,
+     "address": 78
+    },
+    "fit": 72,
+    "borrowing": 5,
+    "newBusinesses": 28,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 43,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 15,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "129 Birmingham companies are tied to it on the register: 72 in Capzy’s industries, 5 already borrowing."
+  },
+  {
    "slug": "lmh-accountants",
    "key": "08014500",
-   "rank": 46,
+   "rank": 49,
    "shortlisted": false,
    "name": "LMH ACCOUNTANTS LIMITED",
    "tradingName": "LMH Accountants",
    "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AAT"
-   ],
+   "supervisedBy": [],
    "address": [
     "OLD BANK CHAMBERS",
     "582-586 KINGSBURY ROAD",
     "B24 9ND"
    ],
    "district": "B24",
-   "score": 67.4,
+   "score": 67.1,
    "stability": 0,
    "book": {
-    "active": 108,
+    "active": 106,
     "links": {
-     "verified": 2,
+     "verified": 0,
      "named": 0,
      "address": 106
     },
-    "fit": 41,
+    "fit": 39,
     "borrowing": 24,
     "newBusinesses": 5,
     "confidenceLevel": "high",
@@ -5138,16 +5465,16 @@
       "borrowing": 1
      },
      {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 9,
-      "borrowing": 2
-     },
-     {
       "key": "hospitality",
       "label": "Hospitality",
       "count": 7,
       "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 2
      },
      {
       "key": "retail",
@@ -5194,125 +5521,15 @@
     ]
    },
    "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "108 Birmingham companies are tied to it on the register: 41 in Capzy’s industries, 24 already borrowing."
-  },
-  {
-   "slug": "niall-deen-baz",
-   "key": "06551276",
-   "rank": 47,
-   "shortlisted": false,
-   "name": "NIALL, DEEN & BAZ LIMITED",
-   "tradingName": "Niall, Deen & BAZ",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ACCA"
-   ],
-   "address": [
-    "15 LEOPOLD STREET",
-    "B12 0UP"
-   ],
-   "district": "B12",
-   "score": 66.9,
-   "stability": 0,
-   "book": {
-    "active": 126,
-    "links": {
-     "verified": 51,
-     "named": 0,
-     "address": 75
-    },
-    "fit": 71,
-    "borrowing": 5,
-    "newBusinesses": 25,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 43,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 21,
-      "borrowing": 0
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 17,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 15,
-      "borrowing": 5
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 7,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 6,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 2,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "126 Birmingham companies are tied to it on the register: 71 in Capzy’s industries, 5 already borrowing."
+   "headline": "106 Birmingham companies are tied to it on the register: 39 in Capzy’s industries, 24 already borrowing."
   },
   {
    "slug": "eik-business",
    "key": "08506330",
-   "rank": 48,
+   "rank": 50,
    "shortlisted": false,
    "name": "EIK BUSINESS LIMITED",
    "tradingName": "EIK Business",
@@ -5407,220 +5624,13 @@
     "label": "Business loans"
    },
    "headline": "131 Birmingham companies are tied to it on the register: 28 in Capzy’s industries, 18 already borrowing."
-  },
-  {
-   "slug": "morgan-william-associates",
-   "key": "08162692",
-   "rank": 49,
-   "shortlisted": false,
-   "name": "MORGAN WILLIAM ASSOCIATES LIMITED",
-   "tradingName": "Morgan William Associates",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AAT"
-   ],
-   "address": [
-    "156 HOCKLEY HILL",
-    "B18 5AN"
-   ],
-   "district": "B18",
-   "score": 66.4,
-   "stability": 0,
-   "book": {
-    "active": 80,
-    "links": {
-     "verified": 53,
-     "named": 0,
-     "address": 27
-    },
-    "fit": 44,
-    "borrowing": 8,
-    "newBusinesses": 25,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 17,
-      "borrowing": 6
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 16,
-      "borrowing": 2
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 12,
-      "borrowing": 0
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 11,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 7,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "80 Birmingham companies are tied to it on the register: 44 in Capzy’s industries, 8 already borrowing."
-  },
-  {
-   "slug": "validus-accountants",
-   "key": "12103888",
-   "rank": 50,
-   "shortlisted": false,
-   "name": "VALIDUS ACCOUNTANTS LIMITED",
-   "tradingName": "Validus Accountants",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "STUDIO 9, 50-54",
-    "ST. PAULS SQUARE",
-    "B3 1QS"
-   ],
-   "district": "B3",
-   "score": 66.1,
-   "stability": 0,
-   "book": {
-    "active": 121,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 121
-    },
-    "fit": 56,
-    "borrowing": 11,
-    "newBusinesses": 32,
-    "confidenceLevel": "medium",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 32,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 21,
-      "borrowing": 1
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 18,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 15,
-      "borrowing": 6
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 12,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 6,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 5,
-      "borrowing": 1
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "121 Birmingham companies are tied to it on the register: 56 in Capzy’s industries, 11 already borrowing."
   }
  ],
  "setAside": [
   {
-   "name": "UHY HACKER YOUNG (S.E.) LIMITED",
+   "name": "UHY HACKER YOUNG (BIRMINGHAM) LLP",
    "network": "UHY",
-   "activeBook": 246,
+   "activeBook": 245,
    "address": [
     "9-11 VITTORIA STREET",
     "B1 3ND"
@@ -5918,6 +5928,15 @@
    "reason": "mostly-elsewhere"
   },
   {
+   "provider": "YOUR COMPANY FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 86,
+   "companiesNationally": 10567,
+   "reason": "mostly-elsewhere"
+  },
+  {
    "provider": "ONLINE FILINGS LTD",
    "supervisoryBodies": [
     "HMRC"
@@ -6071,6 +6090,15 @@
    "reason": "mostly-elsewhere"
   },
   {
+   "provider": "TRINITY & CO (ACCOUNTANTS) LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 28,
+   "companiesNationally": 84,
+   "reason": "mostly-elsewhere"
+  },
+  {
    "provider": "ATHOS BUSINESS SOLUTIONS LIMITED",
    "supervisoryBodies": [
     "Association of Chartered Certified Accountants (ACCA)"
@@ -6204,24 +6232,6 @@
    "companiesInCity": 18,
    "companiesNationally": 4074,
    "reason": "mostly-elsewhere"
-  },
-  {
-   "provider": "COUNTY ACCOUNTANTS LIMITED",
-   "supervisoryBodies": [
-    "HMRC"
-   ],
-   "companiesInCity": 18,
-   "companiesNationally": 532,
-   "reason": "mostly-elsewhere"
-  },
-  {
-   "provider": "EXPERT TAX ACCOUNTANTS LTD",
-   "supervisoryBodies": [
-    "Association of Accounting Technicians (AAT)"
-   ],
-   "companiesInCity": 18,
-   "companiesNationally": 102,
-   "reason": "mostly-elsewhere"
   }
  ],
  "audit": {
@@ -6230,42 +6240,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 12478,
+    "checked": 12513,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 12478,
+    "checked": 12513,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 12478,
+    "checked": 12513,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 12478,
+    "checked": 12513,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 12478,
+    "checked": 12513,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 12478,
+    "checked": 12513,
     "failures": 0,
     "examples": []
    },
@@ -6284,9 +6294,16 @@
     "examples": []
    },
    {
+    "name": "No record overlooked",
+    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 68,
+    "checked": 71,
     "failures": 0,
     "examples": []
    },

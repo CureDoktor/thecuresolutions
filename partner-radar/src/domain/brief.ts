@@ -1,4 +1,5 @@
 import { INDUSTRIES, OFFER, PRODUCTS, type ProductKey } from '@/config/capzy';
+import type { LegalForm } from './accountancy';
 import type { Footprint } from './footprint';
 import type { Person } from './people';
 import type { Brief } from './published';
@@ -13,6 +14,8 @@ export interface BriefFacts {
   people: Person[];
   supervisedBy: string[];
   hasCompanyRecord: boolean;
+  /** With no record matched: the legal form the practice's own name ends with, if any. */
+  unreadForm: LegalForm | null;
   /** Year the practice's register entry was incorporated. */
   registeredSince: number | null;
   /** The entry is registered outside the city; holds its postcode. */
@@ -101,7 +104,9 @@ export function composeBrief(facts: BriefFacts): Brief {
         ? `The register shows ${corporate.entryName} is owned by ${corporate.name}, not by a named person. Ask for a director or partner.`
         : facts.hasCompanyRecord
           ? 'The register names no owner. Ask for a director or partner.'
-          : 'A partnership with no company record, so the register names nobody. Ask for a partner.';
+          : facts.unreadForm
+            ? `Its own register entry was not read, so nobody is named here. Look ${facts.tradingName} up at Companies House, or ask for a director or partner.`
+            : 'No company record was matched to it, so nobody is named here. Ask for a partner.';
 
   const hook =
     f.borrowing.count >= 5
@@ -189,7 +194,9 @@ function caveatsFor(facts: BriefFacts): string[] {
   if (!facts.hasCompanyRecord) {
     const where = facts.supervisedBy.length > 0 ? ` Check the firm on the ${facts.supervisedBy[0]} directory.` : '';
     caveats.push(
-      `It has no company record, so the register names no partners, and the address shown is where the companies tied to it are registered.${where}`,
+      facts.unreadForm
+        ? `Its name says it is a ${facts.unreadForm}, which would have its own entry at Companies House, but no active entry of that name was among the companies scanned, so its record was not read. The address shown is where the companies tied to it are registered.${where}`
+        : `No company record was matched to it, so no partners are named, and the address shown is where the companies tied to it are registered.${where}`,
     );
   }
   if (facts.registeredOutside)

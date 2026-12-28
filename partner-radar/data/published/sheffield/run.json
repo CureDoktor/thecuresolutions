@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T09:57:15.230Z",
+ "generatedAt": "2026-12-28T10:32:05.770Z",
  "city": {
   "slug": "sheffield",
   "name": "Sheffield",
@@ -125,7 +125,11 @@
     "district": "S81",
     "postTown": "WORKSOP"
    }
-  ]
+  ],
+  "review": {
+   "checkedOn": "2026-12-28",
+   "places": 5
+  }
  },
  "sources": {
   "companies": {
@@ -173,10 +177,10 @@
   "areaCompanies": 75130,
   "cityCompanies": 38704,
   "accountancyEntries": 387,
-  "practices": 367,
-  "practicesWithBook": 213,
+  "practices": 368,
+  "practicesWithBook": 211,
   "companiesWithVerifiedOwner": 7257,
-  "companiesVerifiedByPractices": 4165
+  "companiesVerifiedByPractices": 4159
  },
  "practices": [
   {
@@ -1942,9 +1946,108 @@
    "headline": "225 Sheffield companies are tied to it on the register: 97 in Capzy’s industries, 35 already borrowing."
   },
   {
+   "slug": "gravitate-digital-accounting",
+   "key": "12096216",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "GRAVITATE DIGITAL ACCOUNTING LIMITED",
+   "tradingName": "Gravitate Digital Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "UNIT 13E",
+    "92 BURTON ROAD",
+    "S3 8BX"
+   ],
+   "district": "S3",
+   "score": 87.6,
+   "stability": 1,
+   "book": {
+    "active": 138,
+    "links": {
+     "verified": 37,
+     "named": 0,
+     "address": 101
+    },
+    "fit": 51,
+    "borrowing": 21,
+    "newBusinesses": 41,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 50,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 26,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "138 Sheffield companies are tied to it on the register: 51 in Capzy’s industries, 21 already borrowing."
+  },
+  {
    "slug": "jbd-services",
    "key": "12108958",
-   "rank": 17,
+   "rank": 18,
    "shortlisted": true,
    "name": "JBD SERVICES LTD",
    "tradingName": "JBD Services",
@@ -2049,7 +2152,7 @@
   {
    "slug": "wilson-howe",
    "key": "10262584",
-   "rank": 18,
+   "rank": 19,
    "shortlisted": true,
    "name": "WILSON HOWE LIMITED",
    "tradingName": "Wilson Howe",
@@ -2166,7 +2269,7 @@
   {
    "slug": "graeme-hinchliffe-associates",
    "key": "05278115",
-   "rank": 19,
+   "rank": 20,
    "shortlisted": true,
    "name": "GRAEME HINCHLIFFE ASSOCIATES LTD",
    "tradingName": "Graeme Hinchliffe Associates",
@@ -2181,7 +2284,7 @@
    ],
    "district": "S26",
    "score": 82,
-   "stability": 0.82,
+   "stability": 0.725,
    "book": {
     "active": 130,
     "links": {
@@ -2269,105 +2372,6 @@
    "headline": "130 Sheffield companies are tied to it on the register: 71 in Capzy’s industries, 12 already borrowing."
   },
   {
-   "slug": "gravitate-digital-accounting",
-   "key": "gravitate-digital-accounting",
-   "rank": 20,
-   "shortlisted": true,
-   "name": "GRAVITATE DIGITAL ACCOUNTING LIMITED",
-   "tradingName": "Gravitate Digital Accounting",
-   "hasCompanyRecord": false,
-   "supervisedBy": [
-    "ACCA"
-   ],
-   "address": [
-    "UNIT 13E",
-    "92 BURTON ROAD",
-    "S3 8BX"
-   ],
-   "district": "S3",
-   "score": 81,
-   "stability": 0.517,
-   "book": {
-    "active": 133,
-    "links": {
-     "verified": 37,
-     "named": 0,
-     "address": 96
-    },
-    "fit": 51,
-    "borrowing": 19,
-    "newBusinesses": 41,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 48,
-      "borrowing": 3
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 25,
-      "borrowing": 2
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 18,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 10,
-      "borrowing": 4
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 9,
-      "borrowing": 4
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 9,
-      "borrowing": 4
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 3,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "133 Sheffield companies are tied to it on the register: 51 in Capzy’s industries, 19 already borrowing."
-  },
-  {
    "slug": "the-johnson-walker-partnership",
    "key": "05458555",
    "rank": 21,
@@ -2383,7 +2387,7 @@
    ],
    "district": "S8",
    "score": 80.2,
-   "stability": 0.355,
+   "stability": 0.125,
    "book": {
     "active": 83,
     "links": {
@@ -2480,7 +2484,7 @@
    ],
    "district": "S25",
    "score": 79.7,
-   "stability": 0.098,
+   "stability": 0.037,
    "book": {
     "active": 76,
     "links": {
@@ -2696,7 +2700,7 @@
    ],
    "district": "S20",
    "score": 79.5,
-   "stability": 0.095,
+   "stability": 0.003,
    "book": {
     "active": 91,
     "links": {
@@ -2800,7 +2804,7 @@
    ],
    "district": "S11",
    "score": 79.3,
-   "stability": 0.12,
+   "stability": 0.115,
    "book": {
     "active": 138,
     "links": {
@@ -2882,12 +2886,12 @@
    "headline": "138 Sheffield companies are tied to it on the register: 63 in Capzy’s industries, 13 already borrowing."
   },
   {
-   "slug": "5j-accountants-and-consultants",
-   "key": "14250259",
+   "slug": "5j-accountants",
+   "key": "SC798033",
    "rank": 26,
    "shortlisted": false,
-   "name": "5J ACCOUNTANTS AND CONSULTANTS LTD",
-   "tradingName": "5J Accountants and Consultants",
+   "name": "5J ACCOUNTANTS LIMITED",
+   "tradingName": "5J Accountants",
    "hasCompanyRecord": true,
    "supervisedBy": [
     "ACCA"
@@ -5662,42 +5666,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 7006,
+    "checked": 7011,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 7006,
+    "checked": 7011,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 7006,
+    "checked": 7011,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 7006,
+    "checked": 7011,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 7006,
+    "checked": 7011,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 7006,
+    "checked": 7011,
     "failures": 0,
     "examples": []
    },
@@ -5716,9 +5720,16 @@
     "examples": []
    },
    {
+    "name": "No record overlooked",
+    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 69,
+    "checked": 77,
     "failures": 0,
     "examples": []
    },

@@ -2,5 +2,6 @@
   "slug": "newcastle",
   "name": "Newcastle upon Tyne",
   "postTown": "NEWCASTLE UPON TYNE",
-  "postcodeAreas": ["NE"]
+  "postcodeAreas": ["NE"],
+  "review": { "snapshot": "2026-12-28", "checkedOn": "2026-12-28", "places": 5 }
 }

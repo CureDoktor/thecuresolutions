@@ -4,6 +4,7 @@ Finds the accountancy practices in a UK city that a business-finance broker shou
 to first, and gives the partnerships team what they need to open each conversation.
 Built for [Capzy](https://capzy.com/partners/apply). Liverpool is the city it was built
 and checked for; eleven more are published alongside it and can be picked in the app.
+The app says, city by city, how far each list has been compared with the live register.
 
 ## The idea
 
@@ -55,8 +56,17 @@ people on the team did themselves.
   80,000 checks for Liverpool. If one fails, nothing is published. The first Manchester
   run was stopped by one check in 15,388 (a company that wrote "Williamson and Croft" for
   Williamson Croft); the audit was reading the name too literally, and was corrected.
+- Running ten more cities found a gap the audit could not see: it checked every stated
+  fact, but not the statement that a practice has no company record. Seventeen practices,
+  none of them in Liverpool's 20, were described as partnerships with no record when the
+  register held one (a limited liability partnership files no SIC code, so the link was
+  missed). A practice is now tied to the entry holding its exact registered name, the
+  wording says only what the run saw, and a thirteenth check guards it.
 - The 20 Liverpool practices were also compared with the live Companies House site on
-  28 December 2026: every name, status, postcode and named owner matched.
+  28 December 2026: every name, status, postcode and named owner matched. The first five
+  of each other city were compared the same way. That comparison cannot tell whose
+  clients the companies at a shared address are, and each city's page says how far its
+  list has been checked.
 
 **Build it so we could run it for another city.** A city is a four-line file. The
 districts that make it up are worked out from the register, and the scoring scale
@@ -88,6 +98,14 @@ offer another; delete a file and its folder in `data/published` to drop one.
 | Newcastle upon Tyne | `cities/newcastle.json` | NE |
 | Nottingham | `cities/nottingham.json` | NG |
 | Sheffield | `cities/sheffield.json` | S |
+
+A new city starts unreviewed. When somebody has compared its list with the live register,
+they record it in the city file, and the app shows it. The record names the register
+snapshot it was made against, so it lapses by itself when the city is run on newer data.
+
+```jsonc
+"review": { "snapshot": "2026-12-28", "checkedOn": "2026-12-28", "places": 5 }
+```
 
 ## Run it
 
@@ -240,6 +258,16 @@ Stated plainly in the app as well:
 
 - A practice that verifies no identities and whose clients register at their own
   addresses shows a smaller book than it has. The counts are a floor.
+- It cannot tell whose clients the companies at a shared address are. A small accountancy
+  company registered at a larger firm's office, or at a formation agent's, can be read as
+  the occupier. Such a book is marked "Address only" in the list, carries a warning in
+  its dossier, and is the first thing to check by hand in a new city.
+- A practice is tied to its own register entry by an accountancy SIC code or by its exact
+  registered name. A limited liability partnership files no SIC code, so one that
+  verifies no identities, and that nobody writes "c/o", is not found at all.
+- Two companies are treated as one firm when they share a brand and the register ties
+  them (same address, a shared owner, one owning the other). Sister companies with
+  nothing in common on the register are listed separately.
 - A verifier is usually the owner's accountant, but can be a formation agent or a
   solicitor. Only verifiers that are accountancy practices are ranked.
 - The free bulk data names owners, not every director or partner.

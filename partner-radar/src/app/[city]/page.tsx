@@ -22,6 +22,7 @@ async function CityOverview({ params }: Pick<PageProps<'/[city]'>, 'params'>) {
   const first = shortlist[0];
   const verified = shortlist.reduce((sum, p) => sum + p.book.links.verified, 0);
   const closeCalls = shortlist.filter((p) => p.stability < 0.75);
+  const review = run.city.review;
   const share = run.funnel.companiesWithVerifiedOwner / run.funnel.cityCompanies;
 
   return (
@@ -72,6 +73,22 @@ async function CityOverview({ params }: Pick<PageProps<'/[city]'>, 'params'>) {
         <p className={styles.note}>
           Practices are then scored out of 100 on how many of those companies are in Capzy’s nine industries, how many already have a charge outstanding, how
           many are new, and the standing of the practice itself. <Link href={`/${run.city.slug}/method`}>Read the method and its limits</Link>.
+        </p>
+      </section>
+
+      <section className={styles.section}>
+        <h2>How far this list has been checked</h2>
+        <p className={styles.note}>
+          Every run has to pass {run.audit.checks.length} automatic checks against the register rows it was built from before it is published, and this one did.{' '}
+          {!review
+            ? 'Nobody has yet compared this list with the live Companies House site.'
+            : review.places >= shortlist.length
+              ? `On ${formatDate(review.checkedOn)} all ${shortlist.length} places were also compared one by one with the live Companies House site: name, status, postcode and owners.`
+              : `On ${formatDate(review.checkedOn)} the first ${review.places} places were also compared one by one with the live Companies House site: name, status, postcode and owners. The other ${shortlist.length - review.places} have the automatic checks behind them and nothing more.`}
+        </p>
+        <p className={styles.note}>
+          Neither check can tell whose clients the companies at a shared address are. Where a book rests mostly on “same address”, open a few of the companies
+          before relying on the number.
         </p>
       </section>
 

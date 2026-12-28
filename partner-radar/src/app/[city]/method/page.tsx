@@ -101,8 +101,10 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
           <li>Companies write its name into their own registered address after “c/o”.</li>
         </ol>
         <p>
-          The second and third find partnerships and sole practitioners, which have no company record at all. Entries that share a name are folded into one
-          practice, giving {formatNumber(funnel.practices)} practices, {formatNumber(funnel.practicesWithBook)} of them with at least one company tied to them.
+          The second and third find what the first cannot: partnerships and sole practitioners, which have no company record at all, and practices whose own
+          record declares no accountancy code. No limited liability partnership files a SIC code, so such a practice is tied to its record by name: the register
+          lists a provider under its registered name, and no two entries share one. Entries that share a name are folded into one practice, giving{' '}
+          {formatNumber(funnel.practices)} practices, {formatNumber(funnel.practicesWithBook)} of them with at least one company tied to them.
         </p>
       </section>
 
@@ -167,8 +169,8 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
           incorporated in the last {model.newBusinessMonths} months.
         </p>
         <p>
-          The last looks at the practice’s own record: on the register for five years, and its own accounts not overdue. A partnership has no record to check,
-          so it is scored on the body that supervises it, and a little lower.
+          The last looks at the practice’s own record: on the register for five years, and its own accounts not overdue. A practice with no record to check is
+          scored on the body that supervises it, and a little lower.
         </p>
         <p>
           <strong>These weights are a judgement, so the list is stress-tested.</strong> Each weight is redrawn at random within ±

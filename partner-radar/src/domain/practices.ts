@@ -1,4 +1,4 @@
-import { accountancyEvidence, brandOf, coreName, nameSaysAccountancy, type AccountancyEvidence } from './accountancy';
+import { accountancyEvidence, type AccountancyEvidence, brandOf, coreName, legalForm, nameSaysAccountancy, registeredName } from './accountancy';
 import { careOfParty, groupPremises, placeLines, premisesOf, type Premises, type PremisesKind } from './address';
 import { isActive, yearsBetween, type Company } from './company';
 import { accountancyBodies, isCurrent, type Owner, type Verifier } from './ownership';
@@ -146,6 +146,8 @@ export interface DiscoveryInput {
   companies: readonly Company[];
   /** Accountancy entries anywhere in the UK, keyed by `coreName`, for matching "c/o" text. */
   nationalAccountancy: ReadonlyMap<string, Company>;
+  /** Every active company scanned, by `registeredName`: finds the entry that holds a practice's exact name. See `indexRegisteredNames`. */
+  registeredEntries: ReadonlyMap<string, Company>;
   /** PSC records for the city's companies. */
   owners: readonly Owner[];
   /** Every identity-verification provider in the UK, by name. */
@@ -186,7 +188,9 @@ interface Presence {
  * identity-verification providers supervised by an accountancy body, named on the PSC
  * register against the owners they verified; and companies that write a practice's
  * name into their own registered address ("c/o Stuart McBain Ltd Accountants"). The
- * last two find partnerships that have no company record at all.
+ * last two find partnerships that have no company record at all, and practices whose
+ * own record declares no accountancy code (no limited liability partnership files one);
+ * those are tied to their record by its exact registered name.
  */
 export function discoverPractices(input: DiscoveryInput): PracticeDiscovery {
   const { cityName, asOf, companies, namedMin } = input;
@@ -214,7 +218,28 @@ export function discoverPractices(input: DiscoveryInput): PracticeDiscovery {
   for (const e of entities) draftFor(practiceKey(e.brand, e.company.address.postcode), e.brand).entities.push(e);
 
   const byNumber = new Map(companies.map((c) => [c.number, c]));
-  const unplacedProviders = linkProviders({ input, drafts, draftFor, practiceKey, byNumber, siteKeyOf });
+
+  /**
+   * Gives a practice the register entry that holds exactly this name, if one was scanned
+   * and no practice has it yet. Names are unique on the register, so the entry is the
+   * body the name refers to. It then stops counting as anybody's client.
+   */
+  const attachOwnEntry = (draft: Draft, name: string, bodies: string[]): boolean => {
+    const key = registeredName(name);
+    const own = key ? input.registeredEntries.get(key) : undefined;
+    if (!own) return false;
+    for (const d of drafts.values()) if (d.entities.some((e) => e.company.number === own.number)) return d === draft;
+    draft.entities.push({
+      company: own,
+      evidence: accountancyEvidence(own) ?? { kind: 'own-name', bodies },
+      brand: draft.brand,
+      inCity: byNumber.has(own.number),
+    });
+    accountancyNumbers.add(own.number);
+    return true;
+  };
+
+  const unplacedProviders = linkProviders({ input, drafts, draftFor, practiceKey, byNumber, siteKeyOf, attachOwnEntry });
 
   // "c/o" mentions join a practice only when the register, the wording or a recorded
   // human check says the named party is an accountant.
@@ -264,6 +289,8 @@ export function discoverPractices(input: DiscoveryInput): PracticeDiscovery {
       draft.confirmation = national ? null : confirmation;
       const evidence = national && accountancyEvidence(national);
       if (national && evidence) draft.entities.push({ company: national, evidence, brand: first.brand, inCity: false });
+      // "c/o Smith Accountants Ltd" names a registered body outright, whatever code that body declares.
+      else if (draft.entities.length === 0) countTexts(mentions.map((m) => m.party)).some(({ text }) => attachOwnEntry(draft, text, []));
     } else if (mentions.length >= namedMin) {
       unconfirmedHubs.push({ party: commonest(mentions.map((m) => m.party)), companies: mentions.length, postcode: first.company.address.postcode });
     }
@@ -278,7 +305,8 @@ export function discoverPractices(input: DiscoveryInput): PracticeDiscovery {
     if (ownSites.length === 0 && d.mentions.length === 0 && d.verified.size === 0) continue;
     // The entry the register names as the provider is the practice itself, whatever else shares its brand.
     const providerNames = new Set(d.providers.map((p) => coreName(p.provider)));
-    const rank = (e: PracticeEntity) => strength(e) + (providerNames.has(coreName(e.company.name)) ? 100 : 0);
+    // Between two such entries, the one registered in the city is the one to show for this city.
+    const rank = (e: PracticeEntity) => strength(e) + (providerNames.has(coreName(e.company.name)) ? 100 : 0) + (e.inCity ? 20 : 0);
     practices.push({
       key: d.key,
       brand: d.brand,
@@ -313,8 +341,9 @@ function linkProviders(args: {
   practiceKey: (brand: string, postcode: string) => string;
   byNumber: Map<string, Company>;
   siteKeyOf: (c: Company) => string | null;
+  attachOwnEntry: (draft: Draft, name: string, bodies: string[]) => boolean;
 }): UnplacedProvider[] {
-  const { input, drafts, draftFor, practiceKey, byNumber, siteKeyOf } = args;
+  const { input, drafts, draftFor, practiceKey, byNumber, siteKeyOf, attachOwnEntry } = args;
   const { cityName } = input;
 
   const clients = new Map<string, Set<string>>();
@@ -322,6 +351,18 @@ function linkProviders(args: {
     if (!owner.verification || !isCurrent(owner) || !byNumber.has(owner.companyNumber)) continue;
     addTo(clients, owner.verification.provider, owner.companyNumber);
   }
+
+  // Current owners of each company: a person's name as written, a corporate owner's in its registered spelling.
+  const ownersOf = new Map<string, Set<string>>();
+  for (const owner of input.owners) if (isCurrent(owner)) addTo(ownersOf, owner.companyNumber, registeredName(owner.name) ?? normalise(owner.name));
+  const sameFirm = (a: Company, b: Company): boolean => {
+    const door = siteKeyOf(a);
+    if (door !== null && door === siteKeyOf(b)) return true;
+    const ownersA = ownersOf.get(a.number) ?? new Set<string>();
+    const ownersB = ownersOf.get(b.number) ?? new Set<string>();
+    if ([...ownersA].some((name) => ownersB.has(name))) return true;
+    return ownersA.has(registeredName(b.name) ?? '') || ownersB.has(registeredName(a.name) ?? '');
+  };
 
   const byCoreName = new Map<string, Draft>();
   const byBrand = new Map<string, Draft[]>();
@@ -342,8 +383,18 @@ function linkProviders(args: {
     let draft = byCoreName.get(coreName(provider));
     if (!draft) {
       const sameBrand = byBrand.get(brand) ?? [];
-      // A one-word brand can belong to two firms in different districts; only an unambiguous match joins.
-      if (sameBrand.length === 1) draft = sameBrand[0];
+      if (legalForm(provider) === null) {
+        // A provider known by a trading name ("Harbour & Co") joins the one practice with its brand.
+        // A one-word brand can belong to two firms in different districts; only an unambiguous match joins.
+        if (sameBrand.length === 1) draft = sameBrand[0];
+      } else {
+        // One named as a registered body ("Harbour Tax Ltd") is a different entry from any the
+        // practice holds, and a shared word does not make two bodies one firm. It joins only
+        // where the register ties them: the same door, a shared owner, or one owning the other.
+        const own = input.registeredEntries.get(registeredName(provider) ?? '');
+        const kin = own ? sameBrand.filter((d) => d.entities.some((e) => sameFirm(own, e.company))) : [];
+        if (kin.length === 1) draft = kin[0];
+      }
     }
     if (!draft) {
       const atSites = countTexts(
@@ -367,13 +418,19 @@ function linkProviders(args: {
         }
         continue;
       }
+      // Its home is where its own entry is registered; failing that, where most of the companies it verified are.
+      const own = input.registeredEntries.get(registeredName(provider) ?? '');
       const districts = countTexts([...numbers].map((n) => districtOf(byNumber.get(n)?.address.postcode ?? '')));
-      draft = draftFor(practiceKey(brand, `${districts[0]?.text ?? ''} 0AA`), brand);
+      draft = draftFor(practiceKey(brand, own?.address.postcode ?? `${districts[0]?.text ?? ''} 0AA`), brand);
       const evidence = national && isActive(national) ? accountancyEvidence(national) : null;
       if (national && evidence && draft.entities.length === 0) draft.entities.push({ company: national, evidence, brand, inCity: false });
       pushTo(byBrand, brand, draft);
       byCoreName.set(coreName(provider), draft);
     }
+    // The register lists a provider under its registered name, so the entry with that name
+    // is the provider itself. A practice that already has a record takes a second only on
+    // accountancy grounds, so that a namesake in another profession does not displace it.
+    if (draft.entities.length === 0 || bodies.length > 0 || nameSaysAccountancy(provider) !== null) attachOwnEntry(draft, provider, bodies);
     draft.providers.push(link);
     for (const n of numbers) draft.verified.add(n);
   }
@@ -496,7 +553,12 @@ function claimSites(args: {
     const leadName = lead.entities[0]?.company.name ?? drafts.get(leadKey)?.brand ?? leadKey;
     const credible =
       tied(lead) >= input.namedMin ||
-      lead.entities.some((e) => (e.evidence.kind === 'sic' && e.evidence.primary) || nameSaysAccountancy(e.company.name) !== null);
+      lead.entities.some(
+        (e) =>
+          (e.evidence.kind === 'sic' && e.evidence.primary) ||
+          (e.evidence.kind === 'own-name' && e.evidence.bodies.length > 0) ||
+          nameSaysAccountancy(e.company.name) !== null,
+      );
     // A company tied to another practice is that practice's, wherever it is registered, and
     // one that is "care of" somebody else is hosted by them, not by the accountant next door.
     const others = clientsAt(site).filter((c) => {
@@ -558,6 +620,25 @@ export function entityStrength(e: PracticeEntity, asOf: string): number {
 }
 
 const LEGAL_SUFFIX = new Set(['LTD', 'LIMITED', 'LLP', 'PLC']);
+
+/**
+ * Every active company by its registered name in one spelling (see `registeredName`).
+ * A name that two entries hold is left out: it cannot say which of them is meant.
+ */
+export function indexRegisteredNames(companies: Iterable<Company>): Map<string, Company> {
+  const seen = new Map<string, Company | null>();
+  for (const company of companies) {
+    if (!isActive(company)) continue;
+    const key = registeredName(company.name);
+    if (!key) continue;
+    const held = seen.get(key);
+    if (held === undefined) seen.set(key, company);
+    else if (held && held.number !== company.number) seen.set(key, null);
+  }
+  const index = new Map<string, Company>();
+  for (const [key, company] of seen) if (company) index.set(key, company);
+  return index;
+}
 
 /**
  * Matches "c/o" text to an accountancy entry anywhere on the register, by the entry's

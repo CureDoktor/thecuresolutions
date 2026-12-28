@@ -1,7 +1,8 @@
 import { PRODUCTS } from '@/config/capzy';
 import { MODEL } from '@/config/model';
-import { ACCOUNTANCY_SIC, nameSaysAccountancy } from '@/domain/accountancy';
+import { ACCOUNTANCY_SIC, legalForm, nameSaysAccountancy } from '@/domain/accountancy';
 import { composeBrief } from '@/domain/brief';
+import { reviewFor } from '@/domain/city';
 import { companiesHouseUrl, isActive, type Company } from '@/domain/company';
 import type { Owner } from '@/domain/ownership';
 import { indexOwners, peopleOf } from '@/domain/people';
@@ -33,6 +34,7 @@ export function buildRun(result: RadarResult, context: BuildContext): BuiltRun {
   const slugs = uniqueSlugs(kept.map((c) => tradingName(c.name)));
 
   const details = kept.map((candidate, i) => buildPractice(candidate, slugs[i] as string, result, context, ownersByCompany));
+  const review = reviewFor(result.city.definition, context.sources.companies.snapshotDate);
 
   return {
     details,
@@ -45,6 +47,7 @@ export function buildRun(result: RadarResult, context: BuildContext): BuiltRun {
         postTown: result.city.definition.postTown,
         districts: result.city.districts,
         neighbours: result.city.neighbours,
+        review: review ? { checkedOn: review.checkedOn, places: review.places } : null,
       },
       sources: context.sources,
       model: {
@@ -123,6 +126,7 @@ function buildPractice(
     people,
     supervisedBy: standing.supervisedBy,
     hasCompanyRecord: lead !== undefined,
+    unreadForm: standing.unreadForm,
     registeredSince: lead?.company.incorporatedOn ? Number(lead.company.incorporatedOn.slice(0, 4)) : null,
     registeredOutside: lead && !lead.inCity ? lead.company.address.postcode : null,
     sharesAddressWith: sameAddress.map((e) => e.company.name),
@@ -218,6 +222,13 @@ function evidenceFor(candidate: Candidate, sicLabels: Readonly<Record<string, st
     );
   } else if (lead?.evidence.kind === 'name') {
     lines.push(`Files no SIC code (limited liability partnerships do not), and its registered name says “${lead.evidence.word.toLowerCase()}”.`);
+  } else if (lead?.evidence.kind === 'own-name') {
+    const code = lead.company.sicCodes[0];
+    const label = code ? sicLabels[code] : undefined;
+    const declares = code
+      ? `it declares SIC ${code}${label ? ` (${label})` : ''}, which is not an accountancy code`
+      : `it files no SIC code${legalForm(lead.company.name) === 'limited liability partnership' ? ' (limited liability partnerships do not)' : ''}`;
+    lines.push(`Its register entry holds exactly the name it is known by below, and no two entries on the register share a name; ${declares}.`);
   }
   for (const provider of practice.providers.slice(0, 2)) {
     const named = provider.supervisoryBodies.map((body) => (body === 'HMRC' ? body : `the ${body}`));

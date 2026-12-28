@@ -177,6 +177,8 @@ export const runSummary = z.object({
     postTown: z.string(),
     districts: z.array(z.string()),
     neighbours: z.array(z.object({ district: z.string(), postTown: z.string() })),
+    /** What was compared with the live register for this snapshot, outside the pipeline. Null when nothing was. */
+    review: z.object({ checkedOn: z.string(), places: z.number() }).nullable(),
   }),
   sources: z.object({
     companies: z.object({ snapshotDate: z.string(), url: z.string(), rows: z.number(), malformedRows: z.number() }),
@@ -233,6 +235,8 @@ export const cityIndex = z.array(
     practices: z.number(),
     /** The practice ranked first. */
     first: z.string().nullable(),
+    /** Places, from the top, compared with the live register outside the pipeline. 0 when none were. */
+    reviewedPlaces: z.number(),
   }),
 );
 export type CityIndex = z.infer<typeof cityIndex>;

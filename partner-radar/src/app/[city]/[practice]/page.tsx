@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
 import { INDUSTRIES } from '@/config/capzy';
+import { unmatchedRecordNote } from '@/domain/accountancy';
 import { BookField } from '@/components/BookField';
 import { CopyButton } from '@/components/CopyButton';
 import { BackIcon, ExternalIcon } from '@/components/Icons';
@@ -288,7 +289,7 @@ async function Dossier({ params }: Pick<PageProps<'/[city]/[practice]'>, 'params
               </Fact>
             </>
           ) : (
-            <Fact label="Company record">None. Partnerships and sole practitioners are not on the companies register.</Fact>
+            <Fact label="Company record">{unmatchedRecordNote(p.name)}</Fact>
           )}
           {p.providers.map((provider) => (
             <Fact key={provider.name} label="As a verifier">

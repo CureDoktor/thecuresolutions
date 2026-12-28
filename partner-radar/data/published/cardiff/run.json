@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T09:57:02.693Z",
+ "generatedAt": "2026-12-28T10:31:44.797Z",
  "city": {
   "slug": "cardiff",
   "name": "Cardiff",
@@ -125,7 +125,11 @@
     "district": "CF83",
     "postTown": "CAERPHILLY"
    }
-  ]
+  ],
+  "review": {
+   "checkedOn": "2026-12-28",
+   "places": 5
+  }
  },
  "sources": {
   "companies": {
@@ -174,9 +178,9 @@
   "cityCompanies": 56073,
   "accountancyEntries": 359,
   "practices": 374,
-  "practicesWithBook": 183,
+  "practicesWithBook": 181,
   "companiesWithVerifiedOwner": 6749,
-  "companiesVerifiedByPractices": 2417
+  "companiesVerifiedByPractices": 2395
  },
  "practices": [
   {
@@ -932,9 +936,126 @@
    "headline": "190 Cardiff companies are tied to it on the register: 64 in Capzy’s industries, 43 already borrowing."
   },
   {
+   "slug": "premier-company-services-uk",
+   "key": "06821842",
+   "rank": 8,
+   "shortlisted": true,
+   "name": "PREMIER COMPANY SERVICES UK LIMITED",
+   "tradingName": "Premier Company Services UK",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "39 CARDIFF ROAD",
+    "LLANDAFF",
+    "CF5 2DP"
+   ],
+   "district": "CF5",
+   "score": 84.4,
+   "stability": 1,
+   "book": {
+    "active": 117,
+    "links": {
+     "verified": 76,
+     "named": 0,
+     "address": 41
+    },
+    "fit": 62,
+    "borrowing": 18,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 28,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 13,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "117 Cardiff companies are tied to it on the register: 62 in Capzy’s industries, 18 already borrowing."
+  },
+  {
    "slug": "dhb-accountants",
    "key": "07560555",
-   "rank": 8,
+   "rank": 9,
    "shortlisted": true,
    "name": "DHB ACCOUNTANTS LIMITED",
    "tradingName": "DHB Accountants",
@@ -1044,7 +1165,7 @@
   {
    "slug": "the-waterfront-accountancy-group",
    "key": "05825178",
-   "rank": 9,
+   "rank": 10,
    "shortlisted": true,
    "name": "THE WATERFRONT ACCOUNTANCY GROUP LTD",
    "tradingName": "The Waterfront Accountancy Group",
@@ -1147,7 +1268,7 @@
   {
    "slug": "sivapalan-co",
    "key": "08791809",
-   "rank": 10,
+   "rank": 11,
    "shortlisted": true,
    "name": "SIVAPALAN & CO LTD",
    "tradingName": "Sivapalan & Co",
@@ -1239,123 +1360,6 @@
     "label": "Business loans"
    },
    "headline": "87 Cardiff companies are tied to it on the register: 33 in Capzy’s industries, 17 already borrowing."
-  },
-  {
-   "slug": "premier-company-services-uk",
-   "key": "premier-company-services-uk",
-   "rank": 11,
-   "shortlisted": true,
-   "name": "PREMIER COMPANY SERVICES UK LIMITED",
-   "tradingName": "Premier Company Services UK",
-   "hasCompanyRecord": false,
-   "supervisedBy": [
-    "IFA"
-   ],
-   "address": [
-    "39 CARDIFF ROAD",
-    "LLANDAFF",
-    "CF5 2DP"
-   ],
-   "district": "CF5",
-   "score": 78.4,
-   "stability": 1,
-   "book": {
-    "active": 117,
-    "links": {
-     "verified": 76,
-     "named": 0,
-     "address": 41
-    },
-    "fit": 62,
-    "borrowing": 18,
-    "newBusinesses": 13,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 28,
-      "borrowing": 2
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 19,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 14,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 13,
-      "borrowing": 3
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 13,
-      "borrowing": 4
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 11,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 7,
-      "borrowing": 4
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 1
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 1,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "117 Cardiff companies are tied to it on the register: 62 in Capzy’s industries, 18 already borrowing."
   },
   {
    "slug": "agnitio-accountants",
@@ -2974,102 +2978,9 @@
    "headline": "39 Cardiff companies are tied to it on the register: 21 in Capzy’s industries, 3 already borrowing."
   },
   {
-   "slug": "capital-management-1992",
-   "key": "08996204",
-   "rank": 30,
-   "shortlisted": false,
-   "name": "CAPITAL MANAGEMENT 1992 LTD",
-   "tradingName": "Capital Management 1992",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [],
-   "district": null,
-   "score": 61.3,
-   "stability": 0,
-   "book": {
-    "active": 29,
-    "links": {
-     "verified": 29,
-     "named": 0,
-     "address": 0
-    },
-    "fit": 15,
-    "borrowing": 7,
-    "newBusinesses": 2,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 8,
-      "borrowing": 4
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 3,
-      "borrowing": 2
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "29 Cardiff companies are tied to it on the register: 15 in Capzy’s industries, 7 already borrowing."
-  },
-  {
    "slug": "moulani-accountancy",
    "key": "06701224",
-   "rank": 31,
+   "rank": 30,
    "shortlisted": false,
    "name": "MOULANI ACCOUNTANCY LIMITED",
    "tradingName": "Moulani Accountancy",
@@ -3152,6 +3063,99 @@
     "label": "Asset finance"
    },
    "headline": "31 Cardiff companies are tied to it on the register: 18 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "capital-management-1992",
+   "key": "08996204",
+   "rank": 31,
+   "shortlisted": false,
+   "name": "CAPITAL MANAGEMENT 1992 LTD",
+   "tradingName": "Capital Management 1992",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [],
+   "district": null,
+   "score": 59.3,
+   "stability": 0,
+   "book": {
+    "active": 25,
+    "links": {
+     "verified": 25,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 13,
+    "borrowing": 6,
+    "newBusinesses": 2,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 8,
+      "borrowing": 4
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "25 Cardiff companies are tied to it on the register: 13 in Capzy’s industries, 6 already borrowing."
   },
   {
    "slug": "no-nonsense-accountancy",
@@ -4718,7 +4722,7 @@
  ],
  "setAside": [
   {
-   "name": "XEINADIN SOUTH WALES & WEST LIMITED",
+   "name": "XEINADIN GROUP LIMITED",
    "network": "XEINADIN",
    "activeBook": 372,
    "address": [
@@ -5164,42 +5168,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 3329,
+    "checked": 3325,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 3329,
+    "checked": 3325,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 3329,
+    "checked": 3325,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 3329,
+    "checked": 3325,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 3329,
+    "checked": 3325,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 3329,
+    "checked": 3325,
     "failures": 0,
     "examples": []
    },
@@ -5218,9 +5222,16 @@
     "examples": []
    },
    {
+    "name": "No record overlooked",
+    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 68,
+    "checked": 70,
     "failures": 0,
     "examples": []
    },

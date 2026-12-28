@@ -48,6 +48,7 @@ export function filePublisher(dir: string): Publisher {
         companies: run.funnel.cityCompanies,
         practices: run.funnel.practices,
         first: run.practices[0]?.tradingName ?? null,
+        reviewedPlaces: run.city.review?.places ?? 0,
       };
       const next = [...existing.filter((c) => c.slug !== entry.slug), entry].sort((a, b) => a.name.localeCompare(b.name));
       await writeFile(indexPath, json(next));

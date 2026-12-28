@@ -2,5 +2,6 @@
   "slug": "liverpool",
   "name": "Liverpool",
   "postTown": "LIVERPOOL",
-  "postcodeAreas": ["L"]
+  "postcodeAreas": ["L"],
+  "review": { "snapshot": "2026-12-28", "checkedOn": "2026-12-28", "places": 20 }
 }
