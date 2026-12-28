@@ -1,5 +1,5 @@
 import type { TeamBackend } from './backend';
-import type { Member, Note, Session, Stage, Tracking } from './types';
+import { signInAddress, type Member, type Note, type Session, type Stage, type Tracking } from './types';
 
 /**
  * - `off`: no team database is configured; the app shows the list alone.
@@ -99,10 +99,11 @@ export class TeamStore {
     }
   }
 
-  signIn(email: string, password: string): Promise<void> {
+  /** Signs in with an email address or a username. */
+  signIn(name: string, password: string): Promise<void> {
     this.start();
     if (!this.backend) return Promise.reject(new Error('Team tracking is not set up for this site.'));
-    return this.backend.signIn(email, password);
+    return this.backend.signIn(signInAddress(name), password);
   }
 
   async signOut(): Promise<void> {

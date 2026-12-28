@@ -15,7 +15,7 @@ export function SignInForm() {
   const { status } = useTeam();
   const router = useRouter();
   const next = safePath(useSearchParams().get('next'));
-  const emailId = useId();
+  const nameId = useId();
   const passwordId = useId();
   const [busy, setBusy] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
@@ -31,7 +31,7 @@ export function SignInForm() {
     setBusy(true);
     setProblem(null);
     try {
-      await team.signIn(String(form.get('email')), String(form.get('password')));
+      await team.signIn(String(form.get('name')), String(form.get('password')));
     } catch (error) {
       setProblem(error instanceof Error ? error.message : 'Something went wrong. Try again.');
       setBusy(false);
@@ -50,8 +50,8 @@ export function SignInForm() {
   return (
     <form className={styles.card} onSubmit={submit}>
       <div className={styles.field}>
-        <label htmlFor={emailId}>Email address</label>
-        <input id={emailId} name="email" type="email" autoComplete="username" required />
+        <label htmlFor={nameId}>Email or username</label>
+        <input id={nameId} name="name" type="text" autoComplete="username" autoCapitalize="none" autoCorrect="off" spellCheck={false} required />
       </div>
       <div className={styles.field}>
         <label htmlFor={passwordId}>Password</label>
