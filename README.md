@@ -10,7 +10,7 @@ Deploy: import this repo on Vercel with framework preset **Other**; no build com
 
 ## Partner Radar (`partner-radar/`)
 
-A separate Next.js app, not part of the static site: it finds the accountancy practices a finance broker should talk to first, from the public Companies House register. It has its own [README](partner-radar/README.md) and deploys as its own Vercel project with Root Directory `partner-radar`. `.vercelignore` keeps it out of this site's deployment.
+A separate Next.js app, not part of the static site: it finds the accountancy practices a finance broker should talk to first, from the public Companies House register. It has its own [README](partner-radar/README.md) and deploys as its own Vercel project with Root Directory `partner-radar`. Both projects build from this repository, so the folder must not be listed in `.vercelignore` (Vercel's CLI reads that file from the repository root whatever a project's Root Directory is, so the line would hide the app from its own build too); a redirect in `vercel.json` keeps this site from serving the app's source files.
 
 ## Google Tag Manager
 

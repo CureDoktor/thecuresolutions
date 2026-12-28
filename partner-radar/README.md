@@ -210,10 +210,29 @@ Without the two variables the app shows the list alone and has no sign-in.
 
 ## Deploying
 
-On Vercel, import the repository with **Root Directory** set to `partner-radar`, and add
-the two `NEXT_PUBLIC_SUPABASE_*` variables if you want team tracking. The city pages and
-every shortlisted practice are prerendered; a practice on the bench is rendered the first
-time someone opens it.
+The app is a second Vercel project on the same repository; the static site at the
+repository root stays the first.
+
+1. Get `partner-radar/` onto the branch Vercel deploys (normally `main`).
+2. In Vercel: Add New, Project, import the repository again, and set **Root Directory**
+   to `partner-radar`. The framework is detected as Next.js; leave the build settings
+   alone.
+3. Add the two `NEXT_PUBLIC_SUPABASE_*` variables if you want team tracking, then
+   deploy. Without them the app deploys as the list alone.
+4. Add the team as described under [Team tracking](#team-tracking-on-supabase).
+
+There is nothing else to host. The pipeline does not run on the server: it runs on a
+machine, writes `data/published`, and the commit is the release. To refresh the data, run
+`npm run radar -- --all`, commit and push.
+
+The city pages and every shortlisted practice are prerendered; a practice on the bench is
+rendered the first time someone opens it, from the files in `data/published`.
+
+Do not add `partner-radar/` to the `.vercelignore` at the repository root. Vercel's CLI
+reads that file from the directory being deployed, not from a project's Root Directory
+(checked in `@vercel/client` 19.1.8), so the line would remove the app from its own
+build. The root `vercel.json` redirects `/partner-radar/*` instead, so the static site
+does not serve these files.
 
 ## What it cannot see
 
