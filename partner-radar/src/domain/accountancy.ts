@@ -10,7 +10,6 @@ export const ACCOUNTANCY_SIC: Record<string, string> = {
 
 const ACCOUNTANCY_WORDS = new Set(['ACCOUNTANT', 'ACCOUNTANTS', 'ACCOUNTANCY', 'ACCOUNTING', 'BOOKKEEPING', 'BOOKKEEPER', 'BOOKKEEPERS']);
 
-/** Why we believe a register entry is an accountancy practice. */
 /**
  * Why an entry is treated as a practice's record. `sic` and `name` are read off the
  * entry itself. `own-name` means the entry holds exactly the name the practice is known
@@ -29,6 +28,9 @@ const FORM_BY_SUFFIX: Readonly<Record<string, LegalForm>> = {
   PLC: 'public limited company',
 };
 
+/** The words a registered name ends with to state its legal form. */
+export const LEGAL_SUFFIX: ReadonlySet<string> = new Set(Object.keys(FORM_BY_SUFFIX));
+
 /** The legal form a name ends with ("Ltd", "LLP"), or null for a name that carries none. */
 export function legalForm(name: string): LegalForm | null {
   return FORM_BY_SUFFIX[tokens(name).at(-1) ?? ''] ?? null;
@@ -36,19 +38,51 @@ export function legalForm(name: string): LegalForm | null {
 
 /**
  * A registered name in one spelling, so that "X LTD" and "X Limited" are equal, or null
- * for a name with no legal form. No two bodies on the register may hold the same name,
- * so two names equal in this form are one body.
+ * for a name with no legal form. Punctuation is dropped, so on rare occasions two bodies
+ * are equal in this form ("B.H. ACCOUNTANCY" and "B & H ACCOUNTANCY"); `nameAsWritten`
+ * tells those apart.
  */
 export function registeredName(name: string): string | null {
   const form = legalForm(name);
   return form ? `${tokens(name).slice(0, -1).join(' ')} / ${form}` : null;
 }
 
-/** What to say of a practice whose own register entry was not found. It reports what the run saw, not what the practice is. */
+/**
+ * A name as the register writes it, for telling two entries apart that differ only in
+ * punctuation ("B.H. ACCOUNTANCY LIMITED" and "B & H ACCOUNTANCY LIMITED" are two bodies):
+ * capitals, single spaces, "LTD" spelled out, nothing else changed.
+ */
+export function nameAsWritten(name: string): string {
+  return name
+    .toUpperCase()
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/ LTD\.?$/, ' LIMITED');
+}
+
+/** The date a company gave up a name (ISO), if it once held this one and does not hold it now. */
+export function heldUntil(company: Company, name: string): string | null {
+  if (nameAsWritten(company.name) === nameAsWritten(name)) return null;
+  const spelled = registeredName(name);
+  const once = company.formerNames.find(
+    (former) => nameAsWritten(former.name) === nameAsWritten(name) || (spelled !== null && registeredName(former.name) === spelled),
+  );
+  return once?.until ?? null;
+}
+
+/**
+ * Why a body whose name states a legal form is shown without its register entry. Said one
+ * way everywhere: it reports what the run saw, not what the practice is. "Exactly one"
+ * because the run leaves a name alone both when no entry holds it and when two could be it.
+ */
+export const whyNotRead = (form: LegalForm): string =>
+  `its name says it is a ${form}, which would have its own entry at Companies House, but the companies scanned do not hold exactly one active entry of that name`;
+
+/** What to say of a practice whose own register entry was not found. */
 export function unmatchedRecordNote(name: string): string {
   const form = legalForm(name);
   return form
-    ? `Not read. Its name says it is a ${form}, which would have its own entry at Companies House, but no active entry of that name was among the companies scanned.`
+    ? `Not read: ${whyNotRead(form)}.`
     : 'None matched. Its name has no “Ltd” or “LLP”, as with a partnership or sole practitioner, and those are not on the companies register.';
 }
 
@@ -151,7 +185,6 @@ const PLACE_WORDS = new Set([
   'PO',
 ]);
 const NUMBER_LIKE = /^\d+(ST|ND|RD|TH)?[A-Z]?$/;
-const LEGAL_SUFFIX = new Set(['LTD', 'LIMITED', 'LLP', 'PLC']);
 
 export interface BrandOptions {
   /** Words of the city's name are not part of a brand ("ADAMS ACCOUNTANTS LIVERPOOL"). */

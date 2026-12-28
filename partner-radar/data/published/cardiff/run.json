@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T11:38:47.345Z",
+ "generatedAt": "2026-12-28T15:43:25.699Z",
  "city": {
   "slug": "cardiff",
   "name": "Cardiff",
@@ -131,6 +131,7 @@
    "places": 5
   }
  },
+ "liveCheck": null,
  "sources": {
   "companies": {
    "snapshotDate": "2026-12-28",
@@ -158,7 +159,7 @@
   },
   "fullMarksAt": {
    "fitBook": 82,
-   "borrowing": 61,
+   "borrowing": 59,
    "newBusinesses": 47.25
   },
   "fullMarksRank": 3,
@@ -170,7 +171,8 @@
   },
   "stability": {
    "runs": 400,
-   "wobble": 0.5
+   "wobble": 0.5,
+   "closeCallBelow": 0.75
   }
  },
  "funnel": {
@@ -178,9 +180,9 @@
   "cityCompanies": 56073,
   "accountancyEntries": 359,
   "practices": 376,
-  "practicesWithBook": 180,
+  "practicesWithBook": 181,
   "companiesWithVerifiedOwner": 6749,
-  "companiesVerifiedByPractices": 2394
+  "companiesVerifiedByPractices": 2367
  },
  "practices": [
   {
@@ -203,22 +205,22 @@
    "score": 100,
    "stability": 1,
    "book": {
-    "active": 291,
+    "active": 289,
     "links": {
-     "verified": 145,
+     "verified": 143,
      "named": 5,
      "address": 141
     },
     "fit": 119,
-    "borrowing": 61,
+    "borrowing": 59,
     "newBusinesses": 58,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 89,
-      "borrowing": 15
+      "count": 87,
+      "borrowing": 13
      },
      {
       "key": "property",
@@ -292,7 +294,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "291 Cardiff companies are tied to it on the register: 119 in Capzy’s industries, 61 already borrowing."
+   "headline": "289 Cardiff companies are tied to it on the register: 119 in Capzy’s industries, 59 already borrowing."
   },
   {
    "slug": "hodge-bakshi",
@@ -413,9 +415,9 @@
    "score": 96.8,
    "stability": 1,
    "book": {
-    "active": 305,
+    "active": 303,
     "links": {
-     "verified": 242,
+     "verified": 240,
      "named": 0,
      "address": 63
     },
@@ -431,16 +433,16 @@
       "borrowing": 59
      },
      {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 22,
-      "borrowing": 2
-     },
-     {
       "key": "property",
       "label": "Property",
       "count": 21,
       "borrowing": 14
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 20,
+      "borrowing": 2
      },
      {
       "key": "non-trading",
@@ -484,7 +486,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "305 Cardiff companies are tied to it on the register: 247 in Capzy’s industries, 80 already borrowing."
+   "headline": "303 Cardiff companies are tied to it on the register: 247 in Capzy’s industries, 80 already borrowing."
   },
   {
    "slug": "sak2020",
@@ -503,18 +505,18 @@
     "CF24 1PU"
    ],
    "district": "CF24",
-   "score": 93.7,
+   "score": 93.8,
    "stability": 1,
    "book": {
-    "active": 153,
+    "active": 151,
     "links": {
-     "verified": 125,
+     "verified": 123,
      "named": 0,
      "address": 28
     },
     "fit": 77,
     "borrowing": 30,
-    "newBusinesses": 39,
+    "newBusinesses": 38,
     "confidenceLevel": "high",
     "sectors": [
      {
@@ -536,16 +538,16 @@
       "borrowing": 2
      },
      {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 21,
-      "borrowing": 1
-     },
-     {
       "key": "non-trading",
       "label": "Holding or dormant",
       "count": 20,
       "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 20,
+      "borrowing": 1
      },
      {
       "key": "healthcare",
@@ -574,7 +576,7 @@
      {
       "key": "unclassified",
       "label": "No SIC code given",
-      "count": 3,
+      "count": 2,
       "borrowing": 0
      },
      {
@@ -595,7 +597,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "153 Cardiff companies are tied to it on the register: 77 in Capzy’s industries, 30 already borrowing."
+   "headline": "151 Cardiff companies are tied to it on the register: 77 in Capzy’s industries, 30 already borrowing."
   },
   {
    "slug": "jk-enterprises-uk",
@@ -614,7 +616,7 @@
     "CF24 1TP"
    ],
    "district": "CF24",
-   "score": 91.2,
+   "score": 91.3,
    "stability": 1,
    "book": {
     "active": 161,
@@ -724,7 +726,7 @@
     "CF23 9FP"
    ],
    "district": "CF23",
-   "score": 90.4,
+   "score": 90.7,
    "stability": 1,
    "book": {
     "active": 122,
@@ -841,7 +843,7 @@
     "CF23 8AA"
    ],
    "district": "CF23",
-   "score": 90.2,
+   "score": 90.4,
    "stability": 1,
    "book": {
     "active": 190,
@@ -952,12 +954,12 @@
     "CF5 2DP"
    ],
    "district": "CF5",
-   "score": 84.4,
+   "score": 84.6,
    "stability": 1,
    "book": {
-    "active": 117,
+    "active": 115,
     "links": {
-     "verified": 76,
+     "verified": 74,
      "named": 0,
      "address": 41
     },
@@ -969,7 +971,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 28,
+      "count": 26,
       "borrowing": 2
      },
      {
@@ -1050,7 +1052,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "117 Cardiff companies are tied to it on the register: 62 in Capzy’s industries, 18 already borrowing."
+   "headline": "115 Cardiff companies are tied to it on the register: 62 in Capzy’s industries, 18 already borrowing."
   },
   {
    "slug": "dhb-accountants",
@@ -1068,12 +1070,12 @@
     "CF14 3LY"
    ],
    "district": "CF14",
-   "score": 82.8,
+   "score": 83,
    "stability": 1,
    "book": {
-    "active": 98,
+    "active": 97,
     "links": {
-     "verified": 79,
+     "verified": 78,
      "named": 0,
      "address": 19
     },
@@ -1091,7 +1093,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 21,
+      "count": 20,
       "borrowing": 5
      },
      {
@@ -1160,7 +1162,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "98 Cardiff companies are tied to it on the register: 41 in Capzy’s industries, 21 already borrowing."
+   "headline": "97 Cardiff companies are tied to it on the register: 41 in Capzy’s industries, 21 already borrowing."
   },
   {
    "slug": "the-waterfront-accountancy-group",
@@ -1177,7 +1179,7 @@
     "CF10 4LN"
    ],
    "district": "CF10",
-   "score": 82,
+   "score": 82.2,
    "stability": 1,
    "book": {
     "active": 136,
@@ -1282,7 +1284,7 @@
     "CF23 8RU"
    ],
    "district": "CF23",
-   "score": 78.3,
+   "score": 78.5,
    "stability": 1,
    "book": {
     "active": 65,
@@ -1374,7 +1376,7 @@
     "CF5 1JJ"
    ],
    "district": "CF5",
-   "score": 78.1,
+   "score": 78.2,
    "stability": 1,
    "book": {
     "active": 69,
@@ -1479,7 +1481,7 @@
     "CF14 1DU"
    ],
    "district": "CF14",
-   "score": 77,
+   "score": 77.1,
    "stability": 1,
    "book": {
     "active": 76,
@@ -1584,7 +1586,7 @@
     "CF24 1LE"
    ],
    "district": "CF24",
-   "score": 74.9,
+   "score": 75.1,
    "stability": 1,
    "book": {
     "active": 74,
@@ -1670,12 +1672,12 @@
     "CF5 5TA"
    ],
    "district": "CF5",
-   "score": 73.6,
+   "score": 73.7,
    "stability": 0.993,
    "book": {
-    "active": 89,
+    "active": 88,
     "links": {
-     "verified": 80,
+     "verified": 79,
      "named": 0,
      "address": 9
     },
@@ -1715,15 +1717,15 @@
       "borrowing": 0
      },
      {
-      "key": "non-trading",
-      "label": "Holding or dormant",
+      "key": "retail",
+      "label": "Retail",
       "count": 6,
       "borrowing": 0
      },
      {
-      "key": "retail",
-      "label": "Retail",
-      "count": 6,
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
       "borrowing": 0
      },
      {
@@ -1750,7 +1752,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "89 Cardiff companies are tied to it on the register: 54 in Capzy’s industries, 5 already borrowing."
+   "headline": "88 Cardiff companies are tied to it on the register: 54 in Capzy’s industries, 5 already borrowing."
   },
   {
    "slug": "m-raza-co",
@@ -1768,12 +1770,12 @@
     "CF24 4BZ"
    ],
    "district": "CF24",
-   "score": 73.4,
+   "score": 73.6,
    "stability": 1,
    "book": {
-    "active": 45,
+    "active": 44,
     "links": {
-     "verified": 44,
+     "verified": 43,
      "named": 0,
      "address": 1
     },
@@ -1819,14 +1821,14 @@
       "borrowing": 0
      },
      {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 3,
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
       "borrowing": 0
      },
      {
-      "key": "healthcare",
-      "label": "Healthcare",
+      "key": "other-trading",
+      "label": "Other trading",
       "count": 2,
       "borrowing": 0
      }
@@ -1836,7 +1838,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "45 Cardiff companies are tied to it on the register: 27 in Capzy’s industries, 10 already borrowing."
+   "headline": "44 Cardiff companies are tied to it on the register: 27 in Capzy’s industries, 10 already borrowing."
   },
   {
    "slug": "vpa-accounts-tax",
@@ -1854,7 +1856,7 @@
     "CF5 1BL"
    ],
    "district": "CF5",
-   "score": 71.4,
+   "score": 71.6,
    "stability": 0.995,
    "book": {
     "active": 63,
@@ -1950,8 +1952,8 @@
     "CF14 3NA"
    ],
    "district": "CF14",
-   "score": 68,
-   "stability": 0.8,
+   "score": 68.1,
+   "stability": 0.782,
    "book": {
     "active": 40,
     "links": {
@@ -2023,8 +2025,8 @@
     "CF24 4NP"
    ],
    "district": "CF24",
-   "score": 65.5,
-   "stability": 0.642,
+   "score": 65.6,
+   "stability": 0.647,
    "book": {
     "active": 29,
     "links": {
@@ -2097,8 +2099,8 @@
     "CF5 1BJ"
    ],
    "district": "CF5",
-   "score": 65.4,
-   "stability": 0.47,
+   "score": 65.5,
+   "stability": 0.468,
    "book": {
     "active": 38,
     "links": {
@@ -2190,8 +2192,8 @@
     "CF15 9SS"
    ],
    "district": "CF15",
-   "score": 65.3,
-   "stability": 0.54,
+   "score": 65.5,
+   "stability": 0.547,
    "book": {
     "active": 38,
     "links": {
@@ -2281,8 +2283,8 @@
     "CF23 6NL"
    ],
    "district": "CF23",
-   "score": 65,
-   "stability": 0.347,
+   "score": 65.1,
+   "stability": 0.355,
    "book": {
     "active": 33,
     "links": {
@@ -2350,8 +2352,8 @@
     "CF10 1BR"
    ],
    "district": "CF10",
-   "score": 63.5,
-   "stability": 0.028,
+   "score": 63.6,
+   "stability": 0.03,
    "book": {
     "active": 31,
     "links": {
@@ -2428,7 +2430,7 @@
     "CF14 3BN"
    ],
    "district": "CF14",
-   "score": 63.3,
+   "score": 63.4,
    "stability": 0,
    "book": {
     "active": 57,
@@ -2528,7 +2530,7 @@
    ],
    "district": "CF3",
    "score": 61.9,
-   "stability": 0.102,
+   "stability": 0.1,
    "book": {
     "active": 45,
     "links": {
@@ -2626,12 +2628,12 @@
     "CF24 5BS"
    ],
    "district": "CF24",
-   "score": 61.7,
+   "score": 61.8,
    "stability": 0.063,
    "book": {
-    "active": 46,
+    "active": 45,
     "links": {
-     "verified": 46,
+     "verified": 45,
      "named": 0,
      "address": 0
     },
@@ -2643,7 +2645,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 15,
+      "count": 14,
       "borrowing": 0
      },
      {
@@ -2700,7 +2702,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "46 Cardiff companies are tied to it on the register: 24 in Capzy’s industries, 3 already borrowing."
+   "headline": "45 Cardiff companies are tied to it on the register: 24 in Capzy’s industries, 3 already borrowing."
   },
   {
    "slug": "llama-accounting",
@@ -2718,7 +2720,7 @@
     "CF15 7QR"
    ],
    "district": "CF15",
-   "score": 61.5,
+   "score": 61.6,
    "stability": 0,
    "book": {
     "active": 33,
@@ -2817,12 +2819,12 @@
     "CF14 5GH"
    ],
    "district": "CF14",
-   "score": 61.5,
+   "score": 61.6,
    "stability": 0,
    "book": {
-    "active": 39,
+    "active": 36,
     "links": {
-     "verified": 22,
+     "verified": 19,
      "named": 4,
      "address": 13
     },
@@ -2834,7 +2836,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 12,
+      "count": 10,
       "borrowing": 1
      },
      {
@@ -2848,12 +2850,6 @@
       "label": "Construction",
       "count": 6,
       "borrowing": 1
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 3,
-      "borrowing": 0
      },
      {
       "key": "property",
@@ -2872,6 +2868,12 @@
       "label": "Manufacturing",
       "count": 2,
       "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
      }
     ]
    },
@@ -2879,7 +2881,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "39 Cardiff companies are tied to it on the register: 21 in Capzy’s industries, 3 already borrowing."
+   "headline": "36 Cardiff companies are tied to it on the register: 21 in Capzy’s industries, 3 already borrowing."
   },
   {
    "slug": "moulani-accountancy",
@@ -2898,7 +2900,7 @@
     "CF14 0RU"
    ],
    "district": "CF14",
-   "score": 60.3,
+   "score": 60.4,
    "stability": 0,
    "book": {
     "active": 31,
@@ -2969,102 +2971,9 @@
    "headline": "31 Cardiff companies are tied to it on the register: 18 in Capzy’s industries, 3 already borrowing."
   },
   {
-   "slug": "capital-management-1992",
-   "key": "08996204",
-   "rank": 30,
-   "shortlisted": false,
-   "name": "CAPITAL MANAGEMENT 1992 LTD",
-   "tradingName": "Capital Management 1992",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [],
-   "district": null,
-   "score": 59.3,
-   "stability": 0,
-   "book": {
-    "active": 25,
-    "links": {
-     "verified": 25,
-     "named": 0,
-     "address": 0
-    },
-    "fit": 13,
-    "borrowing": 6,
-    "newBusinesses": 2,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 8,
-      "borrowing": 4
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "25 Cardiff companies are tied to it on the register: 13 in Capzy’s industries, 6 already borrowing."
-  },
-  {
    "slug": "no-nonsense-accountancy",
    "key": "07163397",
-   "rank": 31,
+   "rank": 30,
    "shortlisted": false,
    "name": "NO NONSENSE ACCOUNTANCY LTD",
    "tradingName": "No Nonsense Accountancy",
@@ -3078,7 +2987,7 @@
     "CF10 4LN"
    ],
    "district": "CF10",
-   "score": 59.1,
+   "score": 59.2,
    "stability": 0.005,
    "book": {
     "active": 36,
@@ -3163,7 +3072,7 @@
   {
    "slug": "clearsight-accounting",
    "key": "15445817",
-   "rank": 32,
+   "rank": 31,
    "shortlisted": false,
    "name": "CLEARSIGHT ACCOUNTING LIMITED",
    "tradingName": "Clearsight Accounting",
@@ -3177,12 +3086,12 @@
     "CF11 0SN"
    ],
    "district": "CF11",
-   "score": 59,
+   "score": 59.1,
    "stability": 0.01,
    "book": {
-    "active": 64,
+    "active": 63,
     "links": {
-     "verified": 53,
+     "verified": 52,
      "named": 0,
      "address": 11
     },
@@ -3206,7 +3115,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 12,
+      "count": 11,
       "borrowing": 1
      },
      {
@@ -3251,12 +3160,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "64 Cardiff companies are tied to it on the register: 32 in Capzy’s industries, 1 already borrowing."
+   "headline": "63 Cardiff companies are tied to it on the register: 32 in Capzy’s industries, 1 already borrowing."
   },
   {
    "slug": "pro-tax-and-accounting",
    "key": "04636936",
-   "rank": 33,
+   "rank": 32,
    "shortlisted": false,
    "name": "PRO TAX AND ACCOUNTING LTD",
    "tradingName": "Pro Tax and Accounting",
@@ -3273,9 +3182,9 @@
    "score": 58.9,
    "stability": 0.005,
    "book": {
-    "active": 38,
+    "active": 37,
     "links": {
-     "verified": 38,
+     "verified": 37,
      "named": 0,
      "address": 0
     },
@@ -3285,14 +3194,14 @@
     "confidenceLevel": "high",
     "sectors": [
      {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 11,
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
       "borrowing": 0
      },
      {
-      "key": "hospitality",
-      "label": "Hospitality",
+      "key": "other-trading",
+      "label": "Other trading",
       "count": 10,
       "borrowing": 0
      },
@@ -3344,73 +3253,74 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "38 Cardiff companies are tied to it on the register: 16 in Capzy’s industries, 1 already borrowing."
+   "headline": "37 Cardiff companies are tied to it on the register: 16 in Capzy’s industries, 1 already borrowing."
   },
   {
-   "slug": "hls-accounting",
-   "key": "13762504",
-   "rank": 34,
+   "slug": "capital-management-1992",
+   "key": "08996204",
+   "rank": 33,
    "shortlisted": false,
-   "name": "HLS ACCOUNTING LIMITED",
-   "tradingName": "HLS Accounting",
+   "name": "CAPITAL MANAGEMENT 1992 LTD",
+   "tradingName": "Capital Management 1992",
    "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ACCA"
-   ],
-   "address": [
-    "59 LLWYN Y PIA ROAD",
-    "CF14 0SX"
-   ],
-   "district": "CF14",
-   "score": 56.4,
+   "supervisedBy": [],
+   "address": [],
+   "district": null,
+   "score": 58.3,
    "stability": 0,
    "book": {
-    "active": 25,
+    "active": 24,
     "links": {
-     "verified": 25,
+     "verified": 24,
      "named": 0,
      "address": 0
     },
-    "fit": 14,
-    "borrowing": 2,
-    "newBusinesses": 5,
+    "fit": 13,
+    "borrowing": 5,
+    "newBusinesses": 2,
     "confidenceLevel": "high",
     "sectors": [
      {
-      "key": "construction",
-      "label": "Construction",
-      "count": 6,
-      "borrowing": 0
-     },
-     {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 5,
-      "borrowing": 1
+      "count": 7,
+      "borrowing": 3
      },
      {
-      "key": "non-trading",
-      "label": "Holding or dormant",
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
       "count": 4,
       "borrowing": 0
      },
      {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
       "borrowing": 0
      },
      {
       "key": "property",
       "label": "Property",
       "count": 2,
-      "borrowing": 0
+      "borrowing": 1
      },
      {
       "key": "retail",
       "label": "Retail",
       "count": 2,
-      "borrowing": 0
+      "borrowing": 1
      },
      {
       "key": "healthcare",
@@ -3428,84 +3338,6 @@
       "key": "recruitment",
       "label": "Recruitment agencies",
       "count": 1,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "25 Cardiff companies are tied to it on the register: 14 in Capzy’s industries, 2 already borrowing."
-  },
-  {
-   "slug": "bk-plus",
-   "key": "09701168",
-   "rank": 35,
-   "shortlisted": false,
-   "name": "BK PLUS LIMITED",
-   "tradingName": "BK Plus",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "RHYMNEY RIVER BRIDGE ROAD",
-    "CF23 9FP"
-   ],
-   "district": "CF23",
-   "score": 56.2,
-   "stability": 0,
-   "book": {
-    "active": 18,
-    "links": {
-     "verified": 0,
-     "named": 18,
-     "address": 0
-    },
-    "fit": 9,
-    "borrowing": 4,
-    "newBusinesses": 4,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 4,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 4,
-      "borrowing": 3
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
       "borrowing": 0
      }
     ]
@@ -3514,12 +3346,12 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "18 Cardiff companies are tied to it on the register: 9 in Capzy’s industries, 4 already borrowing."
+   "headline": "24 Cardiff companies are tied to it on the register: 13 in Capzy’s industries, 5 already borrowing."
   },
   {
    "slug": "jata-accountants",
    "key": "14325028",
-   "rank": 36,
+   "rank": 34,
    "shortlisted": false,
    "name": "JATA ACCOUNTANTS LIMITED",
    "tradingName": "Jata Accountants",
@@ -3533,7 +3365,7 @@
     "CF24 5FA"
    ],
    "district": "CF24",
-   "score": 55,
+   "score": 55.1,
    "stability": 0,
    "book": {
     "active": 31,
@@ -3612,7 +3444,7 @@
   {
    "slug": "gs-verde-tax-accountants",
    "key": "07107090",
-   "rank": 37,
+   "rank": 35,
    "shortlisted": false,
    "name": "GS VERDE TAX & ACCOUNTANTS LIMITED",
    "tradingName": "GS Verde Tax & Accountants",
@@ -3623,7 +3455,7 @@
     "CF24 5EA"
    ],
    "district": "CF24",
-   "score": 53.5,
+   "score": 53.6,
    "stability": 0,
    "book": {
     "active": 18,
@@ -3670,9 +3502,101 @@
    "headline": "18 Cardiff companies are tied to it on the register: 6 in Capzy’s industries, 3 already borrowing."
   },
   {
+   "slug": "hls-accounting",
+   "key": "13762504",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "HLS ACCOUNTING LIMITED",
+   "tradingName": "HLS Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "59 LLWYN Y PIA ROAD",
+    "CF14 0SX"
+   ],
+   "district": "CF14",
+   "score": 53.5,
+   "stability": 0,
+   "book": {
+    "active": 24,
+    "links": {
+     "verified": 24,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 14,
+    "borrowing": 1,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "24 Cardiff companies are tied to it on the register: 14 in Capzy’s industries, 1 already borrowing."
+  },
+  {
    "slug": "darwin-accounting-financial-services",
    "key": "15912249",
-   "rank": 38,
+   "rank": 37,
    "shortlisted": false,
    "name": "DARWIN ACCOUNTING & FINANCIAL SERVICES LTD",
    "tradingName": "Darwin Accounting & Financial Services",
@@ -3685,7 +3609,7 @@
     "CF24 3DL"
    ],
    "district": "CF24",
-   "score": 52.9,
+   "score": 53,
    "stability": 0,
    "book": {
     "active": 21,
@@ -3758,7 +3682,7 @@
   {
    "slug": "johns-jones-lo",
    "key": "04102349",
-   "rank": 39,
+   "rank": 38,
    "shortlisted": false,
    "name": "JOHNS JONES & LO LIMITED",
    "tradingName": "Johns Jones & LO",
@@ -3772,7 +3696,7 @@
     "CF14 5GF"
    ],
    "district": "CF14",
-   "score": 52.6,
+   "score": 52.7,
    "stability": 0,
    "book": {
     "active": 25,
@@ -3845,7 +3769,7 @@
   {
    "slug": "stas",
    "key": "05799699",
-   "rank": 40,
+   "rank": 39,
    "shortlisted": false,
    "name": "STAS LTD",
    "tradingName": "Stas",
@@ -3856,7 +3780,7 @@
     "CF5 5TD"
    ],
    "district": "CF5",
-   "score": 52.4,
+   "score": 52.5,
    "stability": 0,
    "book": {
     "active": 16,
@@ -3929,7 +3853,7 @@
   {
    "slug": "gs-griffiths-accountants",
    "key": "11988332",
-   "rank": 41,
+   "rank": 40,
    "shortlisted": false,
    "name": "GS GRIFFITHS ACCOUNTANTS LTD",
    "tradingName": "GS Griffiths Accountants",
@@ -4013,7 +3937,7 @@
   {
    "slug": "marsh-vision",
    "key": "07897865",
-   "rank": 42,
+   "rank": 41,
    "shortlisted": false,
    "name": "MARSH VISION LIMITED",
    "tradingName": "Marsh Vision",
@@ -4025,7 +3949,7 @@
     "CF10 1DY"
    ],
    "district": "CF10",
-   "score": 50.4,
+   "score": 50.5,
    "stability": 0,
    "book": {
     "active": 30,
@@ -4098,7 +4022,7 @@
   {
    "slug": "robert-gooch-co-accountants",
    "key": "06538643",
-   "rank": 43,
+   "rank": 42,
    "shortlisted": false,
    "name": "ROBERT GOOCH & CO ACCOUNTANTS LTD",
    "tradingName": "Robert Gooch & Co Accountants",
@@ -4110,7 +4034,7 @@
     "CF15 8AA"
    ],
    "district": "CF15",
-   "score": 50.2,
+   "score": 50.3,
    "stability": 0,
    "book": {
     "active": 12,
@@ -4165,7 +4089,7 @@
   {
    "slug": "a-p-baker-co",
    "key": "09315506",
-   "rank": 44,
+   "rank": 43,
    "shortlisted": false,
    "name": "A.P. BAKER & CO. LIMITED",
    "tradingName": "A.P. Baker & Co.",
@@ -4178,7 +4102,7 @@
     "CF14 4SN"
    ],
    "district": "CF14",
-   "score": 50.1,
+   "score": 50.2,
    "stability": 0,
    "book": {
     "active": 17,
@@ -4245,7 +4169,7 @@
   {
    "slug": "criseren-management",
    "key": "08519680",
-   "rank": 45,
+   "rank": 44,
    "shortlisted": false,
    "name": "CRISEREN MANAGEMENT LIMITED",
    "tradingName": "Criseren Management",
@@ -4256,7 +4180,7 @@
     "CF10 3DB"
    ],
    "district": "CF10",
-   "score": 48.9,
+   "score": 49,
    "stability": 0,
    "book": {
     "active": 22,
@@ -4323,7 +4247,7 @@
   {
    "slug": "nes-accountancy",
    "key": "08027557",
-   "rank": 46,
+   "rank": 45,
    "shortlisted": false,
    "name": "NES ACCOUNTANCY LIMITED",
    "tradingName": "NES Accountancy",
@@ -4337,7 +4261,7 @@
     "CF5 1QL"
    ],
    "district": "CF5",
-   "score": 48.2,
+   "score": 48.3,
    "stability": 0,
    "book": {
     "active": 17,
@@ -4410,7 +4334,7 @@
   {
    "slug": "advantage-accountancy-advisory",
    "key": "10708266",
-   "rank": 47,
+   "rank": 46,
    "shortlisted": false,
    "name": "ADVANTAGE ACCOUNTANCY & ADVISORY LTD",
    "tradingName": "Advantage Accountancy & Advisory",
@@ -4422,7 +4346,7 @@
     "CF11 9HA"
    ],
    "district": "CF11",
-   "score": 47.8,
+   "score": 47.9,
    "stability": 0,
    "book": {
     "active": 16,
@@ -4481,87 +4405,9 @@
    "headline": "16 Cardiff companies are tied to it on the register: 5 in Capzy’s industries, 6 already borrowing."
   },
   {
-   "slug": "taxassist-accountants",
-   "key": "05361812",
-   "rank": 48,
-   "shortlisted": false,
-   "name": "TAXASSIST ACCOUNTANTS LIMITED",
-   "tradingName": "Taxassist Accountants",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "196 CAERPHILLY ROAD",
-    "CF14 4NR"
-   ],
-   "district": "CF14",
-   "score": 47.8,
-   "stability": 0,
-   "book": {
-    "active": 20,
-    "links": {
-     "verified": 0,
-     "named": 11,
-     "address": 9
-    },
-    "fit": 8,
-    "borrowing": 1,
-    "newBusinesses": 3,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 10,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "20 Cardiff companies are tied to it on the register: 8 in Capzy’s industries, 1 already borrowing."
-  },
-  {
    "slug": "tambi-haj-issa",
    "key": "tambi-haj-issa",
-   "rank": 49,
+   "rank": 47,
    "shortlisted": false,
    "name": "TAMBI HAJ ISSA",
    "tradingName": "Tambi HAJ Issa",
@@ -4626,7 +4472,7 @@
   {
    "slug": "mitchell-associates",
    "key": "15032124",
-   "rank": 50,
+   "rank": 48,
    "shortlisted": false,
    "name": "MITCHELL ASSOCIATES LIMITED",
    "tradingName": "Mitchell Associates",
@@ -4640,7 +4486,7 @@
     "CF11 9HA"
    ],
    "district": "CF11",
-   "score": 47.3,
+   "score": 47.4,
    "stability": 0,
    "book": {
     "active": 16,
@@ -4715,6 +4561,170 @@
     "label": "Asset finance"
    },
    "headline": "16 Cardiff companies are tied to it on the register: 8 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "4future-accountancy",
+   "key": "14751252",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "4FUTURE ACCOUNTANCY LTD",
+   "tradingName": "4FUTURE Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "SOPHIA HOUSE",
+    "28 CATHEDRAL ROAD",
+    "CF11 9LJ"
+   ],
+   "district": "CF11",
+   "score": 47,
+   "stability": 0,
+   "book": {
+    "active": 15,
+    "links": {
+     "verified": 15,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 8,
+    "borrowing": 2,
+    "newBusinesses": 6,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "15 Cardiff companies are tied to it on the register: 8 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "ajr-associates",
+   "key": "13299124",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "AJR ASSOCIATES LTD",
+   "tradingName": "AJR Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [],
+   "district": null,
+   "score": 45.5,
+   "stability": 0,
+   "book": {
+    "active": 12,
+    "links": {
+     "verified": 12,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 8,
+    "borrowing": 2,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "12 Cardiff companies are tied to it on the register: 8 in Capzy’s industries, 2 already borrowing."
   }
  ],
  "setAside": [
@@ -5165,42 +5175,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 3254,
+    "checked": 3224,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 3254,
+    "checked": 3224,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 3254,
+    "checked": 1925,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 3254,
+    "checked": 74,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Sectors follow SIC codes",
-    "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 3254,
+    "name": "Sectors were carried over",
+    "detail": "The sector shown for every company is the one the model reads from its SIC codes on the snapshot.",
+    "checked": 3224,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Charges match the register",
-    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 3254,
+    "name": "Charges were carried over",
+    "detail": "The outstanding-charge count shown for every company equals the snapshot’s.",
+    "checked": 3224,
     "failures": 0,
     "examples": []
    },
@@ -5213,15 +5223,36 @@
    },
    {
     "name": "Practice records exist",
-    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
-    "checked": 50,
+    "detail": "Every practice with a company record is on the snapshot, active, under the name shown or with the name shown among its former names.",
+    "checked": 49,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Care-of counts agree",
+    "detail": "Where a practice is said to be named in N addresses and its book to count M of them, M is the book’s figure and N covers the names listed.",
+    "checked": 15,
     "failures": 0,
     "examples": []
    },
    {
     "name": "No record overlooked",
-    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "detail": "A practice shown without a company record has a name that does not single out one active company on the snapshot.",
     "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Former names are on the register",
+    "detail": "Where a practice is said to be listed under a name its company used to hold, the snapshot gives that company that former name and that date.",
+    "checked": 0,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Same-name companies are only that",
+    "detail": "A company shown as sharing a practice’s name is active on the snapshot under that name, and the practice is shown with no record of its own.",
+    "checked": 0,
     "failures": 0,
     "examples": []
    },

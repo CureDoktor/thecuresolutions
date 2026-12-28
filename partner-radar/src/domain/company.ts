@@ -24,6 +24,13 @@ export interface Company {
   charges: { total: number; outstanding: number };
   /** Five-digit SIC 2007 codes in the order the company listed them. */
   sicCodes: string[];
+  /** Names the company held before its present one, newest first, each with the date it gave the name up (ISO). */
+  formerNames: FormerName[];
+}
+
+export interface FormerName {
+  name: string;
+  until: string;
 }
 
 export type CompanyStatus = 'active' | 'strike-off-proposed' | 'insolvency' | 'other';
@@ -47,11 +54,14 @@ export function statusFromRegister(text: string): CompanyStatus {
 
 export const isActive = (c: Company): boolean => c.status === 'active';
 
-/** Whole years between two ISO dates. Null when the start date is unknown. */
+/** Years between two ISO dates, with the fraction. Null when the start date is unknown. */
 export function yearsBetween(fromIso: string | null, toIso: string): number | null {
   if (!fromIso) return null;
   const ms = Date.parse(toIso) - Date.parse(fromIso);
   return Number.isFinite(ms) ? ms / (365.25 * 24 * 3600 * 1000) : null;
 }
 
-export const companiesHouseUrl = (number: string): string => `https://find-and-update.company-information.service.gov.uk/company/${number}`;
+/** The public Companies House site, where anyone can check a record for themselves. */
+export const COMPANIES_HOUSE = 'https://find-and-update.company-information.service.gov.uk';
+
+export const companiesHouseUrl = (number: string): string => `${COMPANIES_HOUSE}/company/${number}`;

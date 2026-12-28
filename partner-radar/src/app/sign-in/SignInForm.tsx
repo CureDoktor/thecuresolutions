@@ -4,12 +4,8 @@ import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useEffect, useId, useState, type FormEvent } from 'react';
 import { team, useTeam } from '@/team';
+import { safePath } from './safe-path';
 import styles from './page.module.css';
-
-/** Only ever send people back to a page on this site. */
-function safePath(next: string | null): string {
-  return next && next.startsWith('/') && !next.startsWith('//') && !next.includes('\\') ? next : '/';
-}
 
 export function SignInForm() {
   const { status } = useTeam();
@@ -20,7 +16,7 @@ export function SignInForm() {
   const [busy, setBusy] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
 
-  const signedIn = status === 'ready' || status === 'not-member';
+  const signedIn = status === 'ready' || status === 'not-member' || status === 'unavailable';
   useEffect(() => {
     if (signedIn) router.replace(next);
   }, [signedIn, next, router]);

@@ -1,8 +1,9 @@
 import { createWriteStream } from 'node:fs';
-import { mkdir, rename, stat } from 'node:fs/promises';
+import { mkdir, rename } from 'node:fs/promises';
 import { dirname } from 'node:path';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
+import { exists } from '../files';
 
 /**
  * Downloads a file once. A finished download is reused on later runs; a partial one
@@ -18,9 +19,3 @@ export async function downloadOnce(url: string, destination: string): Promise<st
   await rename(partial, destination);
   return destination;
 }
-
-const exists = (path: string) =>
-  stat(path).then(
-    () => true,
-    () => false,
-  );

@@ -5,38 +5,38 @@ import styles from './CopyButton.module.css';
 
 /** Copies text to the clipboard and says so. Nothing is ever sent anywhere: the team sends it themselves. */
 export function CopyButton({ text, label = 'Copy' }: { text: string; label?: string }) {
-  const [copied, setCopied] = useState(false);
+  const [outcome, setOutcome] = useState<'copied' | 'failed' | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   useEffect(() => () => clearTimeout(timer.current), []);
 
   async function copy() {
-    try {
-      await navigator.clipboard.writeText(text);
-    } catch {
-      copyWithSelection(text);
-    }
-    setCopied(true);
+    const copied = await navigator.clipboard.writeText(text).then(
+      () => true,
+      () => copyWithSelection(text),
+    );
+    setOutcome(copied ? 'copied' : 'failed');
     clearTimeout(timer.current);
-    timer.current = setTimeout(() => setCopied(false), 2000);
+    timer.current = setTimeout(() => setOutcome(null), 2000);
   }
 
+  // It says "Copied" only when the browser confirmed it; otherwise the text is still on the page to select by hand.
   return (
-    <button type="button" className={styles.button} data-copied={copied || undefined} onClick={copy}>
-      <span className={styles.idle} aria-hidden={copied}>
+    <button type="button" className={styles.button} data-copied={outcome !== null || undefined} onClick={copy}>
+      <span className={styles.idle} aria-hidden={outcome !== null}>
         {label}
       </span>
-      <span className={styles.done} aria-hidden={!copied}>
-        Copied
+      <span className={styles.done} aria-hidden={outcome === null}>
+        {outcome === 'failed' ? 'Not copied' : 'Copied'}
       </span>
       <span role="status" className="visually-hidden">
-        {copied ? 'Copied to the clipboard' : ''}
+        {outcome === 'copied' ? 'Copied to the clipboard' : outcome === 'failed' ? 'Could not copy. Select the text and copy it yourself.' : ''}
       </span>
     </button>
   );
 }
 
-/** For browsers that refuse the clipboard API outside a secure context. */
-function copyWithSelection(text: string) {
+/** For browsers that refuse the clipboard API outside a secure context. Says whether the browser took the copy. */
+function copyWithSelection(text: string): boolean {
   const area = document.createElement('textarea');
   area.value = text;
   area.setAttribute('readonly', '');
@@ -44,6 +44,12 @@ function copyWithSelection(text: string) {
   area.style.opacity = '0';
   document.body.append(area);
   area.select();
-  document.execCommand('copy');
+  let copied = false;
+  try {
+    copied = document.execCommand('copy');
+  } catch {
+    copied = false;
+  }
   area.remove();
+  return copied;
 }

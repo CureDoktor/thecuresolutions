@@ -56,6 +56,15 @@ export function TrackingPanel({ city, practiceKey, practiceName }: { city: strin
         </p>
       )}
 
+      {status === 'unavailable' && (
+        <p className={styles.quiet} role="alert">
+          {problem ?? 'The team database could not be reached.'}{' '}
+          <button type="button" className={styles.retry} onClick={() => team.retry()}>
+            Try again
+          </button>
+        </p>
+      )}
+
       {status === 'ready' && me && (
         <>
           {!cityTeam.loaded ? (

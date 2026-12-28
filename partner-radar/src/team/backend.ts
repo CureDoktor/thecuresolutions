@@ -17,9 +17,13 @@ export interface TeamBackend {
   /** The team list. Empty for an account that is not on it. */
   members(): Promise<Member[]>;
   city(city: string): Promise<{ tracking: Tracking[]; notes: Note[] }>;
-  saveTracking(change: Pick<Tracking, 'city' | 'practiceKey' | 'stage' | 'ownerId'>): Promise<Tracking>;
+  /**
+   * Records a change to one practice and resolves to the row as stored. Only the fields
+   * given are written, so two people changing different things do not undo each other.
+   */
+  saveTracking(practice: Pick<Tracking, 'city' | 'practiceKey'>, change: Partial<Pick<Tracking, 'stage' | 'ownerId'>>): Promise<Tracking>;
   addNote(note: Pick<Note, 'city' | 'practiceKey' | 'body'> & { authorId: string }): Promise<Note>;
   deleteNote(id: number): Promise<void>;
-  /** Calls back when a teammate changes something in the city. Returns a function that stops it. */
+  /** Calls back when a teammate changes something in the city, and when the feed returns after a break. Returns a function that stops it. */
   watchCity(city: string, onChange: () => void): () => void;
 }

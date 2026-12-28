@@ -3,18 +3,32 @@
  * (`.github/workflows/run-city.yml`); this module turns what GitHub reports about a
  * workflow run into the few states the app shows. Pure, so it can be tested.
  */
+import { z } from 'zod';
+
+const RUN_PHASES = ['queued', 'starting', 'reading', 'publishing', 'published', 'failed'] as const;
 
 /** Where a requested run has got to. */
-export type RunPhase = 'queued' | 'starting' | 'reading' | 'publishing' | 'published' | 'failed';
+export type RunPhase = (typeof RUN_PHASES)[number];
 
-export interface CityRun {
-  city: string;
-  phase: RunPhase;
+/** A run as this site's own API reports it to the browser. */
+export const cityRun = z.object({
+  city: z.string(),
+  phase: z.enum(RUN_PHASES),
   /** When it was asked for (ISO). */
-  requestedAt: string;
+  requestedAt: z.string(),
   /** The run's log on GitHub. Null until GitHub has listed the run. */
-  url: string | null;
-}
+  url: z.string().nullable(),
+});
+export type CityRun = z.infer<typeof cityRun>;
+
+/** What `/api/runs` answers with. */
+export const runsAnswer = z.object({
+  enabled: z.boolean().optional(),
+  runs: z.array(cityRun).optional(),
+  run: cityRun.optional(),
+  problem: z.string().optional(),
+});
+export type RunsAnswer = z.infer<typeof runsAnswer>;
 
 /** The parts of a GitHub workflow run that are read here. */
 export interface WorkflowRun {
@@ -62,6 +76,29 @@ export function latestPerCity(runs: readonly WorkflowRun[]): WorkflowRun[] {
     if (!held || run.created_at > held.created_at) latest.set(city, run);
   }
   return [...latest.values()].sort((a, b) => b.created_at.localeCompare(a.created_at));
+}
+
+/** GitHub lists a new run a few seconds after it is asked for. Past this, something is wrong. */
+export const LISTING_GRACE_MS = 3 * 60 * 1000;
+/** GitHub's clock and the browser's differ a little. A run listed from longer before the request than this is the city's previous run. */
+const CLOCK_SKEW_MS = 60 * 1000;
+
+/**
+ * What the page should follow next, given the run it is following and what GitHub lists now.
+ *
+ * - Following nothing: pick up a run that is under way (a teammate's, or one from before a reload).
+ * - Following a run GitHub has listed: take GitHub's account of it, keeping the time it was asked for here.
+ * - Following a run GitHub has not listed: keep waiting, and give up after `LISTING_GRACE_MS`.
+ */
+export function followNext(mine: CityRun | null, listed: readonly CityRun[], now: number): { run: CityRun | null; problem: string | null } {
+  if (!mine) return { run: listed.find((r) => isActive(r.phase)) ?? null, problem: null };
+  const asked = Date.parse(mine.requestedAt);
+  const theirs = listed.find((r) => r.city === mine.city);
+  if (theirs && Date.parse(theirs.requestedAt) >= asked - CLOCK_SKEW_MS) return { run: { ...theirs, requestedAt: mine.requestedAt }, problem: null };
+  if (now - asked > LISTING_GRACE_MS) {
+    return { run: null, problem: 'GitHub accepted the request but has not started the run. Check the Actions tab of the repository.' };
+  }
+  return { run: mine, problem: null };
 }
 
 /** What each phase is called on screen, in the order they happen. */

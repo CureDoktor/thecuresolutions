@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 // These modules are marked server-only; the marker throws outside a server build.
 vi.mock('server-only', () => ({}));
 
-import { memberId } from '@/server/member';
+import { MemberCheckError, memberId } from '@/server/member';
 import { listRuns, RunnerError, runsEnabled, startRun } from '@/server/runs';
 
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status });
@@ -68,6 +68,19 @@ describe('who a request comes from', () => {
     expect(await memberId(request('Bearer abc.def.ghi'))).toBeNull();
     expect(asked).toHaveLength(1);
   });
+
+  it('does not call an outage "not signed in"', async () => {
+    serve({ '/auth/v1/user': () => json({ message: 'upstream timeout' }, 503) });
+    await expect(memberId(request('Bearer abc.def.ghi'))).rejects.toBeInstanceOf(MemberCheckError);
+
+    serve({ '/auth/v1/user': () => json({ id: USER }), '/rest/v1/radar_members': () => json({ message: 'database is starting up' }, 500) });
+    await expect(memberId(request('Bearer abc.def.ghi'))).rejects.toBeInstanceOf(MemberCheckError);
+
+    vi.stubGlobal('fetch', async () => {
+      throw new TypeError('fetch failed');
+    });
+    await expect(memberId(request('Bearer abc.def.ghi'))).rejects.toBeInstanceOf(MemberCheckError);
+  });
 });
 
 describe('running a city through GitHub', () => {
@@ -101,8 +114,26 @@ describe('running a city through GitHub', () => {
 
   it('refuses a second run while one is under way, and starts nothing', async () => {
     const asked = serve({ '/actions/workflows/run-city.yml/runs': () => json({ workflow_runs: [run('Run bath', 'queued')] }) });
-    await expect(startRun('york')).rejects.toThrow('Another city is being run (bath)');
+    const refused = await startRun('york').catch((error: unknown) => error);
+    expect(refused).toBeInstanceOf(RunnerError);
+    // A clash with a run under way, not a fault on GitHub's side.
+    expect(refused).toMatchObject({ status: 409, message: 'Another city is being run (bath). Wait for it to finish.' });
     expect(asked.some((a) => a.method === 'POST')).toBe(false);
+  });
+
+  it('refuses an answer from GitHub that is not in the shape it reads', async () => {
+    serve({ '/actions/workflows/run-city.yml/runs': () => json({ workflow_runs: [{ id: 'seven', display_title: 'Run york' }] }) });
+    await expect(listRuns()).rejects.toThrow('in a form this site does not understand');
+  });
+
+  it('tells a rate limit, which passes, from a permission that has to be granted', async () => {
+    serve({ '/actions/workflows/run-city.yml/runs': () => json({ message: 'API rate limit exceeded for installation.' }, 403) });
+    await expect(listRuns()).rejects.toThrow('limiting how often this site may ask');
+  });
+
+  it('says a missing workflow may also be a repository the token cannot see', async () => {
+    serve({ '/actions/workflows/run-city.yml/runs': () => json({ message: 'Not Found' }, 404) });
+    await expect(listRuns()).rejects.toThrow('or the token this site uses has no access to that repository');
   });
 
   it('tells a token GitHub does not know from one that may not start workflows', async () => {

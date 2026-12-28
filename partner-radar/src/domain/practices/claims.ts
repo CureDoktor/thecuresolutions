@@ -2,31 +2,42 @@ import { nameSaysAccountancy } from '../accountancy';
 import type { Company } from '../company';
 import { isCurrent } from '../ownership';
 import { pushTo } from './collections';
-import { entityStrength } from './names';
-import type { Draft, DiscoveryInput, PracticeEntity, PracticeSite, Presence, Site } from './types';
+import type { Draft } from './drafts';
+import { entityStrength } from './strength';
+import type { DiscoveryInput, PracticeEntity, PracticeSite, Site } from './types';
+
+/** What a practice has at one site: its register entries there, and the companies tied to it. */
+interface Presence {
+  entities: PracticeEntity[];
+  named: Company[];
+  verified: Company[];
+}
 
 /**
  * Decides who each site belongs to. The practice with the strongest claim leads it and,
  * if the site can be attributed at all, takes the other companies there as its book.
  */
 export function claimSites(args: {
-  drafts: Map<string, Draft>;
-  sites: Map<string, Site>;
+  drafts: readonly Draft[];
+  sites: ReadonlyMap<string, Site>;
   siteKeyOf: (c: Company) => string | null;
-  accountancyNumbers: Set<string>;
+  /** False for a register entry that is itself a practice: it is in nobody's book. */
+  isClient: (c: Company) => boolean;
   /** Companies whose address is "care of" anyone at all. */
   careOfSomeone: Set<string>;
-  byNumber: Map<string, Company>;
+  byNumber: ReadonlyMap<string, Company>;
   input: DiscoveryInput;
 }): Map<string, PracticeSite[]> {
-  const { drafts, sites, siteKeyOf, accountancyNumbers, careOfSomeone, byNumber, input } = args;
-  const strength = (e: PracticeEntity) => entityStrength(e, input.asOf);
+  const { drafts, sites, siteKeyOf, isClient, careOfSomeone, byNumber, input } = args;
+  const draftByKey = new Map(drafts.map((d) => [d.key, d]));
+  const { rules } = input;
+  const strength = (e: PracticeEntity) => entityStrength(e, input.asOf, input.leadEntry);
 
   /** Company number → the practice it names, or whose provider verified its owner. */
   const tiedTo = new Map<string, string>();
   const hasAnyProvider = new Set<string>();
   for (const owner of input.owners) if (owner.verification && isCurrent(owner)) hasAnyProvider.add(owner.companyNumber);
-  const clientsAt = (site: Site) => site.companies.filter((c) => !accountancyNumbers.has(c.number));
+  const clientsAt = (site: Site) => site.companies.filter(isClient);
   const verifiedAt = (site: Site) => clientsAt(site).filter((c) => hasAnyProvider.has(c.number)).length;
 
   const presence = new Map<string, Map<string, Presence>>();
@@ -37,12 +48,13 @@ export function claimSites(args: {
     if (!p) atSite.set(practice, (p = { entities: [], named: [], verified: [] }));
     return p;
   };
-  for (const d of drafts.values()) {
+  for (const d of drafts) {
     for (const e of d.entities) {
       const siteKey = e.inCity ? siteKeyOf(e.company) : null;
       if (siteKey) presenceAt(siteKey, d.key).entities.push(e);
     }
     for (const m of d.mentions) {
+      if (!isClient(m.company)) continue;
       tiedTo.set(m.company.number, d.key);
       if (m.siteKey) presenceAt(m.siteKey, d.key).named.push(m.company);
     }
@@ -51,7 +63,7 @@ export function claimSites(args: {
     const verifiedBySite = new Map<string, Company[]>();
     for (const number of d.verified) {
       const company = byNumber.get(number);
-      if (!company || accountancyNumbers.has(number)) continue;
+      if (!company || !isClient(company)) continue;
       if (!tiedTo.has(number)) tiedTo.set(number, d.key);
       const siteKey = siteKeyOf(company);
       if (siteKey) pushTo(verifiedBySite, siteKey, company);
@@ -60,7 +72,7 @@ export function claimSites(args: {
       const site = sites.get(siteKey);
       if (!site) continue;
       const established = presence.get(siteKey)?.has(d.key) ?? false;
-      const dominant = here.length >= input.hub.min && here.length / verifiedAt(site) >= input.hub.share;
+      const dominant = here.length >= rules.verifiedMin && here.length / verifiedAt(site) >= rules.verifiedShare;
       if (established || dominant) presenceAt(siteKey, d.key).verified.push(...here);
     }
   }
@@ -69,16 +81,16 @@ export function claimSites(args: {
   for (const [siteKey, atSite] of presence) {
     const site = sites.get(siteKey);
     if (!site) continue;
-    // A company that names a practice, or whose owner it verified, outweighs any register entry: ten points each.
+    // A company that names a practice, or whose owner it verified, outweighs any register entry.
     const tied = (p: Presence) => new Set([...p.named, ...p.verified].map((c) => c.number)).size;
-    const claim = (p: Presence) => tied(p) * 10 + Math.max(0, ...p.entities.map(strength));
+    const claim = (p: Presence) => tied(p) * rules.claimPerTiedCompany + Math.max(0, ...p.entities.map(strength));
     const ranked = [...atSite.entries()].sort((a, b) => claim(b[1]) - claim(a[1]) || a[0].localeCompare(b[0]));
     const first = ranked[0];
     if (!first) continue;
     const [leadKey, lead] = first;
-    const leadName = lead.entities[0]?.company.name ?? drafts.get(leadKey)?.brand ?? leadKey;
+    const leadName = lead.entities[0]?.company.name ?? draftByKey.get(leadKey)?.brand ?? leadKey;
     const credible =
-      tied(lead) >= input.namedMin ||
+      tied(lead) >= rules.namedMin ||
       lead.entities.some(
         (e) =>
           (e.evidence.kind === 'sic' && e.evidence.primary) ||
@@ -94,7 +106,7 @@ export function claimSites(args: {
     const assessment = input.assess(site, [...others, ...lead.named], lead.named, {
       credible,
       established: lead.entities.length > 0 || lead.named.length > 0,
-      isProvider: (drafts.get(leadKey)?.providers.length ?? 0) > 0,
+      isProvider: (draftByKey.get(leadKey)?.providers.length ?? 0) > 0,
       verifiedByLead: lead.verified.length,
       verifiedByAnyone: verifiedAt(site),
       siteCompanies: clientsAt(site).length,
@@ -107,7 +119,7 @@ export function claimSites(args: {
       const isLead = key === leadKey;
       // On an attributable site, other accountancy entries are most likely the lead's
       // sister companies; they only stand alone if companies are tied to them explicitly.
-      if (!isLead && attributable && tied(here) < input.namedMin) continue;
+      if (!isLead && attributable && tied(here) < rules.namedMin) continue;
       pushTo(practiceSites, key, {
         site,
         named: here.named,

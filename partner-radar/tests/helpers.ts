@@ -21,6 +21,7 @@ export function company(
     category: 'Private Limited Company',
     incorporatedOn: '2015-06-01',
     sicCodes: ['43210'],
+    formerNames: [],
     ...rest,
     address: { careOf: '', line1: '1 HIGH STREET', line2: '', town: 'LIVERPOOL', postcode: 'L1 1AA', ...address },
     accounts: { category: 'MICRO ENTITY', nextDue: '2027-09-30', lastMadeUp: '2025-12-31', ...accounts },
@@ -44,7 +45,6 @@ export function owner(companyNumber: string, overrides: Partial<Owner> = {}): Ow
 export const verifiedBy = (provider: string, body = 'Association of Chartered Certified Accountants (ACCA)'): Owner['verification'] => ({
   provider,
   supervisoryBodies: [body],
-  verifiedOn: '2026-03-01',
 });
 
 export const times = <T>(count: number, make: (index: number) => T): T[] => Array.from({ length: count }, (_, i) => make(i));

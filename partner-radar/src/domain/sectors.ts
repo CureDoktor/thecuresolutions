@@ -30,5 +30,13 @@ export function sectorOf(company: Company): Sector {
   return 'other-trading';
 }
 
-const INDUSTRY_KEYS = new Set<string>(INDUSTRIES.map((i) => i.key));
-export const isCapzyIndustry = (sector: Sector): sector is IndustryKey => INDUSTRY_KEYS.has(sector);
+const INDUSTRY_BY_KEY = new Map<string, (typeof INDUSTRIES)[number]>(INDUSTRIES.map((i) => [i.key, i]));
+
+/** Capzy's own industry for a sector, or undefined for one it does not publish a page for. */
+export const industryOf = (sector: string): (typeof INDUSTRIES)[number] | undefined => INDUSTRY_BY_KEY.get(sector);
+
+/** True for a sector that is one of Capzy's industries. Takes any string, so data read back from a file needs no cast. */
+export const isCapzyIndustry = (sector: string): sector is IndustryKey => INDUSTRY_BY_KEY.has(sector);
+
+/** Every sector key, for checking published data against. */
+export const SECTOR_KEYS = Object.keys(SECTOR_LABELS) as [Sector, ...Sector[]];

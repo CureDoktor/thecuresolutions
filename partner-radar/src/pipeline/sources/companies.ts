@@ -23,6 +23,9 @@ const COLUMNS = {
   sic: ['SICCode.SicText_1', 'SICCode.SicText_2', 'SICCode.SicText_3', 'SICCode.SicText_4'],
 } as const;
 
+/** The file carries up to ten earlier names for a company, each with the date of the change. */
+const FORMER_NAMES = Array.from({ length: 10 }, (_, i) => ({ until: `PreviousName_${i + 1}.CONDATE`, name: `PreviousName_${i + 1}.CompanyName` }));
+
 export interface SnapshotStats {
   rows: number;
   /** Rows the file itself gets wrong (a known handful with stray line breaks), skipped. */
@@ -57,7 +60,8 @@ export async function* readCompanies(zipPath: string, stats: SnapshotStats = emp
     if (!index) {
       index = Object.fromEntries(row.map((header, i) => [header.trim(), i]));
       width = row.length;
-      const missing = [...Object.values(COLUMNS)].flat().filter((column) => !(column in (index as Record<string, number>)));
+      const read = [...Object.values(COLUMNS), ...FORMER_NAMES.flatMap((former) => [former.until, former.name])].flat();
+      const missing = read.filter((column) => !(column in (index as Record<string, number>)));
       if (missing.length > 0) throw new Error(`Snapshot is missing columns: ${missing.join(', ')}`);
       continue;
     }
@@ -93,6 +97,11 @@ export async function* readCompanies(zipPath: string, stats: SnapshotStats = emp
         outstanding: Number(cell(COLUMNS.chargesOutstanding)) || 0,
       },
       sicCodes: sic.map(([code]) => code),
+      formerNames: FORMER_NAMES.flatMap((former) => {
+        const until = isoDate(cell(former.until));
+        const name = cell(former.name);
+        return until && name ? [{ name, until }] : [];
+      }),
     };
   }
 }

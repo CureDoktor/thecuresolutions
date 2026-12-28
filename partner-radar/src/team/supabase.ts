@@ -34,11 +34,18 @@ const NOTE_COLUMNS = 'id, city_slug, practice_key, body, author_id, created_at';
 
 const UNREACHABLE = 'Could not reach the team database. Check your connection and try again.';
 const NOT_ALLOWED = 'The team database refused that. Your account may have been taken off the team list.';
+const FAILED = 'The team database could not do that. Try again; if it keeps happening, the site needs looking at.';
 
-/** Words a database failure for a person, without leaking table names or codes. */
+/**
+ * Words a database failure for a person, without leaking table names or codes. The three
+ * cases need different things from them: a retry, a word with whoever keeps the team
+ * list, or a report. The database's own account goes to the console for whoever looks.
+ */
 function failure(error: { message?: string; code?: string } | null): Error {
+  console.error('Team database:', error?.code ?? 'no code', error?.message ?? '');
   if (error?.code === '42501' || error?.code === 'PGRST301') return new Error(NOT_ALLOWED);
-  return new Error(UNREACHABLE);
+  // The client reports a request that never got an answer with no code at all.
+  return new Error(error?.code ? FAILED : UNREACHABLE);
 }
 
 /**
@@ -88,12 +95,15 @@ export function supabaseBackend(url: string, publishableKey: string): TeamBacken
       return { tracking: z.array(trackingRow).parse(tracking.data), notes: z.array(noteRow).parse(notes.data) };
     },
 
-    async saveTracking(change) {
-      const { data, error } = await db
-        .from('radar_tracking')
-        .upsert({ city_slug: change.city, practice_key: change.practiceKey, stage: change.stage, owner_id: change.ownerId })
-        .select(TRACKING_COLUMNS)
-        .single();
+    async saveTracking(practice, change) {
+      // Only the columns named here are written; on a first change the others take the table's defaults.
+      const row = {
+        city_slug: practice.city,
+        practice_key: practice.practiceKey,
+        ...(change.stage === undefined ? {} : { stage: change.stage }),
+        ...(change.ownerId === undefined ? {} : { owner_id: change.ownerId }),
+      };
+      const { data, error } = await db.from('radar_tracking').upsert(row).select(TRACKING_COLUMNS).single();
       if (error) throw failure(error);
       return trackingRow.parse(data);
     },
@@ -114,12 +124,20 @@ export function supabaseBackend(url: string, publishableKey: string): TeamBacken
     },
 
     watchCity(city, onChange) {
+      // Changes made while the feed was down are never delivered, so its return is itself a reason to look again.
+      let dropped = false;
       const channel = db
         .channel(`radar:${city}`)
         .on('postgres_changes', { event: '*', schema: 'public', table: 'radar_tracking', filter: `city_slug=eq.${city}` }, onChange)
         // Not filtered by city: a deleted row arrives with its id alone, so a filter would hide deletions.
         .on('postgres_changes', { event: '*', schema: 'public', table: 'radar_notes' }, onChange)
-        .subscribe();
+        .subscribe((state) => {
+          if (state === 'CHANNEL_ERROR' || state === 'TIMED_OUT') dropped = true;
+          else if (state === 'SUBSCRIBED' && dropped) {
+            dropped = false;
+            onChange();
+          }
+        });
       return () => void db.removeChannel(channel);
     },
   };

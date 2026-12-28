@@ -18,7 +18,8 @@ export function formatAddress(lines: readonly string[]): string {
   return lines.map((line, i) => (i === lines.length - 1 && /\d[A-Z]{2}$/.test(line) ? line : titleCase(line))).join(', ');
 }
 
-function titleCase(text: string): string {
+/** Capitals from the register in readable case: "KING'S LYNN" as "King's Lynn". */
+export function titleCase(text: string): string {
   return text.toLowerCase().replace(/(^|[\s\-/(,])([a-z])/g, (_, lead: string, letter: string) => lead + letter.toUpperCase());
 }
 

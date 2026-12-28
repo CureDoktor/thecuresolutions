@@ -3,9 +3,10 @@ import { MODEL } from '@/config/model';
 import type { CityDefinition } from '@/domain/city';
 import type { Company } from '@/domain/company';
 import type { Owner, Verifier } from '@/domain/ownership';
-import { indexNationalAccountancy, indexRegisteredNames } from '@/domain/practices';
+import { scannedRegister } from '@/domain/practices';
 import { runRadar } from '@/domain/radar';
 import { calibrate, logPoints, nationalNetwork } from '@/domain/scoring';
+import { keptNationally } from '@/pipeline/extract';
 import { company, owner, times, verifiedBy } from './helpers';
 
 const liverpool: CityDefinition = { slug: 'liverpool', name: 'Liverpool', postTown: 'LIVERPOOL', postcodeAreas: ['L'] };
@@ -19,7 +20,7 @@ function radar(companies: Company[], owners: Owner[] = [], verifiers: Verifier[]
     city: liverpool,
     asOf,
     areaCompanies: [...background(), ...companies],
-    nationalAccountancy: indexNationalAccountancy([...companies, ...national]),
+    nationalEntries: [...companies.filter(keptNationally), ...national],
     owners,
     verifiers,
   });
@@ -49,7 +50,7 @@ describe('linking companies to a practice', () => {
     const firm = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
     const client = company({ address: { line1: '9 Elm Road', postcode: 'L1 3CD' } });
     const result = radar([firm, client], [owner(client.number, { ceasedOn: '2026-01-01', verification: verifiedBy('HARBOUR ACCOUNTANTS LIMITED') })]);
-    expect(result.ranked.find((c) => c.name === 'HARBOUR ACCOUNTANTS LIMITED')?.footprint.active ?? 0).toBe(0);
+    expect(practiceNamed(result, 'HARBOUR ACCOUNTANTS LIMITED').footprint.active).toBe(0);
   });
 
   it('counts companies that write the practice into their address, and finds a partnership that way', () => {
@@ -74,6 +75,71 @@ describe('linking companies to a practice', () => {
     const croft = practiceNamed(result, 'WILLIAMSON CROFT (LIVERPOOL) LIMITED');
     expect(croft.practice.entities[0]?.inCity).toBe(false);
     expect(croft.footprint.links.named).toBe(6);
+  });
+});
+
+describe('a company of the same name somewhere else', () => {
+  const ifa = 'Institute of Financial Accountants (IFA)';
+  const nottingham = () =>
+    company({ name: 'TIDE ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1: 'Gothic House', town: 'NOTTINGHAM', postcode: 'NG1 1JU' } });
+  const clients = () => times(12, (i) => company({ address: { line1: `${i + 1} Elm Road`, postcode: 'L1 3CD' } }));
+
+  it('is a lead to check, not the practice’s record, when only the name ties them', () => {
+    const namesake = nottingham();
+    const local = clients();
+    const result = radar(
+      local,
+      [owner(namesake.number, { name: 'Miss Jill Example' }), ...local.map((c) => owner(c.number, { verification: verifiedBy('Tide Accountants', ifa) }))],
+      [{ provider: 'Tide Accountants', supervisoryBodies: [ifa], companiesNationally: 14 }],
+      [namesake],
+    );
+    const tide = practiceNamed(result, 'TIDE ACCOUNTANTS');
+    expect(tide.practice.entities).toEqual([]);
+    expect(tide.standing.entity).toBeNull();
+    expect(tide.practice.namesake?.number).toBe(namesake.number);
+    expect(tide.footprint.links.verified).toBe(12);
+  });
+
+  it('is the practice’s record when the provider verified that company’s own owners', () => {
+    const own = nottingham();
+    const local = clients();
+    const result = radar(
+      local,
+      [
+        owner(own.number, { verification: verifiedBy('Tide Accountants', ifa) }),
+        ...local.map((c) => owner(c.number, { verification: verifiedBy('Tide Accountants', ifa) })),
+      ],
+      [{ provider: 'Tide Accountants', supervisoryBodies: [ifa], companiesNationally: 14 }],
+      [own],
+    );
+    const tide = practiceNamed(result, 'TIDE ACCOUNTANTS LIMITED');
+    expect(tide.practice.entities.map((e) => e.company.number)).toEqual([own.number]);
+    expect(tide.practice.namesake).toBeNull();
+  });
+
+  it('is only a lead for a name written after “c/o” without its legal form', () => {
+    const croft = company({ name: 'WILLIAMSON CROFT (LIVERPOOL) LIMITED', sicCodes: ['69201'], address: { postcode: 'M2 3HZ', town: 'MANCHESTER' } });
+    const named = times(6, () => company({ address: { line1: 'C/O Williamson Croft', line2: '1 Old Hall Street', postcode: 'L1 5GH' } }));
+    const result = radar(named, [], [], [croft]);
+    // The register entry is why "Williamson Croft" is read as an accountant's name at all.
+    const practice = practiceNamed(result, 'WILLIAMSON CROFT');
+    expect(practice.practice.entities).toEqual([]);
+    expect(practice.practice.namesake?.number).toBe(croft.number);
+    expect(practice.footprint.links.named).toBe(6);
+  });
+
+  it('puts companies that write a provider’s trading name into that provider’s book, in whichever district they sit', () => {
+    const local = clients();
+    const named = times(6, () => company({ address: { line1: 'C/O Tide Accountants Ltd, 360 Edge Lane', postcode: 'L3 2BB' } }));
+    // Enough other companies for L3 to count as part of the city.
+    const elsewhere = times(60, (i) => company({ address: { line1: `${i + 1} Quay Road`, postcode: 'L3 1AA' } }));
+    const result = radar(
+      [...local, ...named, ...elsewhere],
+      local.map((c) => owner(c.number, { verification: verifiedBy('Tide Accountants', ifa) })),
+      [{ provider: 'Tide Accountants', supervisoryBodies: [ifa], companiesNationally: 14 }],
+    );
+    expect(result.ranked.filter((c) => c.name.startsWith('TIDE'))).toHaveLength(1);
+    expect(practiceNamed(result, 'TIDE ACCOUNTANTS').footprint.links).toMatchObject({ verified: 12, named: 6 });
   });
 });
 
@@ -121,7 +187,7 @@ describe('reading an address as a client list', () => {
     const firm = company({ name: 'HARBOUR BOOKKEEPING LIMITED', sicCodes: ['69202'], address: at });
     const others = times(60, (i) => company({ address: at, accounts: { category: i % 2 ? 'MICRO ENTITY' : 'TOTAL EXEMPTION FULL' } }));
     const result = radar([firm, ...others]);
-    expect(result.ranked.find((c) => c.name === 'HARBOUR BOOKKEEPING LIMITED')?.footprint.active ?? 0).toBe(0);
+    expect(practiceNamed(result, 'HARBOUR BOOKKEEPING LIMITED').footprint.active).toBe(0);
 
     // A suite is held by one occupier, so the same crowd in a suite is still read as the practice's...
     const suite = { line1: 'Suite 4, Park House', line2: '37 Clarence Street', postcode: 'L1 2AB' };
@@ -131,7 +197,7 @@ describe('reading an address as a client list', () => {
 
     // ...unless one of them says whose office it is.
     const tenant = company({ address: { ...suite, careOf: 'Torr Waterfield' } });
-    expect(radar([inSuite, tenant, ...suiteCompanies]).ranked.find((c) => c.name === 'HARBOUR BOOKKEEPING LIMITED')?.footprint.active ?? 0).toBe(0);
+    expect(practiceNamed(radar([inSuite, tenant, ...suiteCompanies]), 'HARBOUR BOOKKEEPING LIMITED').footprint.active).toBe(0);
   });
 
   it('reads one filing type as the practice’s work only when the practice files the same way', () => {
@@ -141,7 +207,7 @@ describe('reading an address as a client list', () => {
     expect(practiceNamed(radar([same, ...neighbours()]), 'HARBOUR ACCOUNTANTS LIMITED').practice.sites[0]?.assessment.level).toBe('high');
 
     const different = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: at, accounts: { category: 'MICRO ENTITY' } });
-    expect(radar([different, ...neighbours()]).ranked.find((c) => c.name === 'HARBOUR ACCOUNTANTS LIMITED')?.footprint.active ?? 0).toBe(0);
+    expect(practiceNamed(radar([different, ...neighbours()]), 'HARBOUR ACCOUNTANTS LIMITED').footprint.active).toBe(0);
   });
 
   it('leaves companies verified by another practice out of the book', () => {
@@ -157,7 +223,7 @@ describe('reading an address as a client list', () => {
     const consultant = company({ name: 'HARBOUR DIGITAL LIMITED', sicCodes: ['62090', '69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
     const neighbours = times(10, () => company({ address: { line1: '5 Castle Street', postcode: 'L1 2AB' } }));
     const result = radar([consultant, ...neighbours]);
-    expect(result.ranked.find((c) => c.name === 'HARBOUR DIGITAL LIMITED')?.footprint.active ?? 0).toBe(0);
+    expect(practiceNamed(result, 'HARBOUR DIGITAL LIMITED').footprint.active).toBe(0);
   });
 });
 
@@ -199,6 +265,94 @@ describe('finding a practice’s own register entry', () => {
     const llp = practiceNamed(unmatched, 'HARBOUR ADVISERS LLP');
     expect(llp.standing.entity).toBeNull();
     expect(llp.standing.unreadForm).toBe('limited liability partnership');
+  });
+
+  it('finds a provider that is listed under the name its company used to hold', () => {
+    const renamed = company({
+      name: 'VOGUE BOOKKEEPING & ACCOUNTANCY LTD',
+      sicCodes: ['69202'],
+      address: { line1: '72 Park Road', postcode: 'L2 6PF' },
+      formerNames: [{ name: 'VOGUE BOOKKEEPING LIMITED', until: '2026-01-21' }],
+    });
+    const { clients, owners } = clientsOf('VOGUE BOOKKEEPING LIMITED');
+    const result = radar([renamed, ...clients], owners, [{ provider: 'VOGUE BOOKKEEPING LIMITED', supervisoryBodies: ['HMRC'], companiesNationally: 12 }]);
+    expect(result.ranked.filter((c) => c.name.startsWith('VOGUE'))).toHaveLength(1);
+    // Shown under the name the PSC register lists, with the renamed company as its record.
+    const vogue = practiceNamed(result, 'VOGUE BOOKKEEPING LIMITED');
+    expect(vogue.standing.entity).toMatchObject({ number: renamed.number, name: 'VOGUE BOOKKEEPING & ACCOUNTANCY LTD' });
+    expect(vogue.footprint.links.verified).toBe(12);
+  });
+
+  it('shows a renamed practice under its new name once the PSC register lists it under that', () => {
+    const renamed = company({
+      name: 'VOGUE BOOKKEEPING & ACCOUNTANCY LTD',
+      sicCodes: ['69202'],
+      address: { line1: '72 Park Road', postcode: 'L2 6PF' },
+      formerNames: [{ name: 'VOGUE BOOKKEEPING LIMITED', until: '2026-01-21' }],
+    });
+    const before = clientsOf('VOGUE BOOKKEEPING LIMITED');
+    const since = clientsOf('VOGUE BOOKKEEPING & ACCOUNTANCY LTD');
+    const result = radar(
+      [renamed, ...before.clients, ...since.clients],
+      [...before.owners, ...since.owners],
+      [
+        { provider: 'VOGUE BOOKKEEPING LIMITED', supervisoryBodies: ['HMRC'], companiesNationally: 12 },
+        { provider: 'VOGUE BOOKKEEPING & ACCOUNTANCY LTD', supervisoryBodies: ['HMRC'], companiesNationally: 12 },
+      ],
+    );
+    expect(practiceNamed(result, 'VOGUE BOOKKEEPING & ACCOUNTANCY LTD').footprint.links.verified).toBe(24);
+  });
+
+  it('sets aside a practice whose company a national firm has renamed, whatever the PSC register still calls it', () => {
+    const bought = company({
+      name: 'AZETS NI LIMITED',
+      sicCodes: ['69201'],
+      address: { line1: '16 Mount Charles', postcode: 'L1 1NZ' },
+      formerNames: [{ name: 'MULDOON & CO LTD', until: '2026-06-05' }],
+    });
+    const { clients, owners } = clientsOf('MULDOON & CO LTD');
+    const result = radar([bought, ...clients], owners, [{ provider: 'MULDOON & CO LTD', supervisoryBodies: [acca], companiesNationally: 12 }]);
+    expect(result.ranked.map((c) => c.name)).not.toContain('MULDOON & CO LTD');
+    expect(result.setAside).toEqual([expect.objectContaining({ name: 'MULDOON & CO LTD', network: 'AZETS' })]);
+  });
+
+  it('folds a provider registered in the city into the practice of its brand there, as it would any accountancy entry', () => {
+    const practice = company({ name: 'KELP ACCOUNTANCY LTD', sicCodes: ['69201'], address: { line1: 'Unit 3 Morris Park', postcode: 'L1 0YD' } });
+    // The same firm's other company: no accountancy code, and a different postcode typed for the same unit.
+    const verifier = company({ name: 'KELP LIVERPOOL SOUTH LTD', sicCodes: ['82990'], address: { line1: 'Unit 3 Morris Park', postcode: 'L1 0YE' } });
+    const { clients, owners } = clientsOf('KELP LIVERPOOL SOUTH LTD');
+    const result = radar([practice, verifier, ...clients], owners, [
+      { provider: 'KELP LIVERPOOL SOUTH LTD', supervisoryBodies: [acca], companiesNationally: 12 },
+    ]);
+    expect(result.ranked.filter((c) => c.name.startsWith('KELP'))).toHaveLength(1);
+    const kelp = practiceNamed(result, 'KELP LIVERPOOL SOUTH LTD');
+    expect(kelp.practice.entities.map((e) => e.company.name).sort()).toEqual(['KELP ACCOUNTANCY LTD', 'KELP LIVERPOOL SOUTH LTD']);
+    expect(kelp.footprint.links.verified).toBe(12);
+  });
+
+  it('never counts a practice’s own register entries, or another practice’s, among its clients', () => {
+    const firm = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
+    const sister = company({ name: 'HARBOUR PAYROLL LIMITED', sicCodes: ['69202'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
+    // Another practice altogether, which happens to use Harbour for its own paperwork.
+    const rival = company({
+      name: 'TIDE ROW ACCOUNTANCY LIMITED',
+      sicCodes: ['69201'],
+      address: { line1: 'C/O Harbour Accountants Limited', line2: '80 Bold Street', postcode: 'L1 6JK' },
+    });
+    const { clients, owners } = clientsOf('HARBOUR ACCOUNTANTS LIMITED');
+    const own = [firm, sister, rival].map((c) => owner(c.number, { verification: verifiedBy('HARBOUR ACCOUNTANTS LIMITED') }));
+    const result = radar(
+      [firm, sister, rival, ...clients],
+      [...owners, ...own],
+      [{ provider: 'HARBOUR ACCOUNTANTS LIMITED', supervisoryBodies: [acca], companiesNationally: 15 }],
+    );
+
+    const harbour = practiceNamed(result, 'HARBOUR ACCOUNTANTS LIMITED');
+    expect(harbour.footprint.links).toEqual({ verified: 12, named: 0, address: 0 });
+    const inBook = new Set(
+      [...harbour.practice.verified, ...harbour.practice.named, ...harbour.practice.sites.flatMap((s) => s.colocated)].map((c) => c.number),
+    );
+    for (const entry of [firm, sister, rival]) expect(inBook.has(entry.number), entry.name).toBe(false);
   });
 
   it('says a practice has no legal form only when its name carries none', () => {
@@ -281,29 +435,95 @@ describe('finding a practice’s own register entry', () => {
     expect(harbour.footprint.links.verified).toBe(12);
     expect(harbour.practice.providers.map((p) => p.provider)).toEqual(['HARBOUR ACCOUNTANTS LIMITED']);
   });
-
-  it('leaves a name alone when two active entries hold it', () => {
-    const one = company({ name: 'HARBOUR LLP', sicCodes: [] });
-    const two = company({ name: 'Harbour, LLP', sicCodes: [] });
-    expect(indexRegisteredNames([one, two]).size).toBe(0);
-    expect(indexRegisteredNames([one, { ...two, status: 'insolvency' }]).size).toBe(1);
-  });
 });
 
-describe('matching a name to the register', () => {
-  const entry = (name: string, incorporatedOn: string) => company({ name, sicCodes: ['69201'], incorporatedOn });
+describe('which register entry a name means', () => {
+  const entry = (name: string, incorporatedOn = '2010-01-01') => company({ name, sicCodes: ['69201'], incorporatedOn });
+  const llp = (name: string) => company({ name, sicCodes: [], category: 'Limited Liability Partnership' });
 
-  it('prefers the company with exactly that name over a bracketed sibling', () => {
-    const index = indexNationalAccountancy([entry('BK PLUS (BIRMINGHAM) LIMITED', '2001-01-01'), entry('BK PLUS LIMITED', '2015-01-01')]);
-    expect(index.get('BK PLUS')?.name).toBe('BK PLUS LIMITED');
+  it('ties a name that states a legal form only to the entry of exactly that name', () => {
+    const scotland = entry('ARMSTRONG WATSON (SCOTLAND) LIMITED');
+    // The partnership itself was not among the rows read: its namesake must not stand in for it.
+    expect(scannedRegister([], [scotland]).named('ARMSTRONG WATSON LLP')).toBeNull();
+
+    const partnership = llp('ARMSTRONG WATSON LLP');
+    expect(scannedRegister([], [scotland, partnership]).named('Armstrong Watson LLP')).toEqual({ entry: partnership, how: 'exact' });
   });
 
-  it('answers to a name without its brackets only when one company has it', () => {
-    expect(indexNationalAccountancy([entry('WILLIAMSON CROFT (LIVERPOOL) LIMITED', '2002-01-01')]).get('WILLIAMSON CROFT')?.name).toBe(
+  it('tells a limited company from a partnership of the same name', () => {
+    const limited = entry('HARBOUR & CO LIMITED');
+    const partnership = llp('HARBOUR & CO LLP');
+    const register = scannedRegister([limited], [partnership]);
+    expect(register.named('HARBOUR & CO LTD')?.entry).toBe(limited);
+    expect(register.named('HARBOUR & CO LLP')?.entry).toBe(partnership);
+  });
+
+  it('leaves a name alone when two active entries could be it', () => {
+    const one = llp('HARBOUR LLP');
+    const two = llp('Harbour, LLP');
+    const register = scannedRegister([one, two], []);
+    // Written exactly as one of them is registered, it is that one.
+    expect(register.named('Harbour LLP')?.entry).toBe(one);
+    // Written a third way, it is neither.
+    expect(register.named('Harbour - LLP')).toBeNull();
+    expect(scannedRegister([one, { ...two, status: 'insolvency' }], []).named('Harbour - LLP')?.entry).toBe(one);
+  });
+
+  it('tells apart two bodies whose names differ only in punctuation', () => {
+    const dots = entry('B.H. ACCOUNTANCY LIMITED');
+    const ampersand = entry('B & H ACCOUNTANCY LIMITED');
+    const register = scannedRegister([dots], [ampersand]);
+    expect(register.named('B.H. Accountancy Ltd')?.entry).toBe(dots);
+    expect(register.named('B & H ACCOUNTANCY LIMITED')?.entry).toBe(ampersand);
+    expect(register.writtenAs('B.H. Accountancy Ltd, 363 West Road')?.entry).toBe(dots);
+    // Written a third way, it could be either: neither is chosen.
+    expect(register.named('BH Accountancy Limited')).toBeNull();
+    expect(register.named('B H Accountancy Limited')).toBeNull();
+  });
+
+  it('reads a name nobody holds now as the entry that used to hold it', () => {
+    const renamed = { ...entry('VOGUE BOOKKEEPING & ACCOUNTANCY LTD'), formerNames: [{ name: 'VOGUE BOOKKEEPING LIMITED', until: '2026-01-21' }] };
+    expect(scannedRegister([renamed], []).named('Vogue Bookkeeping Limited')).toEqual({ entry: renamed, how: 'former' });
+
+    // Once another company has taken the name, it is that company's.
+    const taker = entry('VOGUE BOOKKEEPING LIMITED');
+    expect(scannedRegister([renamed, taker], []).named('Vogue Bookkeeping Limited')).toEqual({ entry: taker, how: 'exact' });
+
+    // Two companies that both once held it cannot say which is meant.
+    const other = { ...entry('VOGUE & CO LTD'), formerNames: [{ name: 'VOGUE BOOKKEEPING LIMITED', until: '2019-05-01' }] };
+    expect(scannedRegister([renamed, other], []).named('Vogue Bookkeeping Limited')).toBeNull();
+  });
+
+  it('matches a trading name loosely, and only to an accountancy entry', () => {
+    const harbour = entry('HARBOUR ACCOUNTANTS (LIVERPOOL) LIMITED');
+    const plumber = company({ name: 'HARBOUR PLUMBING LIMITED', sicCodes: ['43220'] });
+    const register = scannedRegister([plumber], [harbour]);
+    expect(register.named('Harbour Accountants')).toEqual({ entry: harbour, how: 'loose' });
+    expect(register.named('Harbour Plumbing')).toBeNull();
+  });
+
+  it('prefers the entry with exactly that name over a bracketed sibling', () => {
+    const register = scannedRegister([], [entry('BK PLUS (BIRMINGHAM) LIMITED', '2001-01-01'), entry('BK PLUS LIMITED', '2015-01-01')]);
+    expect(register.named('BK Plus')?.entry.name).toBe('BK PLUS LIMITED');
+  });
+
+  it('answers to a name without its brackets only when one entry has it', () => {
+    expect(scannedRegister([], [entry('WILLIAMSON CROFT (LIVERPOOL) LIMITED')]).named('Williamson Croft')?.entry.name).toBe(
       'WILLIAMSON CROFT (LIVERPOOL) LIMITED',
     );
-    const two = indexNationalAccountancy([entry('ROSS & PARTNERS (BRISTOL) LIMITED', '2002-01-01'), entry('ROSS & PARTNERS (BATH) LIMITED', '2003-01-01')]);
-    expect(two.get('ROSS PARTNERS')).toBeUndefined();
+    const two = scannedRegister([], [entry('ROSS & PARTNERS (BRISTOL) LIMITED'), entry('ROSS & PARTNERS (BATH) LIMITED')]);
+    expect(two.named('Ross & Partners')).toBeNull();
+  });
+
+  it('reads the entry out of the start of a “c/o” line', () => {
+    const croft = entry('WILLIAMSON CROFT (LIVERPOOL) LIMITED');
+    const smith = company({ name: 'SMITH TAX LTD', sicCodes: ['70229'] });
+    const register = scannedRegister([smith], [croft]);
+    expect(register.writtenAs('Williamson Croft 1 Old Hall Street')?.entry).toBe(croft);
+    // Text that states a legal form names that body, whatever code it declares, and nothing looser.
+    expect(register.writtenAs('Smith Tax Ltd, 4 Castle Street')).toEqual({ entry: smith, how: 'exact' });
+    expect(register.writtenAs('Smith Tax LLP, 4 Castle Street')).toBeNull();
+    expect(register.writtenAs('Somebody Else Entirely')).toBeNull();
   });
 });
 
@@ -359,7 +579,7 @@ describe('scoring', () => {
     expect(logPoints(10, 100, 30)).toBeGreaterThan(logPoints(5, 100, 30) + (logPoints(100, 100, 30) - logPoints(95, 100, 30)));
   });
   it('sets full marks at the level of the third-strongest practice', () => {
-    const footprint = (fit: number) => ({ fitBook: { weighted: fit }, borrowing: { weighted: fit / 2 }, newBusinesses: { weighted: 1 } }) as never;
+    const footprint = (fit: number) => ({ fitBook: { weighted: fit }, borrowing: { weighted: fit / 2 }, newBusinesses: { weighted: 1 } });
     expect(calibrate([footprint(500), footprint(300), footprint(120), footprint(40)], 3)).toEqual({ fitBook: 120, borrowing: 60, newBusinesses: 1 });
   });
 });

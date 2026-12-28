@@ -3,6 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import { afterAll, describe, expect, it } from 'vitest';
+import { parseCity } from '@/domain/city';
 import { cityIndex, practiceDetail, runSummary } from '@/domain/published';
 import { filePublisher } from '@/pipeline/publish';
 
@@ -19,17 +20,21 @@ describe('the city files', () => {
   it('each describe a city the pipeline can run, under its own file name', async () => {
     const files = (await readdir(CITIES)).filter((file) => file.endsWith('.json'));
     expect(files.length).toBeGreaterThan(60);
-    const names = new Set<string>();
-    for (const file of files) {
-      const city = (await readJson(join(CITIES, file))) as { slug: string; name: string; postTown: string; postcodeAreas: string[] };
-      expect(`${city.slug}.json`, file).toBe(file);
-      expect(city.slug, file).toMatch(/^[a-z0-9-]+$/);
-      expect(city.postTown, file).toBe(city.postTown.toUpperCase());
-      expect(city.postcodeAreas.length, file).toBeGreaterThan(0);
-      for (const area of city.postcodeAreas) expect(area, file).toMatch(/^[A-Z]{1,2}$/);
-      names.add(city.name);
-    }
-    expect(names.size).toBe(files.length);
+    // The same reading the pipeline and the app give them.
+    const cities = await Promise.all(files.map(async (file) => parseCity(await readJson(join(CITIES, file)), file)));
+    expect(new Set(cities.map((city) => city.name)).size).toBe(files.length);
+  });
+
+  it('are refused, with the reason, when they are not a city', () => {
+    const york = { slug: 'york', name: 'York', postTown: 'YORK', postcodeAreas: ['YO'] };
+    expect(parseCity(york, 'york.json')).toEqual(york);
+    expect(() => parseCity({ ...york, slug: '../york' }, 'york.json')).toThrow('lower-case letters, digits and hyphens');
+    expect(() => parseCity({ ...york, postcodeAreas: [] }, 'york.json')).toThrow('york.json is not a city');
+    expect(() => parseCity({ ...york, postTown: 'York' }, 'york.json')).toThrow('a post town in capitals');
+    // A setting spelt wrongly is an error, not something quietly left out of the run.
+    expect(() => parseCity({ ...york, excludeDistrict: ['YO90'] }, 'york.json')).toThrow('excludeDistrict');
+    expect(() => parseCity({ ...york, review: { snapshot: '28/12/2026', checkedOn: '2026-12-28', places: 5 } }, 'york.json')).toThrow('YYYY-MM-DD');
+    expect(() => parseCity(york, 'leeds.json')).toThrow('must be named after its slug');
   });
 });
 
@@ -61,6 +66,13 @@ describe('the published runs', () => {
     expect(await readDossier(join(scratch, 'liverpool', 'practices', `${details[0]?.slug}.json.gz`))).toEqual(details[0]);
     const written = cityIndex.parse(await readJson(join(scratch, 'index.json')));
     expect(written).toHaveLength(1);
-    expect(written[0]).toMatchObject({ slug: 'liverpool', shortlisted: 20, reviewedPlaces: 20, first: run.practices[0]?.tradingName });
+    const reviewed = Math.max(run.city.review?.places ?? 0, run.liveCheck?.places ?? 0);
+    expect(written[0]).toMatchObject({
+      slug: 'liverpool',
+      shortlisted: run.practices.filter((p) => p.shortlisted).length,
+      reviewedPlaces: reviewed,
+      reviewedNoRecord: run.practices.slice(0, reviewed).filter((p) => !p.hasCompanyRecord).length,
+      first: run.practices[0]?.tradingName,
+    });
   });
 });

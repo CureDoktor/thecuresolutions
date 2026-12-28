@@ -2,7 +2,6 @@ import { describe, expect, it } from 'vitest';
 import { audit, unsupportedFigures } from '@/domain/audit';
 import type { Company } from '@/domain/company';
 import { ownerFromLine } from '@/pipeline/sources/ownership';
-import { indexNationalAccountancy } from '@/domain/practices';
 import { runRadar } from '@/domain/radar';
 import { buildRun } from '@/pipeline/build';
 import { company, owner, times, verifiedBy } from './helpers';
@@ -34,7 +33,7 @@ function publishedRun() {
     city: { slug: 'liverpool', name: 'Liverpool', postTown: 'LIVERPOOL', postcodeAreas: ['L'] },
     asOf: '2026-12-28',
     areaCompanies: companies,
-    nationalAccountancy: indexNationalAccountancy([firm]),
+    nationalEntries: [firm],
     owners,
     verifiers: [
       { provider: 'HARBOUR ACCOUNTANTS LIMITED', supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'], companiesNationally: 10 },
@@ -71,7 +70,7 @@ describe('the brief', () => {
 
   it('uses no figure that is not in the record', () => {
     const { built } = publishedRun();
-    for (const detail of built.details) expect(unsupportedFigures(detail)).toEqual([]);
+    for (const detail of built.details) expect(unsupportedFigures(detail, built.summary.model)).toEqual([]);
   });
 });
 
@@ -132,7 +131,6 @@ describe('reading the PSC snapshot', () => {
       verification: {
         provider: 'CORBETT & CO ACCOUNTANTS LIMITED',
         supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'],
-        verifiedOn: '2026-03-27',
       },
     });
     expect(JSON.stringify(parsed)).not.toContain('1971');

@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
-import { INDUSTRIES } from '@/config/capzy';
 import { unmatchedRecordNote } from '@/domain/accountancy';
+import { isCapzyIndustry } from '@/domain/sectors';
 import { BookField } from '@/components/BookField';
 import { CopyButton } from '@/components/CopyButton';
 import { BackIcon, ExternalIcon } from '@/components/Icons';
@@ -13,9 +13,9 @@ import { getPractice, getRun, listCities } from '@/server/repository';
 import { CONFIDENCE_LABEL, count, formatAddress, formatDate, formatMonth, formatNumber, formatPercent } from '../../format';
 import styles from './page.module.css';
 
-const FIT_SECTORS = new Set<string>(INDUSTRIES.map((i) => i.key));
 /** Capzy's industries first, then the rest, so the book reads from most to least relevant. */
-const SECTOR_ORDER = (key: string) => (FIT_SECTORS.has(key) ? 0 : key === 'property' ? 1 : key === 'other-trading' ? 2 : 3);
+const AFTER_INDUSTRIES: Readonly<Record<string, number>> = { property: 1, 'other-trading': 2 };
+const SECTOR_ORDER = (key: string) => (isCapzyIndustry(key) ? 0 : (AFTER_INDUSTRIES[key] ?? 3));
 
 export async function generateStaticParams() {
   const cities = await listCities();
@@ -244,7 +244,7 @@ async function Dossier({ params }: Pick<PageProps<'/[city]/[practice]'>, 'params
           </dl>
         </div>
 
-        <BookField companies={p.bookDetail.companies} sectors={sectors.map((s) => ({ key: s.key, label: s.label, fit: FIT_SECTORS.has(s.key) }))} />
+        <BookField companies={p.bookDetail.companies} sectors={sectors.map((s) => ({ key: s.key, label: s.label, fit: isCapzyIndustry(s.key) }))} />
 
         {p.sites.length > 0 && (
           <div className={styles.block}>
@@ -300,7 +300,18 @@ async function Dossier({ params }: Pick<PageProps<'/[city]/[practice]'>, 'params
               </Fact>
             </>
           ) : (
-            <Fact label="Company record">{unmatchedRecordNote(p.name)}</Fact>
+            <>
+              <Fact label="Company record">{unmatchedRecordNote(p.name)}</Fact>
+              {p.namesake && (
+                <Fact label="Same name">
+                  <a href={p.namesake.url} target="_blank" rel="noreferrer">
+                    {p.namesake.name}
+                  </a>{' '}
+                  <span className="record">{p.namesake.number}</span> is registered at {formatAddress(p.namesake.registeredOffice)}. Nothing on the register
+                  ties it to this practice, so check before treating it as the same firm.
+                </Fact>
+              )}
+            </>
           )}
           {p.providers.map((provider) => (
             <Fact key={provider.name} label="As a verifier">

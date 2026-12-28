@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T13:13:17.571Z",
+ "generatedAt": "2026-12-28T15:49:05.927Z",
  "city": {
   "slug": "brighton",
   "name": "Brighton",
@@ -117,15 +117,12 @@
     "postTown": "WORTHING"
    }
   ],
-  "review": null
+  "review": {
+   "checkedOn": "2026-12-28",
+   "places": 20
+  }
  },
- "liveCheck": {
-  "checkedOn": "2026-12-28",
-  "places": 20,
-  "matched": 18,
-  "noRecord": 2,
-  "differences": []
- },
+ "liveCheck": null,
  "sources": {
   "companies": {
    "snapshotDate": "2026-12-28",
@@ -165,7 +162,8 @@
   },
   "stability": {
    "runs": 400,
-   "wobble": 0.5
+   "wobble": 0.5,
+   "closeCallBelow": 0.75
   }
  },
  "funnel": {
@@ -175,7 +173,7 @@
   "practices": 156,
   "practicesWithBook": 82,
   "companiesWithVerifiedOwner": 3044,
-  "companiesVerifiedByPractices": 1595
+  "companiesVerifiedByPractices": 1579
  },
  "practices": [
   {
@@ -314,9 +312,9 @@
    "score": 96.8,
    "stability": 1,
    "book": {
-    "active": 266,
+    "active": 265,
     "links": {
-     "verified": 79,
+     "verified": 78,
      "named": 31,
      "address": 156
     },
@@ -328,7 +326,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 66,
+      "count": 65,
       "borrowing": 2
      },
      {
@@ -409,7 +407,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "266 Brighton companies are tied to it on the register: 111 in Capzy’s industries, 40 already borrowing."
+   "headline": "265 Brighton companies are tied to it on the register: 111 in Capzy’s industries, 40 already borrowing."
   },
   {
    "slug": "paddenburg-co",
@@ -428,9 +426,9 @@
    "score": 95.6,
    "stability": 1,
    "book": {
-    "active": 324,
+    "active": 323,
     "links": {
-     "verified": 24,
+     "verified": 23,
      "named": 0,
      "address": 300
     },
@@ -442,7 +440,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 99,
+      "count": 98,
       "borrowing": 9
      },
      {
@@ -517,7 +515,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "324 Brighton companies are tied to it on the register: 130 in Capzy’s industries, 36 already borrowing."
+   "headline": "323 Brighton companies are tied to it on the register: 130 in Capzy’s industries, 36 already borrowing."
   },
   {
    "slug": "src-advisory",
@@ -765,9 +763,9 @@
    "score": 94,
    "stability": 1,
    "book": {
-    "active": 602,
+    "active": 600,
     "links": {
-     "verified": 399,
+     "verified": 397,
      "named": 0,
      "address": 203
     },
@@ -785,13 +783,13 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 120,
+      "count": 119,
       "borrowing": 6
      },
      {
       "key": "non-trading",
       "label": "Holding or dormant",
-      "count": 117,
+      "count": 116,
       "borrowing": 12
      },
      {
@@ -860,7 +858,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "602 Brighton companies are tied to it on the register: 233 in Capzy’s industries, 94 already borrowing."
+   "headline": "600 Brighton companies are tied to it on the register: 233 in Capzy’s industries, 94 already borrowing."
   },
   {
    "slug": "auguste-and-auguste-accountants",
@@ -881,9 +879,9 @@
    "score": 93.1,
    "stability": 1,
    "book": {
-    "active": 364,
+    "active": 363,
     "links": {
-     "verified": 182,
+     "verified": 181,
      "named": 0,
      "address": 182
     },
@@ -895,7 +893,7 @@
      {
       "key": "non-trading",
       "label": "Holding or dormant",
-      "count": 103,
+      "count": 102,
       "borrowing": 2
      },
      {
@@ -964,7 +962,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "364 Brighton companies are tied to it on the register: 130 in Capzy’s industries, 53 already borrowing."
+   "headline": "363 Brighton companies are tied to it on the register: 130 in Capzy’s industries, 53 already borrowing."
   },
   {
    "slug": "clarke-goodhand-smith",
@@ -1304,9 +1302,9 @@
    "score": 81.7,
    "stability": 1,
    "book": {
-    "active": 127,
+    "active": 125,
     "links": {
-     "verified": 49,
+     "verified": 47,
      "named": 1,
      "address": 77
     },
@@ -1318,7 +1316,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 53,
+      "count": 51,
       "borrowing": 5
      },
      {
@@ -1381,7 +1379,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "127 Brighton companies are tied to it on the register: 49 in Capzy’s industries, 17 already borrowing."
+   "headline": "125 Brighton companies are tied to it on the register: 49 in Capzy’s industries, 17 already borrowing."
   },
   {
    "slug": "uk-venus",
@@ -1504,9 +1502,9 @@
    "score": 79.1,
    "stability": 1,
    "book": {
-    "active": 172,
+    "active": 171,
     "links": {
-     "verified": 115,
+     "verified": 114,
      "named": 30,
      "address": 27
     },
@@ -1518,7 +1516,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 65,
+      "count": 64,
       "borrowing": 2
      },
      {
@@ -1593,12 +1591,116 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "172 Brighton companies are tied to it on the register: 75 in Capzy’s industries, 6 already borrowing."
+   "headline": "171 Brighton companies are tied to it on the register: 75 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "chariot-house",
+   "key": "chariot-house",
+   "rank": 14,
+   "shortlisted": true,
+   "name": "CHARIOT HOUSE LIMITED",
+   "tradingName": "Chariot House",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "44 GRAND PARADE",
+    "BN2 9QA"
+   ],
+   "district": "BN2",
+   "score": 76.6,
+   "stability": 1,
+   "book": {
+    "active": 128,
+    "links": {
+     "verified": 38,
+     "named": 6,
+     "address": 84
+    },
+    "fit": 52,
+    "borrowing": 23,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 39,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 22,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 16,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 9
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "128 Brighton companies are tied to it on the register: 52 in Capzy’s industries, 23 already borrowing."
   },
   {
    "slug": "mcphersons",
    "key": "03692309",
-   "rank": 14,
+   "rank": 15,
    "shortlisted": true,
    "name": "MCPHERSONS LIMITED",
    "tradingName": "McPhersons",
@@ -1706,116 +1808,12 @@
    "headline": "89 Brighton companies are tied to it on the register: 36 in Capzy’s industries, 16 already borrowing."
   },
   {
-   "slug": "chariot-house",
-   "key": "chariot-house",
-   "rank": 15,
-   "shortlisted": true,
-   "name": "CHARIOT HOUSE LIMITED",
-   "tradingName": "Chariot House",
-   "hasCompanyRecord": false,
-   "supervisedBy": [
-    "ICAEW"
-   ],
-   "address": [
-    "44 GRAND PARADE",
-    "BN2 9QA"
-   ],
-   "district": "BN2",
-   "score": 75.5,
-   "stability": 1,
-   "book": {
-    "active": 122,
-    "links": {
-     "verified": 38,
-     "named": 0,
-     "address": 84
-    },
-    "fit": 47,
-    "borrowing": 22,
-    "newBusinesses": 13,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 38,
-      "borrowing": 5
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 22,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 14,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 12,
-      "borrowing": 3
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 12,
-      "borrowing": 9
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 7,
-      "borrowing": 1
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 6,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 5,
-      "borrowing": 2
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "122 Brighton companies are tied to it on the register: 47 in Capzy’s industries, 22 already borrowing."
-  },
-  {
-   "slug": "vogue-bookkeeping-accountancy",
+   "slug": "vogue-bookkeeping",
    "key": "08793998",
    "rank": 16,
    "shortlisted": true,
-   "name": "VOGUE BOOKKEEPING & ACCOUNTANCY LTD",
-   "tradingName": "Vogue Bookkeeping & Accountancy",
+   "name": "VOGUE BOOKKEEPING LIMITED",
+   "tradingName": "Vogue Bookkeeping",
    "hasCompanyRecord": true,
    "supervisedBy": [],
    "address": [
@@ -1900,119 +1898,9 @@
    "headline": "71 Brighton companies are tied to it on the register: 22 in Capzy’s industries, 21 already borrowing."
   },
   {
-   "slug": "ac-tax-services",
-   "key": "04657631",
-   "rank": 17,
-   "shortlisted": true,
-   "name": "AC TAX SERVICES LIMITED",
-   "tradingName": "AC Tax Services",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AAT"
-   ],
-   "address": [
-    "144 MACKIE AVENUE",
-    "BN1 8SB"
-   ],
-   "district": "BN1",
-   "score": 72.2,
-   "stability": 1,
-   "book": {
-    "active": 104,
-    "links": {
-     "verified": 46,
-     "named": 0,
-     "address": 58
-    },
-    "fit": 61,
-    "borrowing": 4,
-    "newBusinesses": 14,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 36,
-      "borrowing": 1
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 26,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 16,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 4,
-      "borrowing": 2
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "104 Brighton companies are tied to it on the register: 61 in Capzy’s industries, 4 already borrowing."
-  },
-  {
    "slug": "jda-tax-accountancy-services",
    "key": "03738737",
-   "rank": 18,
+   "rank": 17,
    "shortlisted": true,
    "name": "JDA TAX & ACCOUNTANCY SERVICES LIMITED",
    "tradingName": "JDA Tax & Accountancy Services",
@@ -2119,6 +2007,116 @@
     "label": "Asset finance"
    },
    "headline": "67 Brighton companies are tied to it on the register: 28 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "ac-tax-services",
+   "key": "04657631",
+   "rank": 18,
+   "shortlisted": true,
+   "name": "AC TAX SERVICES LIMITED",
+   "tradingName": "AC Tax Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "144 MACKIE AVENUE",
+    "BN1 8SB"
+   ],
+   "district": "BN1",
+   "score": 70.5,
+   "stability": 1,
+   "book": {
+    "active": 103,
+    "links": {
+     "verified": 45,
+     "named": 0,
+     "address": 58
+    },
+    "fit": 61,
+    "borrowing": 3,
+    "newBusinesses": 14,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 35,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "103 Brighton companies are tied to it on the register: 61 in Capzy’s industries, 3 already borrowing."
   },
   {
    "slug": "west-berry",
@@ -2232,7 +2230,7 @@
    ],
    "district": "BN1",
    "score": 58.9,
-   "stability": 0.535,
+   "stability": 0.657,
    "book": {
     "active": 32,
     "links": {
@@ -2296,96 +2294,9 @@
    "headline": "32 Brighton companies are tied to it on the register: 14 in Capzy’s industries, 3 already borrowing."
   },
   {
-   "slug": "friend-james",
-   "key": "03334577",
-   "rank": 21,
-   "shortlisted": false,
-   "name": "FRIEND-JAMES LIMITED",
-   "tradingName": "Friend-James",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ICAEW"
-   ],
-   "address": [
-    "FOURTH FLOOR PARK GATE",
-    "161-163 PRESTON ROAD",
-    "BN1 6AF"
-   ],
-   "district": "BN1",
-   "score": 57.2,
-   "stability": 0.295,
-   "book": {
-    "active": 40,
-    "links": {
-     "verified": 11,
-     "named": 8,
-     "address": 21
-    },
-    "fit": 10,
-    "borrowing": 9,
-    "newBusinesses": 1,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 11,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 11,
-      "borrowing": 6
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "40 Brighton companies are tied to it on the register: 10 in Capzy’s industries, 9 already borrowing."
-  },
-  {
    "slug": "ozkan-accountants",
    "key": "07229341",
-   "rank": 22,
+   "rank": 21,
    "shortlisted": false,
    "name": "OZKAN ACCOUNTANTS LTD",
    "tradingName": "Ozkan Accountants",
@@ -2397,7 +2308,7 @@
    ],
    "district": "BN1",
    "score": 57.1,
-   "stability": 0.17,
+   "stability": 0.175,
    "book": {
     "active": 83,
     "links": {
@@ -2469,7 +2380,7 @@
   {
    "slug": "dd-accounting",
    "key": "13495220",
-   "rank": 23,
+   "rank": 22,
    "shortlisted": false,
    "name": "DD ACCOUNTING LTD",
    "tradingName": "DD Accounting",
@@ -2547,9 +2458,170 @@
    "headline": "30 Brighton companies are tied to it on the register: 12 in Capzy’s industries, 3 already borrowing."
   },
   {
+   "slug": "saii-ag",
+   "key": "OC412920",
+   "rank": 23,
+   "shortlisted": false,
+   "name": "SAII AG LLP",
+   "tradingName": "Saii AG",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "146 NORTH STREET",
+    "BN1 1RE"
+   ],
+   "district": "BN1",
+   "score": 56.1,
+   "stability": 0.113,
+   "book": {
+    "active": 19,
+    "links": {
+     "verified": 19,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 15,
+    "borrowing": 5,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "19 Brighton companies are tied to it on the register: 15 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "friend-james",
+   "key": "03334577",
+   "rank": 24,
+   "shortlisted": false,
+   "name": "FRIEND-JAMES LIMITED",
+   "tradingName": "Friend-James",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "FOURTH FLOOR PARK GATE",
+    "161-163 PRESTON ROAD",
+    "BN1 6AF"
+   ],
+   "district": "BN1",
+   "score": 53.7,
+   "stability": 0.055,
+   "book": {
+    "active": 37,
+    "links": {
+     "verified": 8,
+     "named": 8,
+     "address": 21
+    },
+    "fit": 10,
+    "borrowing": 8,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "37 Brighton companies are tied to it on the register: 10 in Capzy’s industries, 8 already borrowing."
+  },
+  {
    "slug": "watson-associates-professional-services",
    "key": "08465116",
-   "rank": 24,
+   "rank": 25,
    "shortlisted": false,
    "name": "WATSON ASSOCIATES (PROFESSIONAL SERVICES) LIMITED",
    "tradingName": "Watson Associates (Professional Services)",
@@ -2610,80 +2682,6 @@
    "headline": "14 Brighton companies are tied to it on the register: 10 in Capzy’s industries, 5 already borrowing."
   },
   {
-   "slug": "saii-ag",
-   "key": "saii-ag",
-   "rank": 25,
-   "shortlisted": false,
-   "name": "SAII AG LLP",
-   "tradingName": "Saii AG",
-   "hasCompanyRecord": false,
-   "supervisedBy": [
-    "ACCA"
-   ],
-   "address": [
-    "146 NORTH STREET",
-    "BN1 1RE"
-   ],
-   "district": "BN1",
-   "score": 50.1,
-   "stability": 0,
-   "book": {
-    "active": 19,
-    "links": {
-     "verified": 19,
-     "named": 0,
-     "address": 0
-    },
-    "fit": 15,
-    "borrowing": 5,
-    "newBusinesses": 1,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 5,
-      "borrowing": 2
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 4,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 3,
-      "borrowing": 2
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "19 Brighton companies are tied to it on the register: 15 in Capzy’s industries, 5 already borrowing."
-  },
-  {
    "slug": "acorn-financial-solutions",
    "key": "03552923",
    "rank": 26,
@@ -2702,9 +2700,9 @@
    "score": 47.5,
    "stability": 0,
    "book": {
-    "active": 33,
+    "active": 32,
     "links": {
-     "verified": 24,
+     "verified": 23,
      "named": 0,
      "address": 9
     },
@@ -2716,7 +2714,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 14,
+      "count": 13,
       "borrowing": 1
      },
      {
@@ -2767,7 +2765,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "33 Brighton companies are tied to it on the register: 9 in Capzy’s industries, 2 already borrowing."
+   "headline": "32 Brighton companies are tied to it on the register: 9 in Capzy’s industries, 2 already borrowing."
   },
   {
    "slug": "c-t-accountants",
@@ -2920,9 +2918,9 @@
    "score": 43,
    "stability": 0,
    "book": {
-    "active": 40,
+    "active": 39,
     "links": {
-     "verified": 32,
+     "verified": 31,
      "named": 0,
      "address": 8
     },
@@ -2934,7 +2932,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 22,
+      "count": 21,
       "borrowing": 0
      },
      {
@@ -2967,7 +2965,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "40 Brighton companies are tied to it on the register: 16 in Capzy’s industries, 0 already borrowing."
+   "headline": "39 Brighton companies are tied to it on the register: 16 in Capzy’s industries, 0 already borrowing."
   },
   {
    "slug": "marks-co",
@@ -3516,9 +3514,9 @@
    "score": 30,
    "stability": 0,
    "book": {
-    "active": 6,
+    "active": 4,
     "links": {
-     "verified": 6,
+     "verified": 4,
      "named": 0,
      "address": 0
     },
@@ -3530,12 +3528,6 @@
      {
       "key": "hospitality",
       "label": "Hospitality",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
       "count": 2,
       "borrowing": 0
      },
@@ -3557,7 +3549,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "6 Brighton companies are tied to it on the register: 3 in Capzy’s industries, 0 already borrowing."
+   "headline": "4 Brighton companies are tied to it on the register: 3 in Capzy’s industries, 0 already borrowing."
   },
   {
    "slug": "gilmour",
@@ -4134,11 +4126,6 @@
    "party": "PERIOD PROPERTY MANAGEMENT",
    "companies": 12,
    "postcode": "BN2 1FJ"
-  },
-  {
-   "party": "CHARIOT HOUSE LTD",
-   "companies": 6,
-   "postcode": "BN2 9QA"
   }
  ],
  "unplacedProviders": [
@@ -4510,42 +4497,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 4816,
+    "checked": 4806,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 4816,
+    "checked": 4806,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 4816,
+    "checked": 1528,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 4816,
+    "checked": 286,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Sectors follow SIC codes",
-    "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 4816,
+    "name": "Sectors were carried over",
+    "detail": "The sector shown for every company is the one the model reads from its SIC codes on the snapshot.",
+    "checked": 4806,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Charges match the register",
-    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 4816,
+    "name": "Charges were carried over",
+    "detail": "The outstanding-charge count shown for every company equals the snapshot’s.",
+    "checked": 4806,
     "failures": 0,
     "examples": []
    },
@@ -4558,22 +4545,43 @@
    },
    {
     "name": "Practice records exist",
-    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
-    "checked": 50,
+    "detail": "Every practice with a company record is on the snapshot, active, under the name shown or with the name shown among its former names.",
+    "checked": 46,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Care-of counts agree",
+    "detail": "Where a practice is said to be named in N addresses and its book to count M of them, M is the book’s figure and N covers the names listed.",
+    "checked": 14,
     "failures": 0,
     "examples": []
    },
    {
     "name": "No record overlooked",
-    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "detail": "A practice shown without a company record has a name that does not single out one active company on the snapshot.",
     "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Former names are on the register",
+    "detail": "Where a practice is said to be listed under a name its company used to hold, the snapshot gives that company that former name and that date.",
+    "checked": 1,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Same-name companies are only that",
+    "detail": "A company shown as sharing a practice’s name is active on the snapshot under that name, and the practice is shown with no record of its own.",
+    "checked": 0,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 64,
+    "checked": 67,
     "failures": 0,
     "examples": []
    },

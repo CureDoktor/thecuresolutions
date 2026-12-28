@@ -25,7 +25,6 @@ export interface Verification {
   /** Provider as registered, without the trailing "ACSP". */
   provider: string;
   supervisoryBodies: string[];
-  verifiedOn: string | null;
 }
 
 /** A provider with how many companies' owners it has verified, anywhere in the UK. */

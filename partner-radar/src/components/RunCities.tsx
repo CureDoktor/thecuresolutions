@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
-import { isActive, PHASES, type CityRun } from '@/domain/runs';
+import { followNext, isActive, PHASES, runsAnswer, type CityRun, type RunsAnswer } from '@/domain/runs';
 import { team, useTeam } from '@/team';
 import styles from './RunCities.module.css';
 
@@ -13,13 +13,8 @@ interface City {
 }
 
 const POLL_MS = 8000;
-/** GitHub lists a new run a few seconds after it is asked for. Past this, something is wrong. */
-const LISTING_GRACE_MS = 3 * 60 * 1000;
 
-async function api(
-  method: 'GET' | 'POST',
-  body?: unknown,
-): Promise<{ status: number; data: { enabled?: boolean; runs?: CityRun[]; run?: CityRun; problem?: string } }> {
+async function api(method: 'GET' | 'POST', body?: unknown): Promise<{ status: number; data: RunsAnswer }> {
   const token = await team.accessToken();
   const response = await fetch('/api/runs', {
     method,
@@ -27,7 +22,8 @@ async function api(
     headers: { ...(token ? { Authorization: `Bearer ${token}` } : {}), ...(body === undefined ? {} : { 'Content-Type': 'application/json' }) },
     body: body === undefined ? undefined : JSON.stringify(body),
   });
-  return { status: response.status, data: (await response.json().catch(() => ({}))) as never };
+  // An answer in any other shape is treated as saying nothing, never trusted.
+  return { status: response.status, data: runsAnswer.safeParse(await response.json().catch(() => null)).data ?? {} };
 }
 
 const clock = (ms: number): string => {
@@ -49,6 +45,8 @@ export function RunCities({ cities }: { cities: City[] }) {
   const [live, setLive] = useState(false);
   const [asking, setAsking] = useState<string | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
+  // Kept apart from `problem`: a failed look at the runs is forgotten by the next one that works.
+  const [unreachable, setUnreachable] = useState<string | null>(null);
   // The clock is read only in the browser, once something is under way: a prerendered page has no "now".
   const [now, setNow] = useState(0);
   const followed = useRef<CityRun | null>(null);
@@ -60,28 +58,17 @@ export function RunCities({ cities }: { cities: City[] }) {
   }, []);
 
   const refresh = useCallback(async () => {
-    const { status: code, data } = await api('GET').catch(() => ({ status: 0, data: {} as { enabled?: boolean; runs?: CityRun[]; problem?: string } }));
+    const { status: code, data } = await api('GET').catch(() => ({ status: 0, data: {} as RunsAnswer }));
     if (code !== 200) {
-      if (data.problem && code !== 401) setProblem(data.problem);
+      // 401 is not a fault: the hint below already says to sign in.
+      if (code !== 401) setUnreachable(data.problem ?? 'The runs could not be read. Check your connection.');
       return;
     }
+    setUnreachable(null);
     setEnabled(data.enabled ?? false);
-    const runs = data.runs ?? [];
-    const mine = followed.current;
-    if (!mine) {
-      // Pick up a run a teammate started, or one from before this page was reloaded.
-      const active = runs.find((r) => isActive(r.phase));
-      if (active) follow(active);
-      return;
-    }
-    const listed = runs.find((r) => r.city === mine.city);
-    const asked = Date.parse(mine.requestedAt);
-    // GitHub's clock and this one differ a little; a run listed from well before the click is the previous one.
-    if (listed && Date.parse(listed.requestedAt) >= asked - 60_000) follow({ ...listed, requestedAt: mine.requestedAt });
-    else if (Date.now() - asked > LISTING_GRACE_MS) {
-      setProblem('GitHub accepted the request but has not started the run. Check the Actions tab of the repository.');
-      follow(null);
-    }
+    const next = followNext(followed.current, data.runs ?? [], Date.now());
+    if (next.problem) setProblem(next.problem);
+    if (next.run !== followed.current) follow(next.run);
   }, [follow]);
 
   // Ask once on arrival, then keep asking while something is under way.
@@ -102,7 +89,8 @@ export function RunCities({ cities }: { cities: City[] }) {
   useEffect(() => {
     if (!waitingForSite || !city) return;
     const look = async () => {
-      const response = await fetch(`/${city}`, { method: 'HEAD', cache: 'no-store' }).catch(() => null);
+      // The city's export, not its page: a page answers 200 before it knows whether the city exists, the export does not.
+      const response = await fetch(`/${city}/export.csv`, { method: 'HEAD', cache: 'no-store' }).catch(() => null);
       if (response?.ok) setLive(true);
     };
     const first = setTimeout(() => void look(), 0);
@@ -160,9 +148,9 @@ export function RunCities({ cities }: { cities: City[] }) {
         <Progress ref={card} run={run} name={nameOf(run.city)} live={live} elapsed={clock(now - Date.parse(run.requestedAt))} onDismiss={() => follow(null)} />
       )}
 
-      {problem && (
+      {(problem ?? unreachable) && (
         <p className={styles.problem} role="alert">
-          {problem}
+          {problem ?? unreachable}
         </p>
       )}
 
@@ -172,6 +160,9 @@ export function RunCities({ cities }: { cities: City[] }) {
         </p>
       )}
       {status === 'not-member' && <p className={styles.hint}>Your account is not on the team list, so it cannot run a city.</p>}
+      {status === 'unavailable' && (
+        <p className={styles.hint}>The team list could not be read just now, so this page cannot tell whether you may run a city. Reload to try again.</p>
+      )}
       {(status === 'off' || (member && enabled === false)) && (
         <p className={styles.hint}>
           Running a city from this page is not set up on this site. From a terminal it is <code>npm run radar -- --city {cities[0]?.slug}</code>.

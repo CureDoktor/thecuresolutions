@@ -64,8 +64,8 @@ describe('accountancy evidence', () => {
 
 describe('registered addresses', () => {
   it('finds the party an address is care of, in the field or in a line', () => {
-    expect(careOfParty(company({ address: { careOf: 'SINCLAIR' } }).address)).toEqual({ party: 'SINCLAIR', source: 'careOf' });
-    expect(careOfParty(company({ address: { line1: 'C/O DSG, Castle Chambers' } }).address)).toEqual({ party: 'DSG', source: 'line1' });
+    expect(careOfParty(company({ address: { careOf: 'SINCLAIR' } }).address)).toBe('SINCLAIR');
+    expect(careOfParty(company({ address: { line1: 'C/O DSG, Castle Chambers' } }).address)).toBe('DSG');
     expect(careOfParty(company().address)).toBeNull();
   });
   it('uses the line after a "c/o" line as the place', () => {

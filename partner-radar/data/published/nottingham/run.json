@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T11:39:08.681Z",
+ "generatedAt": "2026-12-28T15:44:06.497Z",
  "city": {
   "slug": "nottingham",
   "name": "Nottingham",
@@ -82,6 +82,7 @@
    "places": 5
   }
  },
+ "liveCheck": null,
  "sources": {
   "companies": {
    "snapshotDate": "2026-12-28",
@@ -121,17 +122,18 @@
   },
   "stability": {
    "runs": 400,
-   "wobble": 0.5
+   "wobble": 0.5,
+   "closeCallBelow": 0.75
   }
  },
  "funnel": {
   "areaCompanies": 70828,
   "cityCompanies": 49260,
   "accountancyEntries": 467,
-  "practices": 458,
-  "practicesWithBook": 271,
+  "practices": 455,
+  "practicesWithBook": 270,
   "companiesWithVerifiedOwner": 9051,
-  "companiesVerifiedByPractices": 4976
+  "companiesVerifiedByPractices": 4921
  },
  "practices": [
   {
@@ -382,18 +384,18 @@
     "NG1 5DT"
    ],
    "district": "NG1",
-   "score": 96.5,
+   "score": 96.4,
    "stability": 1,
    "book": {
-    "active": 358,
+    "active": 357,
     "links": {
-     "verified": 95,
+     "verified": 94,
      "named": 0,
      "address": 263
     },
     "fit": 147,
     "borrowing": 79,
-    "newBusinesses": 57,
+    "newBusinesses": 56,
     "confidenceLevel": "high",
     "sectors": [
      {
@@ -405,7 +407,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 64,
+      "count": 63,
       "borrowing": 3
      },
      {
@@ -474,7 +476,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "358 Nottingham companies are tied to it on the register: 147 in Capzy’s industries, 79 already borrowing."
+   "headline": "357 Nottingham companies are tied to it on the register: 147 in Capzy’s industries, 79 already borrowing."
   },
   {
    "slug": "akhters",
@@ -490,18 +492,18 @@
     "NG7 1FN"
    ],
    "district": "NG7",
-   "score": 96.4,
+   "score": 96.3,
    "stability": 1,
    "book": {
-    "active": 479,
+    "active": 476,
     "links": {
-     "verified": 83,
+     "verified": 80,
      "named": 0,
      "address": 396
     },
     "fit": 205,
-    "borrowing": 49,
-    "newBusinesses": 168,
+    "borrowing": 48,
+    "newBusinesses": 167,
     "confidenceLevel": "high",
     "sectors": [
      {
@@ -519,8 +521,8 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 80,
-      "borrowing": 2
+      "count": 77,
+      "borrowing": 1
      },
      {
       "key": "construction",
@@ -576,7 +578,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "479 Nottingham companies are tied to it on the register: 205 in Capzy’s industries, 49 already borrowing."
+   "headline": "476 Nottingham companies are tied to it on the register: 205 in Capzy’s industries, 48 already borrowing."
   },
   {
    "slug": "rogers-spencer",
@@ -598,9 +600,9 @@
    "score": 96,
    "stability": 1,
    "book": {
-    "active": 391,
+    "active": 389,
     "links": {
-     "verified": 118,
+     "verified": 116,
      "named": 3,
      "address": 270
     },
@@ -612,7 +614,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 103,
+      "count": 101,
       "borrowing": 11
      },
      {
@@ -693,7 +695,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "391 Nottingham companies are tied to it on the register: 173 in Capzy’s industries, 77 already borrowing."
+   "headline": "389 Nottingham companies are tied to it on the register: 173 in Capzy’s industries, 77 already borrowing."
   },
   {
    "slug": "marshall-smalley-accountants",
@@ -715,9 +717,9 @@
    "score": 94,
    "stability": 1,
    "book": {
-    "active": 301,
+    "active": 299,
     "links": {
-     "verified": 240,
+     "verified": 238,
      "named": 0,
      "address": 61
     },
@@ -729,7 +731,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 80,
+      "count": 78,
       "borrowing": 5
      },
      {
@@ -810,7 +812,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "301 Nottingham companies are tied to it on the register: 146 in Capzy’s industries, 52 already borrowing."
+   "headline": "299 Nottingham companies are tied to it on the register: 146 in Capzy’s industries, 52 already borrowing."
   },
   {
    "slug": "pells",
@@ -832,9 +834,9 @@
    "score": 92.9,
    "stability": 1,
    "book": {
-    "active": 487,
+    "active": 486,
     "links": {
-     "verified": 91,
+     "verified": 90,
      "named": 2,
      "address": 394
     },
@@ -844,16 +846,16 @@
     "confidenceLevel": "high",
     "sectors": [
      {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 110,
-      "borrowing": 7
-     },
-     {
       "key": "construction",
       "label": "Construction",
       "count": 109,
       "borrowing": 9
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 109,
+      "borrowing": 7
      },
      {
       "key": "property",
@@ -927,7 +929,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "487 Nottingham companies are tied to it on the register: 254 in Capzy’s industries, 71 already borrowing."
+   "headline": "486 Nottingham companies are tied to it on the register: 254 in Capzy’s industries, 71 already borrowing."
   },
   {
    "slug": "botham-accounting",
@@ -1061,25 +1063,25 @@
     "NG5 6LJ"
    ],
    "district": "NG5",
-   "score": 90.4,
+   "score": 90.3,
    "stability": 1,
    "book": {
-    "active": 277,
+    "active": 276,
     "links": {
-     "verified": 250,
+     "verified": 249,
      "named": 21,
      "address": 6
     },
     "fit": 134,
-    "borrowing": 51,
+    "borrowing": 50,
     "newBusinesses": 27,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 74,
-      "borrowing": 9
+      "count": 73,
+      "borrowing": 8
      },
      {
       "key": "construction",
@@ -1159,7 +1161,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "277 Nottingham companies are tied to it on the register: 134 in Capzy’s industries, 51 already borrowing."
+   "headline": "276 Nottingham companies are tied to it on the register: 134 in Capzy’s industries, 50 already borrowing."
   },
   {
    "slug": "fletcher-co-uk",
@@ -1181,9 +1183,9 @@
    "score": 90.2,
    "stability": 1,
    "book": {
-    "active": 266,
+    "active": 265,
     "links": {
-     "verified": 239,
+     "verified": 238,
      "named": 0,
      "address": 27
     },
@@ -1201,7 +1203,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 53,
+      "count": 52,
       "borrowing": 1
      },
      {
@@ -1270,7 +1272,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "266 Nottingham companies are tied to it on the register: 140 in Capzy’s industries, 36 already borrowing."
+   "headline": "265 Nottingham companies are tied to it on the register: 140 in Capzy’s industries, 36 already borrowing."
   },
   {
    "slug": "watson-knipe",
@@ -1504,25 +1506,25 @@
     "NG2 6AB"
    ],
    "district": "NG2",
-   "score": 89.2,
+   "score": 89.1,
    "stability": 1,
    "book": {
-    "active": 269,
+    "active": 267,
     "links": {
-     "verified": 222,
+     "verified": 220,
      "named": 1,
      "address": 46
     },
     "fit": 116,
-    "borrowing": 55,
+    "borrowing": 54,
     "newBusinesses": 21,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 64,
-      "borrowing": 10
+      "count": 62,
+      "borrowing": 9
      },
      {
       "key": "property",
@@ -1602,7 +1604,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "269 Nottingham companies are tied to it on the register: 116 in Capzy’s industries, 55 already borrowing."
+   "headline": "267 Nottingham companies are tied to it on the register: 116 in Capzy’s industries, 54 already borrowing."
   },
   {
    "slug": "gb-bookkeeping",
@@ -1736,25 +1738,25 @@
     "NG3 5JR"
    ],
    "district": "NG3",
-   "score": 84.4,
+   "score": 84.2,
    "stability": 1,
    "book": {
-    "active": 226,
+    "active": 225,
     "links": {
-     "verified": 80,
+     "verified": 79,
      "named": 1,
      "address": 145
     },
     "fit": 89,
-    "borrowing": 30,
+    "borrowing": 29,
     "newBusinesses": 28,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 57,
-      "borrowing": 2
+      "count": 56,
+      "borrowing": 1
      },
      {
       "key": "property",
@@ -1828,7 +1830,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "226 Nottingham companies are tied to it on the register: 89 in Capzy’s industries, 30 already borrowing."
+   "headline": "225 Nottingham companies are tied to it on the register: 89 in Capzy’s industries, 29 already borrowing."
   },
   {
    "slug": "jacksons-business-services",
@@ -1955,9 +1957,9 @@
    "score": 83.3,
    "stability": 0.968,
    "book": {
-    "active": 220,
+    "active": 218,
     "links": {
-     "verified": 52,
+     "verified": 50,
      "named": 6,
      "address": 162
     },
@@ -1969,7 +1971,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 67,
+      "count": 66,
       "borrowing": 0
      },
      {
@@ -1981,7 +1983,7 @@
      {
       "key": "non-trading",
       "label": "Holding or dormant",
-      "count": 23,
+      "count": 22,
       "borrowing": 1
      },
      {
@@ -2044,7 +2046,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "220 Nottingham companies are tied to it on the register: 112 in Capzy’s industries, 20 already borrowing."
+   "headline": "218 Nottingham companies are tied to it on the register: 112 in Capzy’s industries, 20 already borrowing."
   },
   {
    "slug": "page-kirk",
@@ -2063,17 +2065,17 @@
     "NG7 6LB"
    ],
    "district": "NG7",
-   "score": 83,
+   "score": 82.8,
    "stability": 0.998,
    "book": {
-    "active": 178,
+    "active": 177,
     "links": {
-     "verified": 57,
+     "verified": 56,
      "named": 0,
      "address": 121
     },
     "fit": 79,
-    "borrowing": 33,
+    "borrowing": 32,
     "newBusinesses": 19,
     "confidenceLevel": "high",
     "sectors": [
@@ -2132,12 +2134,6 @@
       "borrowing": 0
      },
      {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 4,
-      "borrowing": 1
-     },
-     {
       "key": "recruitment",
       "label": "Recruitment agencies",
       "count": 3,
@@ -2146,6 +2142,12 @@
      {
       "key": "retail",
       "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
       "count": 3,
       "borrowing": 0
      },
@@ -2161,7 +2163,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "178 Nottingham companies are tied to it on the register: 79 in Capzy’s industries, 33 already borrowing."
+   "headline": "177 Nottingham companies are tied to it on the register: 79 in Capzy’s industries, 32 already borrowing."
   },
   {
    "slug": "g-p-s-holdings",
@@ -2503,17 +2505,17 @@
     "NG15 7BT"
    ],
    "district": "NG15",
-   "score": 79.4,
+   "score": 79.1,
    "stability": 0,
    "book": {
-    "active": 127,
+    "active": 126,
     "links": {
-     "verified": 78,
+     "verified": 77,
      "named": 0,
      "address": 49
     },
     "fit": 70,
-    "borrowing": 27,
+    "borrowing": 26,
     "newBusinesses": 12,
     "confidenceLevel": "high",
     "sectors": [
@@ -2530,16 +2532,16 @@
       "borrowing": 2
      },
      {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 20,
-      "borrowing": 4
-     },
-     {
       "key": "manufacturing",
       "label": "Manufacturing",
       "count": 19,
       "borrowing": 4
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 19,
+      "borrowing": 3
      },
      {
       "key": "property",
@@ -2595,7 +2597,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "127 Nottingham companies are tied to it on the register: 70 in Capzy’s industries, 27 already borrowing."
+   "headline": "126 Nottingham companies are tied to it on the register: 70 in Capzy’s industries, 26 already borrowing."
   },
   {
    "slug": "kysn-tax-comp",
@@ -2614,9 +2616,9 @@
    "score": 78.6,
    "stability": 0.247,
    "book": {
-    "active": 243,
+    "active": 242,
     "links": {
-     "verified": 102,
+     "verified": 101,
      "named": 0,
      "address": 141
     },
@@ -2646,7 +2648,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 29,
+      "count": 28,
       "borrowing": 0
      },
      {
@@ -2703,7 +2705,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "243 Nottingham companies are tied to it on the register: 158 in Capzy’s industries, 29 already borrowing."
+   "headline": "242 Nottingham companies are tied to it on the register: 158 in Capzy’s industries, 29 already borrowing."
   },
   {
    "slug": "jta-accountants",
@@ -2725,9 +2727,9 @@
    "score": 78.1,
    "stability": 0.165,
    "book": {
-    "active": 133,
+    "active": 132,
     "links": {
-     "verified": 114,
+     "verified": 113,
      "named": 0,
      "address": 19
     },
@@ -2739,7 +2741,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 33,
+      "count": 32,
       "borrowing": 0
      },
      {
@@ -2808,7 +2810,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "133 Nottingham companies are tied to it on the register: 70 in Capzy’s industries, 9 already borrowing."
+   "headline": "132 Nottingham companies are tied to it on the register: 70 in Capzy’s industries, 9 already borrowing."
   },
   {
    "slug": "newtons-accountants",
@@ -2934,9 +2936,9 @@
    "score": 78,
    "stability": 0.072,
    "book": {
-    "active": 149,
+    "active": 148,
     "links": {
-     "verified": 113,
+     "verified": 112,
      "named": 2,
      "address": 34
     },
@@ -2954,7 +2956,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 35,
+      "count": 34,
       "borrowing": 0
      },
      {
@@ -3023,7 +3025,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "149 Nottingham companies are tied to it on the register: 76 in Capzy’s industries, 10 already borrowing."
+   "headline": "148 Nottingham companies are tied to it on the register: 76 in Capzy’s industries, 10 already borrowing."
   },
   {
    "slug": "blake-landa-co",
@@ -3148,9 +3150,9 @@
    "score": 77.4,
    "stability": 0,
    "book": {
-    "active": 101,
+    "active": 99,
     "links": {
-     "verified": 83,
+     "verified": 81,
      "named": 0,
      "address": 18
     },
@@ -3174,7 +3176,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 18,
+      "count": 16,
       "borrowing": 1
      },
      {
@@ -3225,7 +3227,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "101 Nottingham companies are tied to it on the register: 49 in Capzy’s industries, 22 already borrowing."
+   "headline": "99 Nottingham companies are tied to it on the register: 49 in Capzy’s industries, 22 already borrowing."
   },
   {
    "slug": "evans-accountants",
@@ -3911,9 +3913,9 @@
    "score": 75.2,
    "stability": 0,
    "book": {
-    "active": 108,
+    "active": 107,
     "links": {
-     "verified": 42,
+     "verified": 41,
      "named": 66,
      "address": 0
     },
@@ -3925,7 +3927,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 35,
+      "count": 34,
       "borrowing": 1
      },
      {
@@ -4000,7 +4002,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "108 Nottingham companies are tied to it on the register: 44 in Capzy’s industries, 17 already borrowing."
+   "headline": "107 Nottingham companies are tied to it on the register: 44 in Capzy’s industries, 17 already borrowing."
   },
   {
    "slug": "bexons-accountants",
@@ -4332,9 +4334,9 @@
    "score": 73.8,
    "stability": 0,
    "book": {
-    "active": 184,
+    "active": 182,
     "links": {
-     "verified": 18,
+     "verified": 16,
      "named": 0,
      "address": 166
     },
@@ -4352,7 +4354,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 68,
+      "count": 66,
       "borrowing": 0
      },
      {
@@ -4403,7 +4405,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "184 Nottingham companies are tied to it on the register: 86 in Capzy’s industries, 6 already borrowing."
+   "headline": "182 Nottingham companies are tied to it on the register: 86 in Capzy’s industries, 6 already borrowing."
   },
   {
    "slug": "hicloud-accounting",
@@ -4857,9 +4859,9 @@
    "score": 69.7,
    "stability": 0,
    "book": {
-    "active": 78,
+    "active": 77,
     "links": {
-     "verified": 70,
+     "verified": 69,
      "named": 0,
      "address": 8
     },
@@ -4871,7 +4873,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 21,
+      "count": 20,
       "borrowing": 4
      },
      {
@@ -4940,7 +4942,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "78 Nottingham companies are tied to it on the register: 39 in Capzy’s industries, 18 already borrowing."
+   "headline": "77 Nottingham companies are tied to it on the register: 39 in Capzy’s industries, 18 already borrowing."
   },
   {
    "slug": "mellor-oxland",
@@ -5149,9 +5151,9 @@
    "score": 66.8,
    "stability": 0,
    "book": {
-    "active": 59,
+    "active": 58,
     "links": {
-     "verified": 59,
+     "verified": 58,
      "named": 0,
      "address": 0
     },
@@ -5163,7 +5165,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 11,
+      "count": 10,
       "borrowing": 1
      },
      {
@@ -5232,7 +5234,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "59 Nottingham companies are tied to it on the register: 37 in Capzy’s industries, 6 already borrowing."
+   "headline": "58 Nottingham companies are tied to it on the register: 37 in Capzy’s industries, 6 already borrowing."
   },
   {
    "slug": "immediate-accounting-solutions",
@@ -5337,108 +5339,9 @@
    "headline": "68 Nottingham companies are tied to it on the register: 43 in Capzy’s industries, 4 already borrowing."
   },
   {
-   "slug": "gregory-priestley-stewart",
-   "key": "03692298",
-   "rank": 49,
-   "shortlisted": false,
-   "name": "GREGORY PRIESTLEY & STEWART LIMITED",
-   "tradingName": "Gregory Priestley & Stewart",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ICAEW"
-   ],
-   "address": [
-    "LYNDHURST 1 CRANMER STREET",
-    "LONG EATON",
-    "NG10 1NJ"
-   ],
-   "district": "NG10",
-   "score": 66.1,
-   "stability": 0,
-   "book": {
-    "active": 60,
-    "links": {
-     "verified": 2,
-     "named": 2,
-     "address": 56
-    },
-    "fit": 33,
-    "borrowing": 16,
-    "newBusinesses": 2,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 12,
-      "borrowing": 4
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 11,
-      "borrowing": 2
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 9,
-      "borrowing": 5
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 6,
-      "borrowing": 2
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 5,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "60 Nottingham companies are tied to it on the register: 33 in Capzy’s industries, 16 already borrowing."
-  },
-  {
    "slug": "m-ahmed-co-accountants",
    "key": "13090947",
-   "rank": 50,
+   "rank": 49,
    "shortlisted": false,
    "name": "M AHMED & CO ACCOUNTANTS LTD",
    "tradingName": "M Ahmed & Co Accountants",
@@ -5527,13 +5430,105 @@
     "label": "Business loans"
    },
    "headline": "63 Nottingham companies are tied to it on the register: 31 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "dinson-accountants",
+   "key": "12660555",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "DINSON ACCOUNTANTS LIMITED",
+   "tradingName": "Dinson Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "84 SNEINTON BOULEVARD",
+    "NG2 4FE"
+   ],
+   "district": "NG2",
+   "score": 65.3,
+   "stability": 0,
+   "book": {
+    "active": 47,
+    "links": {
+     "verified": 44,
+     "named": 0,
+     "address": 3
+    },
+    "fit": 33,
+    "borrowing": 4,
+    "newBusinesses": 25,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "47 Nottingham companies are tied to it on the register: 33 in Capzy’s industries, 4 already borrowing."
   }
  ],
  "setAside": [
   {
    "name": "XEINADIN GROUP LIMITED",
    "network": "XEINADIN",
-   "activeBook": 258,
+   "activeBook": 257,
    "address": [
     "CABOURN HOUSE",
     "STATION STREET",
@@ -5541,7 +5536,7 @@
    ]
   },
   {
-   "name": "UHY HACKER YOUNG (S.E.) LIMITED",
+   "name": "UHY HACKER YOUNG LLP",
    "network": "UHY",
    "activeBook": 187,
    "address": [
@@ -5995,42 +5990,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 9795,
+    "checked": 9754,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 9795,
+    "checked": 9754,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 9795,
+    "checked": 3356,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 9795,
+    "checked": 155,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Sectors follow SIC codes",
-    "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 9795,
+    "name": "Sectors were carried over",
+    "detail": "The sector shown for every company is the one the model reads from its SIC codes on the snapshot.",
+    "checked": 9754,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Charges match the register",
-    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 9795,
+    "name": "Charges were carried over",
+    "detail": "The outstanding-charge count shown for every company equals the snapshot’s.",
+    "checked": 9754,
     "failures": 0,
     "examples": []
    },
@@ -6043,15 +6038,36 @@
    },
    {
     "name": "Practice records exist",
-    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
-    "checked": 50,
+    "detail": "Every practice with a company record is on the snapshot, active, under the name shown or with the name shown among its former names.",
+    "checked": 47,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Care-of counts agree",
+    "detail": "Where a practice is said to be named in N addresses and its book to count M of them, M is the book’s figure and N covers the names listed.",
+    "checked": 21,
     "failures": 0,
     "examples": []
    },
    {
     "name": "No record overlooked",
-    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "detail": "A practice shown without a company record has a name that does not single out one active company on the snapshot.",
     "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Former names are on the register",
+    "detail": "Where a practice is said to be listed under a name its company used to hold, the snapshot gives that company that former name and that date.",
+    "checked": 1,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Same-name companies are only that",
+    "detail": "A company shown as sharing a practice’s name is active on the snapshot under that name, and the practice is shown with no record of its own.",
+    "checked": 0,
     "failures": 0,
     "examples": []
    },

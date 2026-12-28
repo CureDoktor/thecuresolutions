@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T12:44:21.813Z",
+ "generatedAt": "2026-12-28T15:43:44.365Z",
  "city": {
   "slug": "leicester",
   "name": "Leicester",
@@ -68,6 +68,7 @@
    "places": 20
   }
  },
+ "liveCheck": null,
  "sources": {
   "companies": {
    "snapshotDate": "2026-12-28",
@@ -95,7 +96,7 @@
   },
   "fullMarksAt": {
    "fitBook": 212,
-   "borrowing": 89,
+   "borrowing": 88,
    "newBusinesses": 97
   },
   "fullMarksRank": 3,
@@ -107,17 +108,18 @@
   },
   "stability": {
    "runs": 400,
-   "wobble": 0.5
+   "wobble": 0.5,
+   "closeCallBelow": 0.75
   }
  },
  "funnel": {
   "areaCompanies": 80005,
   "cityCompanies": 50934,
   "accountancyEntries": 547,
-  "practices": 526,
-  "practicesWithBook": 308,
+  "practices": 520,
+  "practicesWithBook": 304,
   "companiesWithVerifiedOwner": 9393,
-  "companiesVerifiedByPractices": 5843
+  "companiesVerifiedByPractices": 5774
  },
  "practices": [
   {
@@ -139,14 +141,14 @@
    "score": 98,
    "stability": 1,
    "book": {
-    "active": 611,
+    "active": 605,
     "links": {
-     "verified": 318,
+     "verified": 312,
      "named": 11,
      "address": 282
     },
     "fit": 212,
-    "borrowing": 138,
+    "borrowing": 137,
     "newBusinesses": 52,
     "confidenceLevel": "high",
     "sectors": [
@@ -159,8 +161,8 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 120,
-      "borrowing": 22
+      "count": 114,
+      "borrowing": 21
      },
      {
       "key": "non-trading",
@@ -234,7 +236,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "611 Leicester companies are tied to it on the register: 212 in Capzy’s industries, 138 already borrowing."
+   "headline": "605 Leicester companies are tied to it on the register: 212 in Capzy’s industries, 137 already borrowing."
   },
   {
    "slug": "de-montfort-advisory",
@@ -252,7 +254,7 @@
     "LE1 7GD"
    ],
    "district": "LE1",
-   "score": 97.3,
+   "score": 97.4,
    "stability": 1,
    "book": {
     "active": 377,
@@ -360,33 +362,33 @@
    "score": 95,
    "stability": 1,
    "book": {
-    "active": 384,
+    "active": 382,
     "links": {
-     "verified": 152,
-     "named": 3,
-     "address": 229
+     "verified": 147,
+     "named": 4,
+     "address": 231
     },
     "fit": 144,
     "borrowing": 85,
-    "newBusinesses": 50,
+    "newBusinesses": 48,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "non-trading",
       "label": "Holding or dormant",
-      "count": 107,
+      "count": 108,
       "borrowing": 19
      },
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 90,
+      "count": 86,
       "borrowing": 17
      },
      {
       "key": "property",
       "label": "Property",
-      "count": 39,
+      "count": 40,
       "borrowing": 15
      },
      {
@@ -455,7 +457,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "384 Leicester companies are tied to it on the register: 144 in Capzy’s industries, 85 already borrowing."
+   "headline": "382 Leicester companies are tied to it on the register: 144 in Capzy’s industries, 85 already borrowing."
   },
   {
    "slug": "mayfield-company-accountants",
@@ -477,22 +479,22 @@
    "score": 94.2,
    "stability": 1,
    "book": {
-    "active": 351,
+    "active": 350,
     "links": {
-     "verified": 163,
+     "verified": 162,
      "named": 21,
      "address": 167
     },
     "fit": 137,
-    "borrowing": 89,
+    "borrowing": 88,
     "newBusinesses": 38,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 88,
-      "borrowing": 14
+      "count": 87,
+      "borrowing": 13
      },
      {
       "key": "construction",
@@ -566,7 +568,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "351 Leicester companies are tied to it on the register: 137 in Capzy’s industries, 89 already borrowing."
+   "headline": "350 Leicester companies are tied to it on the register: 137 in Capzy’s industries, 88 already borrowing."
   },
   {
    "slug": "fairford-accountants",
@@ -585,7 +587,7 @@
     "LE19 1WP"
    ],
    "district": "LE19",
-   "score": 93.1,
+   "score": 93.2,
    "stability": 1,
    "book": {
     "active": 271,
@@ -805,11 +807,11 @@
    ],
    "district": "LE1",
    "score": 90.7,
-   "stability": 1,
+   "stability": 0.998,
    "book": {
-    "active": 370,
+    "active": 369,
     "links": {
-     "verified": 118,
+     "verified": 117,
      "named": 1,
      "address": 251
     },
@@ -833,7 +835,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 69,
+      "count": 68,
       "borrowing": 8
      },
      {
@@ -902,7 +904,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "370 Leicester companies are tied to it on the register: 173 in Capzy’s industries, 96 already borrowing."
+   "headline": "369 Leicester companies are tied to it on the register: 173 in Capzy’s industries, 96 already borrowing."
   },
   {
    "slug": "yp-finance",
@@ -1018,7 +1020,7 @@
     "LE2 4DS"
    ],
    "district": "LE2",
-   "score": 88.4,
+   "score": 88.5,
    "stability": 1,
    "book": {
     "active": 223,
@@ -1245,12 +1247,12 @@
     "LE1 7BA"
    ],
    "district": "LE1",
-   "score": 87.4,
+   "score": 87.5,
    "stability": 1,
    "book": {
-    "active": 256,
+    "active": 255,
     "links": {
-     "verified": 166,
+     "verified": 165,
      "named": 1,
      "address": 89
     },
@@ -1274,7 +1276,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 48,
+      "count": 47,
       "borrowing": 9
      },
      {
@@ -1337,7 +1339,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "256 Leicester companies are tied to it on the register: 104 in Capzy’s industries, 60 already borrowing."
+   "headline": "255 Leicester companies are tied to it on the register: 104 in Capzy’s industries, 60 already borrowing."
   },
   {
    "slug": "sterling-accountants",
@@ -1355,12 +1357,12 @@
     "LE5 3TB"
    ],
    "district": "LE5",
-   "score": 87.4,
+   "score": 87.5,
    "stability": 1,
    "book": {
-    "active": 204,
+    "active": 203,
     "links": {
-     "verified": 107,
+     "verified": 106,
      "named": 0,
      "address": 97
     },
@@ -1378,7 +1380,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 31,
+      "count": 30,
       "borrowing": 3
      },
      {
@@ -1447,7 +1449,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "204 Leicester companies are tied to it on the register: 91 in Capzy’s industries, 46 already borrowing."
+   "headline": "203 Leicester companies are tied to it on the register: 91 in Capzy’s industries, 46 already borrowing."
   },
   {
    "slug": "brooks-co-blaby",
@@ -1555,855 +1557,13 @@
    "headline": "220 Leicester companies are tied to it on the register: 100 in Capzy’s industries, 29 already borrowing."
   },
   {
-   "slug": "newby-castleman",
-   "key": "OC416058",
+   "slug": "magma-audit",
+   "key": "OC370086",
    "rank": 14,
    "shortlisted": true,
-   "name": "NEWBY CASTLEMAN LLP",
-   "tradingName": "Newby Castleman",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ICAEW"
-   ],
-   "address": [
-    "WEST WALK BUILDING",
-    "110 REGENT ROAD",
-    "LE1 7LT"
-   ],
-   "district": "LE1",
-   "score": 85.4,
-   "stability": 0.995,
-   "book": {
-    "active": 244,
-    "links": {
-     "verified": 72,
-     "named": 2,
-     "address": 170
-    },
-    "fit": 77,
-    "borrowing": 81,
-    "newBusinesses": 9,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 71,
-      "borrowing": 13
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 51,
-      "borrowing": 9
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 45,
-      "borrowing": 28
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 20,
-      "borrowing": 11
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 15,
-      "borrowing": 6
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 14,
-      "borrowing": 5
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 11,
-      "borrowing": 2
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 8,
-      "borrowing": 5
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 5,
-      "borrowing": 2
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 2,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "244 Leicester companies are tied to it on the register: 77 in Capzy’s industries, 81 already borrowing."
-  },
-  {
-   "slug": "versant-associates",
-   "key": "OC358719",
-   "rank": 15,
-   "shortlisted": true,
-   "name": "VERSANT ASSOCIATES LLP",
-   "tradingName": "Versant Associates",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ICAEW"
-   ],
-   "address": [
-    "THE OLD MILL",
-    "9 SOAR LANE",
-    "LE3 5DE"
-   ],
-   "district": "LE3",
-   "score": 84.4,
-   "stability": 1,
-   "book": {
-    "active": 183,
-    "links": {
-     "verified": 10,
-     "named": 2,
-     "address": 171
-    },
-    "fit": 62,
-    "borrowing": 61,
-    "newBusinesses": 19,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 53,
-      "borrowing": 5
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 37,
-      "borrowing": 21
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 31,
-      "borrowing": 7
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 26,
-      "borrowing": 16
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 10,
-      "borrowing": 3
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 9,
-      "borrowing": 1
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 4,
-      "borrowing": 2
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 4,
-      "borrowing": 4
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "183 Leicester companies are tied to it on the register: 62 in Capzy’s industries, 61 already borrowing."
-  },
-  {
-   "slug": "carter-co-accountants",
-   "key": "03925746",
-   "rank": 16,
-   "shortlisted": true,
-   "name": "CARTER & CO ACCOUNTANTS LTD",
-   "tradingName": "Carter & Co Accountants",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "19 WARREN PARK WAY",
-    "ENDERBY",
-    "LE19 4SA"
-   ],
-   "district": "LE19",
-   "score": 84.1,
-   "stability": 1,
-   "book": {
-    "active": 229,
-    "links": {
-     "verified": 0,
-     "named": 2,
-     "address": 227
-    },
-    "fit": 117,
-    "borrowing": 33,
-    "newBusinesses": 17,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 66,
-      "borrowing": 7
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 48,
-      "borrowing": 2
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 28,
-      "borrowing": 2
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 18,
-      "borrowing": 12
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 16,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 14,
-      "borrowing": 5
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 12,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 11,
-      "borrowing": 3
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 2,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "229 Leicester companies are tied to it on the register: 117 in Capzy’s industries, 33 already borrowing."
-  },
-  {
-   "slug": "acctax-accountants",
-   "key": "09620933",
-   "rank": 17,
-   "shortlisted": true,
-   "name": "ACCTAX ACCOUNTANTS LIMITED",
-   "tradingName": "Acctax Accountants",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ACCA"
-   ],
-   "address": [
-    "OFFICE 11, 27 COPDALE ROAD",
-    "LE5 4FG"
-   ],
-   "district": "LE5",
-   "score": 83.1,
-   "stability": 0.825,
-   "book": {
-    "active": 174,
-    "links": {
-     "verified": 158,
-     "named": 16,
-     "address": 0
-    },
-    "fit": 137,
-    "borrowing": 13,
-    "newBusinesses": 58,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 71,
-      "borrowing": 1
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 39,
-      "borrowing": 1
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 22,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 13,
-      "borrowing": 7
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 13,
-      "borrowing": 2
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 7,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 2,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "174 Leicester companies are tied to it on the register: 137 in Capzy’s industries, 13 already borrowing."
-  },
-  {
-   "slug": "ks3-solutions",
-   "key": "14101427",
-   "rank": 18,
-   "shortlisted": true,
-   "name": "KS3 SOLUTIONS LTD",
-   "tradingName": "KS3 Solutions",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AAT"
-   ],
-   "address": [
-    "227 UPPINGHAM ROAD",
-    "LE5 4DG"
-   ],
-   "district": "LE5",
-   "score": 83,
-   "stability": 0.805,
-   "book": {
-    "active": 182,
-    "links": {
-     "verified": 182,
-     "named": 0,
-     "address": 0
-    },
-    "fit": 125,
-    "borrowing": 28,
-    "newBusinesses": 114,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 44,
-      "borrowing": 6
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 31,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 30,
-      "borrowing": 18
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 22,
-      "borrowing": 1
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 19,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 13,
-      "borrowing": 1
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 10,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 7,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 5,
-      "borrowing": 2
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "182 Leicester companies are tied to it on the register: 125 in Capzy’s industries, 28 already borrowing."
-  },
-  {
-   "slug": "the-rowleys-partnership",
-   "key": "06125028",
-   "rank": 19,
-   "shortlisted": true,
-   "name": "THE ROWLEYS PARTNERSHIP LTD.",
-   "tradingName": "The Rowleys Partnership",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ICAEW"
-   ],
-   "address": [
-    "CHARNWOOD HOUSE HARCOURT WAY",
-    "MERIDIAN BUSINESS PARK",
-    "LE19 1WP"
-   ],
-   "district": "LE19",
-   "score": 82.8,
-   "stability": 0.885,
-   "book": {
-    "active": 211,
-    "links": {
-     "verified": 31,
-     "named": 0,
-     "address": 180
-    },
-    "fit": 76,
-    "borrowing": 51,
-    "newBusinesses": 11,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 70,
-      "borrowing": 13
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 33,
-      "borrowing": 15
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 30,
-      "borrowing": 2
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 18,
-      "borrowing": 3
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 15,
-      "borrowing": 2
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 15,
-      "borrowing": 6
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 10,
-      "borrowing": 2
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 7,
-      "borrowing": 2
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
-      "borrowing": 3
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 2,
-      "borrowing": 2
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "211 Leicester companies are tied to it on the register: 76 in Capzy’s industries, 51 already borrowing."
-  },
-  {
-   "slug": "c-k-accountancy-and-taxation-services",
-   "key": "12798445",
-   "rank": 20,
-   "shortlisted": true,
-   "name": "C & K ACCOUNTANCY AND TAXATION SERVICES LIMITED",
-   "tradingName": "C & K Accountancy and Taxation Services",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AAT"
-   ],
-   "address": [
-    "1 BROOK PARK GADDESBY LANE",
-    "REARSBY",
-    "LE7 4ZB"
-   ],
-   "district": "LE7",
-   "score": 81,
-   "stability": 0.535,
-   "book": {
-    "active": 154,
-    "links": {
-     "verified": 140,
-     "named": 0,
-     "address": 14
-    },
-    "fit": 82,
-    "borrowing": 24,
-    "newBusinesses": 25,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 43,
-      "borrowing": 6
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 41,
-      "borrowing": 3
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 16,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 13,
-      "borrowing": 7
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 12,
-      "borrowing": 5
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 10,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 4,
-      "borrowing": 2
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "154 Leicester companies are tied to it on the register: 82 in Capzy’s industries, 24 already borrowing."
-  },
-  {
-   "slug": "accountscape",
-   "key": "12841345",
-   "rank": 21,
-   "shortlisted": false,
-   "name": "ACCOUNTSCAPE LTD",
-   "tradingName": "Accountscape",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AAT"
-   ],
-   "address": [
-    "16 LEICESTER ROAD",
-    "BLABY",
-    "LE8 4GQ"
-   ],
-   "district": "LE8",
-   "score": 80.6,
-   "stability": 0.383,
-   "book": {
-    "active": 193,
-    "links": {
-     "verified": 109,
-     "named": 0,
-     "address": 84
-    },
-    "fit": 43,
-    "borrowing": 32,
-    "newBusinesses": 46,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 91,
-      "borrowing": 30
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 31,
-      "borrowing": 1
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 27,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 12,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 12,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 4,
-      "borrowing": 1
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "193 Leicester companies are tied to it on the register: 43 in Capzy’s industries, 32 already borrowing."
-  },
-  {
-   "slug": "magma-audit",
-   "key": "magma-audit",
-   "rank": 22,
-   "shortlisted": false,
    "name": "MAGMA AUDIT LLP",
    "tradingName": "Magma Audit",
-   "hasCompanyRecord": false,
+   "hasCompanyRecord": true,
    "supervisedBy": [
     "ICAEW"
    ],
@@ -2413,8 +1573,8 @@
     "LE19 1SX"
    ],
    "district": "LE19",
-   "score": 79.9,
-   "stability": 0.295,
+   "score": 86,
+   "stability": 1,
    "book": {
     "active": 254,
     "links": {
@@ -2514,6 +1674,848 @@
    "headline": "254 Leicester companies are tied to it on the register: 65 in Capzy’s industries, 56 already borrowing."
   },
   {
+   "slug": "newby-castleman",
+   "key": "OC416058",
+   "rank": 15,
+   "shortlisted": true,
+   "name": "NEWBY CASTLEMAN LLP",
+   "tradingName": "Newby Castleman",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "WEST WALK BUILDING",
+    "110 REGENT ROAD",
+    "LE1 7LT"
+   ],
+   "district": "LE1",
+   "score": 85.4,
+   "stability": 0.983,
+   "book": {
+    "active": 244,
+    "links": {
+     "verified": 72,
+     "named": 2,
+     "address": 170
+    },
+    "fit": 77,
+    "borrowing": 81,
+    "newBusinesses": 9,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 71,
+      "borrowing": 13
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 51,
+      "borrowing": 9
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 45,
+      "borrowing": 28
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 20,
+      "borrowing": 11
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 6
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 14,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 5
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "244 Leicester companies are tied to it on the register: 77 in Capzy’s industries, 81 already borrowing."
+  },
+  {
+   "slug": "versant-associates",
+   "key": "OC358719",
+   "rank": 16,
+   "shortlisted": true,
+   "name": "VERSANT ASSOCIATES LLP",
+   "tradingName": "Versant Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "THE OLD MILL",
+    "9 SOAR LANE",
+    "LE3 5DE"
+   ],
+   "district": "LE3",
+   "score": 84.4,
+   "stability": 0.998,
+   "book": {
+    "active": 183,
+    "links": {
+     "verified": 10,
+     "named": 2,
+     "address": 171
+    },
+    "fit": 62,
+    "borrowing": 61,
+    "newBusinesses": 19,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 53,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 37,
+      "borrowing": 21
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 31,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 26,
+      "borrowing": 16
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 4,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "183 Leicester companies are tied to it on the register: 62 in Capzy’s industries, 61 already borrowing."
+  },
+  {
+   "slug": "carter-co-accountants",
+   "key": "03925746",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "CARTER & CO ACCOUNTANTS LTD",
+   "tradingName": "Carter & Co Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "19 WARREN PARK WAY",
+    "ENDERBY",
+    "LE19 4SA"
+   ],
+   "district": "LE19",
+   "score": 84.2,
+   "stability": 1,
+   "book": {
+    "active": 229,
+    "links": {
+     "verified": 0,
+     "named": 2,
+     "address": 227
+    },
+    "fit": 117,
+    "borrowing": 33,
+    "newBusinesses": 17,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 66,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 48,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 28,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 18,
+      "borrowing": 12
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 14,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 11,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "229 Leicester companies are tied to it on the register: 117 in Capzy’s industries, 33 already borrowing."
+  },
+  {
+   "slug": "acctax-accountants",
+   "key": "09620933",
+   "rank": 18,
+   "shortlisted": true,
+   "name": "ACCTAX ACCOUNTANTS LIMITED",
+   "tradingName": "Acctax Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "OFFICE 11, 27 COPDALE ROAD",
+    "LE5 4FG"
+   ],
+   "district": "LE5",
+   "score": 83.1,
+   "stability": 0.792,
+   "book": {
+    "active": 174,
+    "links": {
+     "verified": 158,
+     "named": 16,
+     "address": 0
+    },
+    "fit": 137,
+    "borrowing": 13,
+    "newBusinesses": 58,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 71,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 39,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 13,
+      "borrowing": 7
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 13,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "174 Leicester companies are tied to it on the register: 137 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "the-rowleys-partnership",
+   "key": "06125028",
+   "rank": 19,
+   "shortlisted": true,
+   "name": "THE ROWLEYS PARTNERSHIP LTD.",
+   "tradingName": "The Rowleys Partnership",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "CHARNWOOD HOUSE HARCOURT WAY",
+    "MERIDIAN BUSINESS PARK",
+    "LE19 1WP"
+   ],
+   "district": "LE19",
+   "score": 82.9,
+   "stability": 0.805,
+   "book": {
+    "active": 211,
+    "links": {
+     "verified": 31,
+     "named": 0,
+     "address": 180
+    },
+    "fit": 76,
+    "borrowing": 51,
+    "newBusinesses": 11,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 70,
+      "borrowing": 13
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 33,
+      "borrowing": 15
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 30,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 18,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 15,
+      "borrowing": 6
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 3
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 2
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "211 Leicester companies are tied to it on the register: 76 in Capzy’s industries, 51 already borrowing."
+  },
+  {
+   "slug": "ks3-solutions",
+   "key": "14101427",
+   "rank": 20,
+   "shortlisted": true,
+   "name": "KS3 SOLUTIONS LTD",
+   "tradingName": "KS3 Solutions",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "227 UPPINGHAM ROAD",
+    "LE5 4DG"
+   ],
+   "district": "LE5",
+   "score": 82.8,
+   "stability": 0.725,
+   "book": {
+    "active": 180,
+    "links": {
+     "verified": 180,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 125,
+    "borrowing": 27,
+    "newBusinesses": 114,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 44,
+      "borrowing": 6
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 31,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 30,
+      "borrowing": 18
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 20,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "180 Leicester companies are tied to it on the register: 125 in Capzy’s industries, 27 already borrowing."
+  },
+  {
+   "slug": "c-k-accountancy-and-taxation-services",
+   "key": "12798445",
+   "rank": 21,
+   "shortlisted": false,
+   "name": "C & K ACCOUNTANCY AND TAXATION SERVICES LIMITED",
+   "tradingName": "C & K Accountancy and Taxation Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "1 BROOK PARK GADDESBY LANE",
+    "REARSBY",
+    "LE7 4ZB"
+   ],
+   "district": "LE7",
+   "score": 81,
+   "stability": 0.203,
+   "book": {
+    "active": 153,
+    "links": {
+     "verified": 139,
+     "named": 0,
+     "address": 14
+    },
+    "fit": 82,
+    "borrowing": 24,
+    "newBusinesses": 25,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 42,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 41,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 13,
+      "borrowing": 7
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 12,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "153 Leicester companies are tied to it on the register: 82 in Capzy’s industries, 24 already borrowing."
+  },
+  {
+   "slug": "accountscape",
+   "key": "12841345",
+   "rank": 22,
+   "shortlisted": false,
+   "name": "ACCOUNTSCAPE LTD",
+   "tradingName": "Accountscape",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "16 LEICESTER ROAD",
+    "BLABY",
+    "LE8 4GQ"
+   ],
+   "district": "LE8",
+   "score": 80.7,
+   "stability": 0.305,
+   "book": {
+    "active": 192,
+    "links": {
+     "verified": 108,
+     "named": 0,
+     "address": 84
+    },
+    "fit": 43,
+    "borrowing": 32,
+    "newBusinesses": 46,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 91,
+      "borrowing": 30
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 30,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 27,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "192 Leicester companies are tied to it on the register: 43 in Capzy’s industries, 32 already borrowing."
+  },
+  {
    "slug": "accapita",
    "key": "OC389230",
    "rank": 23,
@@ -2530,12 +2532,12 @@
     "LE2 0QS"
    ],
    "district": "LE2",
-   "score": 79.6,
-   "stability": 0.233,
+   "score": 79.7,
+   "stability": 0.177,
    "book": {
-    "active": 173,
+    "active": 172,
     "links": {
-     "verified": 82,
+     "verified": 81,
      "named": 0,
      "address": 91
     },
@@ -2559,7 +2561,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 27,
+      "count": 26,
       "borrowing": 8
      },
      {
@@ -2628,7 +2630,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "173 Leicester companies are tied to it on the register: 71 in Capzy’s industries, 47 already borrowing."
+   "headline": "172 Leicester companies are tied to it on the register: 71 in Capzy’s industries, 47 already borrowing."
   },
   {
    "slug": "leicester-commercial-accountants",
@@ -2645,12 +2647,12 @@
     "LE5 3QN"
    ],
    "district": "LE5",
-   "score": 78,
-   "stability": 0.045,
+   "score": 78.1,
+   "stability": 0.015,
    "book": {
-    "active": 182,
+    "active": 180,
     "links": {
-     "verified": 104,
+     "verified": 102,
      "named": 0,
      "address": 78
     },
@@ -2662,7 +2664,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 39,
+      "count": 37,
       "borrowing": 0
      },
      {
@@ -2737,7 +2739,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "182 Leicester companies are tied to it on the register: 94 in Capzy’s industries, 11 already borrowing."
+   "headline": "180 Leicester companies are tied to it on the register: 94 in Capzy’s industries, 11 already borrowing."
   },
   {
    "slug": "sturgess-hutchinson-leicester",
@@ -2755,25 +2757,25 @@
     "LE1 6TE"
    ],
    "district": "LE1",
-   "score": 76.9,
+   "score": 76.8,
    "stability": 0,
    "book": {
-    "active": 144,
+    "active": 142,
     "links": {
-     "verified": 66,
+     "verified": 64,
      "named": 0,
      "address": 78
     },
     "fit": 52,
-    "borrowing": 30,
+    "borrowing": 29,
     "newBusinesses": 11,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 55,
-      "borrowing": 10
+      "count": 54,
+      "borrowing": 9
      },
      {
       "key": "professional-services",
@@ -2790,7 +2792,7 @@
      {
       "key": "non-trading",
       "label": "Holding or dormant",
-      "count": 18,
+      "count": 17,
       "borrowing": 2
      },
      {
@@ -2847,7 +2849,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "144 Leicester companies are tied to it on the register: 52 in Capzy’s industries, 30 already borrowing."
+   "headline": "142 Leicester companies are tied to it on the register: 52 in Capzy’s industries, 29 already borrowing."
   },
   {
    "slug": "qaccounting",
@@ -2978,9 +2980,9 @@
    "score": 76.2,
    "stability": 0,
    "book": {
-    "active": 109,
+    "active": 106,
     "links": {
-     "verified": 45,
+     "verified": 42,
      "named": 0,
      "address": 64
     },
@@ -2998,7 +3000,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 18,
+      "count": 15,
       "borrowing": 1
      },
      {
@@ -3067,7 +3069,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "109 Leicester companies are tied to it on the register: 39 in Capzy’s industries, 28 already borrowing."
+   "headline": "106 Leicester companies are tied to it on the register: 39 in Capzy’s industries, 28 already borrowing."
   },
   {
    "slug": "proximix-solutions",
@@ -3083,7 +3085,7 @@
     "LE2 0PF"
    ],
    "district": "LE2",
-   "score": 76.1,
+   "score": 76.2,
    "stability": 0,
    "book": {
     "active": 112,
@@ -3185,9 +3187,9 @@
    "score": 75.6,
    "stability": 0,
    "book": {
-    "active": 111,
+    "active": 110,
     "links": {
-     "verified": 78,
+     "verified": 77,
      "named": 0,
      "address": 33
     },
@@ -3199,7 +3201,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 24,
+      "count": 23,
       "borrowing": 1
      },
      {
@@ -3274,7 +3276,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "111 Leicester companies are tied to it on the register: 61 in Capzy’s industries, 12 already borrowing."
+   "headline": "110 Leicester companies are tied to it on the register: 61 in Capzy’s industries, 12 already borrowing."
   },
   {
    "slug": "whitehall-accountants",
@@ -3293,7 +3295,7 @@
     "LE9 9JJ"
    ],
    "district": "LE9",
-   "score": 75.4,
+   "score": 75.5,
    "stability": 0,
    "book": {
     "active": 167,
@@ -3499,7 +3501,7 @@
     "LE1 3LJ"
    ],
    "district": "LE1",
-   "score": 74.4,
+   "score": 74.5,
    "stability": 0,
    "book": {
     "active": 86,
@@ -3697,102 +3699,9 @@
    "headline": "142 Leicester companies are tied to it on the register: 70 in Capzy’s industries, 30 already borrowing."
   },
   {
-   "slug": "mr-tax",
-   "key": "03090316",
-   "rank": 34,
-   "shortlisted": false,
-   "name": "MR TAX LTD.",
-   "tradingName": "Mr Tax",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "IFA"
-   ],
-   "address": [
-    "16 LEICESTER ROAD",
-    "BLABY",
-    "LE8 4GQ"
-   ],
-   "district": "LE8",
-   "score": 72.2,
-   "stability": 0,
-   "book": {
-    "active": 81,
-    "links": {
-     "verified": 79,
-     "named": 2,
-     "address": 0
-    },
-    "fit": 48,
-    "borrowing": 11,
-    "newBusinesses": 22,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 19,
-      "borrowing": 2
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 18,
-      "borrowing": 2
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 12,
-      "borrowing": 5
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 10,
-      "borrowing": 2
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 7,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 6,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 2,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "81 Leicester companies are tied to it on the register: 48 in Capzy’s industries, 11 already borrowing."
-  },
-  {
    "slug": "burton-wallis",
    "key": "02972912",
-   "rank": 35,
+   "rank": 34,
    "shortlisted": false,
    "name": "BURTON WALLIS LTD",
    "tradingName": "Burton Wallis",
@@ -3803,12 +3712,12 @@
     "LE7 2EN"
    ],
    "district": "LE7",
-   "score": 71.7,
+   "score": 71.8,
    "stability": 0,
    "book": {
-    "active": 120,
+    "active": 118,
     "links": {
-     "verified": 101,
+     "verified": 99,
      "named": 0,
      "address": 19
     },
@@ -3820,7 +3729,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 26,
+      "count": 24,
       "borrowing": 1
      },
      {
@@ -3889,7 +3798,100 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "120 Leicester companies are tied to it on the register: 77 in Capzy’s industries, 8 already borrowing."
+   "headline": "118 Leicester companies are tied to it on the register: 77 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "mr-tax",
+   "key": "03090316",
+   "rank": 35,
+   "shortlisted": false,
+   "name": "MR TAX LTD.",
+   "tradingName": "Mr Tax",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "16 LEICESTER ROAD",
+    "BLABY",
+    "LE8 4GQ"
+   ],
+   "district": "LE8",
+   "score": 71.5,
+   "stability": 0,
+   "book": {
+    "active": 79,
+    "links": {
+     "verified": 77,
+     "named": 2,
+     "address": 0
+    },
+    "fit": 48,
+    "borrowing": 10,
+    "newBusinesses": 21,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 18,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 5
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "79 Leicester companies are tied to it on the register: 48 in Capzy’s industries, 10 already borrowing."
   },
   {
    "slug": "bgs-accounting",
@@ -3907,12 +3909,12 @@
     "LE3 5LH"
    ],
    "district": "LE3",
-   "score": 71.4,
+   "score": 71.5,
    "stability": 0,
    "book": {
-    "active": 91,
+    "active": 89,
     "links": {
-     "verified": 90,
+     "verified": 88,
      "named": 0,
      "address": 1
     },
@@ -3924,7 +3926,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 24,
+      "count": 23,
       "borrowing": 3
      },
      {
@@ -3936,7 +3938,7 @@
      {
       "key": "non-trading",
       "label": "Holding or dormant",
-      "count": 15,
+      "count": 14,
       "borrowing": 2
      },
      {
@@ -3993,7 +3995,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "91 Leicester companies are tied to it on the register: 29 in Capzy’s industries, 19 already borrowing."
+   "headline": "89 Leicester companies are tied to it on the register: 29 in Capzy’s industries, 19 already borrowing."
   },
   {
    "slug": "ryalls-hmb",
@@ -4015,9 +4017,9 @@
    "score": 71.1,
    "stability": 0,
    "book": {
-    "active": 72,
+    "active": 69,
     "links": {
-     "verified": 72,
+     "verified": 69,
      "named": 0,
      "address": 0
     },
@@ -4027,15 +4029,15 @@
     "confidenceLevel": "high",
     "sectors": [
      {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 17,
-      "borrowing": 1
-     },
-     {
       "key": "retail",
       "label": "Retail",
       "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 14,
       "borrowing": 1
      },
      {
@@ -4098,7 +4100,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "72 Leicester companies are tied to it on the register: 43 in Capzy’s industries, 11 already borrowing."
+   "headline": "69 Leicester companies are tied to it on the register: 43 in Capzy’s industries, 11 already borrowing."
   },
   {
    "slug": "cunnington-co",
@@ -4222,7 +4224,7 @@
     "LE19 1WL"
    ],
    "district": "LE19",
-   "score": 70.1,
+   "score": 70.2,
    "stability": 0,
    "book": {
     "active": 78,
@@ -4311,9 +4313,107 @@
    "headline": "78 Leicester companies are tied to it on the register: 43 in Capzy’s industries, 13 already borrowing."
   },
   {
+   "slug": "cheyettes",
+   "key": "06632089",
+   "rank": 40,
+   "shortlisted": false,
+   "name": "CHEYETTES LTD",
+   "tradingName": "Cheyettes",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "167 LONDON ROAD",
+    "LE2 1EG"
+   ],
+   "district": "LE2",
+   "score": 69.9,
+   "stability": 0,
+   "book": {
+    "active": 85,
+    "links": {
+     "verified": 34,
+     "named": 0,
+     "address": 51
+    },
+    "fit": 36,
+    "borrowing": 15,
+    "newBusinesses": 10,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 29,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "85 Leicester companies are tied to it on the register: 36 in Capzy’s industries, 15 already borrowing."
+  },
+  {
    "slug": "kg-riverside-accountants",
    "key": "12345581",
-   "rank": 40,
+   "rank": 41,
    "shortlisted": false,
    "name": "KG RIVERSIDE ACCOUNTANTS LTD",
    "tradingName": "KG Riverside Accountants",
@@ -4326,12 +4426,12 @@
     "LE4 7NA"
    ],
    "district": "LE4",
-   "score": 68.5,
+   "score": 68.6,
    "stability": 0,
    "book": {
-    "active": 57,
+    "active": 56,
     "links": {
-     "verified": 55,
+     "verified": 54,
      "named": 0,
      "address": 2
     },
@@ -4361,7 +4461,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 8,
+      "count": 7,
       "borrowing": 0
      },
      {
@@ -4406,12 +4506,12 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "57 Leicester companies are tied to it on the register: 40 in Capzy’s industries, 7 already borrowing."
+   "headline": "56 Leicester companies are tied to it on the register: 40 in Capzy’s industries, 7 already borrowing."
   },
   {
    "slug": "byte-accounting",
    "key": "11426310",
-   "rank": 41,
+   "rank": 42,
    "shortlisted": false,
    "name": "BYTE ACCOUNTING LTD",
    "tradingName": "Byte Accounting",
@@ -4522,7 +4622,7 @@
   {
    "slug": "virtual-finance-team",
    "key": "09996400",
-   "rank": 42,
+   "rank": 43,
    "shortlisted": false,
    "name": "VIRTUAL FINANCE TEAM LIMITED",
    "tradingName": "Virtual Finance Team",
@@ -4535,7 +4635,7 @@
     "LE4 1EB"
    ],
    "district": "LE4",
-   "score": 67.3,
+   "score": 67.4,
    "stability": 0,
    "book": {
     "active": 69,
@@ -4614,7 +4714,7 @@
   {
    "slug": "gilroy-finance-group",
    "key": "07308954",
-   "rank": 43,
+   "rank": 44,
    "shortlisted": false,
    "name": "GILROY FINANCE GROUP LIMITED",
    "tradingName": "Gilroy Finance Group",
@@ -4707,7 +4807,7 @@
   {
    "slug": "conley-ward",
    "key": "conley-ward",
-   "rank": 44,
+   "rank": 45,
    "shortlisted": false,
    "name": "CONLEY WARD",
    "tradingName": "Conley Ward",
@@ -4724,9 +4824,9 @@
    "score": 67,
    "stability": 0,
    "book": {
-    "active": 127,
+    "active": 126,
     "links": {
-     "verified": 85,
+     "verified": 84,
      "named": 1,
      "address": 41
     },
@@ -4744,7 +4844,7 @@
      {
       "key": "non-trading",
       "label": "Holding or dormant",
-      "count": 23,
+      "count": 22,
       "borrowing": 0
      },
      {
@@ -4795,12 +4895,12 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "127 Leicester companies are tied to it on the register: 64 in Capzy’s industries, 12 already borrowing."
+   "headline": "126 Leicester companies are tied to it on the register: 64 in Capzy’s industries, 12 already borrowing."
   },
   {
    "slug": "concept-accountancy-payroll-services",
    "key": "10856108",
-   "rank": 45,
+   "rank": 46,
    "shortlisted": false,
    "name": "CONCEPT ACCOUNTANCY & PAYROLL SERVICES LIMITED",
    "tradingName": "Concept Accountancy & Payroll Services",
@@ -4898,7 +4998,7 @@
   {
    "slug": "desor-consultancy",
    "key": "05796169",
-   "rank": 46,
+   "rank": 47,
    "shortlisted": false,
    "name": "DESOR CONSULTANCY LTD",
    "tradingName": "Desor Consultancy",
@@ -4909,7 +5009,7 @@
     "LE2 1HL"
    ],
    "district": "LE2",
-   "score": 66.6,
+   "score": 66.7,
    "stability": 0,
    "book": {
     "active": 45,
@@ -4994,7 +5094,7 @@
   {
    "slug": "sterlyn",
    "key": "14703318",
-   "rank": 47,
+   "rank": 48,
    "shortlisted": false,
    "name": "STERLYN LIMITED",
    "tradingName": "Sterlyn",
@@ -5008,7 +5108,7 @@
     "LE7 3QG"
    ],
    "district": "LE7",
-   "score": 66.4,
+   "score": 66.5,
    "stability": 0,
    "book": {
     "active": 82,
@@ -5099,7 +5199,7 @@
   {
    "slug": "uk-fd",
    "key": "10551506",
-   "rank": 48,
+   "rank": 49,
    "shortlisted": false,
    "name": "UK FD LTD",
    "tradingName": "UK FD",
@@ -5184,7 +5284,7 @@
   {
    "slug": "power-thompson",
    "key": "power-thompson",
-   "rank": 49,
+   "rank": 50,
    "shortlisted": false,
    "name": "POWER THOMPSON",
    "tradingName": "Power Thompson",
@@ -5284,104 +5384,6 @@
     "label": "Asset finance"
    },
    "headline": "82 Leicester companies are tied to it on the register: 37 in Capzy’s industries, 15 already borrowing."
-  },
-  {
-   "slug": "cheyettes",
-   "key": "cheyettes",
-   "rank": 50,
-   "shortlisted": false,
-   "name": "CHEYETTES LTD",
-   "tradingName": "Cheyettes",
-   "hasCompanyRecord": false,
-   "supervisedBy": [
-    "ACCA"
-   ],
-   "address": [
-    "167 LONDON ROAD",
-    "LE2 1EG"
-   ],
-   "district": "LE2",
-   "score": 63.9,
-   "stability": 0,
-   "book": {
-    "active": 85,
-    "links": {
-     "verified": 34,
-     "named": 0,
-     "address": 51
-    },
-    "fit": 36,
-    "borrowing": 15,
-    "newBusinesses": 10,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 29,
-      "borrowing": 4
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 13,
-      "borrowing": 1
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 10,
-      "borrowing": 3
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 8,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 7,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 7,
-      "borrowing": 3
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 3,
-      "borrowing": 2
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "85 Leicester companies are tied to it on the register: 36 in Capzy’s industries, 15 already borrowing."
   }
  ],
  "setAside": [
@@ -5414,7 +5416,7 @@
   {
    "name": "HAINES WATTS LEICESTER LIMITED",
    "network": "HAINES WATTS",
-   "activeBook": 72,
+   "activeBook": 71,
    "address": [
     "20 ALLANDALE ROAD",
     "STONEYGATE",
@@ -5422,7 +5424,7 @@
    ]
   },
   {
-   "name": "RSM ACCOUNTING LIMITED LEWIS COURT",
+   "name": "RSM UK RESTRUCTURING ADVISORY LLP",
    "network": "RSM",
    "activeBook": 1,
    "address": [
@@ -5847,42 +5849,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 9175,
+    "checked": 9139,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 9175,
+    "checked": 9139,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 9175,
+    "checked": 3994,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 9175,
+    "checked": 81,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Sectors follow SIC codes",
-    "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 9175,
+    "name": "Sectors were carried over",
+    "detail": "The sector shown for every company is the one the model reads from its SIC codes on the snapshot.",
+    "checked": 9139,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Charges match the register",
-    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 9175,
+    "name": "Charges were carried over",
+    "detail": "The outstanding-charge count shown for every company equals the snapshot’s.",
+    "checked": 9139,
     "failures": 0,
     "examples": []
    },
@@ -5895,22 +5897,43 @@
    },
    {
     "name": "Practice records exist",
-    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
-    "checked": 50,
+    "detail": "Every practice with a company record is on the snapshot, active, under the name shown or with the name shown among its former names.",
+    "checked": 47,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Care-of counts agree",
+    "detail": "Where a practice is said to be named in N addresses and its book to count M of them, M is the book’s figure and N covers the names listed.",
+    "checked": 16,
     "failures": 0,
     "examples": []
    },
    {
     "name": "No record overlooked",
-    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "detail": "A practice shown without a company record has a name that does not single out one active company on the snapshot.",
     "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Former names are on the register",
+    "detail": "Where a practice is said to be listed under a name its company used to hold, the snapshot gives that company that former name and that date.",
+    "checked": 1,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Same-name companies are only that",
+    "detail": "A company shown as sharing a practice’s name is active on the snapshot under that name, and the practice is shown with no record of its own.",
+    "checked": 0,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 69,
+    "checked": 72,
     "failures": 0,
     "examples": []
    },

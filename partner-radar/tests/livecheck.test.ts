@@ -1,9 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { compareWithLive, differences, type LiveCompany, type LiveOwner, type LiveRegister } from '@/domain/livecheck';
-import type { PracticeDetail } from '@/domain/published';
+import { compareWithLive, differences, type Compared, type LiveCompany, type LiveOwner, type LiveRegister } from '@/domain/livecheck';
 
-/** Only the parts of a published practice that the comparison reads. */
-function practice(overrides: Partial<Pick<PracticeDetail, 'slug' | 'tradingName' | 'entity' | 'people'>> = {}): PracticeDetail {
+function practice(overrides: Partial<Compared> = {}): Compared {
   return {
     slug: 'harbour',
     tradingName: 'Harbour Accountants',
@@ -13,7 +11,7 @@ function practice(overrides: Partial<Pick<PracticeDetail, 'slug' | 'tradingName'
       { name: 'BROOKS & CO HOLDING LIMITED', entryNumber: '01234567', entryName: 'HARBOUR ACCOUNTANTS LIMITED' },
     ],
     ...overrides,
-  } as unknown as PracticeDetail;
+  };
 }
 
 const company: LiveCompany = { name: 'Harbour Accountants Limited', status: 'active', postcode: 'l1 2ab' };
@@ -55,7 +53,7 @@ describe('comparing a practice with the live register', () => {
     const moved = practice({
       slug: 'quay',
       tradingName: 'Quay & Co',
-      entity: { ...practice().entity, number: '07654321' } as PracticeDetail['entity'],
+      entity: { number: '07654321', name: 'HARBOUR ACCOUNTANTS LIMITED', registeredOffice: ['5 CASTLE STREET', 'LIVERPOOL', 'L1 2AB'] },
       people: [],
     });
     const { summary, bySlug } = await compareWithLive([practice(), moved, practice({ slug: 'partnership', entity: null })], register, '2026-12-28');

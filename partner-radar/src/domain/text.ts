@@ -7,6 +7,10 @@ export function normalise(text: string): string {
     .trim();
 }
 
+/** An ISO date in words, the way the register's own pages write it: "21 January 2026". */
+export const longDate = (iso: string): string =>
+  new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${iso.slice(0, 10)}T00:00:00Z`));
+
 export const tokens = (text: string): string[] => {
   const n = normalise(text);
   return n ? n.split(' ') : [];

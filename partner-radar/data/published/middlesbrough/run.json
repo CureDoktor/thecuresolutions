@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T13:54:21.717Z",
+ "generatedAt": "2026-12-28T15:49:09.878Z",
  "city": {
   "slug": "middlesbrough",
   "name": "Middlesbrough",
@@ -98,15 +98,12 @@
     "postTown": "TRIMDON STATION"
    }
   ],
-  "review": null
+  "review": {
+   "checkedOn": "2026-12-28",
+   "places": 20
+  }
  },
- "liveCheck": {
-  "checkedOn": "2026-12-28",
-  "places": 20,
-  "matched": 17,
-  "noRecord": 3,
-  "differences": []
- },
+ "liveCheck": null,
  "sources": {
   "companies": {
    "snapshotDate": "2026-12-28",
@@ -146,17 +143,18 @@
   },
   "stability": {
    "runs": 400,
-   "wobble": 0.5
+   "wobble": 0.5,
+   "closeCallBelow": 0.75
   }
  },
  "funnel": {
   "areaCompanies": 31371,
   "cityCompanies": 10686,
   "accountancyEntries": 59,
-  "practices": 67,
+  "practices": 66,
   "practicesWithBook": 46,
   "companiesWithVerifiedOwner": 2583,
-  "companiesVerifiedByPractices": 1290
+  "companiesVerifiedByPractices": 1283
  },
  "practices": [
   {
@@ -179,9 +177,9 @@
    "score": 100,
    "stability": 1,
    "book": {
-    "active": 218,
+    "active": 217,
     "links": {
-     "verified": 207,
+     "verified": 206,
      "named": 0,
      "address": 11
     },
@@ -199,7 +197,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 42,
+      "count": 41,
       "borrowing": 3
      },
      {
@@ -268,16 +266,16 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "218 Middlesbrough companies are tied to it on the register: 125 in Capzy’s industries, 22 already borrowing."
+   "headline": "217 Middlesbrough companies are tied to it on the register: 125 in Capzy’s industries, 22 already borrowing."
   },
   {
    "slug": "wasley-chapman",
-   "key": "wasley-chapman",
+   "key": "OC401192",
    "rank": 2,
    "shortlisted": true,
    "name": "WASLEY CHAPMAN LLP",
    "tradingName": "Wasley Chapman",
-   "hasCompanyRecord": false,
+   "hasCompanyRecord": true,
    "supervisedBy": [
     "ICAEW"
    ],
@@ -287,7 +285,7 @@
     "TS2 1RU"
    ],
    "district": "TS2",
-   "score": 90.7,
+   "score": 96.7,
    "stability": 1,
    "book": {
     "active": 139,
@@ -484,105 +482,9 @@
    "headline": "131 Middlesbrough companies are tied to it on the register: 94 in Capzy’s industries, 7 already borrowing."
   },
   {
-   "slug": "apc-accountancy-ne",
-   "key": "11600652",
-   "rank": 4,
-   "shortlisted": true,
-   "name": "APC ACCOUNTANCY (NE) LIMITED",
-   "tradingName": "APC Accountancy (NE)",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "73 GILKES STREET",
-    "TS1 5EH"
-   ],
-   "district": "TS1",
-   "score": 88.4,
-   "stability": 1,
-   "book": {
-    "active": 100,
-    "links": {
-     "verified": 0,
-     "named": 67,
-     "address": 33
-    },
-    "fit": 55,
-    "borrowing": 11,
-    "newBusinesses": 26,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 27,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 21,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 16,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 9,
-      "borrowing": 2
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 9,
-      "borrowing": 5
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 8,
-      "borrowing": 2
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 4,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "100 Middlesbrough companies are tied to it on the register: 55 in Capzy’s industries, 11 already borrowing."
-  },
-  {
    "slug": "leonard-bye",
    "key": "09116823",
-   "rank": 5,
+   "rank": 4,
    "shortlisted": true,
    "name": "LEONARD BYE LIMITED",
    "tradingName": "Leonard BYE",
@@ -680,7 +582,7 @@
   {
    "slug": "beaumont-accountancy-services",
    "key": "beaumont-accountancy-services",
-   "rank": 6,
+   "rank": 5,
    "shortlisted": true,
    "name": "BEAUMONT ACCOUNTANCY SERVICES",
    "tradingName": "Beaumont Accountancy Services",
@@ -795,7 +697,7 @@
   {
    "slug": "kash-shah-accountants-uk",
    "key": "13739334",
-   "rank": 7,
+   "rank": 6,
    "shortlisted": true,
    "name": "KASH SHAH ACCOUNTANTS UK LTD",
    "tradingName": "Kash Shah Accountants UK",
@@ -808,18 +710,18 @@
     "TS1 4QT"
    ],
    "district": "TS1",
-   "score": 86.4,
+   "score": 86.3,
    "stability": 1,
    "book": {
-    "active": 91,
+    "active": 90,
     "links": {
-     "verified": 87,
+     "verified": 86,
      "named": 0,
      "address": 4
     },
     "fit": 65,
     "borrowing": 6,
-    "newBusinesses": 49,
+    "newBusinesses": 48,
     "confidenceLevel": "high",
     "sectors": [
      {
@@ -831,7 +733,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 23,
+      "count": 22,
       "borrowing": 0
      },
      {
@@ -900,12 +802,12 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "91 Middlesbrough companies are tied to it on the register: 65 in Capzy’s industries, 6 already borrowing."
+   "headline": "90 Middlesbrough companies are tied to it on the register: 65 in Capzy’s industries, 6 already borrowing."
   },
   {
    "slug": "chipchase-manners-nominees",
    "key": "04157208",
-   "rank": 8,
+   "rank": 7,
    "shortlisted": true,
    "name": "CHIPCHASE MANNERS NOMINEES LIMITED",
    "tradingName": "Chipchase Manners Nominees",
@@ -1007,7 +909,7 @@
   {
    "slug": "ds-accountancy-services-ne",
    "key": "15309354",
-   "rank": 9,
+   "rank": 8,
    "shortlisted": true,
    "name": "DS ACCOUNTANCY SERVICES NE LIMITED",
    "tradingName": "DS Accountancy Services NE",
@@ -1105,7 +1007,7 @@
   {
    "slug": "chuhan-singh-partnership",
    "key": "06063310",
-   "rank": 10,
+   "rank": 9,
    "shortlisted": true,
    "name": "CHUHAN & SINGH PARTNERSHIP LIMITED",
    "tradingName": "Chuhan & Singh Partnership",
@@ -1215,7 +1117,7 @@
   {
    "slug": "richmond-brooks-2025",
    "key": "16532942",
-   "rank": 11,
+   "rank": 10,
    "shortlisted": true,
    "name": "RICHMOND BROOKS 2025 LTD",
    "tradingName": "Richmond Brooks 2025",
@@ -1323,6 +1225,102 @@
    "headline": "118 Middlesbrough companies are tied to it on the register: 76 in Capzy’s industries, 5 already borrowing."
   },
   {
+   "slug": "apc-accountancy",
+   "key": "apc-accountancy",
+   "rank": 11,
+   "shortlisted": true,
+   "name": "APC ACCOUNTANCY",
+   "tradingName": "APC Accountancy",
+   "hasCompanyRecord": false,
+   "supervisedBy": [],
+   "address": [
+    "73 GILKES STREET",
+    "TS1 5EH"
+   ],
+   "district": "TS1",
+   "score": 74.4,
+   "stability": 1,
+   "book": {
+    "active": 100,
+    "links": {
+     "verified": 0,
+     "named": 67,
+     "address": 33
+    },
+    "fit": 55,
+    "borrowing": 11,
+    "newBusinesses": 26,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 27,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 5
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "100 Middlesbrough companies are tied to it on the register: 55 in Capzy’s industries, 11 already borrowing."
+  },
+  {
    "slug": "swallow-associates-stokesley",
    "key": "07156755",
    "rank": 12,
@@ -1338,17 +1336,17 @@
     "TS9 5AA"
    ],
    "district": "TS9",
-   "score": 72.2,
+   "score": 71.2,
    "stability": 1,
    "book": {
-    "active": 44,
+    "active": 43,
     "links": {
-     "verified": 28,
+     "verified": 27,
      "named": 2,
      "address": 14
     },
     "fit": 18,
-    "borrowing": 10,
+    "borrowing": 9,
     "newBusinesses": 3,
     "confidenceLevel": "high",
     "sectors": [
@@ -1361,8 +1359,8 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 10,
-      "borrowing": 3
+      "count": 9,
+      "borrowing": 2
      },
      {
       "key": "non-trading",
@@ -1418,7 +1416,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "44 Middlesbrough companies are tied to it on the register: 18 in Capzy’s industries, 10 already borrowing."
+   "headline": "43 Middlesbrough companies are tied to it on the register: 18 in Capzy’s industries, 9 already borrowing."
   },
   {
    "slug": "roseberry-finance-accounting",
@@ -2074,7 +2072,7 @@
    ],
    "district": "TS3",
    "score": 49.3,
-   "stability": 0.688,
+   "stability": 0.725,
    "book": {
     "active": 23,
     "links": {
@@ -2153,18 +2151,18 @@
     "TS5 5HE"
    ],
    "district": "TS5",
-   "score": 47.4,
-   "stability": 0.313,
+   "score": 46.7,
+   "stability": 0.275,
    "book": {
-    "active": 20,
+    "active": 19,
     "links": {
-     "verified": 13,
+     "verified": 12,
      "named": 0,
      "address": 7
     },
     "fit": 13,
     "borrowing": 3,
-    "newBusinesses": 6,
+    "newBusinesses": 5,
     "confidenceLevel": "medium",
     "sectors": [
      {
@@ -2176,7 +2174,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 4,
+      "count": 3,
       "borrowing": 0
      },
      {
@@ -2221,7 +2219,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "20 Middlesbrough companies are tied to it on the register: 13 in Capzy’s industries, 3 already borrowing."
+   "headline": "19 Middlesbrough companies are tied to it on the register: 13 in Capzy’s industries, 3 already borrowing."
   },
   {
    "slug": "am-accountants-tax-advisors",
@@ -2489,9 +2487,9 @@
    "score": 31,
    "stability": 0,
    "book": {
-    "active": 6,
+    "active": 5,
     "links": {
-     "verified": 6,
+     "verified": 5,
      "named": 0,
      "address": 0
     },
@@ -2507,15 +2505,15 @@
       "borrowing": 0
      },
      {
-      "key": "other-trading",
-      "label": "Other trading",
+      "key": "professional-services",
+      "label": "Professional services",
       "count": 2,
       "borrowing": 0
      },
      {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 2,
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 1,
       "borrowing": 0
      }
     ]
@@ -2524,7 +2522,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "6 Middlesbrough companies are tied to it on the register: 2 in Capzy’s industries, 0 already borrowing."
+   "headline": "5 Middlesbrough companies are tied to it on the register: 2 in Capzy’s industries, 0 already borrowing."
   },
   {
    "slug": "well-placed",
@@ -2597,9 +2595,9 @@
    "score": 29.6,
    "stability": 0,
    "book": {
-    "active": 8,
+    "active": 6,
     "links": {
-     "verified": 8,
+     "verified": 6,
      "named": 0,
      "address": 0
     },
@@ -2611,7 +2609,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 5,
+      "count": 3,
       "borrowing": 0
      },
      {
@@ -2629,7 +2627,7 @@
     ]
    },
    "leadProduct": null,
-   "headline": "8 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 1 already borrowing."
+   "headline": "6 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 1 already borrowing."
   },
   {
    "slug": "wine-co",
@@ -3274,41 +3272,9 @@
    "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
   },
   {
-   "slug": "fortis-accountancy-services-2",
-   "key": "07811748",
-   "rank": 44,
-   "shortlisted": false,
-   "name": "FORTIS ACCOUNTANCY SERVICES LIMITED",
-   "tradingName": "Fortis Accountancy Services",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "SKIPPERS LANE INDUSTRIAL ESTATE",
-    "TS6 6UT"
-   ],
-   "district": "TS6",
-   "score": 20,
-   "stability": 0,
-   "book": {
-    "active": 0,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 0
-    },
-    "fit": 0,
-    "borrowing": 0,
-    "newBusinesses": 0,
-    "confidenceLevel": "low",
-    "sectors": []
-   },
-   "leadProduct": null,
-   "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
-  },
-  {
    "slug": "horizons-accounting",
    "key": "12842005",
-   "rank": 45,
+   "rank": 44,
    "shortlisted": false,
    "name": "HORIZONS ACCOUNTING LIMITED",
    "tradingName": "Horizons Accounting",
@@ -3353,7 +3319,7 @@
   {
    "slug": "m-willis-accountancy-services",
    "key": "10307008",
-   "rank": 46,
+   "rank": 45,
    "shortlisted": false,
    "name": "M WILLIS ACCOUNTANCY SERVICES LTD.",
    "tradingName": "M Willis Accountancy Services",
@@ -3386,7 +3352,7 @@
   {
    "slug": "neil-walton",
    "key": "04770180",
-   "rank": 47,
+   "rank": 46,
    "shortlisted": false,
    "name": "NEIL WALTON LIMITED",
    "tradingName": "Neil Walton",
@@ -3419,7 +3385,7 @@
   {
    "slug": "outsource-your-finance",
    "key": "06443950",
-   "rank": 48,
+   "rank": 47,
    "shortlisted": false,
    "name": "OUTSOURCE YOUR FINANCE LIMITED",
    "tradingName": "Outsource Your Finance",
@@ -3452,7 +3418,7 @@
   {
    "slug": "peter-solomon-bookkeeping-services",
    "key": "08855886",
-   "rank": 49,
+   "rank": 48,
    "shortlisted": false,
    "name": "PETER SOLOMON BOOKKEEPING SERVICES LTD",
    "tradingName": "Peter Solomon Bookkeeping Services",
@@ -3484,7 +3450,7 @@
   {
    "slug": "simon-norman",
    "key": "07590835",
-   "rank": 50,
+   "rank": 49,
    "shortlisted": false,
    "name": "SIMON NORMAN LIMITED",
    "tradingName": "Simon Norman",
@@ -3513,6 +3479,51 @@
    },
    "leadProduct": null,
    "headline": "0 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "sterling-accountancy-bookeeping",
+   "key": "09659508",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "STERLING ACCOUNTANCY & BOOKEEPING LTD",
+   "tradingName": "Sterling Accountancy & Bookeeping",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "2 RAINTON AVENUE",
+    "TS5 8NJ"
+   ],
+   "district": "TS5",
+   "score": 20,
+   "stability": 0,
+   "book": {
+    "active": 2,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 0,
+    "borrowing": 0,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": null,
+   "headline": "2 Middlesbrough companies are tied to it on the register: 0 in Capzy’s industries, 0 already borrowing."
   }
  ],
  "setAside": [],
@@ -3891,42 +3902,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 2217,
+    "checked": 2212,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 2217,
+    "checked": 2212,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 2217,
+    "checked": 1261,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 2217,
+    "checked": 227,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Sectors follow SIC codes",
-    "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 2217,
+    "name": "Sectors were carried over",
+    "detail": "The sector shown for every company is the one the model reads from its SIC codes on the snapshot.",
+    "checked": 2212,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Charges match the register",
-    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 2217,
+    "name": "Charges were carried over",
+    "detail": "The outstanding-charge count shown for every company equals the snapshot’s.",
+    "checked": 2212,
     "failures": 0,
     "examples": []
    },
@@ -3939,22 +3950,43 @@
    },
    {
     "name": "Practice records exist",
-    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
-    "checked": 50,
+    "detail": "Every practice with a company record is on the snapshot, active, under the name shown or with the name shown among its former names.",
+    "checked": 46,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Care-of counts agree",
+    "detail": "Where a practice is said to be named in N addresses and its book to count M of them, M is the book’s figure and N covers the names listed.",
+    "checked": 9,
     "failures": 0,
     "examples": []
    },
    {
     "name": "No record overlooked",
-    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "detail": "A practice shown without a company record has a name that does not single out one active company on the snapshot.",
     "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Former names are on the register",
+    "detail": "Where a practice is said to be listed under a name its company used to hold, the snapshot gives that company that former name and that date.",
+    "checked": 1,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Same-name companies are only that",
+    "detail": "A company shown as sharing a practice’s name is active on the snapshot under that name, and the practice is shown with no record of its own.",
+    "checked": 1,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 58,
+    "checked": 59,
     "failures": 0,
     "examples": []
    },

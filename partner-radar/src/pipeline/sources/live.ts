@@ -1,4 +1,17 @@
+import { z } from 'zod';
 import type { LiveCompany, LiveOwner, LiveRegister } from '@/domain/livecheck';
+
+// What is read of the API's answers. A field that is missing or of another type is treated as absent, never guessed.
+const text = z.string().optional().catch(undefined);
+const companyProfile = z.object({
+  company_name: text,
+  company_status: text,
+  registered_office_address: z.object({ postal_code: text }).optional().catch(undefined),
+});
+const ownersPage = z.object({
+  items: z.array(z.object({ name: text, ceased_on: z.unknown().optional(), ceased: z.unknown().optional() })).default([]),
+  total_results: z.number().default(0).catch(0),
+});
 
 const API = process.env.RADAR_CH_API ?? 'https://api.company-information.service.gov.uk';
 const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -29,33 +42,24 @@ export function liveRegister(key: string): LiveRegister {
 
   return {
     async company(number): Promise<LiveCompany | null> {
-      const raw = (await get(`/company/${encodeURIComponent(number)}`)) as {
-        company_name?: unknown;
-        company_status?: unknown;
-        registered_office_address?: { postal_code?: unknown };
-      } | null;
-      if (!raw) return null;
-      if (typeof raw.company_name !== 'string') throw new Error(`Companies House sent no name for company ${number}.`);
-      const postcode = raw.registered_office_address?.postal_code;
-      return {
-        name: raw.company_name,
-        status: typeof raw.company_status === 'string' ? raw.company_status : 'unknown',
-        postcode: typeof postcode === 'string' ? postcode : null,
-      };
+      const answer = await get(`/company/${encodeURIComponent(number)}`);
+      if (answer === null) return null;
+      const raw = companyProfile.safeParse(answer).data;
+      if (!raw?.company_name) throw new Error(`Companies House sent no name for company ${number}.`);
+      return { name: raw.company_name, status: raw.company_status ?? 'unknown', postcode: raw.registered_office_address?.postal_code ?? null };
     },
 
     async owners(number): Promise<LiveOwner[] | null> {
       const owners: LiveOwner[] = [];
       for (let start = 0; ; start += 100) {
-        const raw = (await get(`/company/${encodeURIComponent(number)}/persons-with-significant-control?items_per_page=100&start_index=${start}`)) as {
-          items?: { name?: unknown; ceased_on?: unknown; ceased?: unknown }[];
-          total_results?: unknown;
-        } | null;
+        const answer = await get(`/company/${encodeURIComponent(number)}/persons-with-significant-control?items_per_page=100&start_index=${start}`);
         // A company with no owners on file answers 404 here; so does one that does not exist. Either way, nobody is named.
-        if (!raw) return start === 0 ? [] : owners;
-        const items = raw.items ?? [];
-        for (const item of items) if (typeof item.name === 'string') owners.push({ name: item.name, ceased: Boolean(item.ceased_on) || item.ceased === true });
-        if (items.length < 100 || owners.length >= Number(raw.total_results ?? 0)) return owners;
+        if (answer === null) return start === 0 ? [] : owners;
+        const page = ownersPage.safeParse(answer);
+        if (!page.success) throw new Error(`Companies House sent owners for company ${number} in a form that could not be read.`);
+        const { items, total_results: total } = page.data;
+        for (const item of items) if (item.name) owners.push({ name: item.name, ceased: Boolean(item.ceased_on) || item.ceased === true });
+        if (items.length < 100 || owners.length >= total) return owners;
       }
     },
   };

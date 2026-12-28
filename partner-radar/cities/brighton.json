@@ -2,5 +2,6 @@
   "slug": "brighton",
   "name": "Brighton",
   "postTown": "BRIGHTON",
-  "postcodeAreas": ["BN"]
+  "postcodeAreas": ["BN"],
+  "review": { "snapshot": "2026-12-28", "checkedOn": "2026-12-28", "places": 20 }
 }

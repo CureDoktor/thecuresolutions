@@ -1,9 +1,9 @@
-import { INDUSTRIES, type IndustryKey, type ProductKey } from '@/config/capzy';
-import { MODEL } from '@/config/model';
+import type { IndustryKey, ProductKey } from '@/config/capzy';
+import { MODEL, type Model } from '@/config/model';
 import { median } from './attribution';
 import { isActive, yearsBetween, type Company } from './company';
 import type { AttributionLevel, Practice } from './practices';
-import { isCapzyIndustry, sectorOf, type Sector } from './sectors';
+import { industryOf, isCapzyIndustry, sectorOf, type Sector } from './sectors';
 
 /** One company in a practice's book, with how it got there. */
 export interface BookEntry {
@@ -53,9 +53,7 @@ export interface Footprint {
   confidenceLevel: AttributionLevel;
 }
 
-const industryByKey = new Map(INDUSTRIES.map((i) => [i.key, i]));
-
-export function buildFootprint(practice: Practice, asOf: string, model = MODEL): Footprint {
+export function buildFootprint(practice: Practice, asOf: string, model: Model = MODEL): Footprint {
   // Added strongest link first, so a company keeps the best evidence for it.
   const byNumber = new Map<string, BookEntry>();
   const add = (company: Company, link: BookLink, weight: number) => {
@@ -91,7 +89,7 @@ export function buildFootprint(practice: Practice, asOf: string, model = MODEL):
   const productCounts = new Map<ProductKey, { count: number; industries: Map<IndustryKey, number> }>();
   for (const e of active) {
     if (!isCapzyIndustry(e.sector)) continue;
-    const product = industryByKey.get(e.sector)?.leadProduct;
+    const product = industryOf(e.sector)?.leadProduct;
     if (!product) continue;
     const p = productCounts.get(product) ?? { count: 0, industries: new Map<IndustryKey, number>() };
     p.count++;
@@ -125,6 +123,11 @@ export function buildFootprint(practice: Practice, asOf: string, model = MODEL):
       .sort((a, b) => b.count - a.count || a.product.localeCompare(b.product)),
     medianAgeYears: median(ages),
     confidence,
-    confidenceLevel: confidence >= 0.95 ? 'high' : confidence >= 0.7 ? 'medium' : 'low',
+    confidenceLevel: levelOf(confidence, model.confidence),
   };
+}
+
+function levelOf(confidence: number, bands: Model['confidence']): AttributionLevel {
+  if (confidence >= bands.high) return 'high';
+  return confidence >= bands.medium ? 'medium' : 'low';
 }

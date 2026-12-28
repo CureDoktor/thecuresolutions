@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T11:38:49.808Z",
+ "generatedAt": "2026-12-28T15:43:30.124Z",
  "city": {
   "slug": "edinburgh",
   "name": "Edinburgh",
@@ -167,6 +167,7 @@
    "places": 5
   }
  },
+ "liveCheck": null,
  "sources": {
   "companies": {
    "snapshotDate": "2026-12-28",
@@ -206,17 +207,18 @@
   },
   "stability": {
    "runs": 400,
-   "wobble": 0.5
+   "wobble": 0.5,
+   "closeCallBelow": 0.75
   }
  },
  "funnel": {
   "areaCompanies": 80765,
   "cityCompanies": 62941,
   "accountancyEntries": 354,
-  "practices": 371,
-  "practicesWithBook": 178,
+  "practices": 368,
+  "practicesWithBook": 176,
   "companiesWithVerifiedOwner": 5390,
-  "companiesVerifiedByPractices": 2118
+  "companiesVerifiedByPractices": 2080
  },
  "practices": [
   {
@@ -460,17 +462,17 @@
     "EH9 1JT"
    ],
    "district": "EH9",
-   "score": 94.1,
+   "score": 93.8,
    "stability": 1,
    "book": {
-    "active": 183,
+    "active": 182,
     "links": {
-     "verified": 100,
+     "verified": 99,
      "named": 0,
      "address": 83
     },
     "fit": 121,
-    "borrowing": 25,
+    "borrowing": 24,
     "newBusinesses": 32,
     "confidenceLevel": "high",
     "sectors": [
@@ -489,8 +491,8 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 17,
-      "borrowing": 1
+      "count": 16,
+      "borrowing": 0
      },
      {
       "key": "retail",
@@ -552,7 +554,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "183 Edinburgh companies are tied to it on the register: 121 in Capzy’s industries, 25 already borrowing."
+   "headline": "182 Edinburgh companies are tied to it on the register: 121 in Capzy’s industries, 24 already borrowing."
   },
   {
    "slug": "mcfadden-associates",
@@ -796,9 +798,9 @@
    "score": 88.7,
    "stability": 1,
    "book": {
-    "active": 174,
+    "active": 173,
     "links": {
-     "verified": 174,
+     "verified": 173,
      "named": 0,
      "address": 0
     },
@@ -828,7 +830,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 20,
+      "count": 19,
       "borrowing": 0
      },
      {
@@ -879,109 +881,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "174 Edinburgh companies are tied to it on the register: 122 in Capzy’s industries, 10 already borrowing."
-  },
-  {
-   "slug": "tan-business-solutions",
-   "key": "SC432845",
-   "rank": 7,
-   "shortlisted": true,
-   "name": "TAN BUSINESS SOLUTIONS LIMITED",
-   "tradingName": "TAN Business Solutions",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "BLOCK B, UNIT 1, FIRST FLOOR",
-    "KITTLE YARDS",
-    "EH9 1PJ"
-   ],
-   "district": "EH9",
-   "score": 86.9,
-   "stability": 1,
-   "book": {
-    "active": 105,
-    "links": {
-     "verified": 105,
-     "named": 0,
-     "address": 0
-    },
-    "fit": 67,
-    "borrowing": 16,
-    "newBusinesses": 34,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 49,
-      "borrowing": 3
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 16,
-      "borrowing": 9
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 15,
-      "borrowing": 3
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 7,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 5,
-      "borrowing": 1
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 2,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "105 Edinburgh companies are tied to it on the register: 67 in Capzy’s industries, 16 already borrowing."
+   "headline": "173 Edinburgh companies are tied to it on the register: 122 in Capzy’s industries, 10 already borrowing."
   },
   {
    "slug": "eq-accountants",
    "key": "15068195",
-   "rank": 8,
+   "rank": 7,
    "shortlisted": true,
    "name": "EQ ACCOUNTANTS LIMITED",
    "tradingName": "EQ Accountants",
@@ -994,16 +899,16 @@
     "EH2 4HQ"
    ],
    "district": "EH2",
-   "score": 86.9,
+   "score": 87,
    "stability": 1,
    "book": {
-    "active": 212,
+    "active": 213,
     "links": {
      "verified": 69,
-     "named": 0,
+     "named": 1,
      "address": 143
     },
-    "fit": 69,
+    "fit": 70,
     "borrowing": 59,
     "newBusinesses": 19,
     "confidenceLevel": "high",
@@ -1023,7 +928,7 @@
      {
       "key": "professional-services",
       "label": "Professional services",
-      "count": 25,
+      "count": 26,
       "borrowing": 3
      },
      {
@@ -1092,7 +997,104 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "212 Edinburgh companies are tied to it on the register: 69 in Capzy’s industries, 59 already borrowing."
+   "headline": "213 Edinburgh companies are tied to it on the register: 70 in Capzy’s industries, 59 already borrowing."
+  },
+  {
+   "slug": "tan-business-solutions",
+   "key": "SC432845",
+   "rank": 8,
+   "shortlisted": true,
+   "name": "TAN BUSINESS SOLUTIONS LIMITED",
+   "tradingName": "TAN Business Solutions",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "BLOCK B, UNIT 1, FIRST FLOOR",
+    "KITTLE YARDS",
+    "EH9 1PJ"
+   ],
+   "district": "EH9",
+   "score": 86.8,
+   "stability": 1,
+   "book": {
+    "active": 102,
+    "links": {
+     "verified": 102,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 67,
+    "borrowing": 16,
+    "newBusinesses": 33,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 49,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 9
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 12,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "102 Edinburgh companies are tied to it on the register: 67 in Capzy’s industries, 16 already borrowing."
   },
   {
    "slug": "philip-bald-accountancy",
@@ -1229,9 +1231,9 @@
    "score": 86.6,
    "stability": 1,
    "book": {
-    "active": 192,
+    "active": 187,
     "links": {
-     "verified": 109,
+     "verified": 104,
      "named": 0,
      "address": 83
     },
@@ -1243,7 +1245,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 55,
+      "count": 50,
       "borrowing": 10
      },
      {
@@ -1318,7 +1320,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "192 Edinburgh companies are tied to it on the register: 67 in Capzy’s industries, 48 already borrowing."
+   "headline": "187 Edinburgh companies are tied to it on the register: 67 in Capzy’s industries, 48 already borrowing."
   },
   {
    "slug": "zen-consultants-scotland",
@@ -1452,11 +1454,11 @@
    "score": 85.1,
    "stability": 1,
    "book": {
-    "active": 175,
+    "active": 176,
     "links": {
      "verified": 0,
      "named": 0,
-     "address": 175
+     "address": 176
     },
     "fit": 52,
     "borrowing": 38,
@@ -1472,7 +1474,7 @@
      {
       "key": "non-trading",
       "label": "Holding or dormant",
-      "count": 25,
+      "count": 26,
       "borrowing": 5
      },
      {
@@ -1535,7 +1537,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "175 Edinburgh companies are tied to it on the register: 52 in Capzy’s industries, 38 already borrowing."
+   "headline": "176 Edinburgh companies are tied to it on the register: 52 in Capzy’s industries, 38 already borrowing."
   },
   {
    "slug": "henderson-kildavaig",
@@ -1936,99 +1938,9 @@
    "headline": "96 Edinburgh companies are tied to it on the register: 35 in Capzy’s industries, 19 already borrowing."
   },
   {
-   "slug": "thomson-cooper-accountants",
-   "key": "SC434179",
-   "rank": 17,
-   "shortlisted": true,
-   "name": "THOMSON COOPER ACCOUNTANTS LIMITED",
-   "tradingName": "Thomson Cooper Accountants",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "22 STAFFORD STREET",
-    "EH3 7BD"
-   ],
-   "district": "EH3",
-   "score": 79,
-   "stability": 0.988,
-   "book": {
-    "active": 91,
-    "links": {
-     "verified": 0,
-     "named": 2,
-     "address": 89
-    },
-    "fit": 47,
-    "borrowing": 15,
-    "newBusinesses": 9,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 27,
-      "borrowing": 2
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 17,
-      "borrowing": 6
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 15,
-      "borrowing": 3
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 12,
-      "borrowing": 2
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 12,
-      "borrowing": 2
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "91 Edinburgh companies are tied to it on the register: 47 in Capzy’s industries, 15 already borrowing."
-  },
-  {
    "slug": "steedman-company",
    "key": "SC308700",
-   "rank": 18,
+   "rank": 17,
    "shortlisted": true,
    "name": "STEEDMAN & COMPANY LIMITED",
    "tradingName": "Steedman & Company",
@@ -2042,7 +1954,7 @@
    ],
    "district": "EH2",
    "score": 77.5,
-   "stability": 0.943,
+   "stability": 0.998,
    "book": {
     "active": 101,
     "links": {
@@ -2132,7 +2044,7 @@
   {
    "slug": "james-fraser-co-edinburgh",
    "key": "SC436074",
-   "rank": 19,
+   "rank": 18,
    "shortlisted": true,
    "name": "JAMES FRASER & CO. (EDINBURGH) LTD",
    "tradingName": "James Fraser & Co. (Edinburgh)",
@@ -2146,7 +2058,7 @@
    ],
    "district": "EH3",
    "score": 77.5,
-   "stability": 0.777,
+   "stability": 0.935,
    "book": {
     "active": 89,
     "links": {
@@ -2218,7 +2130,7 @@
   {
    "slug": "j-s-accounting-services",
    "key": "SC349734",
-   "rank": 20,
+   "rank": 19,
    "shortlisted": true,
    "name": "J S ACCOUNTING SERVICES LIMITED",
    "tradingName": "J S Accounting Services",
@@ -2232,7 +2144,7 @@
    ],
    "district": "EH10",
    "score": 77.4,
-   "stability": 0.98,
+   "stability": 1,
    "book": {
     "active": 91,
     "links": {
@@ -2316,8 +2228,8 @@
   {
    "slug": "helen-lowe",
    "key": "SC475114",
-   "rank": 21,
-   "shortlisted": false,
+   "rank": 20,
+   "shortlisted": true,
    "name": "HELEN LOWE LIMITED",
    "tradingName": "Helen Lowe",
    "hasCompanyRecord": true,
@@ -2328,7 +2240,7 @@
    ],
    "district": "EH9",
    "score": 76.3,
-   "stability": 0.253,
+   "stability": 0.777,
    "book": {
     "active": 96,
     "links": {
@@ -2424,7 +2336,7 @@
   {
    "slug": "customer-support-department",
    "key": "SC533994",
-   "rank": 22,
+   "rank": 21,
    "shortlisted": false,
    "name": "CUSTOMER SUPPORT DEPARTMENT LTD",
    "tradingName": "Customer Support Department",
@@ -2436,7 +2348,7 @@
    ],
    "district": "EH3",
    "score": 75.5,
-   "stability": 0.06,
+   "stability": 0.29,
    "book": {
     "active": 77,
     "links": {
@@ -2514,7 +2426,7 @@
   {
    "slug": "neil-nisbet-co",
    "key": "SC506871",
-   "rank": 23,
+   "rank": 22,
    "shortlisted": false,
    "name": "NEIL NISBET & CO LIMITED",
    "tradingName": "Neil Nisbet & Co",
@@ -2530,9 +2442,9 @@
    "score": 72.4,
    "stability": 0,
    "book": {
-    "active": 58,
+    "active": 57,
     "links": {
-     "verified": 31,
+     "verified": 30,
      "named": 24,
      "address": 3
     },
@@ -2550,7 +2462,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 11,
+      "count": 10,
       "borrowing": 1
      },
      {
@@ -2607,12 +2519,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "58 Edinburgh companies are tied to it on the register: 37 in Capzy’s industries, 8 already borrowing."
+   "headline": "57 Edinburgh companies are tied to it on the register: 37 in Capzy’s industries, 8 already borrowing."
   },
   {
    "slug": "s-w-partners-scotland",
    "key": "SC652172",
-   "rank": 24,
+   "rank": 23,
    "shortlisted": false,
    "name": "S&W PARTNERS (SCOTLAND) LIMITED",
    "tradingName": "S&W Partners (Scotland)",
@@ -2721,7 +2633,7 @@
   {
    "slug": "business-support-department",
    "key": "SC370101",
-   "rank": 25,
+   "rank": 24,
    "shortlisted": false,
    "name": "BUSINESS SUPPORT DEPARTMENT LIMITED",
    "tradingName": "Business Support Department",
@@ -2807,7 +2719,7 @@
   {
    "slug": "property-accounts",
    "key": "10945218",
-   "rank": 26,
+   "rank": 25,
    "shortlisted": false,
    "name": "PROPERTY ACCOUNTS LIMITED",
    "tradingName": "Property Accounts",
@@ -2909,7 +2821,7 @@
   {
    "slug": "mitchell-edwards",
    "key": "SC338635",
-   "rank": 27,
+   "rank": 26,
    "shortlisted": false,
    "name": "MITCHELL EDWARDS LTD",
    "tradingName": "Mitchell Edwards",
@@ -3019,7 +2931,7 @@
   {
    "slug": "black-co-corporate",
    "key": "SC420191",
-   "rank": 28,
+   "rank": 27,
    "shortlisted": false,
    "name": "BLACK & CO CORPORATE LTD.",
    "tradingName": "Black & Co Corporate",
@@ -3033,9 +2945,9 @@
    "score": 67.2,
    "stability": 0,
    "book": {
-    "active": 55,
+    "active": 54,
     "links": {
-     "verified": 42,
+     "verified": 41,
      "named": 0,
      "address": 13
     },
@@ -3047,7 +2959,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 12,
+      "count": 11,
       "borrowing": 0
      },
      {
@@ -3110,12 +3022,12 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "55 Edinburgh companies are tied to it on the register: 34 in Capzy’s industries, 4 already borrowing."
+   "headline": "54 Edinburgh companies are tied to it on the register: 34 in Capzy’s industries, 4 already borrowing."
   },
   {
    "slug": "h-baker-accountant",
    "key": "SC747136",
-   "rank": 29,
+   "rank": 28,
    "shortlisted": false,
    "name": "H BAKER ACCOUNTANT LIMITED",
    "tradingName": "H Baker Accountant",
@@ -3225,7 +3137,7 @@
   {
    "slug": "tax-assistant",
    "key": "SC584794",
-   "rank": 30,
+   "rank": 29,
    "shortlisted": false,
    "name": "TAX ASSISTANT LIMITED",
    "tradingName": "Tax Assistant",
@@ -3239,9 +3151,9 @@
    "score": 65.9,
    "stability": 0,
    "book": {
-    "active": 45,
+    "active": 44,
     "links": {
-     "verified": 45,
+     "verified": 44,
      "named": 0,
      "address": 0
     },
@@ -3263,15 +3175,15 @@
       "borrowing": 0
      },
      {
-      "key": "other-trading",
-      "label": "Other trading",
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
       "count": 5,
       "borrowing": 0
      },
      {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 5,
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
       "borrowing": 0
      },
      {
@@ -3298,12 +3210,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "45 Edinburgh companies are tied to it on the register: 29 in Capzy’s industries, 2 already borrowing."
+   "headline": "44 Edinburgh companies are tied to it on the register: 29 in Capzy’s industries, 2 already borrowing."
   },
   {
    "slug": "accountancy-scotland",
    "key": "SC458162",
-   "rank": 31,
+   "rank": 30,
    "shortlisted": false,
    "name": "ACCOUNTANCY SCOTLAND LIMITED",
    "tradingName": "Accountancy Scotland",
@@ -3392,6 +3304,96 @@
     "label": "Asset finance"
    },
    "headline": "40 Edinburgh companies are tied to it on the register: 19 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "thomson-cooper-accountants",
+   "key": "thomson-cooper-accountants",
+   "rank": 31,
+   "shortlisted": false,
+   "name": "THOMSON COOPER ACCOUNTANTS",
+   "tradingName": "Thomson Cooper Accountants",
+   "hasCompanyRecord": false,
+   "supervisedBy": [],
+   "address": [
+    "22 STAFFORD STREET",
+    "EH3 7BD"
+   ],
+   "district": "EH3",
+   "score": 65,
+   "stability": 0,
+   "book": {
+    "active": 91,
+    "links": {
+     "verified": 0,
+     "named": 2,
+     "address": 89
+    },
+    "fit": 47,
+    "borrowing": 15,
+    "newBusinesses": 9,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 27,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 17,
+      "borrowing": 6
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 15,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "91 Edinburgh companies are tied to it on the register: 47 in Capzy’s industries, 15 already borrowing."
   },
   {
    "slug": "one-accounting",
@@ -3756,9 +3758,102 @@
    "headline": "36 Edinburgh companies are tied to it on the register: 12 in Capzy’s industries, 11 already borrowing."
   },
   {
+   "slug": "wbg-services",
+   "key": "SO301911",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "WBG SERVICES LLP",
+   "tradingName": "WBG Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "1/1 BEARFORD HOUSE",
+    "39 HANOVER STREET",
+    "EH2 2PJ"
+   ],
+   "district": "EH2",
+   "score": 58.8,
+   "stability": 0,
+   "book": {
+    "active": 38,
+    "links": {
+     "verified": 15,
+     "named": 0,
+     "address": 23
+    },
+    "fit": 21,
+    "borrowing": 7,
+    "newBusinesses": 0,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "38 Edinburgh companies are tied to it on the register: 21 in Capzy’s industries, 7 already borrowing."
+  },
+  {
    "slug": "greaves-west-ayre",
    "key": "greaves-west-ayre",
-   "rank": 36,
+   "rank": 37,
    "shortlisted": false,
    "name": "GREAVES WEST & AYRE",
    "tradingName": "Greaves West & Ayre",
@@ -3838,7 +3933,7 @@
   {
    "slug": "eurotradezone",
    "key": "SC386717",
-   "rank": 37,
+   "rank": 38,
    "shortlisted": false,
    "name": "EUROTRADEZONE LTD",
    "tradingName": "Eurotradezone",
@@ -3852,9 +3947,9 @@
    "score": 56,
    "stability": 0,
    "book": {
-    "active": 28,
+    "active": 27,
     "links": {
-     "verified": 19,
+     "verified": 18,
      "named": 0,
      "address": 9
     },
@@ -3866,7 +3961,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 10,
+      "count": 9,
       "borrowing": 0
      },
      {
@@ -3917,12 +4012,12 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "28 Edinburgh companies are tied to it on the register: 10 in Capzy’s industries, 3 already borrowing."
+   "headline": "27 Edinburgh companies are tied to it on the register: 10 in Capzy’s industries, 3 already borrowing."
   },
   {
    "slug": "new-time-associates",
    "key": "SC710839",
-   "rank": 38,
+   "rank": 39,
    "shortlisted": false,
    "name": "NEW TIME ASSOCIATES LTD",
    "tradingName": "New Time Associates",
@@ -4020,7 +4115,7 @@
   {
    "slug": "david-marshall-associates",
    "key": "david-marshall-associates",
-   "rank": 39,
+   "rank": 40,
    "shortlisted": false,
    "name": "DAVID MARSHALL ASSOCIATES",
    "tradingName": "David Marshall Associates",
@@ -4125,7 +4220,7 @@
   {
    "slug": "frmwork",
    "key": "SC604028",
-   "rank": 40,
+   "rank": 41,
    "shortlisted": false,
    "name": "FRMWORK LTD",
    "tradingName": "Frmwork",
@@ -4211,7 +4306,7 @@
   {
    "slug": "mclaughlin-crolla",
    "key": "SO302329",
-   "rank": 41,
+   "rank": 42,
    "shortlisted": false,
    "name": "MCLAUGHLIN CROLLA LLP",
    "tradingName": "McLaughlin Crolla",
@@ -4295,99 +4390,6 @@
    "headline": "28 Edinburgh companies are tied to it on the register: 6 in Capzy’s industries, 7 already borrowing."
   },
   {
-   "slug": "wbg-services",
-   "key": "wbg-services",
-   "rank": 42,
-   "shortlisted": false,
-   "name": "WBG SERVICES LLP",
-   "tradingName": "WBG Services",
-   "hasCompanyRecord": false,
-   "supervisedBy": [
-    "ICAS"
-   ],
-   "address": [
-    "1/1 BEARFORD HOUSE",
-    "39 HANOVER STREET",
-    "EH2 2PJ"
-   ],
-   "district": "EH2",
-   "score": 52.8,
-   "stability": 0,
-   "book": {
-    "active": 39,
-    "links": {
-     "verified": 16,
-     "named": 0,
-     "address": 23
-    },
-    "fit": 21,
-    "borrowing": 7,
-    "newBusinesses": 0,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 10,
-      "borrowing": 3
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 6,
-      "borrowing": 2
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 5,
-      "borrowing": 1
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "39 Edinburgh companies are tied to it on the register: 21 in Capzy’s industries, 7 already borrowing."
-  },
-  {
    "slug": "fby",
    "key": "SC784793",
    "rank": 43,
@@ -4466,72 +4468,9 @@
    "headline": "19 Edinburgh companies are tied to it on the register: 9 in Capzy’s industries, 5 already borrowing."
   },
   {
-   "slug": "vistra",
-   "key": "00865285",
-   "rank": 44,
-   "shortlisted": false,
-   "name": "VISTRA LIMITED",
-   "tradingName": "Vistra",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [],
-   "district": null,
-   "score": 50.9,
-   "stability": 0,
-   "book": {
-    "active": 18,
-    "links": {
-     "verified": 18,
-     "named": 0,
-     "address": 0
-    },
-    "fit": 5,
-    "borrowing": 3,
-    "newBusinesses": 5,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 7,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 5,
-      "borrowing": 3
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "18 Edinburgh companies are tied to it on the register: 5 in Capzy’s industries, 3 already borrowing."
-  },
-  {
    "slug": "glass-accountancy",
    "key": "SC574489",
-   "rank": 45,
+   "rank": 44,
    "shortlisted": false,
    "name": "GLASS ACCOUNTANCY LIMITED",
    "tradingName": "Glass Accountancy",
@@ -4617,7 +4556,7 @@
   {
    "slug": "sutherland-black-scotland",
    "key": "SC386109",
-   "rank": 46,
+   "rank": 45,
    "shortlisted": false,
    "name": "SUTHERLAND BLACK (SCOTLAND) LTD",
    "tradingName": "Sutherland Black (Scotland)",
@@ -4697,7 +4636,7 @@
   {
    "slug": "accounting-solutions-uk",
    "key": "08030028",
-   "rank": 47,
+   "rank": 46,
    "shortlisted": false,
    "name": "ACCOUNTING SOLUTIONS (UK) LIMITED",
    "tradingName": "Accounting Solutions (UK)",
@@ -4772,7 +4711,7 @@
   {
    "slug": "braceys-accountants-edinburgh",
    "key": "SC592666",
-   "rank": 48,
+   "rank": 47,
    "shortlisted": false,
    "name": "BRACEY'S ACCOUNTANTS (EDINBURGH) LIMITED",
    "tradingName": "Bracey's Accountants (Edinburgh)",
@@ -4846,7 +4785,7 @@
   {
    "slug": "crichton-mackie-accounting-services",
    "key": "SC645074",
-   "rank": 49,
+   "rank": 48,
    "shortlisted": false,
    "name": "CRICHTON MACKIE ACCOUNTING SERVICES LIMITED",
    "tradingName": "Crichton Mackie Accounting Services",
@@ -4917,12 +4856,12 @@
   },
   {
    "slug": "jrw-hogg-thorburn",
-   "key": "jrw-hogg-thorburn",
-   "rank": 50,
+   "key": "SO307858",
+   "rank": 49,
    "shortlisted": false,
    "name": "JRW HOGG & THORBURN LLP",
    "tradingName": "JRW Hogg & Thorburn",
-   "hasCompanyRecord": false,
+   "hasCompanyRecord": true,
    "supervisedBy": [
     "ICAS"
    ],
@@ -5000,6 +4939,86 @@
     "label": "Business loans"
    },
    "headline": "45 Edinburgh companies are tied to it on the register: 14 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "lwj-accounting",
+   "key": "SC309170",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "LWJ ACCOUNTING LIMITED",
+   "tradingName": "LWJ Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "16 FORTH STREET",
+    "EH1 3LH"
+   ],
+   "district": "EH1",
+   "score": 46.5,
+   "stability": 0,
+   "book": {
+    "active": 18,
+    "links": {
+     "verified": 2,
+     "named": 2,
+     "address": 14
+    },
+    "fit": 8,
+    "borrowing": 2,
+    "newBusinesses": 2,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "18 Edinburgh companies are tied to it on the register: 8 in Capzy’s industries, 2 already borrowing."
   }
  ],
  "setAside": [
@@ -5414,6 +5433,15 @@
    "reason": "mostly-elsewhere"
   },
   {
+   "provider": "VISTRA (UK) LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 18,
+   "companiesNationally": 1353,
+   "reason": "not-accountancy"
+  },
+  {
    "provider": "HARIS & CO (UK) LTD.",
    "supervisoryBodies": [
     "Association of Chartered Certified Accountants (ACCA)"
@@ -5556,15 +5584,6 @@
    "companiesInCity": 11,
    "companiesNationally": 2019,
    "reason": "mostly-elsewhere"
-  },
-  {
-   "provider": "J K BUSINESS SERVICES LIMITED",
-   "supervisoryBodies": [
-    "Institute of Certified Bookkeepers (ICB)"
-   ],
-   "companiesInCity": 11,
-   "companiesNationally": 210,
-   "reason": "mostly-elsewhere"
   }
  ],
  "audit": {
@@ -5573,42 +5592,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 4368,
+    "checked": 4355,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 4368,
+    "checked": 4355,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 4368,
+    "checked": 1710,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 4368,
+    "checked": 130,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Sectors follow SIC codes",
-    "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 4368,
+    "name": "Sectors were carried over",
+    "detail": "The sector shown for every company is the one the model reads from its SIC codes on the snapshot.",
+    "checked": 4355,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Charges match the register",
-    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 4368,
+    "name": "Charges were carried over",
+    "detail": "The outstanding-charge count shown for every company equals the snapshot’s.",
+    "checked": 4355,
     "failures": 0,
     "examples": []
    },
@@ -5621,15 +5640,36 @@
    },
    {
     "name": "Practice records exist",
-    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
-    "checked": 50,
+    "detail": "Every practice with a company record is on the snapshot, active, under the name shown or with the name shown among its former names.",
+    "checked": 47,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Care-of counts agree",
+    "detail": "Where a practice is said to be named in N addresses and its book to count M of them, M is the book’s figure and N covers the names listed.",
+    "checked": 19,
     "failures": 0,
     "examples": []
    },
    {
     "name": "No record overlooked",
-    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "detail": "A practice shown without a company record has a name that does not single out one active company on the snapshot.",
     "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Former names are on the register",
+    "detail": "Where a practice is said to be listed under a name its company used to hold, the snapshot gives that company that former name and that date.",
+    "checked": 0,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Same-name companies are only that",
+    "detail": "A company shown as sharing a practice’s name is active on the snapshot under that name, and the practice is shown with no record of its own.",
+    "checked": 1,
     "failures": 0,
     "examples": []
    },

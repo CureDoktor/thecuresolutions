@@ -64,17 +64,65 @@ export const MODEL = {
     houseStyleLiftOverCity: 0.15,
     /** This many distinct suites or units registered inside a building marks it as multi-tenant. */
     multiTenantUnits: 3,
-    /** Mostly new, mostly never-filed companies: a formation or virtual-office address. */
+    /** Mostly new, mostly never-filed companies: a formation or virtual-office address. From this many active companies up. */
     formationMedianAgeYears: 3,
     formationUnfiledShare: 0.4,
+    formationMinCompanies: 10,
+    /**
+     * Who leads an address two practices are at. Each company that names a practice, or
+     * whose owner it verified, counts for this much; its strongest register entry there
+     * counts for its `leadEntry` points, twelve at most. So two stated links outweigh any entry.
+     */
+    claimPerTiedCompany: 10,
   },
 
+  /**
+   * How sure the whole book is, from the average weight of its companies: a book that is
+   * nearly all verified or named is `high`; one resting mostly on a shared address is not.
+   */
+  confidence: { high: 0.95, medium: 0.7 },
+
+  /** A postcode district with fewer registered companies than this is a PO-box or large-user code, not a place. */
+  city: { minCompaniesPerDistrict: 50 },
+
+  /**
+   * The share of the "practice itself" points a practice earns. With a register entry:
+   * for its age and for accounts that are not overdue. Without one there is less to
+   * check, so it is scored on who supervises it, and lower.
+   */
   practice: {
     establishedYears: 5,
+    youngYears: 2,
+    share: { established: 0.6, young: 0.3, accountsUpToDate: 0.4 },
+    withoutRecord: { supervisedByAccountancyBody: 0.7, providerOnly: 0.4, namedOnly: 0.3 },
   },
 
-  /** How rankings are stress-tested: each weight is redrawn within ±this share, this many times. */
-  stability: { runs: 400, wobble: 0.5, seed: 20261228 },
+  /**
+   * Which of a practice's register entries is the practice itself rather than a side
+   * company: points for accountancy as its main activity, a name that says so, accounts
+   * of some substance, and age (one point per `yearsPerPoint`, up to `maxAgePoints`). The
+   * entry the PSC register names as the provider wins outright, and between two such
+   * entries the one registered in the city is the one to show for the city.
+   */
+  leadEntry: {
+    sicPrimary: 3,
+    sicSecondary: 1,
+    otherEvidence: 2,
+    nameSaysAccountancy: 2,
+    fullAccounts: 3,
+    microAccounts: 2,
+    yearsPerPoint: 5,
+    maxAgePoints: 4,
+    namedAsProvider: 100,
+    inCity: 20,
+  },
+
+  /**
+   * How rankings are stress-tested: each weight is redrawn within ±`wobble`, `runs` times.
+   * A shortlisted practice that makes the list in fewer than `closeCallBelow` of them is
+   * marked a close call.
+   */
+  stability: { runs: 400, wobble: 0.5, seed: 20261228, closeCallBelow: 0.75 },
 
   /**
    * Firms with their own corporate-finance teams. They are real accountants, but the
@@ -107,3 +155,19 @@ export const MODEL = {
     'SMITH WILLIAMSON',
   ],
 } as const;
+
+type Widen<T> = T extends string
+  ? string
+  : T extends number
+    ? number
+    : T extends boolean
+      ? boolean
+      : T extends readonly (infer Item)[]
+        ? readonly Widen<Item>[]
+        : { readonly [Key in keyof T]: Widen<T[Key]> };
+
+/**
+ * The shape of the model: `MODEL` with its numbers free to vary. Everything that reads a
+ * rule takes one of these, so a test (or a what-if) can run the radar under other rules.
+ */
+export type Model = Widen<typeof MODEL>;

@@ -9,6 +9,13 @@ import styles from './page.module.css';
 
 export const metadata: Metadata = { title: 'Cities' };
 
+/** How far a city's list has been held against the live register, in a few words. */
+function compared(city: { shortlisted: number; reviewedPlaces: number; reviewedNoRecord: number }): string {
+  if (city.reviewedPlaces === 0) return 'Not yet';
+  const places = city.reviewedPlaces >= city.shortlisted ? `All ${city.shortlisted}` : `First ${city.reviewedPlaces}`;
+  return city.reviewedNoRecord > 0 ? `${places}, ${city.reviewedNoRecord} with no record` : places;
+}
+
 /** The front page: every city that has a published run. Choosing one opens its list. */
 export default async function CitiesPage() {
   const [cities, catalogue] = await Promise.all([listCities(), listCatalogue()]);
@@ -61,9 +68,7 @@ export default async function CitiesPage() {
                   <td className={styles.numeric}>{formatNumber(city.companies)}</td>
                   <td className={styles.numeric}>{formatNumber(city.practices)}</td>
                   <td>{city.first ?? 'Nobody yet'}</td>
-                  <td>
-                    {city.reviewedPlaces >= city.shortlisted ? `All ${city.shortlisted}` : city.reviewedPlaces > 0 ? `First ${city.reviewedPlaces}` : 'Not yet'}
-                  </td>
+                  <td>{compared(city)}</td>
                 </tr>
               ))}
             </tbody>
@@ -72,7 +77,7 @@ export default async function CitiesPage() {
 
         <p className={styles.note}>
           Every list passed the automatic checks against the register rows it was built from. The last column is how many places, from the top, were then
-          compared one by one with the live Companies House site: name, status, postcode and owners.
+          compared with the live Companies House register: name, status, postcode and owners. A practice with no company record has nothing to compare.
         </p>
         <RunCities cities={notRun} />
 

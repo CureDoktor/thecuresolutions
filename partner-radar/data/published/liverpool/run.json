@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T11:38:59.929Z",
+ "generatedAt": "2026-12-28T15:43:48.766Z",
  "city": {
   "slug": "liverpool",
   "name": "Liverpool",
@@ -71,6 +71,7 @@
    "places": 20
   }
  },
+ "liveCheck": null,
  "sources": {
   "companies": {
    "snapshotDate": "2026-12-28",
@@ -110,17 +111,18 @@
   },
   "stability": {
    "runs": 400,
-   "wobble": 0.5
+   "wobble": 0.5,
+   "closeCallBelow": 0.75
   }
  },
  "funnel": {
   "areaCompanies": 60512,
   "cityCompanies": 51429,
   "accountancyEntries": 360,
-  "practices": 351,
-  "practicesWithBook": 215,
+  "practices": 350,
+  "practicesWithBook": 213,
   "companiesWithVerifiedOwner": 12214,
-  "companiesVerifiedByPractices": 8540
+  "companiesVerifiedByPractices": 8483
  },
  "practices": [
   {
@@ -141,9 +143,9 @@
    "score": 100,
    "stability": 1,
    "book": {
-    "active": 1058,
+    "active": 1056,
     "links": {
-     "verified": 834,
+     "verified": 832,
      "named": 0,
      "address": 224
     },
@@ -155,7 +157,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 268,
+      "count": 266,
       "borrowing": 5
      },
      {
@@ -230,7 +232,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "1,058 Liverpool companies are tied to it on the register: 508 in Capzy’s industries, 128 already borrowing."
+   "headline": "1,056 Liverpool companies are tied to it on the register: 508 in Capzy’s industries, 128 already borrowing."
   },
   {
    "slug": "douglas-fairless-partnership",
@@ -252,22 +254,22 @@
    "score": 100,
    "stability": 1,
    "book": {
-    "active": 1232,
+    "active": 1231,
     "links": {
-     "verified": 863,
+     "verified": 862,
      "named": 0,
      "address": 369
     },
     "fit": 562,
-    "borrowing": 206,
+    "borrowing": 205,
     "newBusinesses": 224,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 302,
-      "borrowing": 25
+      "count": 301,
+      "borrowing": 24
      },
      {
       "key": "property",
@@ -347,7 +349,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "1,232 Liverpool companies are tied to it on the register: 562 in Capzy’s industries, 206 already borrowing."
+   "headline": "1,231 Liverpool companies are tied to it on the register: 562 in Capzy’s industries, 205 already borrowing."
   },
   {
    "slug": "matthews-sutton-co",
@@ -369,14 +371,14 @@
    "score": 100,
    "stability": 1,
    "book": {
-    "active": 1500,
+    "active": 1496,
     "links": {
-     "verified": 457,
+     "verified": 453,
      "named": 1,
      "address": 1042
     },
     "fit": 688,
-    "borrowing": 297,
+    "borrowing": 296,
     "newBusinesses": 339,
     "confidenceLevel": "high",
     "sectors": [
@@ -389,8 +391,8 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 262,
-      "borrowing": 34
+      "count": 258,
+      "borrowing": 33
      },
      {
       "key": "non-trading",
@@ -464,7 +466,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "1,500 Liverpool companies are tied to it on the register: 688 in Capzy’s industries, 297 already borrowing."
+   "headline": "1,496 Liverpool companies are tied to it on the register: 688 in Capzy’s industries, 296 already borrowing."
   },
   {
    "slug": "sinclair-accounting-co",
@@ -935,9 +937,9 @@
    "score": 84.8,
    "stability": 1,
    "book": {
-    "active": 333,
+    "active": 332,
     "links": {
-     "verified": 286,
+     "verified": 285,
      "named": 0,
      "address": 47
     },
@@ -953,16 +955,16 @@
       "borrowing": 10
      },
      {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 57,
-      "borrowing": 9
-     },
-     {
       "key": "property",
       "label": "Property",
       "count": 57,
       "borrowing": 38
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 56,
+      "borrowing": 9
      },
      {
       "key": "construction",
@@ -1030,7 +1032,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "333 Liverpool companies are tied to it on the register: 120 in Capzy’s industries, 82 already borrowing."
+   "headline": "332 Liverpool companies are tied to it on the register: 120 in Capzy’s industries, 82 already borrowing."
   },
   {
    "slug": "mcparland-williams",
@@ -1386,25 +1388,25 @@
     "L24 8RL"
    ],
    "district": "L24",
-   "score": 82.3,
+   "score": 82.1,
    "stability": 1,
    "book": {
-    "active": 298,
+    "active": 296,
     "links": {
-     "verified": 155,
+     "verified": 153,
      "named": 0,
      "address": 143
     },
     "fit": 150,
-    "borrowing": 39,
+    "borrowing": 38,
     "newBusinesses": 57,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 67,
-      "borrowing": 4
+      "count": 65,
+      "borrowing": 3
      },
      {
       "key": "construction",
@@ -1478,7 +1480,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "298 Liverpool companies are tied to it on the register: 150 in Capzy’s industries, 39 already borrowing."
+   "headline": "296 Liverpool companies are tied to it on the register: 150 in Capzy’s industries, 38 already borrowing."
   },
   {
    "slug": "cobhams",
@@ -1495,25 +1497,25 @@
     "L23 5SE"
    ],
    "district": "L23",
-   "score": 82.2,
+   "score": 82,
    "stability": 1,
    "book": {
-    "active": 266,
+    "active": 264,
     "links": {
-     "verified": 177,
+     "verified": 175,
      "named": 0,
      "address": 89
     },
     "fit": 123,
-    "borrowing": 49,
-    "newBusinesses": 49,
+    "borrowing": 48,
+    "newBusinesses": 48,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 69,
-      "borrowing": 7
+      "count": 67,
+      "borrowing": 6
      },
      {
       "key": "property",
@@ -1587,7 +1589,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "266 Liverpool companies are tied to it on the register: 123 in Capzy’s industries, 49 already borrowing."
+   "headline": "264 Liverpool companies are tied to it on the register: 123 in Capzy’s industries, 48 already borrowing."
   },
   {
    "slug": "dsg-accountancy-and-professional-services",
@@ -1605,25 +1607,25 @@
     "L2 9TL"
    ],
    "district": "L2",
-   "score": 81.1,
-   "stability": 0.917,
+   "score": 81,
+   "stability": 0.93,
    "book": {
-    "active": 420,
+    "active": 419,
     "links": {
-     "verified": 188,
+     "verified": 187,
      "named": 179,
      "address": 53
     },
     "fit": 113,
-    "borrowing": 115,
+    "borrowing": 114,
     "newBusinesses": 53,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 144,
-      "borrowing": 37
+      "count": 143,
+      "borrowing": 36
      },
      {
       "key": "non-trading",
@@ -1703,7 +1705,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "420 Liverpool companies are tied to it on the register: 113 in Capzy’s industries, 115 already borrowing."
+   "headline": "419 Liverpool companies are tied to it on the register: 113 in Capzy’s industries, 114 already borrowing."
   },
   {
    "slug": "islam-co",
@@ -1938,9 +1940,9 @@
    "score": 78.1,
    "stability": 1,
    "book": {
-    "active": 261,
+    "active": 260,
     "links": {
-     "verified": 89,
+     "verified": 88,
      "named": 154,
      "address": 18
     },
@@ -1952,7 +1954,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 111,
+      "count": 110,
       "borrowing": 10
      },
      {
@@ -2021,7 +2023,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "261 Liverpool companies are tied to it on the register: 96 in Capzy’s industries, 32 already borrowing."
+   "headline": "260 Liverpool companies are tied to it on the register: 96 in Capzy’s industries, 32 already borrowing."
   },
   {
    "slug": "langtons-professional-services",
@@ -2038,7 +2040,7 @@
    ],
    "district": "L3",
    "score": 78.1,
-   "stability": 0.833,
+   "stability": 0.948,
    "book": {
     "active": 249,
     "links": {
@@ -2157,9 +2159,9 @@
    "score": 77.8,
    "stability": 1,
    "book": {
-    "active": 239,
+    "active": 236,
     "links": {
-     "verified": 208,
+     "verified": 205,
      "named": 2,
      "address": 29
     },
@@ -2171,7 +2173,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 54,
+      "count": 51,
       "borrowing": 4
      },
      {
@@ -2240,7 +2242,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "239 Liverpool companies are tied to it on the register: 97 in Capzy’s industries, 28 already borrowing."
+   "headline": "236 Liverpool companies are tied to it on the register: 97 in Capzy’s industries, 28 already borrowing."
   },
   {
    "slug": "jbrs-accountants",
@@ -2258,17 +2260,17 @@
     "L9 4RE"
    ],
    "district": "L9",
-   "score": 76.9,
-   "stability": 0.525,
+   "score": 76.7,
+   "stability": 0.688,
    "book": {
-    "active": 164,
+    "active": 163,
     "links": {
-     "verified": 114,
+     "verified": 113,
      "named": 3,
      "address": 47
     },
     "fit": 95,
-    "borrowing": 29,
+    "borrowing": 28,
     "newBusinesses": 39,
     "confidenceLevel": "high",
     "sectors": [
@@ -2281,8 +2283,8 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 31,
-      "borrowing": 4
+      "count": 30,
+      "borrowing": 3
      },
      {
       "key": "property",
@@ -2350,122 +2352,12 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "164 Liverpool companies are tied to it on the register: 95 in Capzy’s industries, 29 already borrowing."
-  },
-  {
-   "slug": "ebs-accountants",
-   "key": "03748728",
-   "rank": 21,
-   "shortlisted": false,
-   "name": "EBS ACCOUNTANTS LIMITED",
-   "tradingName": "EBS Accountants",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "IFA"
-   ],
-   "address": [
-    "117 LODGE LANE",
-    "L8 0QF"
-   ],
-   "district": "L8",
-   "score": 76.5,
-   "stability": 0.445,
-   "book": {
-    "active": 226,
-    "links": {
-     "verified": 187,
-     "named": 0,
-     "address": 39
-    },
-    "fit": 147,
-    "borrowing": 11,
-    "newBusinesses": 108,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 68,
-      "borrowing": 1
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 43,
-      "borrowing": 1
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 33,
-      "borrowing": 0
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 25,
-      "borrowing": 6
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 21,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 15,
-      "borrowing": 3
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 6,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "226 Liverpool companies are tied to it on the register: 147 in Capzy’s industries, 11 already borrowing."
+   "headline": "163 Liverpool companies are tied to it on the register: 95 in Capzy’s industries, 28 already borrowing."
   },
   {
    "slug": "ips-associates",
    "key": "10663587",
-   "rank": 22,
+   "rank": 21,
    "shortlisted": false,
    "name": "IP'S ASSOCIATES LIMITED",
    "tradingName": "IP's Associates",
@@ -2479,7 +2371,7 @@
    ],
    "district": "L1",
    "score": 76,
-   "stability": 0.258,
+   "stability": 0.318,
    "book": {
     "active": 217,
     "links": {
@@ -2575,7 +2467,7 @@
   {
    "slug": "batten-hughes-co",
    "key": "03998124",
-   "rank": 23,
+   "rank": 22,
    "shortlisted": false,
    "name": "BATTEN HUGHES & CO LIMITED",
    "tradingName": "Batten Hughes & Co",
@@ -2589,11 +2481,11 @@
    ],
    "district": "L23",
    "score": 75.9,
-   "stability": 0.007,
+   "stability": 0.035,
    "book": {
-    "active": 196,
+    "active": 192,
     "links": {
-     "verified": 157,
+     "verified": 153,
      "named": 0,
      "address": 39
     },
@@ -2605,7 +2497,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 50,
+      "count": 46,
       "borrowing": 4
      },
      {
@@ -2674,12 +2566,12 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "196 Liverpool companies are tied to it on the register: 95 in Capzy’s industries, 30 already borrowing."
+   "headline": "192 Liverpool companies are tied to it on the register: 95 in Capzy’s industries, 30 already borrowing."
   },
   {
    "slug": "axia-sports-media-group",
    "key": "07773043",
-   "rank": 24,
+   "rank": 23,
    "shortlisted": false,
    "name": "AXIA SPORTS & MEDIA GROUP LTD",
    "tradingName": "Axia Sports & Media Group",
@@ -2692,7 +2584,7 @@
    ],
    "district": "L3",
    "score": 75.3,
-   "stability": 0.005,
+   "stability": 0.04,
    "book": {
     "active": 257,
     "links": {
@@ -2788,7 +2680,7 @@
   {
    "slug": "aigburth-accounting-services",
    "key": "12155293",
-   "rank": 25,
+   "rank": 24,
    "shortlisted": false,
    "name": "AIGBURTH ACCOUNTING SERVICES LTD",
    "tradingName": "Aigburth Accounting Services",
@@ -2800,7 +2692,7 @@
    ],
    "district": "L17",
    "score": 74.4,
-   "stability": 0.01,
+   "stability": 0.015,
    "book": {
     "active": 176,
     "links": {
@@ -2890,7 +2782,7 @@
   {
    "slug": "prime-accountancy-merseyside",
    "key": "06840819",
-   "rank": 26,
+   "rank": 25,
    "shortlisted": false,
    "name": "PRIME ACCOUNTANCY (MERSEYSIDE) LIMITED",
    "tradingName": "Prime Accountancy (Merseyside)",
@@ -2989,7 +2881,7 @@
   {
    "slug": "monetta",
    "key": "OC336114",
-   "rank": 27,
+   "rank": 26,
    "shortlisted": false,
    "name": "MONETTA LLP",
    "tradingName": "Monetta",
@@ -3105,7 +2997,7 @@
   {
    "slug": "kingham-liverpool",
    "key": "08038379",
-   "rank": 28,
+   "rank": 27,
    "shortlisted": false,
    "name": "KINGHAM LIVERPOOL LIMITED",
    "tradingName": "Kingham Liverpool",
@@ -3120,11 +3012,11 @@
    ],
    "district": "L1",
    "score": 72.9,
-   "stability": 0,
+   "stability": 0.003,
    "book": {
-    "active": 143,
+    "active": 142,
     "links": {
-     "verified": 79,
+     "verified": 78,
      "named": 1,
      "address": 63
     },
@@ -3140,16 +3032,16 @@
       "borrowing": 3
      },
      {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 15,
-      "borrowing": 1
-     },
-     {
       "key": "property",
       "label": "Property",
       "count": 15,
       "borrowing": 6
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 14,
+      "borrowing": 1
      },
      {
       "key": "construction",
@@ -3205,12 +3097,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "143 Liverpool companies are tied to it on the register: 107 in Capzy’s industries, 11 already borrowing."
+   "headline": "142 Liverpool companies are tied to it on the register: 107 in Capzy’s industries, 11 already borrowing."
   },
   {
    "slug": "fischer-crowne-fiscal-services",
    "key": "06967815",
-   "rank": 29,
+   "rank": 28,
    "shortlisted": false,
    "name": "FISCHER CROWNE (FISCAL SERVICES) LIMITED",
    "tradingName": "Fischer Crowne (Fiscal Services)",
@@ -3318,7 +3210,7 @@
   {
    "slug": "valleyfield-accounting",
    "key": "08395322",
-   "rank": 30,
+   "rank": 29,
    "shortlisted": false,
    "name": "VALLEYFIELD ACCOUNTING LTD",
    "tradingName": "Valleyfield Accounting",
@@ -3435,7 +3327,7 @@
   {
    "slug": "dbs-corporate-accountants",
    "key": "09443495",
-   "rank": 31,
+   "rank": 30,
    "shortlisted": false,
    "name": "DBS CORPORATE ACCOUNTANTS LIMITED",
    "tradingName": "DBS Corporate Accountants",
@@ -3544,7 +3436,7 @@
   {
    "slug": "venture-finance-management",
    "key": "13197430",
-   "rank": 32,
+   "rank": 31,
    "shortlisted": false,
    "name": "VENTURE FINANCE MANAGEMENT LTD",
    "tradingName": "Venture Finance Management",
@@ -3642,7 +3534,7 @@
   {
    "slug": "rcc-accountants",
    "key": "11629507",
-   "rank": 33,
+   "rank": 32,
    "shortlisted": false,
    "name": "RCC ACCOUNTANTS LIMITED",
    "tradingName": "RCC Accountants",
@@ -3659,9 +3551,9 @@
    "score": 71.5,
    "stability": 0,
    "book": {
-    "active": 119,
+    "active": 118,
     "links": {
-     "verified": 110,
+     "verified": 109,
      "named": 1,
      "address": 8
     },
@@ -3679,7 +3571,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 29,
+      "count": 28,
       "borrowing": 5
      },
      {
@@ -3748,7 +3640,117 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "119 Liverpool companies are tied to it on the register: 58 in Capzy’s industries, 24 already borrowing."
+   "headline": "118 Liverpool companies are tied to it on the register: 58 in Capzy’s industries, 24 already borrowing."
+  },
+  {
+   "slug": "ebs-accountants",
+   "key": "ebs-accountants",
+   "rank": 33,
+   "shortlisted": false,
+   "name": "EBS ACCOUNTANTS",
+   "tradingName": "EBS Accountants",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "117 LODGE LANE",
+    "L8 0QF"
+   ],
+   "district": "L8",
+   "score": 71.1,
+   "stability": 0.025,
+   "book": {
+    "active": 231,
+    "links": {
+     "verified": 184,
+     "named": 8,
+     "address": 39
+    },
+    "fit": 150,
+    "borrowing": 12,
+    "newBusinesses": 109,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 69,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 45,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 33,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 26,
+      "borrowing": 7
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "231 Liverpool companies are tied to it on the register: 150 in Capzy’s industries, 12 already borrowing."
   },
   {
    "slug": "plm-co",
@@ -3770,9 +3772,9 @@
    "score": 71,
    "stability": 0,
    "book": {
-    "active": 108,
+    "active": 107,
     "links": {
-     "verified": 49,
+     "verified": 48,
      "named": 0,
      "address": 59
     },
@@ -3784,7 +3786,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 25,
+      "count": 24,
       "borrowing": 2
      },
      {
@@ -3853,7 +3855,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "108 Liverpool companies are tied to it on the register: 56 in Capzy’s industries, 27 already borrowing."
+   "headline": "107 Liverpool companies are tied to it on the register: 56 in Capzy’s industries, 27 already borrowing."
   },
   {
    "slug": "murphy-co-nw",
@@ -3872,9 +3874,9 @@
    "score": 70.1,
    "stability": 0,
    "book": {
-    "active": 123,
+    "active": 122,
     "links": {
-     "verified": 101,
+     "verified": 100,
      "named": 0,
      "address": 22
     },
@@ -3892,7 +3894,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 25,
+      "count": 24,
       "borrowing": 0
      },
      {
@@ -3955,7 +3957,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "123 Liverpool companies are tied to it on the register: 66 in Capzy’s industries, 12 already borrowing."
+   "headline": "122 Liverpool companies are tied to it on the register: 66 in Capzy’s industries, 12 already borrowing."
   },
   {
    "slug": "alexander-myerson-co",
@@ -4488,9 +4490,9 @@
    "score": 67.1,
    "stability": 0,
    "book": {
-    "active": 125,
+    "active": 124,
     "links": {
-     "verified": 109,
+     "verified": 108,
      "named": 0,
      "address": 16
     },
@@ -4508,7 +4510,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 23,
+      "count": 22,
       "borrowing": 0
      },
      {
@@ -4571,12 +4573,115 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "125 Liverpool companies are tied to it on the register: 76 in Capzy’s industries, 8 already borrowing."
+   "headline": "124 Liverpool companies are tied to it on the register: 76 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "djh-liverpool",
+   "key": "07169050",
+   "rank": 42,
+   "shortlisted": false,
+   "name": "DJH LIVERPOOL LIMITED",
+   "tradingName": "DJH Liverpool",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "PACIFIC CHAMBERS",
+    "11-13 VICTORIA STREET",
+    "L2 5QQ"
+   ],
+   "district": "L2",
+   "score": 66.8,
+   "stability": 0,
+   "book": {
+    "active": 116,
+    "links": {
+     "verified": 0,
+     "named": 6,
+     "address": 110
+    },
+    "fit": 29,
+    "borrowing": 27,
+    "newBusinesses": 12,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 34,
+      "borrowing": 8
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 29,
+      "borrowing": 12
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 23,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "116 Liverpool companies are tied to it on the register: 29 in Capzy’s industries, 27 already borrowing."
   },
   {
    "slug": "business-ology-uk",
    "key": "13033141",
-   "rank": 42,
+   "rank": 43,
    "shortlisted": false,
    "name": "BUSINESS-OLOGY UK LTD",
    "tradingName": "Business-Ology UK",
@@ -4681,7 +4786,7 @@
   {
    "slug": "mjf-accountancy",
    "key": "06234569",
-   "rank": 43,
+   "rank": 44,
    "shortlisted": false,
    "name": "MJF ACCOUNTANCY LIMITED",
    "tradingName": "MJF Accountancy",
@@ -4791,7 +4896,7 @@
   {
    "slug": "coburn-mckenna",
    "key": "10161184",
-   "rank": 44,
+   "rank": 45,
    "shortlisted": false,
    "name": "COBURN MCKENNA LIMITED",
    "tradingName": "Coburn McKenna",
@@ -4808,9 +4913,9 @@
    "score": 64.8,
    "stability": 0,
    "book": {
-    "active": 103,
+    "active": 102,
     "links": {
-     "verified": 96,
+     "verified": 95,
      "named": 0,
      "address": 7
     },
@@ -4822,7 +4927,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 40,
+      "count": 39,
       "borrowing": 5
      },
      {
@@ -4897,12 +5002,12 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "103 Liverpool companies are tied to it on the register: 42 in Capzy’s industries, 13 already borrowing."
+   "headline": "102 Liverpool companies are tied to it on the register: 42 in Capzy’s industries, 13 already borrowing."
   },
   {
    "slug": "bcg-financial",
    "key": "07838979",
-   "rank": 45,
+   "rank": 46,
    "shortlisted": false,
    "name": "BCG FINANCIAL LTD",
    "tradingName": "BCG Financial",
@@ -5007,7 +5112,7 @@
   {
    "slug": "mckenzie-philips-accountants",
    "key": "08193565",
-   "rank": 46,
+   "rank": 47,
    "shortlisted": false,
    "name": "MCKENZIE PHILIPS ACCOUNTANTS LIMITED",
    "tradingName": "McKenzie Philips Accountants",
@@ -5024,9 +5129,9 @@
    "score": 63.8,
    "stability": 0,
    "book": {
-    "active": 89,
+    "active": 88,
     "links": {
-     "verified": 51,
+     "verified": 50,
      "named": 7,
      "address": 31
     },
@@ -5038,7 +5143,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 34,
+      "count": 33,
       "borrowing": 7
      },
      {
@@ -5107,111 +5212,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "89 Liverpool companies are tied to it on the register: 29 in Capzy’s industries, 15 already borrowing."
-  },
-  {
-   "slug": "heriot-hughes",
-   "key": "05939676",
-   "rank": 47,
-   "shortlisted": false,
-   "name": "HERIOT HUGHES LIMITED",
-   "tradingName": "Heriot Hughes",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ICAEW"
-   ],
-   "address": [
-    "42 CROSBY ROAD NORTH",
-    "L22 4QQ"
-   ],
-   "district": "L22",
-   "score": 63.6,
-   "stability": 0,
-   "book": {
-    "active": 90,
-    "links": {
-     "verified": 58,
-     "named": 0,
-     "address": 32
-    },
-    "fit": 39,
-    "borrowing": 15,
-    "newBusinesses": 7,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 24,
-      "borrowing": 4
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 14,
-      "borrowing": 6
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 13,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 11,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 7,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 6,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 4,
-      "borrowing": 2
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "90 Liverpool companies are tied to it on the register: 39 in Capzy’s industries, 15 already borrowing."
+   "headline": "88 Liverpool companies are tied to it on the register: 29 in Capzy’s industries, 15 already borrowing."
   },
   {
    "slug": "sinclair-accounting",
@@ -5316,9 +5317,113 @@
    "headline": "95 Liverpool companies are tied to it on the register: 51 in Capzy’s industries, 5 already borrowing."
   },
   {
+   "slug": "heriot-hughes",
+   "key": "05939676",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "HERIOT HUGHES LIMITED",
+   "tradingName": "Heriot Hughes",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "42 CROSBY ROAD NORTH",
+    "L22 4QQ"
+   ],
+   "district": "L22",
+   "score": 63.2,
+   "stability": 0,
+   "book": {
+    "active": 87,
+    "links": {
+     "verified": 55,
+     "named": 0,
+     "address": 32
+    },
+    "fit": 39,
+    "borrowing": 14,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 22,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 6
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "87 Liverpool companies are tied to it on the register: 39 in Capzy’s industries, 14 already borrowing."
+  },
+  {
    "slug": "tax-call",
    "key": "08157972",
-   "rank": 49,
+   "rank": 50,
    "shortlisted": false,
    "name": "TAX CALL LIMITED",
    "tradingName": "Tax Call",
@@ -5404,93 +5509,6 @@
     "label": "Business loans"
    },
    "headline": "62 Liverpool companies are tied to it on the register: 42 in Capzy’s industries, 6 already borrowing."
-  },
-  {
-   "slug": "thomas-associates-merseyside",
-   "key": "12582372",
-   "rank": 50,
-   "shortlisted": false,
-   "name": "THOMAS ASSOCIATES MERSEYSIDE LIMITED",
-   "tradingName": "Thomas Associates Merseyside",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "AAT"
-   ],
-   "address": [
-    "3RD FLOOR, 1 TEMPLE SQUARE",
-    "24 DALE STREET",
-    "L2 5RL"
-   ],
-   "district": "L2",
-   "score": 61.9,
-   "stability": 0,
-   "book": {
-    "active": 73,
-    "links": {
-     "verified": 36,
-     "named": 7,
-     "address": 30
-    },
-    "fit": 28,
-    "borrowing": 12,
-    "newBusinesses": 12,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 20,
-      "borrowing": 2
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 16,
-      "borrowing": 8
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 11,
-      "borrowing": 0
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 8,
-      "borrowing": 2
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 8,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "73 Liverpool companies are tied to it on the register: 28 in Capzy’s industries, 12 already borrowing."
   }
  ],
  "setAside": [
@@ -5509,16 +5527,6 @@
    "activeBook": 347,
    "address": [
     "L2 5RH"
-   ]
-  },
-  {
-   "name": "HAINES WATTS CHARTERED ACCOUNTANTS",
-   "network": "HAINES WATTS",
-   "activeBook": 50,
-   "address": [
-    "3RD FLOOR, PACIFIC CHAMBERS",
-    "11-13 VICTORIA STREET",
-    "L2 5QQ"
    ]
   },
   {
@@ -5649,11 +5657,6 @@
    "party": "13 WALTON VALE",
    "companies": 5,
    "postcode": "L9 4RE"
-  },
-  {
-   "party": "COBHAM MURPHY",
-   "companies": 5,
-   "postcode": "L1 5JW"
   },
   {
    "party": "ELDAPOINT LIMITED CHARLEYWOOD ROAD",
@@ -6039,42 +6042,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 13444,
+    "checked": 13460,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 13444,
+    "checked": 13460,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 13444,
+    "checked": 6819,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 13444,
+    "checked": 1138,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Sectors follow SIC codes",
-    "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 13444,
+    "name": "Sectors were carried over",
+    "detail": "The sector shown for every company is the one the model reads from its SIC codes on the snapshot.",
+    "checked": 13460,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Charges match the register",
-    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 13444,
+    "name": "Charges were carried over",
+    "detail": "The outstanding-charge count shown for every company equals the snapshot’s.",
+    "checked": 13460,
     "failures": 0,
     "examples": []
    },
@@ -6087,22 +6090,43 @@
    },
    {
     "name": "Practice records exist",
-    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
-    "checked": 50,
+    "detail": "Every practice with a company record is on the snapshot, active, under the name shown or with the name shown among its former names.",
+    "checked": 48,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Care-of counts agree",
+    "detail": "Where a practice is said to be named in N addresses and its book to count M of them, M is the book’s figure and N covers the names listed.",
+    "checked": 27,
     "failures": 0,
     "examples": []
    },
    {
     "name": "No record overlooked",
-    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "detail": "A practice shown without a company record has a name that does not single out one active company on the snapshot.",
     "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Former names are on the register",
+    "detail": "Where a practice is said to be listed under a name its company used to hold, the snapshot gives that company that former name and that date.",
+    "checked": 0,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Same-name companies are only that",
+    "detail": "A company shown as sharing a practice’s name is active on the snapshot under that name, and the practice is shown with no record of its own.",
+    "checked": 1,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 71,
+    "checked": 69,
     "failures": 0,
     "examples": []
    },

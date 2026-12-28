@@ -6,9 +6,10 @@ import { signInAddress, type Member, type Note, type Session, type Stage, type T
  * - `loading`: finding out whether anyone is signed in.
  * - `signed-out`: nobody is signed in.
  * - `not-member`: signed in, but the account is not on the team list.
+ * - `unavailable`: signed in, but the team list could not be read, so nothing is known about the account. See `problem`.
  * - `ready`: a team member is signed in.
  */
-export type TeamStatus = 'off' | 'loading' | 'signed-out' | 'not-member' | 'ready';
+export type TeamStatus = 'off' | 'loading' | 'signed-out' | 'not-member' | 'unavailable' | 'ready';
 
 export interface CityTeam {
   loaded: boolean;
@@ -47,6 +48,7 @@ export class TeamStore {
   private readonly listeners = new Set<() => void>();
   private backend: TeamBackend | null = null;
   private userId: string | null = null;
+  private session: Session | null = null;
   /** City slug → how many components are watching it, and how to stop the live feed. */
   private readonly watched = new Map<string, { count: number; stop: (() => void) | null }>();
 
@@ -79,8 +81,9 @@ export class TeamStore {
   private async onSession(session: Session | null): Promise<void> {
     const backend = this.backend;
     if (!backend) return;
-    // A refreshed token for the same person changes nothing.
-    if (session && session.userId === this.userId && this.state.status !== 'loading') return;
+    // A refreshed token for the same person changes nothing, unless the last attempt to read the team list failed.
+    if (session && session.userId === this.userId && this.state.status !== 'loading' && this.state.status !== 'unavailable') return;
+    this.session = session;
     this.userId = session?.userId ?? null;
     this.stopFeeds();
     if (!session) {
@@ -95,8 +98,16 @@ export class TeamStore {
       this.set({ status: me ? 'ready' : 'not-member', email: session.email, me, members: byId, cities: {}, problem: null });
       if (me) for (const city of this.watched.keys()) this.follow(city);
     } catch (error) {
-      this.set({ status: 'not-member', email: session.email, me: null, members: {}, cities: {}, problem: message(error) });
+      // Not `not-member`: the list was not read, so that would be a claim about the account that nobody checked.
+      if (this.userId === session.userId) this.set({ status: 'unavailable', email: session.email, me: null, members: {}, cities: {}, problem: message(error) });
     }
+  }
+
+  /** Reads the team list again after it could not be read. */
+  retry(): void {
+    if (this.state.status !== 'unavailable' || !this.session) return;
+    this.set({ status: 'loading', problem: null });
+    void this.onSession(this.session);
   }
 
   /** Signs in with an email address or a username. */
@@ -199,7 +210,7 @@ export class TeamStore {
     this.putTracking(city, practiceKey, next);
     this.set({ problem: null });
     try {
-      this.putTracking(city, practiceKey, await this.backend.saveTracking(next));
+      this.putTracking(city, practiceKey, await this.backend.saveTracking({ city, practiceKey }, change));
     } catch (error) {
       this.putTracking(city, practiceKey, before);
       this.set({ problem: message(error) });

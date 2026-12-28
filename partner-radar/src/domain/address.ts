@@ -23,22 +23,18 @@ export interface Premises {
 const CARE_OF = /^\s*(?:C\s*\/\s*O\b\.?|C\.O\.|CARE\s+OF\b)\s*:?\s*/i;
 const UNIT_WORDS = /\b(SUITES?|UNITS?|OFFICES?|ROOMS?|FLOORS?|LEVEL|STUDIOS?|FLAT|APARTMENT)\b/;
 
-export interface CareOf {
-  /** The party named, as written, without the "c/o" marker and without anything after a comma. */
-  party: string;
-  /** Which field carried it. */
-  source: 'careOf' | 'line1' | 'line2';
-}
-
-/** Finds the party a company's registered address is "care of", if it names one. */
-export function careOfParty(address: RegisteredAddress): CareOf | null {
+/**
+ * The party a company's registered address is "care of", if it names one: as written,
+ * without the "c/o" marker and without anything after a comma. The register has a field
+ * for it, but most companies write it into the first or second address line instead.
+ */
+export function careOfParty(address: RegisteredAddress): string | null {
   const fromField = address.careOf.replace(CARE_OF, '').trim();
-  if (fromField) return { party: firstSegment(fromField), source: 'careOf' };
-  for (const source of ['line1', 'line2'] as const) {
-    const line = address[source];
+  if (fromField) return firstSegment(fromField);
+  for (const line of [address.line1, address.line2]) {
     if (CARE_OF.test(line)) {
       const party = firstSegment(line.replace(CARE_OF, ''));
-      if (party) return { party, source };
+      if (party) return party;
     }
   }
   return null;

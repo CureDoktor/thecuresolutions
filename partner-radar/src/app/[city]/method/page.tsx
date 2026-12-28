@@ -5,7 +5,7 @@ import { Suspense } from 'react';
 import { INDUSTRIES } from '@/config/capzy';
 import { PaneSkeleton } from '@/components/Skeleton';
 import { getRun } from '@/server/repository';
-import { formatDate, formatNumber, formatPercent } from '../../format';
+import { formatDate, formatNumber, formatPercent, titleCase } from '../../format';
 import styles from './page.module.css';
 
 export const metadata: Metadata = { title: 'Method' };
@@ -175,7 +175,7 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
         <p>
           <strong>These weights are a judgement, so the list is stress-tested.</strong> Each weight is redrawn at random within ±
           {formatPercent(model.stability.wobble)}, {formatNumber(model.stability.runs)} times, and every practice shows how often it still makes the top{' '}
-          {model.shortlist}. Anything under 75% is marked as a close call.
+          {model.shortlist}. Anything under {formatPercent(model.stability.closeCallBelow)} is marked as a close call.
         </p>
       </section>
 
@@ -324,5 +324,4 @@ npm run radar -- --city leeds`}</code>
   );
 }
 
-const titleCase = (text: string) => text.toLowerCase().replace(/\b[a-z]/g, (letter) => letter.toUpperCase());
 const ordinal = (n: number) => ['zeroth', 'first', 'second', 'third', 'fourth', 'fifth'][n] ?? `${n}th`;

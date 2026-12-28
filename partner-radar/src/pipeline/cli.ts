@@ -2,16 +2,11 @@ import { readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { CAPZY_SOURCE } from '@/config/capzy';
-import { audit } from '@/domain/audit';
-import type { CityDefinition } from '@/domain/city';
-import type { Company } from '@/domain/company';
-import { compareWithLive, type LiveComparison } from '@/domain/livecheck';
-import { indexNationalAccountancy } from '@/domain/practices';
-import { runRadar } from '@/domain/radar';
-import { buildRun } from './build';
+import { parseCity } from '@/domain/city';
 import { extractAreas } from './extract';
 import { extractOwnership } from './owners';
 import { filePublisher } from './publish';
+import { runCity } from './run-city';
 import { bulkBaseUrl, latestCompaniesSnapshot, latestOwnershipSnapshot } from './sources/catalog';
 import { downloadOnce } from './sources/download';
 import { liveRegister } from './sources/live';
@@ -54,7 +49,19 @@ async function main(): Promise<void> {
   const started = Date.now();
   const step = (message: string) => console.log(`[${((Date.now() - started) / 1000).toFixed(0).padStart(4)}s] ${message}`);
 
-  const cities = await Promise.all(slugs.map(async (slug) => JSON.parse(await readFile(resolve('cities', `${slug}.json`), 'utf8')) as CityDefinition));
+  // A slug becomes a file name here and a folder name when the run is published, so it is checked before it is used as either.
+  const unsafe = slugs.find((slug) => !/^[a-z0-9-]+$/.test(slug));
+  if (unsafe !== undefined)
+    throw new Error(`“${unsafe}” is not a city slug. Slugs are lower-case letters, digits and hyphens: the names of the files in cities/.`);
+  const cities = await Promise.all(
+    slugs.map(async (slug) => {
+      const file = `${slug}.json`;
+      const text = await readFile(resolve('cities', file), 'utf8').catch(() => {
+        throw new Error(`There is no cities/${file}. Add one to describe the city, or check the spelling.`);
+      });
+      return parseCity(JSON.parse(text), file);
+    }),
+  );
   const areas = [...new Set(cities.flatMap((c) => c.postcodeAreas))].sort();
 
   step('Finding the latest Companies House snapshots');
@@ -73,14 +80,14 @@ async function main(): Promise<void> {
     cacheDir: join(values.cache, `ownership-${ownershipDate}`),
     areas,
     companiesIn: extract.area,
-    accountancy: extract.accountancy,
+    national: extract.national,
   });
   step(
     `  ${ownership.records.toLocaleString('en-GB')} ownership records read, ${ownership.verifiers.length.toLocaleString('en-GB')} identity-verification providers`,
   );
 
-  const nationalAccountancy = indexNationalAccountancy(extract.accountancy);
   const publisher = filePublisher(values.out);
+  const key = process.env.COMPANIES_HOUSE_API_KEY;
 
   let failed = false;
   for (const city of cities) {
@@ -89,66 +96,51 @@ async function main(): Promise<void> {
     const inArea = new Set(areaCompanies.map((c) => c.number));
     const owners = [
       ...(await Promise.all(city.postcodeAreas.map(ownership.area))).flat(),
-      // An accountancy entry inside the area already has its owners in the area's file.
-      ...ownership.accountancy.filter((o) => !inArea.has(o.companyNumber)),
+      // A national entry inside the area already has its owners in the area's file.
+      ...ownership.national.filter((o) => !inArea.has(o.companyNumber)),
     ];
     step(`${city.name}: ranking ${areaCompanies.length.toLocaleString('en-GB')} companies in ${city.postcodeAreas.join(', ')}`);
-    const result = runRadar({ city, asOf: companiesFile.snapshotDate, areaCompanies, nationalAccountancy, owners, verifiers: ownership.verifiers });
-    const built = buildRun(result, {
-      owners,
-      sicLabels: extract.stats.sicLabels,
-      generatedAt: new Date().toISOString(),
-      sources: {
-        companies: {
-          snapshotDate: companiesFile.snapshotDate,
-          url: `${bulkBaseUrl()}en_output.html`,
-          rows: extract.stats.rows,
-          malformedRows: extract.stats.malformed,
+    const outcome = await runCity(
+      { city, asOf: companiesFile.snapshotDate, areaCompanies, nationalEntries: extract.national, owners, verifiers: ownership.verifiers },
+      {
+        sicLabels: extract.stats.sicLabels,
+        generatedAt: new Date().toISOString(),
+        sources: {
+          companies: {
+            snapshotDate: companiesFile.snapshotDate,
+            url: `${bulkBaseUrl()}en_output.html`,
+            rows: extract.stats.rows,
+            malformedRows: extract.stats.malformed,
+          },
+          ownership: { snapshotDate: ownershipDate, url: `${bulkBaseUrl()}en_pscdata.html`, records: ownership.records },
+          capzy: { url: CAPZY_SOURCE.partnerPage, readOn: CAPZY_SOURCE.readOn },
         },
-        ownership: { snapshotDate: ownershipDate, url: `${bulkBaseUrl()}en_pscdata.html`, records: ownership.records },
-        capzy: { url: CAPZY_SOURCE.partnerPage, readOn: CAPZY_SOURCE.readOn },
       },
-    });
+      // With an API key, the shortlist is also held against the live register.
+      key ? liveRegister(key) : null,
+    );
 
-    const rawCompanies = new Map<string, Company>([...extract.accountancy, ...areaCompanies].map((c) => [c.number, c]));
-    const verdict = audit({ summary: built.summary, details: built.details, companies: rawCompanies, owners });
+    const verdict = outcome.publish ? outcome.run.audit : outcome.audit;
     for (const c of verdict.checks) {
       console.log(
         `        ${c.failures === 0 ? 'pass' : 'FAIL'}  ${c.name}: ${c.checked.toLocaleString('en-GB')} checked${c.failures ? `, ${c.failures} failed` : ''}`,
       );
       for (const example of c.examples) console.log(`              e.g. ${example}`);
     }
-    if (!verdict.passed) {
+    if (!outcome.publish) {
       failed = true;
       step(`${city.name}: audit failed, nothing published`);
       continue;
     }
-    // With an API key, the shortlist is also held against the live register. A comparison that
-    // cannot be finished is left out altogether: the run is published without it and says so.
-    let live: LiveComparison | null = null;
-    const key = process.env.COMPANIES_HOUSE_API_KEY;
-    if (key) {
-      try {
-        live = await compareWithLive(
-          built.details.filter((p) => p.shortlisted),
-          liveRegister(key),
-          built.summary.generatedAt.slice(0, 10),
-        );
-        const { matched, noRecord, differences } = live.summary;
-        step(`${city.name}: compared with the live register: ${matched} match, ${noRecord} have no company record, ${differences.length} differ`);
-        for (const d of differences) console.log(`        differs  ${d.name}: ${d.what.join(' ')}`);
-      } catch (error) {
-        step(
-          `${city.name}: the comparison with the live register was not finished (${error instanceof Error ? error.message : 'unknown error'}); publishing without it`,
-        );
-      }
+
+    const { run, details, liveCheckFailed } = outcome;
+    if (run.liveCheck) {
+      const { matched, noRecord, differences } = run.liveCheck;
+      step(`${city.name}: compared with the live register: ${matched} match, ${noRecord} have no company record, ${differences.length} differ`);
+      for (const d of differences) console.log(`        differs  ${d.name}: ${d.what.join(' ')}`);
+    } else if (liveCheckFailed) {
+      step(`${city.name}: the comparison with the live register was not finished (${liveCheckFailed}); publishing without it`);
     }
-    const checkedOn = live?.summary.checkedOn ?? '';
-    const details = built.details.map((p) => {
-      const found = live?.bySlug.get(p.slug);
-      return found ? { ...p, live: { checkedOn, differences: found } } : p;
-    });
-    const run = { ...built.summary, audit: verdict, liveCheck: live?.summary ?? null };
     await publisher.publish(run, details);
     step(`${city.name}: published to ${publisher.name}`);
     for (const p of run.practices.filter((x) => x.shortlisted).slice(0, 5)) {

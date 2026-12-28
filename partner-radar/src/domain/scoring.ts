@@ -1,5 +1,5 @@
-import { MODEL } from '@/config/model';
-import { legalForm, type LegalForm } from './accountancy';
+import { MODEL, type Model } from '@/config/model';
+import { legalForm, type LegalForm, whyNotRead } from './accountancy';
 import { yearsBetween, type Company } from './company';
 import type { Footprint } from './footprint';
 import type { Practice } from './practices';
@@ -58,8 +58,11 @@ export type Weights = Record<ComponentKey, number>;
 /** The count at which each book-based component earns full marks. */
 export type FullMarks = Record<Exclude<ComponentKey, 'practice'>, number>;
 
+/** The three weighted counts of a footprint that the scale is read from. */
+export type WeightedCounts = { readonly [K in keyof FullMarks]: { readonly weighted: number } };
+
 /** Reads the scale off the city: the Nth-highest weighted count on each measure. */
-export function calibrate(footprints: readonly Footprint[], rank = MODEL.fullMarksRank): FullMarks {
+export function calibrate(footprints: readonly WeightedCounts[], rank: number = MODEL.fullMarksRank): FullMarks {
   const nth = (values: number[]) => Math.max(1, [...values].sort((a, b) => b - a)[rank - 1] ?? 1);
   return {
     fitBook: nth(footprints.map((f) => f.fitBook.weighted)),
@@ -79,29 +82,30 @@ export function logPoints(count: number, fullAt: number, max: number): number {
  * be checked for age and filing. Without one, standing rests on the body that supervises
  * the practice, and scores a little lower because less can be checked.
  */
-function practiceShare(standing: PracticeStanding, model: typeof MODEL): { share: number; basis: string } {
+function practiceShare(standing: PracticeStanding, { practice: rules }: Model): { share: number; basis: string } {
   if (!standing.entity) {
     const none = standing.unreadForm
-      ? `Its own register entry was not read (its name says it is a ${standing.unreadForm}, but no active entry of that name was among the companies scanned)`
+      ? `Its own register entry was not read (${whyNotRead(standing.unreadForm)})`
       : 'No company record matched (its name has no “Ltd” or “LLP”, as with a partnership or sole practitioner)';
-    if (standing.supervisedBy.length > 0) return { share: 0.7, basis: `${none}; supervised by ${standing.supervisedBy.join(' and ')}` };
-    if (standing.isProvider) return { share: 0.4, basis: `${none}; an identity-verification provider supervised by HMRC` };
-    return { share: 0.3, basis: `${none}; known from the companies that name it in their address` };
+    const { supervisedByAccountancyBody, providerOnly, namedOnly } = rules.withoutRecord;
+    if (standing.supervisedBy.length > 0) return { share: supervisedByAccountancyBody, basis: `${none}; supervised by ${standing.supervisedBy.join(' and ')}` };
+    if (standing.isProvider) return { share: providerOnly, basis: `${none}; an identity-verification provider supervised by HMRC` };
+    return { share: namedOnly, basis: `${none}; known from the companies that name it in their address` };
   }
   const parts: string[] = [];
   let share = 0;
   const age = standing.ageYears;
-  if (age !== null && age >= model.practice.establishedYears) {
-    share += 0.6;
+  if (age !== null && age >= rules.establishedYears) {
+    share += rules.share.established;
     parts.push(`on the register for ${Math.floor(age)} years`);
-  } else if (age !== null && age >= 2) {
-    share += 0.3;
-    parts.push(`on the register for ${Math.floor(age)} years (under ${model.practice.establishedYears})`);
+  } else if (age !== null && age >= rules.youngYears) {
+    share += rules.share.young;
+    parts.push(`on the register for ${Math.floor(age)} years (under ${rules.establishedYears})`);
   } else {
-    parts.push('on the register for under two years');
+    parts.push(`on the register for under ${rules.youngYears === 2 ? 'two' : rules.youngYears} years`);
   }
   if (standing.accountsUpToDate) {
-    share += 0.4;
+    share += rules.share.accountsUpToDate;
     parts.push('own accounts up to date');
   } else if (standing.accountsUpToDate === false) {
     parts.push('own accounts overdue');
@@ -121,7 +125,7 @@ export function scorePractice(
   standing: PracticeStanding,
   fullMarksAt: FullMarks,
   weights: Weights = MODEL.weights,
-  model = MODEL,
+  model: Model = MODEL,
 ): Score {
   const practice = practiceShare(standing, model);
   const components: ScoreComponent[] = [
@@ -173,7 +177,7 @@ export function rankStability<T>(
   candidates: readonly T[],
   score: (candidate: T, weights: Weights) => number,
   shortlist: number,
-  model = MODEL,
+  model: Model = MODEL,
 ): Map<T, number> {
   const random = seededRandom(model.stability.seed);
   const keys = Object.keys(model.weights) as ComponentKey[];
@@ -191,7 +195,7 @@ export function rankStability<T>(
   return new Map([...appearances].map(([c, n]) => [c, n / model.stability.runs]));
 }
 
-/** True when a name starts with one of the national networks in the model config. */
+/** The national network a name starts with, from the list in the model, or null. */
 export function nationalNetwork(name: string, networks: readonly string[] = MODEL.nationalNetworks): string | null {
   const words = tokens(name);
   for (const network of networks) {

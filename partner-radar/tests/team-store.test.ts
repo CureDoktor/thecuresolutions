@@ -8,6 +8,7 @@ const ben: Member = { userId: 'user-ben', name: 'Ben Hart' };
 
 /** A team database in memory, with switches to make it refuse things. */
 function fakeBackend(options: { members?: Member[] } = {}) {
+  const teamList = { down: false };
   const tracking = new Map<string, Tracking>();
   const notes: Note[] = [];
   let report: (session: Session | null) => void = () => {};
@@ -28,15 +29,26 @@ function fakeBackend(options: { members?: Member[] } = {}) {
       return null;
     },
     async members() {
+      if (teamList.down) throw new Error('Could not reach the team database.');
       return options.members ?? [ana, ben];
     },
     async city(city) {
       return { tracking: [...tracking.values()].filter((t) => t.city === city), notes: notes.filter((n) => n.city === city) };
     },
-    async saveTracking(change) {
+    async saveTracking(practice, change) {
       if (state.failWrites) throw new Error('The team database refused that.');
-      const saved: Tracking = { ...change, updatedBy: 'user-ana', updatedAt: '2026-12-28T10:00:00.000Z' };
-      tracking.set(`${change.city}|${change.practiceKey}`, saved);
+      const key = `${practice.city}|${practice.practiceKey}`;
+      // Like the table: only the fields given are written, the rest keep what is stored or take the defaults.
+      const stored = tracking.get(key);
+      const saved: Tracking = {
+        ...practice,
+        stage: stored?.stage ?? 'new',
+        ownerId: stored?.ownerId ?? null,
+        ...change,
+        updatedBy: 'user-ana',
+        updatedAt: '2026-12-28T10:00:00.000Z',
+      };
+      tracking.set(key, saved);
       return saved;
     },
     async addNote(note) {
@@ -68,6 +80,7 @@ function fakeBackend(options: { members?: Member[] } = {}) {
   return {
     backend,
     state,
+    teamList,
     tracking,
     notes,
     signInAs: (member: Member) => report({ userId: member.userId, email: `${member.name.split(' ')[0]?.toLowerCase()}@example.test` }),
@@ -128,6 +141,21 @@ describe('who can use the team layer', () => {
     expect(fake.tracking.size).toBe(0);
   });
 
+  it('says the team list could not be read, not that the account is off it, and tries again when asked', async () => {
+    const fake = fakeBackend();
+    fake.teamList.down = true;
+    const store = new TeamStore(() => fake.backend);
+    store.subscribe(() => {});
+    fake.signInAs(ana);
+    await settle();
+    expect(store.getSnapshot()).toMatchObject({ status: 'unavailable', me: null, problem: 'Could not reach the team database.' });
+
+    fake.teamList.down = false;
+    store.retry();
+    await settle();
+    expect(store.getSnapshot()).toMatchObject({ status: 'ready', me: ana, problem: null });
+  });
+
   it('forgets everything on sign-out', async () => {
     const { store } = await readyStore();
     await store.setStage('liverpool', '08299867', 'contacted');
@@ -157,6 +185,16 @@ describe('recording a stage and an owner', () => {
     const { store } = await readyStore();
     await store.setStage('liverpool', '08299867', 'talking');
     await store.setOwner('liverpool', '08299867', ana.userId);
+    expect(store.getSnapshot().cities.liverpool?.tracking['08299867']).toMatchObject({ stage: 'talking', ownerId: ana.userId });
+  });
+
+  it('does not undo a teammate’s change that it has not seen yet', async () => {
+    const { store, fake } = await readyStore();
+    await store.setStage('liverpool', '08299867', 'contacted');
+    // Ben moves the practice on; the live feed has not delivered it to this screen yet.
+    fake.tracking.set('liverpool|08299867', { ...(fake.tracking.get('liverpool|08299867') as Tracking), stage: 'talking' });
+    await store.setOwner('liverpool', '08299867', ana.userId);
+    expect(fake.tracking.get('liverpool|08299867')).toMatchObject({ stage: 'talking', ownerId: ana.userId });
     expect(store.getSnapshot().cities.liverpool?.tracking['08299867']).toMatchObject({ stage: 'talking', ownerId: ana.userId });
   });
 

@@ -2,5 +2,6 @@
   "slug": "middlesbrough",
   "name": "Middlesbrough",
   "postTown": "MIDDLESBROUGH",
-  "postcodeAreas": ["TS"]
+  "postcodeAreas": ["TS"],
+  "review": { "snapshot": "2026-12-28", "checkedOn": "2026-12-28", "places": 20 }
 }

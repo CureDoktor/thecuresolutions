@@ -1,4 +1,4 @@
-import { MODEL } from '@/config/model';
+import { MODEL, type Model } from '@/config/model';
 import { isActive, yearsBetween, type Company } from './company';
 import type { Site, SiteAssessment, SiteAssessor } from './practices';
 
@@ -46,15 +46,15 @@ export const median = (values: number[]): number | null => {
 
 const pct = (share: number) => `${Math.round(share * 100)}%`;
 
+/** Filing types that say how a small company's accounts were prepared, and so can be compared with its neighbours'. */
+const OWN_STYLES = new Set(['MICRO ENTITY', 'TOTAL EXEMPTION FULL', 'UNAUDITED ABRIDGED', 'DORMANT', 'NO ACCOUNTS FILED']);
+
 /**
  * Decides how far "registered at the same address" can be read as "client of this practice".
  * The register never states that relationship, so the answer is a confidence level with
  * the facts behind it — never a claim.
  */
-/** Filing types that say how a small company's accounts were prepared, and so can be compared with its neighbours'. */
-const OWN_STYLES = new Set(['MICRO ENTITY', 'TOTAL EXEMPTION FULL', 'UNAUDITED ABRIDGED', 'DORMANT', 'NO ACCOUNTS FILED']);
-
-export function siteAssessor(baseline: FilingBaseline, asOf: string, cityVerifiedRate: number, model = MODEL.attribution): SiteAssessor {
+export function siteAssessor(baseline: FilingBaseline, asOf: string, cityVerifiedRate: number, model: Model['attribution'] = MODEL.attribution): SiteAssessor {
   return (site: Site, clients: Company[], named: Company[], lead): SiteAssessment => {
     const active = clients.filter(isActive);
     const reasons: string[] = [];
@@ -62,7 +62,12 @@ export function siteAssessor(baseline: FilingBaseline, asOf: string, cityVerifie
     const ages = active.map((c) => yearsBetween(c.incorporatedOn, asOf)).filter((a): a is number => a !== null);
     const medianAge = median(ages);
     const unfiled = active.filter((c) => c.accounts.category === 'NO ACCOUNTS FILED').length;
-    if (active.length >= 10 && medianAge !== null && medianAge < model.formationMedianAgeYears && unfiled / active.length >= model.formationUnfiledShare) {
+    if (
+      active.length >= model.formationMinCompanies &&
+      medianAge !== null &&
+      medianAge < model.formationMedianAgeYears &&
+      unfiled / active.length >= model.formationUnfiledShare
+    ) {
       return {
         level: 'low',
         reasons: [

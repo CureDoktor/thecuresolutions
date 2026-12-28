@@ -1,11 +1,11 @@
-import { MODEL } from '@/config/model';
-import { nameSaysAccountancy } from './accountancy';
-import { filingBaseline, siteAssessor, type FilingBaseline } from './attribution';
+import { MODEL, type Model } from '@/config/model';
+import { heldUntil, nameSaysAccountancy, registeredName } from './accountancy';
+import { filingBaseline, siteAssessor } from './attribution';
 import { inCity, resolveCity, type CityDefinition, type ResolvedCity } from './city';
 import type { Company } from './company';
 import type { Owner, Verifier } from './ownership';
 import { buildFootprint, type Footprint } from './footprint';
-import { discoverPractices, indexRegisteredNames, type Practice, type UnconfirmedHub, type UnplacedProvider } from './practices';
+import { discoverPractices, scannedRegister, type Practice, type UnconfirmedHub, type UnplacedProvider } from './practices';
 import { calibrate, nationalNetwork, practiceStanding, rankStability, scorePractice, type FullMarks, type PracticeStanding, type Score } from './scoring';
 
 export interface Candidate {
@@ -31,9 +31,10 @@ export interface SetAside {
 }
 
 export interface RadarResult {
+  /** The rules this result was ranked under, so that whatever lays it out or audits it reads the same ones. */
+  model: Model;
   city: ResolvedCity;
   asOf: string;
-  baseline: FilingBaseline;
   /** The counts that earn full marks in this city. */
   fullMarksAt: FullMarks;
   funnel: {
@@ -64,9 +65,13 @@ export interface RadarInput {
   asOf: string;
   /** Every company registered in the city's postcode areas. */
   areaCompanies: readonly Company[];
-  /** Accountancy entries anywhere in the UK, keyed by core name. */
-  nationalAccountancy: ReadonlyMap<string, Company>;
-  /** PSC records for the area's companies and for accountancy entries. */
+  /**
+   * Entries read wherever in the UK they are registered: those with accountancy evidence,
+   * and every limited liability partnership (which files no SIC code). A practice or a
+   * provider registered outside the city is matched against these.
+   */
+  nationalEntries: readonly Company[];
+  /** PSC records for the area's companies and for the national entries. */
   owners: readonly Owner[];
   /** Identity-verification providers across the UK. */
   verifiers: readonly Verifier[];
@@ -75,8 +80,8 @@ export interface RadarInput {
 type Unscored = Omit<Candidate, 'score' | 'stability' | 'rank'>;
 
 /** The whole model, from register rows to a ranked list. Pure: same input, same output. */
-export function runRadar(input: RadarInput, model = MODEL): RadarResult {
-  const city = resolveCity(input.city, input.areaCompanies);
+export function runRadar(input: RadarInput, model: Model = MODEL): RadarResult {
+  const city = resolveCity(input.city, input.areaCompanies, model.city);
   const companies = input.areaCompanies.filter((c) => inCity(city, c));
   const baseline = filingBaseline(companies);
   const cityNumbers = new Set(companies.map((c) => c.number));
@@ -88,14 +93,12 @@ export function runRadar(input: RadarInput, model = MODEL): RadarResult {
     cityName: input.city.name,
     asOf: input.asOf,
     companies,
-    nationalAccountancy: input.nationalAccountancy,
-    registeredEntries: indexRegisteredNames([...input.areaCompanies, ...input.nationalAccountancy.values()]),
+    register: scannedRegister(input.areaCompanies, input.nationalEntries),
     owners: input.owners,
     verifiers: new Map(input.verifiers.map((v) => [v.provider, v])),
-    localShare: model.attribution.localProviderShare,
-    hub: { min: model.attribution.verifiedMin, share: model.attribution.verifiedShare },
+    rules: model.attribution,
+    leadEntry: model.leadEntry,
     confirmations: input.city.confirmedAccountants,
-    namedMin: model.attribution.namedMin,
     assess: siteAssessor(baseline, input.asOf, companiesWithVerifiedOwner / Math.max(1, companies.length), model.attribution),
   });
 
@@ -104,16 +107,19 @@ export function runRadar(input: RadarInput, model = MODEL): RadarResult {
   for (const practice of discovery.practices) {
     const name = displayName(practice);
     const footprint = buildFootprint(practice, input.asOf, model);
-    const network = nationalNetwork(name, model.nationalNetworks);
+    // A practice bought by a national firm keeps its old name on the PSC register for a while; its company's new name gives it away.
+    const lead = practice.entities[0]?.company.name;
+    const network = nationalNetwork(name, model.nationalNetworks) ?? (lead ? nationalNetwork(lead, model.nationalNetworks) : null);
     if (network) setAside.push({ name, network, activeBook: footprint.active, address: addressOf(practice) });
     else unscored.push({ practice, name, footprint, standing: practiceStanding(practice, name, input.asOf) });
   }
   // National firms often have no SIC code (they are LLPs), so they surface as "c/o" hubs instead.
-  const unconfirmedHubs = discovery.unconfirmedHubs.filter((hub) => {
+  const unconfirmedHubs: UnconfirmedHub[] = [];
+  for (const hub of discovery.unconfirmedHubs) {
     const network = nationalNetwork(hub.party, model.nationalNetworks);
     if (network) setAside.push({ name: hub.party.toUpperCase(), network, activeBook: hub.companies, address: [hub.postcode] });
-    return !network;
-  });
+    else unconfirmedHubs.push(hub);
+  }
 
   const fullMarksAt = calibrate(
     unscored.map((c) => c.footprint),
@@ -125,9 +131,9 @@ export function runRadar(input: RadarInput, model = MODEL): RadarResult {
   const stability = rankStability(pool, (c, weights) => scorePractice(c.footprint, c.standing, fullMarksAt, weights, model).total, model.shortlist, model);
 
   return {
+    model,
     city,
     asOf: input.asOf,
-    baseline,
     fullMarksAt,
     funnel: {
       areaCompanies: input.areaCompanies.length,
@@ -151,9 +157,20 @@ export function addressOf(practice: Practice): string[] {
   return site ? [...site.lines, site.postcode] : [];
 }
 
+/**
+ * The name the PSC register lists a practice under, when that is a name its company has
+ * since given up and no provider is listed under the new one. A renamed company is often
+ * still known, and still found by its clients, under the old name; the dossier gives both.
+ */
+function listedUnderFormerName(practice: Practice, company: Company): string | null {
+  const listed = practice.providers.map((p) => p.provider);
+  if (listed.some((name) => registeredName(name) === registeredName(company.name))) return null;
+  return listed.find((name) => heldUntil(company, name) !== null)?.toUpperCase() ?? null;
+}
+
 function displayName(practice: Practice): string {
   const entry = practice.entities[0];
-  if (entry) return entry.company.name;
+  if (entry) return listedUnderFormerName(practice, entry.company) ?? entry.company.name;
   const provider = practice.providers[0];
   if (provider) return provider.provider.toUpperCase();
   const written = practice.careOfNames;

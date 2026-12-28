@@ -13,7 +13,6 @@ interface PscLine {
     identity_verification_details?: {
       authorised_corporate_service_provider_name?: string;
       anti_money_laundering_supervisory_bodies?: string[];
-      identity_verified_on?: string;
     };
   };
 }
@@ -34,7 +33,6 @@ function verificationOf(line: PscLine): Verification | null {
   return {
     provider,
     supervisoryBodies: details.anti_money_laundering_supervisory_bodies ?? [],
-    verifiedOn: details.identity_verified_on?.slice(0, 10) ?? null,
   };
 }
 
@@ -53,8 +51,8 @@ export function ownerFromLine(text: string): Owner | null {
 }
 
 export interface OwnershipVisitor {
-  /** Called for every record of a company in `wanted`. */
-  owner(owner: Owner): void;
+  /** Called for every record of a company in `wanted`. May return a promise to make the reader wait (a file that has fallen behind). */
+  owner(owner: Owner): void | Promise<void>;
   /** Called for every record, anywhere in the UK, that names an identity-verification provider. */
   verified(companyNumber: string, verification: Verification): void;
 }
@@ -68,7 +66,8 @@ export async function readOwnershipPart(zipPath: string, wanted: ReadonlySet<str
   stream.setEncoding('utf8');
   let carry = '';
   let records = 0;
-  const handle = (text: string) => {
+  // Returns a promise only when the visitor asks the reader to wait, so the other 16 million lines cost no extra turn of the loop.
+  const handle = (text: string): void | Promise<void> => {
     if (!text) return;
     records++;
     const number = NUMBER_AT_START.exec(text)?.[1];
@@ -77,14 +76,17 @@ export async function readOwnershipPart(zipPath: string, wanted: ReadonlySet<str
     if (!isWanted && !text.includes(PROVIDER_KEY)) return;
     const owner = ownerFromLine(text);
     if (!owner) return;
-    if (isWanted) visit.owner(owner);
     if (owner.verification) visit.verified(owner.companyNumber, owner.verification);
+    if (isWanted) return visit.owner(owner);
   };
   for await (const chunk of stream as AsyncIterable<string>) {
     const lines = (carry + chunk).split('\n');
     carry = lines.pop() ?? '';
-    for (const line of lines) handle(line);
+    for (const line of lines) {
+      const wait = handle(line);
+      if (wait) await wait;
+    }
   }
-  handle(carry);
+  await handle(carry);
   return records;
 }

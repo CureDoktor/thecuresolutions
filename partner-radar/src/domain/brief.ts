@@ -1,9 +1,10 @@
-import { INDUSTRIES, OFFER, PRODUCTS, type ProductKey } from '@/config/capzy';
+import { whyNotRead } from './accountancy';
+import { OFFER, PRODUCTS, type ProductKey } from '@/config/capzy';
 import type { LegalForm } from './accountancy';
 import type { Footprint } from './footprint';
 import type { Person } from './people';
 import type { Brief } from './published';
-import { SECTOR_LABELS } from './sectors';
+import { industryOf, isCapzyIndustry, SECTOR_LABELS } from './sectors';
 
 /** Everything a brief may say about a practice. Nothing outside this object reaches the text. */
 export interface BriefFacts {
@@ -16,8 +17,10 @@ export interface BriefFacts {
   hasCompanyRecord: boolean;
   /** With no record matched: the legal form the practice's own name ends with, if any. */
   unreadForm: LegalForm | null;
-  /** Year the practice's register entry was incorporated. */
-  registeredSince: number | null;
+  /** The present name of its company, when the practice is shown under one the company has since given up. */
+  renamedTo: string | null;
+  /** With no record matched: an accountancy company of the same name registered elsewhere, and where. */
+  namesake: { name: string; where: string } | null;
   /** The entry is registered outside the city; holds its postcode. */
   registeredOutside: string | null;
   /** Other accountancy entries at its main address. */
@@ -25,6 +28,8 @@ export interface BriefFacts {
   shortlist: number;
   shortlisted: boolean;
   stability: number;
+  /** On the shortlist, but only just: see `MODEL.stability.closeCallBelow`. */
+  closeCall: boolean;
   newBusinessMonths: number;
   checks: Brief['checks'];
 }
@@ -37,7 +42,6 @@ const either = new Intl.ListFormat('en-GB', { style: 'long', type: 'disjunction'
 const n = (value: number) => value.toLocaleString('en-GB');
 /** Picks the verb form that agrees with a count: "1 has", "2 have". */
 const agree = (count: number, one: string, many: string) => (count === 1 ? one : many);
-const industryByKey = new Map(INDUSTRIES.map((i) => [i.key, i]));
 
 /**
  * Writes the conversation kit for one practice. The text is assembled from the facts,
@@ -46,9 +50,7 @@ const industryByKey = new Map(INDUSTRIES.map((i) => [i.key, i]));
  */
 export function composeBrief(facts: BriefFacts): Brief {
   const { footprint: f, tradingName, cityName } = facts;
-  const industries = f.sectors
-    .filter((s) => industryByKey.has(s.sector as never))
-    .map((s) => ({ label: SECTOR_LABELS[s.sector].toLowerCase(), count: s.count }));
+  const industries = f.sectors.filter((s) => isCapzyIndustry(s.sector)).map((s) => ({ label: SECTOR_LABELS[s.sector].toLowerCase(), count: s.count }));
   const topIndustries = industries.slice(0, 3);
   const lead = f.products[0];
   const firstPerson = facts.people.find((p) => !p.isCompany);
@@ -63,7 +65,9 @@ export function composeBrief(facts: BriefFacts): Brief {
 
   const reasons: string[] = [];
   if (f.links.verified > 0)
-    reasons.push(`Companies House names it as the identity-verification provider for the owners of ${n(f.links.verified)} active ${cityName} companies.`);
+    reasons.push(
+      `Companies House names it as the identity-verification provider for the owners of ${n(f.links.verified)} active ${cityName} ${agree(f.links.verified, 'company', 'companies')}.`,
+    );
   if (f.links.named > 0)
     reasons.push(`${n(f.links.named)} active ${agree(f.links.named, 'company gives it as its', 'companies give it as their')} “care of” address.`);
   if (f.links.address > 0) reasons.push(`${n(f.links.address)} more ${agree(f.links.address, 'is', 'are')} registered at its address.`);
@@ -90,7 +94,7 @@ export function composeBrief(facts: BriefFacts): Brief {
     ? {
         product: PRODUCTS[lead.product].label,
         why: `${n(lead.count)} of its companies ${agree(lead.count, 'is', 'are')} in ${list.format(lead.industries.map((key) => SECTOR_LABELS[key].toLowerCase()))}.`,
-        capzyLine: industryByKey.get(lead.industries[0] as never)?.capzyLine ?? null,
+        capzyLine: industryOf(lead.industries[0] ?? '')?.capzyLine ?? null,
         also: propertyNote,
       }
     : null;
@@ -193,10 +197,20 @@ function caveatsFor(facts: BriefFacts): string[] {
   }
   if (!facts.hasCompanyRecord) {
     const where = facts.supervisedBy.length > 0 ? ` Check the firm on the ${facts.supervisedBy[0]} directory.` : '';
+    if (facts.namesake) {
+      caveats.push(
+        `A company called ${facts.namesake.name} is registered in ${facts.namesake.where}. It may be the same firm, but nothing on the register ties the two together, so it is not shown as this practice’s record and nobody is named from it.`,
+      );
+    }
     caveats.push(
       facts.unreadForm
-        ? `Its name says it is a ${facts.unreadForm}, which would have its own entry at Companies House, but no active entry of that name was among the companies scanned, so its record was not read. The address shown is where the companies tied to it are registered.${where}`
+        ? `Its own register entry was not read: ${whyNotRead(facts.unreadForm)}. The address shown is where the companies tied to it are registered.${where}`
         : `No company record was matched to it, so no partners are named, and the address shown is where the companies tied to it are registered.${where}`,
+    );
+  }
+  if (facts.renamedTo) {
+    caveats.push(
+      `Its company has since been renamed ${facts.renamedTo}; the name shown is the one the PSC register still lists it under. Check which name it trades under, and who owns it now, before you write.`,
     );
   }
   if (facts.registeredOutside)
@@ -206,7 +220,7 @@ function caveatsFor(facts: BriefFacts): string[] {
       `Other accountancy companies are registered at its address: ${list.format(facts.sharesAddressWith.slice(0, 4))}. Confirm which name the practice trades under.`,
     );
   }
-  if (facts.shortlisted && facts.stability < 0.75) {
+  if (facts.closeCall) {
     caveats.push(`A close call: it makes the top ${facts.shortlist} in ${Math.round(facts.stability * 100)}% of the runs that re-weigh the evidence.`);
   }
   return caveats;

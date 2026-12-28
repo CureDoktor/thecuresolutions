@@ -1,7 +1,9 @@
+import type { Model } from '@/config/model';
 import type { AccountancyEvidence } from '../accountancy';
 import type { PremisesKind } from '../address';
 import type { Company } from '../company';
 import type { Owner, Verifier } from '../ownership';
+import type { ScannedRegister } from './register';
 
 /** A register entry we treat as (part of) an accountancy practice, and why. */
 export interface PracticeEntity {
@@ -109,6 +111,11 @@ export interface Practice {
   /** Set when the only proof that this is an accountancy practice is a recorded human check. */
   confirmation: Confirmation | null;
   sites: PracticeSite[];
+  /**
+   * An accountancy company registered elsewhere under the practice's name, where nothing on
+   * the register ties the two together. A lead for whoever checks, never shown as its record.
+   */
+  namesake: Company | null;
   /** Every company in the city whose address names the practice. */
   named: Company[];
   /** Every company in the city with a current owner whose identity the practice verified. */
@@ -133,7 +140,6 @@ export interface UnconfirmedHub {
 
 export interface PracticeDiscovery {
   practices: Practice[];
-  sites: Map<string, Site>;
   /** Every active accountancy entry in the city, including ones folded into another practice. */
   entities: PracticeEntity[];
   unconfirmedHubs: UnconfirmedHub[];
@@ -146,39 +152,17 @@ export interface DiscoveryInput {
   asOf: string;
   /** Every company registered in the city's districts. */
   companies: readonly Company[];
-  /** Accountancy entries anywhere in the UK, keyed by `coreName`, for matching "c/o" text. */
-  nationalAccountancy: ReadonlyMap<string, Company>;
-  /** Every active company scanned, by `registeredName`: finds the entry that holds a practice's exact name. See `indexRegisteredNames`. */
-  registeredEntries: ReadonlyMap<string, Company>;
+  /** Answers which register entry a name means, over every row the run read. */
+  register: ScannedRegister;
   /** PSC records for the city's companies. */
   owners: readonly Owner[];
   /** Every identity-verification provider in the UK, by name. */
   verifiers: ReadonlyMap<string, Verifier>;
-  /** A provider with no company record in the city counts as local when this share of its verified companies is in the city. */
-  localShare: number;
-  /** Verified companies at one address, and the share of all provider-verified companies there, that make it the practice's hub. */
-  hub: { min: number; share: number };
+  /** The attribution rules: what makes a provider local, an address a practice's hub, a "c/o" link explicit. */
+  rules: Model['attribution'];
+  /** How to tell which of a practice's entries is the practice itself. */
+  leadEntry: Model['leadEntry'];
   /** "c/o" names a person has confirmed to be accountancy practices. */
   confirmations?: readonly Confirmation[];
-  /** Minimum "c/o" count for a non-lead practice at a site to stand on its own. */
-  namedMin: number;
   assess: SiteAssessor;
-}
-
-export interface Draft {
-  key: string;
-  brand: string;
-  entities: PracticeEntity[];
-  mentions: Mention[];
-  providers: ProviderLink[];
-  /** Company numbers with a current owner one of `providers` verified. */
-  verified: Set<string>;
-  confirmation: Confirmation | null;
-}
-
-/** What a practice has at one site: its register entries there, and the companies tied to it. */
-export interface Presence {
-  entities: PracticeEntity[];
-  named: Company[];
-  verified: Company[];
 }

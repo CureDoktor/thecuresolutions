@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T11:38:53.023Z",
+ "generatedAt": "2026-12-28T15:43:34.841Z",
  "city": {
   "slug": "glasgow",
   "name": "Glasgow",
@@ -76,6 +76,7 @@
    "places": 5
   }
  },
+ "liveCheck": null,
  "sources": {
   "companies": {
    "snapshotDate": "2026-12-28",
@@ -115,17 +116,18 @@
   },
   "stability": {
    "runs": 400,
-   "wobble": 0.5
+   "wobble": 0.5,
+   "closeCallBelow": 0.75
   }
  },
  "funnel": {
   "areaCompanies": 83433,
   "cityCompanies": 79671,
   "accountancyEntries": 727,
-  "practices": 727,
-  "practicesWithBook": 399,
+  "practices": 715,
+  "practicesWithBook": 392,
   "companiesWithVerifiedOwner": 16069,
-  "companiesVerifiedByPractices": 10803
+  "companiesVerifiedByPractices": 10736
  },
  "practices": [
   {
@@ -148,9 +150,9 @@
    "score": 100,
    "stability": 1,
    "book": {
-    "active": 970,
+    "active": 969,
     "links": {
-     "verified": 414,
+     "verified": 413,
      "named": 0,
      "address": 556
     },
@@ -168,7 +170,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 174,
+      "count": 173,
       "borrowing": 17
      },
      {
@@ -243,7 +245,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "970 Glasgow companies are tied to it on the register: 305 in Capzy’s industries, 313 already borrowing."
+   "headline": "969 Glasgow companies are tied to it on the register: 305 in Capzy’s industries, 313 already borrowing."
   },
   {
    "slug": "bk-plus",
@@ -265,9 +267,9 @@
    "score": 98.4,
    "stability": 1,
    "book": {
-    "active": 959,
+    "active": 958,
     "links": {
-     "verified": 60,
+     "verified": 59,
      "named": 1,
      "address": 898
     },
@@ -279,7 +281,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 325,
+      "count": 324,
       "borrowing": 43
      },
      {
@@ -360,7 +362,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "959 Glasgow companies are tied to it on the register: 378 in Capzy’s industries, 186 already borrowing."
+   "headline": "958 Glasgow companies are tied to it on the register: 378 in Capzy’s industries, 186 already borrowing."
   },
   {
    "slug": "oharas-accountants",
@@ -493,9 +495,9 @@
    "score": 94.3,
    "stability": 1,
    "book": {
-    "active": 538,
+    "active": 537,
     "links": {
-     "verified": 300,
+     "verified": 299,
      "named": 0,
      "address": 238
     },
@@ -513,7 +515,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 101,
+      "count": 100,
       "borrowing": 6
      },
      {
@@ -588,7 +590,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "538 Glasgow companies are tied to it on the register: 297 in Capzy’s industries, 58 already borrowing."
+   "headline": "537 Glasgow companies are tied to it on the register: 297 in Capzy’s industries, 58 already borrowing."
   },
   {
    "slug": "horizon-business-advisors",
@@ -609,9 +611,9 @@
    "score": 93.7,
    "stability": 1,
    "book": {
-    "active": 529,
+    "active": 525,
     "links": {
-     "verified": 431,
+     "verified": 427,
      "named": 92,
      "address": 6
     },
@@ -629,7 +631,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 126,
+      "count": 122,
       "borrowing": 13
      },
      {
@@ -704,7 +706,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "529 Glasgow companies are tied to it on the register: 258 in Capzy’s industries, 57 already borrowing."
+   "headline": "525 Glasgow companies are tied to it on the register: 258 in Capzy’s industries, 57 already borrowing."
   },
   {
    "slug": "stevenson-kyles-services",
@@ -722,24 +724,24 @@
     "G3 7NG"
    ],
    "district": "G3",
-   "score": 90.6,
+   "score": 90.5,
    "stability": 1,
    "book": {
-    "active": 356,
+    "active": 353,
     "links": {
-     "verified": 272,
+     "verified": 269,
      "named": 2,
      "address": 82
     },
     "fit": 185,
     "borrowing": 83,
-    "newBusinesses": 50,
+    "newBusinesses": 49,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 75,
+      "count": 72,
       "borrowing": 12
      },
      {
@@ -820,7 +822,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "356 Glasgow companies are tied to it on the register: 185 in Capzy’s industries, 83 already borrowing."
+   "headline": "353 Glasgow companies are tied to it on the register: 185 in Capzy’s industries, 83 already borrowing."
   },
   {
    "slug": "chok-wong",
@@ -838,17 +840,17 @@
     "G3 7SP"
    ],
    "district": "G3",
-   "score": 90,
+   "score": 89.9,
    "stability": 1,
    "book": {
-    "active": 789,
+    "active": 788,
     "links": {
-     "verified": 638,
+     "verified": 637,
      "named": 0,
      "address": 151
     },
     "fit": 421,
-    "borrowing": 70,
+    "borrowing": 69,
     "newBusinesses": 204,
     "confidenceLevel": "high",
     "sectors": [
@@ -873,8 +875,8 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 95,
-      "borrowing": 6
+      "count": 94,
+      "borrowing": 5
      },
      {
       "key": "retail",
@@ -936,7 +938,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "789 Glasgow companies are tied to it on the register: 421 in Capzy’s industries, 70 already borrowing."
+   "headline": "788 Glasgow companies are tied to it on the register: 421 in Capzy’s industries, 69 already borrowing."
   },
   {
    "slug": "advantage-accounting-scotland",
@@ -958,9 +960,9 @@
    "score": 88.5,
    "stability": 1,
    "book": {
-    "active": 360,
+    "active": 357,
     "links": {
-     "verified": 281,
+     "verified": 278,
      "named": 1,
      "address": 78
     },
@@ -972,7 +974,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 98,
+      "count": 95,
       "borrowing": 11
      },
      {
@@ -1053,7 +1055,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "360 Glasgow companies are tied to it on the register: 163 in Capzy’s industries, 61 already borrowing."
+   "headline": "357 Glasgow companies are tied to it on the register: 163 in Capzy’s industries, 61 already borrowing."
   },
   {
    "slug": "robb-ferguson-chartered-accountants",
@@ -1074,9 +1076,9 @@
    "score": 87.1,
    "stability": 0.998,
    "book": {
-    "active": 516,
+    "active": 515,
     "links": {
-     "verified": 360,
+     "verified": 359,
      "named": 117,
      "address": 39
     },
@@ -1094,7 +1096,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 108,
+      "count": 107,
       "borrowing": 19
      },
      {
@@ -1169,7 +1171,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "516 Glasgow companies are tied to it on the register: 186 in Capzy’s industries, 136 already borrowing."
+   "headline": "515 Glasgow companies are tied to it on the register: 186 in Capzy’s industries, 136 already borrowing."
   },
   {
    "slug": "clydegrove-accountants",
@@ -1189,9 +1191,9 @@
    "score": 85.1,
    "stability": 1,
    "book": {
-    "active": 381,
+    "active": 377,
     "links": {
-     "verified": 380,
+     "verified": 376,
      "named": 0,
      "address": 1
     },
@@ -1209,7 +1211,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 84,
+      "count": 81,
       "borrowing": 0
      },
      {
@@ -1237,16 +1239,16 @@
       "borrowing": 0
      },
      {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 13,
-      "borrowing": 1
-     },
-     {
       "key": "workshops-garages",
       "label": "Workshops & garages",
       "count": 13,
       "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 1
      },
      {
       "key": "professional-services",
@@ -1278,7 +1280,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "381 Glasgow companies are tied to it on the register: 251 in Capzy’s industries, 19 already borrowing."
+   "headline": "377 Glasgow companies are tied to it on the register: 251 in Capzy’s industries, 19 already borrowing."
   },
   {
    "slug": "ballantyne-company",
@@ -1411,9 +1413,9 @@
    "score": 84.1,
    "stability": 1,
    "book": {
-    "active": 324,
+    "active": 322,
     "links": {
-     "verified": 146,
+     "verified": 144,
      "named": 82,
      "address": 96
     },
@@ -1425,7 +1427,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 117,
+      "count": 115,
       "borrowing": 9
      },
      {
@@ -1506,7 +1508,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "324 Glasgow companies are tied to it on the register: 144 in Capzy’s industries, 31 already borrowing."
+   "headline": "322 Glasgow companies are tied to it on the register: 144 in Capzy’s industries, 31 already borrowing."
   },
   {
    "slug": "clyde-business-services",
@@ -1523,17 +1525,17 @@
     "G73 1BZ"
    ],
    "district": "G73",
-   "score": 83.6,
+   "score": 83.3,
    "stability": 1,
    "book": {
-    "active": 305,
+    "active": 304,
     "links": {
-     "verified": 286,
+     "verified": 285,
      "named": 0,
      "address": 19
     },
     "fit": 166,
-    "borrowing": 22,
+    "borrowing": 21,
     "newBusinesses": 87,
     "confidenceLevel": "high",
     "sectors": [
@@ -1546,8 +1548,8 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 81,
-      "borrowing": 2
+      "count": 80,
+      "borrowing": 1
      },
      {
       "key": "property",
@@ -1615,7 +1617,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "305 Glasgow companies are tied to it on the register: 166 in Capzy’s industries, 22 already borrowing."
+   "headline": "304 Glasgow companies are tied to it on the register: 166 in Capzy’s industries, 21 already borrowing."
   },
   {
    "slug": "mclay-mcalister-mcgibbon",
@@ -1633,24 +1635,24 @@
     "G2 5JF"
    ],
    "district": "G2",
-   "score": 83.4,
+   "score": 83.3,
    "stability": 1,
    "book": {
-    "active": 301,
+    "active": 299,
     "links": {
-     "verified": 289,
+     "verified": 287,
      "named": 6,
      "address": 6
     },
     "fit": 100,
-    "borrowing": 57,
+    "borrowing": 56,
     "newBusinesses": 33,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 101,
+      "count": 100,
       "borrowing": 14
      },
      {
@@ -1716,7 +1718,117 @@
      {
       "key": "unclassified",
       "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "299 Glasgow companies are tied to it on the register: 100 in Capzy’s industries, 56 already borrowing."
+  },
+  {
+   "slug": "dains-accountants-scotland",
+   "key": "SC461079",
+   "rank": 15,
+   "shortlisted": true,
+   "name": "DAINS ACCOUNTANTS (SCOTLAND) LIMITED",
+   "tradingName": "Dains Accountants (Scotland)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "169 WEST GEORGE STREET",
+    "G2 2LB"
+   ],
+   "district": "G2",
+   "score": 82.2,
+   "stability": 0.863,
+   "book": {
+    "active": 239,
+    "links": {
+     "verified": 142,
+     "named": 81,
+     "address": 16
+    },
+    "fit": 87,
+    "borrowing": 63,
+    "newBusinesses": 24,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 70,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 43,
+      "borrowing": 17
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 38,
+      "borrowing": 6
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 34,
+      "borrowing": 18
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 21,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 14,
+      "borrowing": 5
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
       "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
       "borrowing": 1
      }
     ]
@@ -1725,12 +1837,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "301 Glasgow companies are tied to it on the register: 100 in Capzy’s industries, 57 already borrowing."
+   "headline": "239 Glasgow companies are tied to it on the register: 87 in Capzy’s industries, 63 already borrowing."
   },
   {
    "slug": "curle-co-scotland",
    "key": "SC766122",
-   "rank": 15,
+   "rank": 16,
    "shortlisted": true,
    "name": "CURLE & CO (SCOTLAND) LTD",
    "tradingName": "Curle & Co (Scotland)",
@@ -1745,11 +1857,11 @@
    ],
    "district": "G65",
    "score": 82.1,
-   "stability": 0.85,
+   "stability": 0.818,
    "book": {
-    "active": 380,
+    "active": 378,
     "links": {
-     "verified": 230,
+     "verified": 228,
      "named": 8,
      "address": 142
     },
@@ -1761,7 +1873,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 107,
+      "count": 105,
       "borrowing": 9
      },
      {
@@ -1842,12 +1954,12 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "380 Glasgow companies are tied to it on the register: 218 in Capzy’s industries, 42 already borrowing."
+   "headline": "378 Glasgow companies are tied to it on the register: 218 in Capzy’s industries, 42 already borrowing."
   },
   {
    "slug": "armstrong-watson-scotland",
    "key": "SC735788",
-   "rank": 16,
+   "rank": 17,
    "shortlisted": true,
    "name": "ARMSTRONG WATSON (SCOTLAND) LIMITED",
    "tradingName": "Armstrong Watson (Scotland)",
@@ -1862,7 +1974,7 @@
    ],
    "district": "G41",
    "score": 81.4,
-   "stability": 0.665,
+   "stability": 0.652,
    "book": {
     "active": 362,
     "links": {
@@ -1958,7 +2070,7 @@
   {
    "slug": "a-and-a-accounting",
    "key": "SC199199",
-   "rank": 17,
+   "rank": 18,
    "shortlisted": true,
    "name": "A AND A ACCOUNTING LTD.",
    "tradingName": "A and A Accounting",
@@ -1974,9 +2086,9 @@
    "score": 80.9,
    "stability": 0.965,
    "book": {
-    "active": 214,
+    "active": 213,
     "links": {
-     "verified": 174,
+     "verified": 173,
      "named": 3,
      "address": 37
     },
@@ -1988,7 +2100,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 66,
+      "count": 65,
       "borrowing": 5
      },
      {
@@ -2057,12 +2169,12 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "214 Glasgow companies are tied to it on the register: 96 in Capzy’s industries, 33 already borrowing."
+   "headline": "213 Glasgow companies are tied to it on the register: 96 in Capzy’s industries, 33 already borrowing."
   },
   {
    "slug": "accelerate-accountants",
    "key": "SC649401",
-   "rank": 18,
+   "rank": 19,
    "shortlisted": true,
    "name": "ACCELERATE ACCOUNTANTS LTD",
    "tradingName": "Accelerate Accountants",
@@ -2075,7 +2187,7 @@
    ],
    "district": "G1",
    "score": 80.9,
-   "stability": 0.752,
+   "stability": 0.755,
    "book": {
     "active": 277,
     "links": {
@@ -2165,7 +2277,7 @@
   {
    "slug": "key-professional-partnership",
    "key": "SC407164",
-   "rank": 19,
+   "rank": 20,
    "shortlisted": true,
    "name": "KEY PROFESSIONAL PARTNERSHIP LTD",
    "tradingName": "Key Professional Partnership",
@@ -2182,9 +2294,9 @@
    "score": 80.7,
    "stability": 0.993,
    "book": {
-    "active": 231,
+    "active": 230,
     "links": {
-     "verified": 162,
+     "verified": 161,
      "named": 0,
      "address": 69
     },
@@ -2196,7 +2308,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 78,
+      "count": 77,
       "borrowing": 4
      },
      {
@@ -2277,13 +2389,13 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "231 Glasgow companies are tied to it on the register: 120 in Capzy’s industries, 25 already borrowing."
+   "headline": "230 Glasgow companies are tied to it on the register: 120 in Capzy’s industries, 25 already borrowing."
   },
   {
    "slug": "thp-glasgow",
    "key": "SC596861",
-   "rank": 20,
-   "shortlisted": true,
+   "rank": 21,
+   "shortlisted": false,
    "name": "THP GLASGOW LIMITED",
    "tradingName": "THP Glasgow",
    "hasCompanyRecord": true,
@@ -2296,17 +2408,17 @@
    ],
    "district": "G3",
    "score": 80.2,
-   "stability": 0.797,
+   "stability": 0.552,
    "book": {
-    "active": 369,
+    "active": 367,
     "links": {
-     "verified": 188,
+     "verified": 186,
      "named": 0,
      "address": 181
     },
     "fit": 105,
     "borrowing": 25,
-    "newBusinesses": 55,
+    "newBusinesses": 54,
     "confidenceLevel": "high",
     "sectors": [
      {
@@ -2318,7 +2430,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 47,
+      "count": 45,
       "borrowing": 1
      },
      {
@@ -2387,112 +2499,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "369 Glasgow companies are tied to it on the register: 105 in Capzy’s industries, 25 already borrowing."
-  },
-  {
-   "slug": "dains-accountants-scotland",
-   "key": "SC461079",
-   "rank": 21,
-   "shortlisted": false,
-   "name": "DAINS ACCOUNTANTS (SCOTLAND) LIMITED",
-   "tradingName": "Dains Accountants (Scotland)",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ICAEW",
-    "ICAS"
-   ],
-   "address": [
-    "169 WEST GEORGE STREET",
-    "G2 2LB"
-   ],
-   "district": "G2",
-   "score": 80,
-   "stability": 0.512,
-   "book": {
-    "active": 200,
-    "links": {
-     "verified": 51,
-     "named": 134,
-     "address": 15
-    },
-    "fit": 75,
-    "borrowing": 54,
-    "newBusinesses": 21,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 58,
-      "borrowing": 4
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 37,
-      "borrowing": 14
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 30,
-      "borrowing": 5
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 29,
-      "borrowing": 17
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 19,
-      "borrowing": 3
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 12,
-      "borrowing": 4
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 4,
-      "borrowing": 3
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 3,
-      "borrowing": 2
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 1,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "200 Glasgow companies are tied to it on the register: 75 in Capzy’s industries, 54 already borrowing."
+   "headline": "367 Glasgow companies are tied to it on the register: 105 in Capzy’s industries, 25 already borrowing."
   },
   {
    "slug": "business-edge-solutions",
@@ -2511,11 +2518,11 @@
    ],
    "district": "G51",
    "score": 78.7,
-   "stability": 0.338,
+   "stability": 0.29,
    "book": {
-    "active": 205,
+    "active": 204,
     "links": {
-     "verified": 203,
+     "verified": 202,
      "named": 0,
      "address": 2
     },
@@ -2533,7 +2540,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 48,
+      "count": 47,
       "borrowing": 1
      },
      {
@@ -2602,7 +2609,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "205 Glasgow companies are tied to it on the register: 136 in Capzy’s industries, 10 already borrowing."
+   "headline": "204 Glasgow companies are tied to it on the register: 136 in Capzy’s industries, 10 already borrowing."
   },
   {
    "slug": "khokhar-mcadam",
@@ -2623,9 +2630,9 @@
    "score": 77.2,
    "stability": 0.018,
    "book": {
-    "active": 165,
+    "active": 163,
     "links": {
-     "verified": 56,
+     "verified": 54,
      "named": 0,
      "address": 109
     },
@@ -2637,7 +2644,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 42,
+      "count": 41,
       "borrowing": 4
      },
      {
@@ -2649,7 +2656,7 @@
      {
       "key": "non-trading",
       "label": "Holding or dormant",
-      "count": 31,
+      "count": 30,
       "borrowing": 3
      },
      {
@@ -2700,7 +2707,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "165 Glasgow companies are tied to it on the register: 59 in Capzy’s industries, 35 already borrowing."
+   "headline": "163 Glasgow companies are tied to it on the register: 59 in Capzy’s industries, 35 already borrowing."
   },
   {
    "slug": "gilliland-company",
@@ -2719,7 +2726,7 @@
    ],
    "district": "G2",
    "score": 76.7,
-   "stability": 0.07,
+   "stability": 0.068,
    "book": {
     "active": 254,
     "links": {
@@ -2829,11 +2836,11 @@
    ],
    "district": "G2",
    "score": 76,
-   "stability": 0.043,
+   "stability": 0.03,
    "book": {
-    "active": 221,
+    "active": 220,
     "links": {
-     "verified": 173,
+     "verified": 172,
      "named": 45,
      "address": 3
     },
@@ -2851,7 +2858,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 46,
+      "count": 45,
       "borrowing": 1
      },
      {
@@ -2920,7 +2927,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "221 Glasgow companies are tied to it on the register: 122 in Capzy’s industries, 7 already borrowing."
+   "headline": "220 Glasgow companies are tied to it on the register: 122 in Capzy’s industries, 7 already borrowing."
   },
   {
    "slug": "haris-co-uk",
@@ -2941,15 +2948,15 @@
    "score": 75.8,
    "stability": 0,
    "book": {
-    "active": 227,
+    "active": 224,
     "links": {
-     "verified": 208,
+     "verified": 205,
      "named": 0,
      "address": 19
     },
     "fit": 110,
     "borrowing": 9,
-    "newBusinesses": 81,
+    "newBusinesses": 80,
     "confidenceLevel": "high",
     "sectors": [
      {
@@ -2961,7 +2968,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 52,
+      "count": 49,
       "borrowing": 1
      },
      {
@@ -3024,7 +3031,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "227 Glasgow companies are tied to it on the register: 110 in Capzy’s industries, 9 already borrowing."
+   "headline": "224 Glasgow companies are tied to it on the register: 110 in Capzy’s industries, 9 already borrowing."
   },
   {
    "slug": "oak-accountancy-solutions",
@@ -3154,25 +3161,25 @@
     "G74 4LZ"
    ],
    "district": "G74",
-   "score": 75.4,
+   "score": 75.1,
    "stability": 0,
    "book": {
-    "active": 147,
+    "active": 145,
     "links": {
-     "verified": 116,
+     "verified": 114,
      "named": 1,
      "address": 30
     },
     "fit": 83,
-    "borrowing": 17,
+    "borrowing": 16,
     "newBusinesses": 37,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 38,
-      "borrowing": 4
+      "count": 36,
+      "borrowing": 3
      },
      {
       "key": "hospitality",
@@ -3234,7 +3241,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "147 Glasgow companies are tied to it on the register: 83 in Capzy’s industries, 17 already borrowing."
+   "headline": "145 Glasgow companies are tied to it on the register: 83 in Capzy’s industries, 16 already borrowing."
   },
   {
    "slug": "wbg-services",
@@ -3695,9 +3702,9 @@
    "score": 72,
    "stability": 0,
    "book": {
-    "active": 249,
+    "active": 248,
     "links": {
-     "verified": 116,
+     "verified": 115,
      "named": 123,
      "address": 10
     },
@@ -3709,7 +3716,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 103,
+      "count": 102,
       "borrowing": 3
      },
      {
@@ -3790,7 +3797,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "249 Glasgow companies are tied to it on the register: 98 in Capzy’s industries, 19 already borrowing."
+   "headline": "248 Glasgow companies are tied to it on the register: 98 in Capzy’s industries, 19 already borrowing."
   },
   {
    "slug": "robertson-craig",
@@ -3909,119 +3916,9 @@
    "headline": "238 Glasgow companies are tied to it on the register: 66 in Capzy’s industries, 48 already borrowing."
   },
   {
-   "slug": "thomas-barrie-co",
-   "key": "SO302635",
-   "rank": 35,
-   "shortlisted": false,
-   "name": "THOMAS BARRIE & CO. LLP",
-   "tradingName": "Thomas Barrie & Co.",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ICAS"
-   ],
-   "address": [
-    "1A CADOGAN STREET",
-    "G2 6QE"
-   ],
-   "district": "G2",
-   "score": 71.5,
-   "stability": 0,
-   "book": {
-    "active": 117,
-    "links": {
-     "verified": 87,
-     "named": 13,
-     "address": 17
-    },
-    "fit": 53,
-    "borrowing": 22,
-    "newBusinesses": 14,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 38,
-      "borrowing": 6
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 17,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 15,
-      "borrowing": 3
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 11,
-      "borrowing": 2
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 9,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 8,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 6,
-      "borrowing": 3
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 5,
-      "borrowing": 1
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 2,
-      "borrowing": 2
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "asset-finance",
-    "label": "Asset finance"
-   },
-   "headline": "117 Glasgow companies are tied to it on the register: 53 in Capzy’s industries, 22 already borrowing."
-  },
-  {
    "slug": "hawthorn-tax",
    "key": "SC712744",
-   "rank": 36,
+   "rank": 35,
    "shortlisted": false,
    "name": "HAWTHORN TAX LTD",
    "tradingName": "Hawthorn Tax",
@@ -4037,9 +3934,9 @@
    "score": 71.2,
    "stability": 0,
    "book": {
-    "active": 111,
+    "active": 110,
     "links": {
-     "verified": 59,
+     "verified": 58,
      "named": 48,
      "address": 4
     },
@@ -4063,7 +3960,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 22,
+      "count": 21,
       "borrowing": 1
      },
      {
@@ -4120,7 +4017,117 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "111 Glasgow companies are tied to it on the register: 38 in Capzy’s industries, 19 already borrowing."
+   "headline": "110 Glasgow companies are tied to it on the register: 38 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "thomas-barrie-co",
+   "key": "SO302635",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "THOMAS BARRIE & CO. LLP",
+   "tradingName": "Thomas Barrie & Co.",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "1A CADOGAN STREET",
+    "G2 6QE"
+   ],
+   "district": "G2",
+   "score": 71.2,
+   "stability": 0,
+   "book": {
+    "active": 115,
+    "links": {
+     "verified": 85,
+     "named": 13,
+     "address": 17
+    },
+    "fit": 53,
+    "borrowing": 21,
+    "newBusinesses": 14,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 37,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 15,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "115 Glasgow companies are tied to it on the register: 53 in Capzy’s industries, 21 already borrowing."
   },
   {
    "slug": "dm-mcnaught-co",
@@ -4346,17 +4353,17 @@
     "G3 8AU"
    ],
    "district": "G3",
-   "score": 69,
+   "score": 69.4,
    "stability": 0,
    "book": {
-    "active": 120,
+    "active": 121,
     "links": {
      "verified": 36,
-     "named": 3,
+     "named": 4,
      "address": 81
     },
-    "fit": 52,
-    "borrowing": 18,
+    "fit": 53,
+    "borrowing": 19,
     "newBusinesses": 9,
     "confidenceLevel": "high",
     "sectors": [
@@ -4387,8 +4394,8 @@
      {
       "key": "retail",
       "label": "Retail",
-      "count": 9,
-      "borrowing": 2
+      "count": 10,
+      "borrowing": 3
      },
      {
       "key": "construction",
@@ -4432,7 +4439,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "120 Glasgow companies are tied to it on the register: 52 in Capzy’s industries, 18 already borrowing."
+   "headline": "121 Glasgow companies are tied to it on the register: 53 in Capzy’s industries, 19 already borrowing."
   },
   {
    "slug": "n-k-accounts",
@@ -4669,9 +4676,9 @@
    "score": 68.7,
    "stability": 0,
    "book": {
-    "active": 116,
+    "active": 115,
     "links": {
-     "verified": 116,
+     "verified": 115,
      "named": 0,
      "address": 0
     },
@@ -4695,7 +4702,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 17,
+      "count": 16,
       "borrowing": 0
      },
      {
@@ -4740,7 +4747,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "116 Glasgow companies are tied to it on the register: 64 in Capzy’s industries, 19 already borrowing."
+   "headline": "115 Glasgow companies are tied to it on the register: 64 in Capzy’s industries, 19 already borrowing."
   },
   {
    "slug": "k-malik-co",
@@ -4758,35 +4765,35 @@
     "G40 1BZ"
    ],
    "district": "G40",
-   "score": 68.6,
+   "score": 68.4,
    "stability": 0,
    "book": {
-    "active": 81,
+    "active": 79,
     "links": {
-     "verified": 71,
+     "verified": 70,
      "named": 0,
-     "address": 10
+     "address": 9
     },
-    "fit": 52,
+    "fit": 51,
     "borrowing": 10,
-    "newBusinesses": 26,
+    "newBusinesses": 25,
     "confidenceLevel": "high",
     "sectors": [
      {
       "key": "retail",
       "label": "Retail",
-      "count": 21,
-      "borrowing": 0
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 12,
+      "count": 20,
       "borrowing": 0
      },
      {
       "key": "hospitality",
       "label": "Hospitality",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
       "count": 11,
       "borrowing": 0
      },
@@ -4850,7 +4857,7 @@
     "key": "business-loans",
     "label": "Business loans"
    },
-   "headline": "81 Glasgow companies are tied to it on the register: 52 in Capzy’s industries, 10 already borrowing."
+   "headline": "79 Glasgow companies are tied to it on the register: 51 in Capzy’s industries, 10 already borrowing."
   },
   {
    "slug": "independent-accountants-in-scotland",
@@ -5157,9 +5164,119 @@
    "headline": "77 Glasgow companies are tied to it on the register: 48 in Capzy’s industries, 11 already borrowing."
   },
   {
+   "slug": "bb-accounting-solutions",
+   "key": "SC532625",
+   "rank": 47,
+   "shortlisted": false,
+   "name": "BB ACCOUNTING SOLUTIONS LTD",
+   "tradingName": "BB Accounting Solutions",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "47 BROAD STREET",
+    "G40 2QW"
+   ],
+   "district": "G40",
+   "score": 67.3,
+   "stability": 0,
+   "book": {
+    "active": 116,
+    "links": {
+     "verified": 94,
+     "named": 0,
+     "address": 22
+    },
+    "fit": 80,
+    "borrowing": 5,
+    "newBusinesses": 24,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 25,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 22,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "116 Glasgow companies are tied to it on the register: 80 in Capzy’s industries, 5 already borrowing."
+  },
+  {
    "slug": "amins-consultancy",
    "key": "SC453032",
-   "rank": 47,
+   "rank": 48,
    "shortlisted": false,
    "name": "AMIN'S CONSULTANCY LTD",
    "tradingName": "Amin's Consultancy",
@@ -5263,7 +5380,7 @@
   {
    "slug": "taxkings",
    "key": "SC346205",
-   "rank": 48,
+   "rank": 49,
    "shortlisted": false,
    "name": "TAXKINGS LIMITED",
    "tradingName": "Taxkings",
@@ -5366,7 +5483,7 @@
   {
    "slug": "ro5-accountants",
    "key": "SC717863",
-   "rank": 49,
+   "rank": 50,
    "shortlisted": false,
    "name": "RO5 ACCOUNTANTS LIMITED",
    "tradingName": "RO5 Accountants",
@@ -5381,9 +5498,9 @@
    "score": 66.5,
    "stability": 0,
    "book": {
-    "active": 77,
+    "active": 76,
     "links": {
-     "verified": 77,
+     "verified": 76,
      "named": 0,
      "address": 0
     },
@@ -5407,7 +5524,7 @@
      {
       "key": "other-trading",
       "label": "Other trading",
-      "count": 18,
+      "count": 17,
       "borrowing": 1
      },
      {
@@ -5464,109 +5581,7 @@
     "key": "asset-finance",
     "label": "Asset finance"
    },
-   "headline": "77 Glasgow companies are tied to it on the register: 34 in Capzy’s industries, 9 already borrowing."
-  },
-  {
-   "slug": "callanders",
-   "key": "SC273437",
-   "rank": 50,
-   "shortlisted": false,
-   "name": "CALLANDERS LIMITED",
-   "tradingName": "Callanders",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "4 ROYAL CRESCENT",
-    "G3 7SL"
-   ],
-   "district": "G3",
-   "score": 66.5,
-   "stability": 0,
-   "book": {
-    "active": 80,
-    "links": {
-     "verified": 0,
-     "named": 0,
-     "address": 80
-    },
-    "fit": 32,
-    "borrowing": 15,
-    "newBusinesses": 15,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 25,
-      "borrowing": 3
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 12,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 12,
-      "borrowing": 1
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 10,
-      "borrowing": 7
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 6,
-      "borrowing": 0
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 4,
-      "borrowing": 0
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 4,
-      "borrowing": 1
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
-      "borrowing": 1
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 2,
-      "borrowing": 1
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "80 Glasgow companies are tied to it on the register: 32 in Capzy’s industries, 15 already borrowing."
+   "headline": "76 Glasgow companies are tied to it on the register: 34 in Capzy’s industries, 9 already borrowing."
   }
  ],
  "setAside": [
@@ -6033,15 +6048,6 @@
    "reason": "mostly-elsewhere"
   },
   {
-   "provider": "BB ACCOUNTING SOLUTION LTD",
-   "supervisoryBodies": [
-    "Institute of Financial Accountants (IFA)"
-   ],
-   "companiesInCity": 20,
-   "companiesNationally": 48,
-   "reason": "mostly-elsewhere"
-  },
-  {
    "provider": "BROOKSON LIMITED",
    "supervisoryBodies": [
     "Institute of Chartered Accountants in England and Wales (ICAEW)"
@@ -6113,6 +6119,15 @@
    "companiesInCity": 15,
    "companiesNationally": 144,
    "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BRAES ACCOUNTANCY LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 113,
+   "reason": "mostly-elsewhere"
   }
  ],
  "audit": {
@@ -6121,42 +6136,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 13384,
+    "checked": 13413,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 13384,
+    "checked": 13413,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 13384,
+    "checked": 7750,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 13384,
+    "checked": 865,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Sectors follow SIC codes",
-    "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 13384,
+    "name": "Sectors were carried over",
+    "detail": "The sector shown for every company is the one the model reads from its SIC codes on the snapshot.",
+    "checked": 13413,
     "failures": 0,
     "examples": []
    },
    {
-    "name": "Charges match the register",
-    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 13384,
+    "name": "Charges were carried over",
+    "detail": "The outstanding-charge count shown for every company equals the snapshot’s.",
+    "checked": 13413,
     "failures": 0,
     "examples": []
    },
@@ -6169,22 +6184,43 @@
    },
    {
     "name": "Practice records exist",
-    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
-    "checked": 50,
+    "detail": "Every practice with a company record is on the snapshot, active, under the name shown or with the name shown among its former names.",
+    "checked": 46,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Care-of counts agree",
+    "detail": "Where a practice is said to be named in N addresses and its book to count M of them, M is the book’s figure and N covers the names listed.",
+    "checked": 30,
     "failures": 0,
     "examples": []
    },
    {
     "name": "No record overlooked",
-    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "detail": "A practice shown without a company record has a name that does not single out one active company on the snapshot.",
     "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Former names are on the register",
+    "detail": "Where a practice is said to be listed under a name its company used to hold, the snapshot gives that company that former name and that date.",
+    "checked": 2,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Same-name companies are only that",
+    "detail": "A company shown as sharing a practice’s name is active on the snapshot under that name, and the practice is shown with no record of its own.",
+    "checked": 0,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 78,
+    "checked": 77,
     "failures": 0,
     "examples": []
    },

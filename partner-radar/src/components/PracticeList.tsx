@@ -23,7 +23,7 @@ export function PracticeList({ run }: { run: RunSummary }) {
 
       <ol className={styles.rows}>
         {shortlist.map((p) => (
-          <Row key={p.slug} city={run.city.slug} practice={p} />
+          <Row key={p.slug} city={run.city.slug} practice={p} closeCallBelow={run.model.stability.closeCallBelow} />
         ))}
       </ol>
 
@@ -32,7 +32,7 @@ export function PracticeList({ run }: { run: RunSummary }) {
           <h2 className={styles.divider}>On the bench: next {bench.length}</h2>
           <ol className={styles.rows} start={shortlist.length + 1}>
             {bench.map((p) => (
-              <Row key={p.slug} city={run.city.slug} practice={p} />
+              <Row key={p.slug} city={run.city.slug} practice={p} closeCallBelow={run.model.stability.closeCallBelow} />
             ))}
           </ol>
         </>
@@ -41,7 +41,7 @@ export function PracticeList({ run }: { run: RunSummary }) {
   );
 }
 
-function Row({ city, practice: p }: { city: string; practice: PracticeSummary }) {
+function Row({ city, practice: p, closeCallBelow }: { city: string; practice: PracticeSummary; closeCallBelow: number }) {
   const meta = [p.district, p.supervisedBy.join(' and ') || null, count(p.book.active, 'company', 'companies')].filter(Boolean).join(' · ');
   return (
     <li>
@@ -51,7 +51,7 @@ function Row({ city, practice: p }: { city: string; practice: PracticeSummary })
           <span className={styles.name}>{p.tradingName}</span>
           <span className={styles.meta}>
             <span className={styles.metaText}>{meta}</span>
-            {p.shortlisted && p.stability < 0.75 && <span className={styles.close}>Close call</span>}
+            {p.shortlisted && p.stability < closeCallBelow && <span className={styles.close}>Close call</span>}
             {p.book.links.address > 0 && p.book.links.verified + p.book.links.named === 0 && (
               <span className={styles.close} title="No company in this book states a link to the practice. All are read from a shared address.">
                 Address only

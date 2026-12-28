@@ -21,9 +21,10 @@ async function CityOverview({ params }: Pick<PageProps<'/[city]'>, 'params'>) {
   const shortlist = run.practices.filter((p) => p.shortlisted);
   const first = shortlist[0];
   const verified = shortlist.reduce((sum, p) => sum + p.book.links.verified, 0);
-  const closeCalls = shortlist.filter((p) => p.stability < 0.75);
+  const closeCalls = shortlist.filter((p) => p.stability < run.model.stability.closeCallBelow);
   const review = run.city.review;
   const live = run.liveCheck;
+  const reviewedWithoutRecord = review ? shortlist.slice(0, review.places).filter((p) => !p.hasCompanyRecord).length : 0;
   const share = run.funnel.companiesWithVerifiedOwner / run.funnel.cityCompanies;
 
   return (
@@ -89,6 +90,11 @@ async function CityOverview({ params }: Pick<PageProps<'/[city]'>, 'params'>) {
                 ? `On ${formatDate(review.checkedOn)} all ${shortlist.length} places were also compared one by one with the live Companies House site: name, status, postcode and owners.`
                 : `On ${formatDate(review.checkedOn)} the first ${review.places} places were also compared one by one with the live Companies House site: name, status, postcode and owners. The other ${shortlist.length - review.places} have the automatic checks behind them and nothing more.`}
         </p>
+        {!live && reviewedWithoutRecord > 0 && (
+          <p className={styles.note}>
+            {count(reviewedWithoutRecord, 'of those places has', 'of those places have')} no company record, so there was nothing to compare.
+          </p>
+        )}
         {live && live.differences.length > 0 && (
           <ul className={styles.differs}>
             {live.differences.map((d) => (

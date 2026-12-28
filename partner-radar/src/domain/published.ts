@@ -1,10 +1,17 @@
 import { z } from 'zod';
+import { SECTOR_KEYS } from './sectors';
 
 /**
  * The contract between the pipeline and the app. The pipeline writes these shapes
- * (to JSON files and to Supabase); the app validates them on the way in, so a schema
+ * to JSON files; the app validates them on the way in, so a schema
  * drift fails loudly at the boundary instead of rendering something untrue.
  */
+
+/** How a dossier says that the name the PSC register uses for a provider is one its company used to hold. The audit reads it back. */
+export const FORMER_NAME_CLAUSE = (company: string, untilInWords: string): string => `That is the name ${company} held until ${untilInWords}.`;
+
+/** How many spellings of a practice's name a dossier lists. */
+export const CARE_OF_NAMES_SHOWN = 5;
 
 export const SCHEMA_VERSION = 1;
 
@@ -19,7 +26,8 @@ const scoreComponent = z.object({
   basis: z.string(),
 });
 
-const sectorCount = z.object({ key: z.string(), label: z.string(), count: z.number(), borrowing: z.number() });
+const sector = z.enum(SECTOR_KEYS);
+const sectorCount = z.object({ key: sector, label: z.string(), count: z.number(), borrowing: z.number() });
 
 /** What the ranked list needs for one practice. */
 const practiceSummary = z.object({
@@ -75,7 +83,7 @@ export type RegisterEntry = z.infer<typeof registerEntry>;
 const bookCompany = z.object({
   number: z.string(),
   name: z.string(),
-  sector: z.string(),
+  sector,
   link: bookLink,
   /** Outstanding charges on the register. */
   charges: z.number(),
@@ -111,6 +119,15 @@ export const practiceDetail = practiceSummary.extend({
   /** Why we treat this as an accountancy practice: each line a fact from the register. */
   evidence: z.array(z.string()),
   entity: registerEntry.nullable(),
+  /**
+   * An accountancy company registered elsewhere under the practice's name, when the practice
+   * has no record of its own and nothing on the register ties the two together. A lead for
+   * whoever checks; it is never shown as the practice's record and nobody is named from it.
+   */
+  namesake: z
+    .object({ number: z.string(), name: z.string(), registeredOffice: z.array(z.string()), url: z.string() })
+    .nullable()
+    .default(null),
   /** Other accountancy entries under the same name or at the same address. */
   relatedEntries: z.array(z.object({ number: z.string(), name: z.string(), relation: z.enum(['same-name', 'same-address']), url: z.string() })),
   /** The practice as it appears on the PSC register as an identity-verification provider, largest first. */
@@ -122,6 +139,7 @@ export const practiceDetail = practiceSummary.extend({
       companiesNationally: z.number(),
     }),
   ),
+  /** How companies write its name after "c/o": the commonest spellings, at most `CARE_OF_NAMES_SHOWN`. */
   careOfNames: z.array(z.object({ text: z.string(), count: z.number() })),
   /** What differs on the live register, for a practice the run compared with it. Null when it was not compared. */
   live: z
@@ -197,7 +215,8 @@ export const runSummary = z.object({
     fullMarksRank: z.number(),
     newBusinessMonths: z.number(),
     addressWeights: z.object({ high: z.number(), medium: z.number(), low: z.number() }),
-    stability: z.object({ runs: z.number(), wobble: z.number() }),
+    /** `closeCallBelow`: a shortlisted practice that makes the list in a smaller share of the re-weighted runs is a close call. */
+    stability: z.object({ runs: z.number(), wobble: z.number(), closeCallBelow: z.number().default(0.75) }),
   }),
   funnel: z.object({
     areaCompanies: z.number(),
@@ -257,8 +276,10 @@ export const cityIndex = z.array(
     practices: z.number(),
     /** The practice ranked first. */
     first: z.string().nullable(),
-    /** Places, from the top, compared with the live register outside the pipeline. 0 when none were. */
+    /** Places, from the top, compared with the live register: by the run itself through the register's API, or separately and recorded in the city file. 0 when none were. */
     reviewedPlaces: z.number(),
+    /** Of those places, practices with no company record: there was nothing to compare. */
+    reviewedNoRecord: z.number().default(0),
   }),
 );
 export type CityIndex = z.infer<typeof cityIndex>;

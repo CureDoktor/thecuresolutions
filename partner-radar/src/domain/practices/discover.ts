@@ -1,156 +1,207 @@
-import { accountancyEvidence, brandOf, coreName, nameSaysAccountancy, registeredName } from '../accountancy';
+import { accountancyEvidence, brandOf, coreName, nameSaysAccountancy } from '../accountancy';
 import { careOfParty } from '../address';
-import { isActive } from '../company';
+import { isActive, type Company } from '../company';
 import { districtOf } from '../postcode';
 import { claimSites } from './claims';
-import { addTo, commonest, countTexts, pushTo } from './collections';
-import { entityStrength, matchNational } from './names';
+import { addTo, commonest, countTexts } from './collections';
+import { Drafts, type Draft } from './drafts';
+import { entityStrength } from './strength';
 import { linkProviders } from './providers';
+import { isSameBody, type NameMatch } from './register';
 import { indexSites } from './sites';
-import type { Draft, DiscoveryInput, Mention, Practice, PracticeDiscovery, PracticeEntity, PracticeSite, UnconfirmedHub } from './types';
+import type { DiscoveryInput, Mention, Practice, PracticeDiscovery, PracticeEntity, PracticeSite, UnconfirmedHub } from './types';
 
 /**
  * Finds the accountancy practices in a city and the companies tied to each.
  *
- * Three kinds of evidence make a practice: register entries that declare accountancy;
- * identity-verification providers supervised by an accountancy body, named on the PSC
- * register against the owners they verified; and companies that write a practice's
- * name into their own registered address ("c/o Stuart McBain Ltd Accountants"). The
- * last two find partnerships that have no company record at all, and practices whose
+ * Three kinds of evidence make a practice, read in this order:
+ *
+ * 1. register entries that declare accountancy;
+ * 2. identity-verification providers supervised by an accountancy body, named on the
+ *    PSC register against the owners they verified;
+ * 3. companies that write a practice's name into their own registered address
+ *    ("c/o Stuart McBain Ltd Accountants").
+ *
+ * The last two find partnerships that have no company record at all, and practices whose
  * own record declares no accountancy code (no limited liability partnership files one);
  * those are tied to their record by its exact registered name.
  */
 export function discoverPractices(input: DiscoveryInput): PracticeDiscovery {
-  const { cityName, asOf, companies, namedMin } = input;
-
+  const { cityName, asOf, companies } = input;
   const { sites, siteKeyOf } = indexSites(companies);
+  const byNumber = new Map(companies.map((c) => [c.number, c]));
+  const drafts = new Drafts();
 
-  const accountancyNumbers = new Set<string>();
+  // 1. Entries that declare accountancy. Each starts, or joins, the practice with its brand.
   const entities: PracticeEntity[] = [];
   for (const company of companies) {
     const evidence = accountancyEvidence(company);
     if (!evidence) continue;
-    accountancyNumbers.add(company.number);
-    if (isActive(company)) entities.push({ company, evidence, brand: brandOf(company.name, { cityName }), inCity: true });
+    drafts.isPractice(company);
+    if (!isActive(company)) continue;
+    const entity: PracticeEntity = { company, evidence, brand: brandOf(company.name, { cityName }), inCity: true };
+    entities.push(entity);
+    drafts.attach(drafts.findOrCreate(entity.brand, districtOf(company.address.postcode)), entity);
   }
+  for (const d of drafts.all()) for (const e of d.entities) drafts.knownAs(coreName(e.company.name), d);
 
-  // Practices start as brands. One-word brands are common words or surnames, so they
-  // only join up within a postcode district.
-  const practiceKey = (brand: string, postcode: string) => (brand.includes(' ') ? brand : `${brand}@${districtOf(postcode)}`);
-  const drafts = new Map<string, Draft>();
-  const draftFor = (key: string, brand: string): Draft => {
-    let d = drafts.get(key);
-    if (!d) drafts.set(key, (d = { key, brand, entities: [], mentions: [], providers: [], verified: new Set(), confirmation: null }));
-    return d;
-  };
-  for (const e of entities) draftFor(practiceKey(e.brand, e.company.address.postcode), e.brand).entities.push(e);
+  // 2. Providers.
+  const unplacedProviders = linkProviders({ input, drafts, byNumber, siteKeyOf });
 
-  const byNumber = new Map(companies.map((c) => [c.number, c]));
+  // 3. "c/o" mentions.
+  const { careOfSomeone, unconfirmedHubs } = readCareOf({ input, drafts, siteKeyOf });
 
-  /**
-   * Gives a practice the register entry that holds exactly this name, if one was scanned
-   * and no practice has it yet. Names are unique on the register, so the entry is the
-   * body the name refers to. It then stops counting as anybody's client.
-   */
-  const attachOwnEntry = (draft: Draft, name: string, bodies: string[]): boolean => {
-    const key = registeredName(name);
-    const own = key ? input.registeredEntries.get(key) : undefined;
-    if (!own) return false;
-    for (const d of drafts.values()) if (d.entities.some((e) => e.company.number === own.number)) return d === draft;
-    draft.entities.push({
-      company: own,
-      evidence: accountancyEvidence(own) ?? { kind: 'own-name', bodies },
-      brand: draft.brand,
-      inCity: byNumber.has(own.number),
+  const practiceSites = claimSites({ drafts: drafts.all(), sites, siteKeyOf, isClient: drafts.isClient, careOfSomeone, byNumber, input });
+
+  const strength = (e: PracticeEntity) => entityStrength(e, asOf, input.leadEntry);
+  const practices: Practice[] = [];
+  for (const d of drafts.all()) {
+    // A register entry that is a practice is nobody's client, whichever link would have tied it.
+    const mentions = d.mentions.filter((m) => drafts.isClient(m.company));
+    const verified = [...d.verified]
+      .sort()
+      .flatMap((n) => byNumber.get(n) ?? [])
+      .filter(drafts.isClient);
+    const ownSites = practiceSites.get(d.key) ?? [];
+    if (ownSites.length === 0 && mentions.length === 0 && verified.length === 0) continue;
+    // The entry the register names as the provider is the practice itself, whatever else shares its brand.
+    const providerNames = new Set(d.providers.map((p) => coreName(p.provider)));
+    // Between two such entries, the one registered in the city is the one to show for this city.
+    const rank = (e: PracticeEntity) =>
+      strength(e) + (providerNames.has(coreName(e.company.name)) ? input.leadEntry.namedAsProvider : 0) + (e.inCity ? input.leadEntry.inCity : 0);
+    practices.push({
+      key: d.key,
+      brand: d.brand,
+      entities: [...d.entities].sort((a, b) => rank(b) - rank(a) || a.company.number.localeCompare(b.company.number)),
+      careOfNames: countTexts(mentions.map((m) => m.party)),
+      providers: [...d.providers].sort((a, b) => b.companiesInCity - a.companiesInCity || a.provider.localeCompare(b.provider)),
+      confirmation: d.confirmation,
+      namesake: d.entities.length === 0 ? d.namesake : null,
+      sites: ownSites.sort((a, b) => bookSize(b) - bookSize(a) || a.site.key.localeCompare(b.site.key)),
+      named: mentions.map((m) => m.company),
+      verified,
     });
-    accountancyNumbers.add(own.number);
-    return true;
-  };
+  }
+  practices.sort((a, b) => a.key.localeCompare(b.key));
 
-  const unplacedProviders = linkProviders({ input, drafts, draftFor, practiceKey, byNumber, siteKeyOf, attachOwnEntry });
+  return { practices, entities, unconfirmedHubs, unplacedProviders };
+}
 
-  // "c/o" mentions join a practice only when the register, the wording or a recorded
-  // human check says the named party is an accountant.
-  const loose = new Map<string, Mention[]>();
-  const careOfSomeone = new Set<string>();
+const bookSize = (s: PracticeSite) => s.named.length + s.verified.length + s.colocated.length;
+
+/**
+ * Reads every "c/o" line in the city. A mention joins a practice only when the register,
+ * the wording or a recorded human check says the named party is an accountant; a party
+ * many companies use that nothing shows to be one is reported, not ranked.
+ */
+function readCareOf(args: { input: DiscoveryInput; drafts: Drafts; siteKeyOf: (c: Company) => string | null }): {
+  careOfSomeone: Set<string>;
+  unconfirmedHubs: UnconfirmedHub[];
+} {
+  const { input, drafts, siteKeyOf } = args;
+  const { cityName, register } = input;
+  const inCity = new Set(input.companies.map((c) => c.number));
+
   const draftsAtSite = new Map<string, Set<Draft>>();
-  for (const d of drafts.values()) {
+  for (const d of drafts.all()) {
     for (const e of d.entities) {
       const siteKey = siteKeyOf(e.company);
       if (siteKey) addTo(draftsAtSite, siteKey, d);
     }
   }
-  for (const company of companies) {
-    if (accountancyNumbers.has(company.number)) continue;
-    const careOf = careOfParty(company.address);
-    if (!careOf) continue;
-    const brand = brandOf(careOf.party, { cityName, party: true });
+
+  // Mentions of a practice already known go straight to it; the rest wait, grouped the way practices are keyed.
+  const careOfSomeone = new Set<string>();
+  const loose = new Map<string, { brand: string; district: string; mentions: Mention[] }>();
+  for (const company of input.companies) {
+    if (!drafts.isClient(company)) continue;
+    const party = careOfParty(company.address);
+    if (!party) continue;
+    const brand = brandOf(party, { cityName, party: true });
     if (!brand) continue;
     careOfSomeone.add(company.number);
-    const mention: Mention = { company, party: careOf.party, brand, siteKey: siteKeyOf(company) };
-    const known = drafts.get(practiceKey(brand, company.address.postcode));
-    if (!known) {
-      pushTo(loose, practiceKey(brand, company.address.postcode), mention);
+    const mention: Mention = { company, party, brand, siteKey: siteKeyOf(company) };
+    const district = districtOf(company.address.postcode);
+    const known = drafts.at(brand, district);
+    if (known) {
+      known.mentions.push(mention);
+      if (mention.siteKey) addTo(draftsAtSite, mention.siteKey, known);
       continue;
     }
-    known.mentions.push(mention);
-    if (mention.siteKey) addTo(draftsAtSite, mention.siteKey, known);
+    const group = loose.get(Drafts.keyOf(brand, district)) ?? { brand, district, mentions: [] };
+    group.mentions.push(mention);
+    loose.set(Drafts.keyOf(brand, district), group);
   }
 
   const confirmed = new Map((input.confirmations ?? []).map((c) => [brandOf(c.careOf, { cityName, party: true }), c]));
   const unconfirmedHubs: UnconfirmedHub[] = [];
-  for (const [key, mentions] of loose) {
-    const first = mentions[0];
-    if (!first) continue;
+  for (const { brand, district, mentions } of loose.values()) {
     // "DSG CASTLE CHAMBERS" at a site where DSG is already established is DSG.
     const siteKey = commonest(mentions.map((m) => m.siteKey ?? ''));
-    const neighbour = [...(draftsAtSite.get(siteKey) ?? [])].find((d) => first.brand.startsWith(`${d.brand} `));
+    const neighbour = [...(draftsAtSite.get(siteKey) ?? [])].find((d) => brand.startsWith(`${d.brand} `));
     if (neighbour) {
       neighbour.mentions.push(...mentions);
       continue;
     }
-    const national = matchNational(mentions, input.nationalAccountancy);
-    const confirmation = confirmed.get(first.brand) ?? null;
-    if (national || confirmation || mentions.some((m) => nameSaysAccountancy(m.party))) {
-      const draft = draftFor(key, first.brand);
+
+    // A practice already known by the name most of them write: a provider's, or a register entry's.
+    const known = mostOften(mentions.flatMap((m) => drafts.knownBy(m.party) ?? []));
+    if (known) {
+      known.mentions.push(...mentions);
+      continue;
+    }
+
+    // What the register makes of the name most of them write.
+    const match = mostWritten(mentions, (text) => register.writtenAs(text));
+    const own = isSameBody(match) ? match : null;
+    const holder = own && drafts.holderOf(own.entry);
+    if (holder) {
+      holder.mentions.push(...mentions);
+      continue;
+    }
+
+    // An accountancy entry of that name is reason to read the name as an accountant's, wherever that entry is registered.
+    const evidence = match && isActive(match.entry) ? accountancyEvidence(match.entry) : null;
+    const confirmation = confirmed.get(brand) ?? null;
+    if (evidence || confirmation || mentions.some((m) => nameSaysAccountancy(m.party))) {
+      const draft = drafts.findOrCreate(brand, district);
       draft.mentions.push(...mentions);
-      draft.confirmation = national ? null : confirmation;
-      const evidence = national && accountancyEvidence(national);
-      if (national && evidence) draft.entities.push({ company: national, evidence, brand: first.brand, inCity: false });
-      // "c/o Smith Accountants Ltd" names a registered body outright, whatever code that body declares.
-      else if (draft.entities.length === 0) countTexts(mentions.map((m) => m.party)).some(({ text }) => attachOwnEntry(draft, text, []));
-    } else if (mentions.length >= namedMin) {
+      draft.confirmation = evidence ? null : confirmation;
+      // Text that states a legal form names that body, whatever code it declares. Anything looser is only a company of the same name.
+      if (own) {
+        drafts.attach(draft, {
+          company: own.entry,
+          evidence: evidence ?? { kind: 'own-name', bodies: [] },
+          brand: draft.brand,
+          inCity: inCity.has(own.entry.number),
+        });
+      } else if (match) draft.namesake ??= match.entry;
+    } else if (mentions.length >= input.rules.namedMin) {
+      const first = mentions[0] as Mention;
       unconfirmedHubs.push({ party: commonest(mentions.map((m) => m.party)), companies: mentions.length, postcode: first.company.address.postcode });
     }
   }
-
-  const practiceSites = claimSites({ drafts, sites, siteKeyOf, accountancyNumbers, careOfSomeone, byNumber, input });
-
-  const strength = (e: PracticeEntity) => entityStrength(e, asOf);
-  const practices: Practice[] = [];
-  for (const d of drafts.values()) {
-    const ownSites = practiceSites.get(d.key) ?? [];
-    if (ownSites.length === 0 && d.mentions.length === 0 && d.verified.size === 0) continue;
-    // The entry the register names as the provider is the practice itself, whatever else shares its brand.
-    const providerNames = new Set(d.providers.map((p) => coreName(p.provider)));
-    // Between two such entries, the one registered in the city is the one to show for this city.
-    const rank = (e: PracticeEntity) => strength(e) + (providerNames.has(coreName(e.company.name)) ? 100 : 0) + (e.inCity ? 20 : 0);
-    practices.push({
-      key: d.key,
-      brand: d.brand,
-      entities: [...d.entities].sort((a, b) => rank(b) - rank(a) || a.company.number.localeCompare(b.company.number)),
-      careOfNames: countTexts(d.mentions.map((m) => m.party)),
-      providers: [...d.providers].sort((a, b) => b.companiesInCity - a.companiesInCity || a.provider.localeCompare(b.provider)),
-      confirmation: d.confirmation,
-      sites: ownSites.sort((a, b) => bookSize(b) - bookSize(a) || a.site.key.localeCompare(b.site.key)),
-      named: d.mentions.map((m) => m.company),
-      verified: [...d.verified].sort().flatMap((n) => byNumber.get(n) ?? []),
-    });
-  }
-  practices.sort((a, b) => a.key.localeCompare(b.key));
   unconfirmedHubs.sort((a, b) => b.companies - a.companies || a.party.localeCompare(b.party));
-
-  return { practices, sites, entities, unconfirmedHubs, unplacedProviders };
+  return { careOfSomeone, unconfirmedHubs };
 }
 
-const bookSize = (s: PracticeSite) => s.named.length + s.verified.length + s.colocated.length;
+/** The one that comes up most often; the first to appear wins a tie. */
+function mostOften<T>(items: readonly T[]): T | undefined {
+  const counts = new Map<T, number>();
+  for (const item of items) counts.set(item, (counts.get(item) ?? 0) + 1);
+  return [...counts].sort((a, b) => b[1] - a[1])[0]?.[0];
+}
+
+/** The entry the largest number of mentions name. */
+function mostWritten(mentions: readonly Mention[], resolve: (text: string) => NameMatch | null): NameMatch | null {
+  const tally = new Map<string, { match: NameMatch; count: number }>();
+  for (const mention of mentions) {
+    const match = resolve(mention.party);
+    if (!match) continue;
+    const entry = tally.get(match.entry.number) ?? { match, count: 0 };
+    entry.count++;
+    tally.set(match.entry.number, entry);
+  }
+  const best = [...tally.values()].sort((a, b) => b.count - a.count || a.match.entry.number.localeCompare(b.match.entry.number))[0];
+  return best ? best.match : null;
+}

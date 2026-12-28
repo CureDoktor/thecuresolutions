@@ -28,6 +28,14 @@ export interface LiveRegister {
   owners(number: string): Promise<LiveOwner[] | null>;
 }
 
+/** The parts of a published practice that the comparison reads. */
+export interface Compared {
+  slug: string;
+  tradingName: string;
+  entity: Pick<NonNullable<PracticeDetail['entity']>, 'number' | 'name' | 'registeredOffice'> | null;
+  people: readonly Pick<PracticeDetail['people'][number], 'name' | 'entryNumber' | 'entryName'>[];
+}
+
 const squash = (text: string): string => normalise(text).replace(/ /g, '');
 
 /** The register writes "Mr Gary Andrew Harris"; the list drops the title. */
@@ -38,7 +46,7 @@ function sameOwner(live: string, listed: string): boolean {
 }
 
 /** What differs between a practice as published and the live register. Empty when nothing does. */
-export function differences(practice: PracticeDetail, company: LiveCompany | null, owners: ReadonlyMap<string, LiveOwner[] | null>): string[] {
+export function differences(practice: Compared, company: LiveCompany | null, owners: ReadonlyMap<string, LiveOwner[] | null>): string[] {
   const entity = practice.entity;
   if (!entity) return [];
   if (!company) return [`Companies House no longer lists company ${entity.number}.`];
@@ -69,7 +77,7 @@ export interface LiveComparison {
  * Compares each practice with the live register. Any answer that cannot be read stops the
  * whole comparison with an error, so a run never claims a check it did not finish.
  */
-export async function compareWithLive(practices: readonly PracticeDetail[], register: LiveRegister, checkedOn: string): Promise<LiveComparison> {
+export async function compareWithLive(practices: readonly Compared[], register: LiveRegister, checkedOn: string): Promise<LiveComparison> {
   const bySlug = new Map<string, string[]>();
   let noRecord = 0;
   for (const practice of practices) {
