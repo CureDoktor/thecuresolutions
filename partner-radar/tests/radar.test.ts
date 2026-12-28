@@ -106,6 +106,16 @@ describe('reading an address as a client list', () => {
     expect(harbour.footprint.confidence).toBe(1);
   });
 
+  it('does not hand a serviced office to a practice that verified only a sliver of it', () => {
+    const firm = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1: 'Suite 6, Tower House', postcode: 'L1 2AB' } });
+    const building = times(200, () => company({ address: { line1: 'Suite 6, Tower House', postcode: 'L1 2AB' } }));
+    const elsewhere = times(40, (i) => company({ address: { line1: `${i + 1} Elm Road`, postcode: 'L1 3CD' } }));
+    const owners = [...building.slice(0, 6), ...elsewhere].map((c) => owner(c.number, { verification: verifiedBy('HARBOUR ACCOUNTANTS LIMITED') }));
+    const harbour = practiceNamed(radar([firm, ...building, ...elsewhere], owners), 'HARBOUR ACCOUNTANTS LIMITED');
+    expect(harbour.practice.sites[0]?.assessment.level).toBe('low');
+    expect(harbour.footprint.links).toEqual({ verified: 46, named: 0, address: 0 });
+  });
+
   it('leaves companies verified by another practice out of the book', () => {
     const neighbours = times(10, () => company({ address: { line1: '5 Castle Street', postcode: 'L1 2AB' } }));
     const rival = company({ name: 'TIDE ROW ACCOUNTANCY LIMITED', sicCodes: ['69201'], address: { line1: '80 Bold Street', postcode: 'L1 6JK' } });
@@ -120,6 +130,23 @@ describe('reading an address as a client list', () => {
     const neighbours = times(10, () => company({ address: { line1: '5 Castle Street', postcode: 'L1 2AB' } }));
     const result = radar([consultant, ...neighbours]);
     expect(result.ranked.find((c) => c.name === 'HARBOUR DIGITAL LIMITED')?.footprint.active ?? 0).toBe(0);
+  });
+});
+
+describe('matching a name to the register', () => {
+  const entry = (name: string, incorporatedOn: string) => company({ name, sicCodes: ['69201'], incorporatedOn });
+
+  it('prefers the company with exactly that name over a bracketed sibling', () => {
+    const index = indexNationalAccountancy([entry('BK PLUS (BIRMINGHAM) LIMITED', '2001-01-01'), entry('BK PLUS LIMITED', '2015-01-01')]);
+    expect(index.get('BK PLUS')?.name).toBe('BK PLUS LIMITED');
+  });
+
+  it('answers to a name without its brackets only when one company has it', () => {
+    expect(indexNationalAccountancy([entry('WILLIAMSON CROFT (LIVERPOOL) LIMITED', '2002-01-01')]).get('WILLIAMSON CROFT')?.name).toBe(
+      'WILLIAMSON CROFT (LIVERPOOL) LIMITED',
+    );
+    const two = indexNationalAccountancy([entry('ROSS & PARTNERS (BRISTOL) LIMITED', '2002-01-01'), entry('ROSS & PARTNERS (BATH) LIMITED', '2003-01-01')]);
+    expect(two.get('ROSS PARTNERS')).toBeUndefined();
   });
 });
 

@@ -38,6 +38,14 @@ export const MODEL = {
     verifiedMin: 5,
     verifiedShare: 0.5,
     verifiedElsewhereShare: 0.2,
+    /**
+     * A practice that verifies identities should have verified a fair share of the
+     * companies at its own address: at least this fraction of the city-wide rate. A
+     * practice that verified 60 of the 950 companies on its floor is a tenant of a
+     * serviced office, not the accountant of everyone in it.
+     */
+    verifiedCoverage: 0.5,
+    verifiedCoverageMinCompanies: 20,
     /** A provider with no company record in the city is local when this share of the companies it verified is in the city. */
     localProviderShare: 0.5,
     /** A "c/o" naming this many companies, and this share of the address, makes the link explicit. */

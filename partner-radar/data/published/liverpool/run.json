@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T08:49:02.079Z",
+ "generatedAt": "2026-12-28T09:57:08.544Z",
  "city": {
   "slug": "liverpool",
   "name": "Liverpool",
@@ -110,7 +110,7 @@
   }
  },
  "funnel": {
-  "areaCompanies": 198150,
+  "areaCompanies": 60512,
   "cityCompanies": 51429,
   "accountancyEntries": 360,
   "practices": 346,

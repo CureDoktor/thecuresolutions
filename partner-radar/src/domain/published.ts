@@ -219,5 +219,20 @@ export const runSummary = z.object({
 });
 export type RunSummary = z.infer<typeof runSummary>;
 
-export const cityIndex = z.array(z.object({ slug: z.string(), name: z.string(), snapshotDate: z.string(), generatedAt: z.string(), shortlisted: z.number() }));
+/** The cities that have a published run, for the city picker and the front page. */
+export const cityIndex = z.array(
+  z.object({
+    slug: z.string(),
+    name: z.string(),
+    snapshotDate: z.string(),
+    generatedAt: z.string(),
+    shortlisted: z.number(),
+    /** Companies registered in the city. */
+    companies: z.number(),
+    /** Accountancy practices found. */
+    practices: z.number(),
+    /** The practice ranked first. */
+    first: z.string().nullable(),
+  }),
+);
 export type CityIndex = z.infer<typeof cityIndex>;

@@ -114,6 +114,8 @@ const SHORT_WORDS = new Set([
   'ED',
   'JO',
   'ST',
+  'MC',
+  'MAC',
   'DR',
   'MR',
   'MRS',
@@ -145,7 +147,7 @@ function caseToken(token: string, index: number): string {
   const lettersOnly = upper.replace(/[^A-Z]/g, '');
   // Scottish and Irish surnames: MCBAIN is McBain, not Mcbain.
   if (/^MC[A-Z]{3,}$/.test(upper)) return `Mc${upper.charAt(2)}${upper.slice(3).toLowerCase()}`;
-  if (!SHORT_WORDS.has(upper)) {
+  if (!SHORT_WORDS.has(upper) && !SMALL_WORDS.has(upper)) {
     const isInitials = lettersOnly.length > 0 && lettersOnly.length <= 3;
     const hasNoVowel = lettersOnly.length > 1 && !/[AEIOUY]/.test(lettersOnly);
     if (isInitials || hasNoVowel) return upper;

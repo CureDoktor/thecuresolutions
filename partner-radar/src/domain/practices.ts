@@ -55,6 +55,8 @@ export interface SiteLead {
   verifiedByLead: number;
   /** Companies at the site with an owner verified through any provider. */
   verifiedByAnyone: number;
+  /** Companies registered at the site, accountancy entries aside. */
+  siteCompanies: number;
 }
 
 export type SiteAssessor = (site: Site, clients: Company[], named: Company[], lead: SiteLead) => SiteAssessment;
@@ -507,6 +509,7 @@ function claimSites(args: {
       isProvider: (drafts.get(leadKey)?.providers.length ?? 0) > 0,
       verifiedByLead: lead.verified.length,
       verifiedByAnyone: verifiedAt(site),
+      siteCompanies: clientsAt(site).length,
     });
     const attributable = assessment.level !== 'low';
 
@@ -579,22 +582,33 @@ function matchNational(mentions: Mention[], national: ReadonlyMap<string, Compan
   return best ? best.company : null;
 }
 
-/** Builds the lookup `matchNational` uses: registered name without brackets or legal suffix → entry. */
+/**
+ * Builds the lookup that matches "c/o" text and provider names to the register:
+ * registered name, without its legal suffix, → entry.
+ *
+ * A name also answers to its form without brackets ("WILLIAMSON CROFT (LIVERPOOL)" →
+ * "WILLIAMSON CROFT"), but only when that short form belongs to one company. A group
+ * with "BK PLUS LIMITED" and "BK PLUS (BIRMINGHAM) LIMITED" must never have one
+ * mistaken for the other.
+ */
 export function indexNationalAccountancy(companies: Iterable<Company>): Map<string, Company> {
-  const index = new Map<string, Company>();
+  const exact = new Map<string, Company>();
+  const short = new Map<string, Company[]>();
   for (const company of companies) {
-    // Brackets are dropped by coreName; also index the name with their contents kept.
-    for (const key of new Set([
-      coreName(company.name),
-      normalise(company.name)
-        .split(' ')
-        .filter((w) => !LEGAL_SUFFIX.has(w))
-        .join(' '),
-    ])) {
-      const existing = index.get(key);
-      // Two entries can share a name ("X LTD", "X LLP"); keep the older so the result is stable.
-      if (!existing || (company.incorporatedOn ?? '9') < (existing.incorporatedOn ?? '9')) index.set(key, company);
-    }
+    const full = normalise(company.name)
+      .split(' ')
+      .filter((w) => !LEGAL_SUFFIX.has(w))
+      .join(' ');
+    const existing = exact.get(full);
+    // Two entries can share a name ("X LTD", "X LLP"); keep the older so the result is stable.
+    if (!existing || (company.incorporatedOn ?? '9') < (existing.incorporatedOn ?? '9')) exact.set(full, company);
+    const withoutBrackets = coreName(company.name);
+    if (withoutBrackets !== full) pushTo(short, withoutBrackets, company);
+  }
+  const index = new Map(exact);
+  for (const [key, candidates] of short) {
+    const only = candidates[0];
+    if (candidates.length === 1 && only && !index.has(key)) index.set(key, only);
   }
   return index;
 }

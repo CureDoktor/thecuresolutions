@@ -1,0 +1,5748 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-28T09:57:15.230Z",
+ "city": {
+  "slug": "sheffield",
+  "name": "Sheffield",
+  "postTown": "SHEFFIELD",
+  "districts": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S9",
+   "S10",
+   "S11",
+   "S12",
+   "S13",
+   "S14",
+   "S17",
+   "S20",
+   "S21",
+   "S25",
+   "S26",
+   "S35",
+   "S36"
+  ],
+  "neighbours": [
+   {
+    "district": "S18",
+    "postTown": "DRONFIELD"
+   },
+   {
+    "district": "S32",
+    "postTown": "HOPE VALLEY"
+   },
+   {
+    "district": "S33",
+    "postTown": "HOPE VALLEY"
+   },
+   {
+    "district": "S40",
+    "postTown": "CHESTERFIELD"
+   },
+   {
+    "district": "S41",
+    "postTown": "CHESTERFIELD"
+   },
+   {
+    "district": "S42",
+    "postTown": "CHESTERFIELD"
+   },
+   {
+    "district": "S43",
+    "postTown": "CHESTERFIELD"
+   },
+   {
+    "district": "S44",
+    "postTown": "CHESTERFIELD"
+   },
+   {
+    "district": "S45",
+    "postTown": "CHESTERFIELD"
+   },
+   {
+    "district": "S60",
+    "postTown": "ROTHERHAM"
+   },
+   {
+    "district": "S61",
+    "postTown": "ROTHERHAM"
+   },
+   {
+    "district": "S62",
+    "postTown": "ROTHERHAM"
+   },
+   {
+    "district": "S63",
+    "postTown": "ROTHERHAM"
+   },
+   {
+    "district": "S64",
+    "postTown": "MEXBOROUGH"
+   },
+   {
+    "district": "S65",
+    "postTown": "ROTHERHAM"
+   },
+   {
+    "district": "S66",
+    "postTown": "ROTHERHAM"
+   },
+   {
+    "district": "S70",
+    "postTown": "BARNSLEY"
+   },
+   {
+    "district": "S71",
+    "postTown": "BARNSLEY"
+   },
+   {
+    "district": "S72",
+    "postTown": "BARNSLEY"
+   },
+   {
+    "district": "S73",
+    "postTown": "BARNSLEY"
+   },
+   {
+    "district": "S74",
+    "postTown": "BARNSLEY"
+   },
+   {
+    "district": "S75",
+    "postTown": "BARNSLEY"
+   },
+   {
+    "district": "S80",
+    "postTown": "WORKSOP"
+   },
+   {
+    "district": "S81",
+    "postTown": "WORKSOP"
+   }
+  ]
+ },
+ "sources": {
+  "companies": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_output.html",
+   "rows": 5692257,
+   "malformedRows": 2
+  },
+  "ownership": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_pscdata.html",
+   "records": 16289288
+  },
+  "capzy": {
+   "url": "https://capzy.com/partners/apply",
+   "readOn": "2026-12-28"
+  }
+ },
+ "model": {
+  "shortlist": 20,
+  "weights": {
+   "fitBook": 35,
+   "borrowing": 30,
+   "newBusinesses": 15,
+   "practice": 20
+  },
+  "fullMarksAt": {
+   "fitBook": 147,
+   "borrowing": 36,
+   "newBusinesses": 47
+  },
+  "fullMarksRank": 3,
+  "newBusinessMonths": 24,
+  "addressWeights": {
+   "high": 1,
+   "medium": 0.75,
+   "low": 0
+  },
+  "stability": {
+   "runs": 400,
+   "wobble": 0.5
+  }
+ },
+ "funnel": {
+  "areaCompanies": 75130,
+  "cityCompanies": 38704,
+  "accountancyEntries": 387,
+  "practices": 367,
+  "practicesWithBook": 213,
+  "companiesWithVerifiedOwner": 7257,
+  "companiesVerifiedByPractices": 4165
+ },
+ "practices": [
+  {
+   "slug": "brown-mcleod",
+   "key": "02950018",
+   "rank": 1,
+   "shortlisted": true,
+   "name": "BROWN MCLEOD LIMITED",
+   "tradingName": "Brown McLeod",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "THE OLD WORKSHOP",
+    "1 ECCLESALL ROAD SOUTH",
+    "S11 9PA"
+   ],
+   "district": "S11",
+   "score": 100,
+   "stability": 1,
+   "book": {
+    "active": 1348,
+    "links": {
+     "verified": 274,
+     "named": 0,
+     "address": 1074
+    },
+    "fit": 364,
+    "borrowing": 106,
+    "newBusinesses": 118,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 833,
+      "borrowing": 31
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 194,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 108,
+      "borrowing": 51
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 56,
+      "borrowing": 10
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 36,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 33,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 29,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 23,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 18,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "1,348 Sheffield companies are tied to it on the register: 364 in Capzy’s industries, 106 already borrowing."
+  },
+  {
+   "slug": "allen-west-and-foster",
+   "key": "10802734",
+   "rank": 2,
+   "shortlisted": true,
+   "name": "ALLEN, WEST AND FOSTER LIMITED",
+   "tradingName": "Allen, West and Foster",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "ALBERT WORKS",
+    "SIDNEY STREET",
+    "S1 4RG"
+   ],
+   "district": "S1",
+   "score": 96.8,
+   "stability": 1,
+   "book": {
+    "active": 242,
+    "links": {
+     "verified": 131,
+     "named": 0,
+     "address": 111
+    },
+    "fit": 147,
+    "borrowing": 32,
+    "newBusinesses": 26,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 86,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 36,
+      "borrowing": 5
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 36,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 25,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 20,
+      "borrowing": 8
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 13,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "242 Sheffield companies are tied to it on the register: 147 in Capzy’s industries, 32 already borrowing."
+  },
+  {
+   "slug": "holdsworth-accountants",
+   "key": "04579971",
+   "rank": 3,
+   "shortlisted": true,
+   "name": "HOLDSWORTH ACCOUNTANTS LTD",
+   "tradingName": "Holdsworth Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "OMEGA COURT",
+    "376 CEMETERY ROAD",
+    "S11 8FT"
+   ],
+   "district": "S11",
+   "score": 95.9,
+   "stability": 1,
+   "book": {
+    "active": 230,
+    "links": {
+     "verified": 84,
+     "named": 2,
+     "address": 144
+    },
+    "fit": 118,
+    "borrowing": 26,
+    "newBusinesses": 47,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 56,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 40,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 34,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 22,
+      "borrowing": 17
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 21,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 16,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "230 Sheffield companies are tied to it on the register: 118 in Capzy’s industries, 26 already borrowing."
+  },
+  {
+   "slug": "hill-co-accountants",
+   "key": "06082906",
+   "rank": 4,
+   "shortlisted": true,
+   "name": "HILL & CO ACCOUNTANTS LTD",
+   "tradingName": "Hill & Co Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "106 HOLME LANE",
+    "S6 4JW"
+   ],
+   "district": "S6",
+   "score": 93.7,
+   "stability": 1,
+   "book": {
+    "active": 207,
+    "links": {
+     "verified": 185,
+     "named": 0,
+     "address": 22
+    },
+    "fit": 124,
+    "borrowing": 25,
+    "newBusinesses": 26,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 55,
+      "borrowing": 3
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 44,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 35,
+      "borrowing": 14
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 20,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 17,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "207 Sheffield companies are tied to it on the register: 124 in Capzy’s industries, 25 already borrowing."
+  },
+  {
+   "slug": "thorntons-accountants",
+   "key": "04532740",
+   "rank": 5,
+   "shortlisted": true,
+   "name": "THORNTONS ACCOUNTANTS LIMITED",
+   "tradingName": "Thorntons Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "213 DERBYSHIRE LANE",
+    "S8 8SA"
+   ],
+   "district": "S8",
+   "score": 92.8,
+   "stability": 1,
+   "book": {
+    "active": 192,
+    "links": {
+     "verified": 159,
+     "named": 0,
+     "address": 33
+    },
+    "fit": 96,
+    "borrowing": 29,
+    "newBusinesses": 24,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 53,
+      "borrowing": 5
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 40,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 28,
+      "borrowing": 14
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 27,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "192 Sheffield companies are tied to it on the register: 96 in Capzy’s industries, 29 already borrowing."
+  },
+  {
+   "slug": "lindrick-accountancy-services",
+   "key": "06532593",
+   "rank": 6,
+   "shortlisted": true,
+   "name": "LINDRICK ACCOUNTANCY SERVICES LTD",
+   "tradingName": "Lindrick Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "205 OUTGANG LANE",
+    "DINNINGTON",
+    "S25 3QY"
+   ],
+   "district": "S25",
+   "score": 92.7,
+   "stability": 1,
+   "book": {
+    "active": 197,
+    "links": {
+     "verified": 0,
+     "named": 1,
+     "address": 196
+    },
+    "fit": 116,
+    "borrowing": 20,
+    "newBusinesses": 37,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 50,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 43,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 30,
+      "borrowing": 16
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 24,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "197 Sheffield companies are tied to it on the register: 116 in Capzy’s industries, 20 already borrowing."
+  },
+  {
+   "slug": "smh-bcl-accountants",
+   "key": "04591940",
+   "rank": 7,
+   "shortlisted": true,
+   "name": "SMH BCL ACCOUNTANTS LIMITED",
+   "tradingName": "SMH BCL Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "5 WESTBROOK COURT",
+    "SHARROW VALE ROAD",
+    "S11 8YZ"
+   ],
+   "district": "S11",
+   "score": 92.7,
+   "stability": 1,
+   "book": {
+    "active": 169,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 169
+    },
+    "fit": 75,
+    "borrowing": 33,
+    "newBusinesses": 28,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 37,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 33,
+      "borrowing": 8
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 30,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 20,
+      "borrowing": 12
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 18,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "169 Sheffield companies are tied to it on the register: 75 in Capzy’s industries, 33 already borrowing."
+  },
+  {
+   "slug": "krjh",
+   "key": "07956860",
+   "rank": 8,
+   "shortlisted": true,
+   "name": "KRJH LIMITED",
+   "tradingName": "KRJH",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "THE QUADRANT",
+    "99 PARKWAY AVENUE",
+    "S9 4WG"
+   ],
+   "district": "S9",
+   "score": 91.9,
+   "stability": 1,
+   "book": {
+    "active": 187,
+    "links": {
+     "verified": 61,
+     "named": 0,
+     "address": 126
+    },
+    "fit": 78,
+    "borrowing": 34,
+    "newBusinesses": 20,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 55,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 29,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 28,
+      "borrowing": 18
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 25,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 23,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "187 Sheffield companies are tied to it on the register: 78 in Capzy’s industries, 34 already borrowing."
+  },
+  {
+   "slug": "henry-bramall-co",
+   "key": "04697242",
+   "rank": 9,
+   "shortlisted": true,
+   "name": "HENRY BRAMALL & CO LIMITED",
+   "tradingName": "Henry Bramall & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "WOODSEATS CLOSE",
+    "S8 0TB"
+   ],
+   "district": "S8",
+   "score": 91.9,
+   "stability": 1,
+   "book": {
+    "active": 192,
+    "links": {
+     "verified": 177,
+     "named": 14,
+     "address": 1
+    },
+    "fit": 102,
+    "borrowing": 25,
+    "newBusinesses": 24,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 52,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 21,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 20,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 17,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 17,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 6
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "192 Sheffield companies are tied to it on the register: 102 in Capzy’s industries, 25 already borrowing."
+  },
+  {
+   "slug": "morton-bradley",
+   "key": "10517656",
+   "rank": 10,
+   "shortlisted": true,
+   "name": "MORTON BRADLEY LIMITED",
+   "tradingName": "Morton Bradley",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "UNIT 4A",
+    "RUTLAND WAY",
+    "S3 8DG"
+   ],
+   "district": "S3",
+   "score": 90.8,
+   "stability": 1,
+   "book": {
+    "active": 204,
+    "links": {
+     "verified": 192,
+     "named": 0,
+     "address": 12
+    },
+    "fit": 69,
+    "borrowing": 25,
+    "newBusinesses": 36,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 109,
+      "borrowing": 8
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 27,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 24,
+      "borrowing": 11
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 14,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "204 Sheffield companies are tied to it on the register: 69 in Capzy’s industries, 25 already borrowing."
+  },
+  {
+   "slug": "grayson-mo",
+   "key": "12817327",
+   "rank": 11,
+   "shortlisted": true,
+   "name": "GRAYSON & MO LTD",
+   "tradingName": "Grayson & Mo",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "2A HALLCAR STREET",
+    "S4 7JY"
+   ],
+   "district": "S4",
+   "score": 89.1,
+   "stability": 1,
+   "book": {
+    "active": 554,
+    "links": {
+     "verified": 554,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 380,
+    "borrowing": 9,
+    "newBusinesses": 308,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 128,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 128,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 91,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 63,
+      "borrowing": 6
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 58,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 20,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "554 Sheffield companies are tied to it on the register: 380 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "knowles-warwick",
+   "key": "02649822",
+   "rank": 12,
+   "shortlisted": true,
+   "name": "KNOWLES WARWICK LIMITED",
+   "tradingName": "Knowles Warwick",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "CHARLOTTE HOUSE",
+    "500 CHARLOTTE ROAD",
+    "S2 4ER"
+   ],
+   "district": "S2",
+   "score": 88.7,
+   "stability": 1,
+   "book": {
+    "active": 173,
+    "links": {
+     "verified": 15,
+     "named": 0,
+     "address": 158
+    },
+    "fit": 47,
+    "borrowing": 36,
+    "newBusinesses": 19,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 77,
+      "borrowing": 12
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 35,
+      "borrowing": 7
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 13,
+      "borrowing": 9
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "173 Sheffield companies are tied to it on the register: 47 in Capzy’s industries, 36 already borrowing."
+  },
+  {
+   "slug": "accountsability-sheffield",
+   "key": "05998030",
+   "rank": 13,
+   "shortlisted": true,
+   "name": "ACCOUNTSABILITY (SHEFFIELD) LIMITED",
+   "tradingName": "Accountsability (Sheffield)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "PROGRESS HOUSE",
+    "206 WHITE LANE",
+    "S12 3GL"
+   ],
+   "district": "S12",
+   "score": 88.7,
+   "stability": 1,
+   "book": {
+    "active": 152,
+    "links": {
+     "verified": 58,
+     "named": 2,
+     "address": 92
+    },
+    "fit": 85,
+    "borrowing": 18,
+    "newBusinesses": 28,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 47,
+      "borrowing": 4
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 39,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 17,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 3
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "152 Sheffield companies are tied to it on the register: 85 in Capzy’s industries, 18 already borrowing."
+  },
+  {
+   "slug": "hebblethwaites",
+   "key": "hebblethwaites",
+   "rank": 14,
+   "shortlisted": true,
+   "name": "HEBBLETHWAITES",
+   "tradingName": "Hebblethwaites",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "2 WESTBROOK COURT",
+    "SHARROW VALE ROAD",
+    "S11 8YZ"
+   ],
+   "district": "S11",
+   "score": 88.1,
+   "stability": 0.998,
+   "book": {
+    "active": 197,
+    "links": {
+     "verified": 134,
+     "named": 18,
+     "address": 45
+    },
+    "fit": 87,
+    "borrowing": 45,
+    "newBusinesses": 26,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 47,
+      "borrowing": 8
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 33,
+      "borrowing": 16
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 28,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 21,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 5
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "197 Sheffield companies are tied to it on the register: 87 in Capzy’s industries, 45 already borrowing."
+  },
+  {
+   "slug": "hanse-consulting",
+   "key": "03016108",
+   "rank": 15,
+   "shortlisted": true,
+   "name": "HANSE CONSULTING LTD",
+   "tradingName": "Hanse Consulting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "16-18 STATION ROAD",
+    "CHAPELTOWN",
+    "S35 2XH"
+   ],
+   "district": "S35",
+   "score": 88.1,
+   "stability": 1,
+   "book": {
+    "active": 143,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 143
+    },
+    "fit": 76,
+    "borrowing": 22,
+    "newBusinesses": 19,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 39,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 25,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 20,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 5
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "143 Sheffield companies are tied to it on the register: 76 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "landin-wilcock-co",
+   "key": "landin-wilcock-co",
+   "rank": 16,
+   "shortlisted": true,
+   "name": "LANDIN WILCOCK & CO",
+   "tradingName": "Landin Wilcock & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "QUEEN STREET CHAMBERS",
+    "68 QUEEN STREET",
+    "S1 1WR"
+   ],
+   "district": "S1",
+   "score": 87.9,
+   "stability": 0.998,
+   "book": {
+    "active": 225,
+    "links": {
+     "verified": 138,
+     "named": 7,
+     "address": 80
+    },
+    "fit": 97,
+    "borrowing": 35,
+    "newBusinesses": 21,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 48,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 44,
+      "borrowing": 8
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 36,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 33,
+      "borrowing": 15
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 15,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "225 Sheffield companies are tied to it on the register: 97 in Capzy’s industries, 35 already borrowing."
+  },
+  {
+   "slug": "jbd-services",
+   "key": "12108958",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "JBD SERVICES LTD",
+   "tradingName": "JBD Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "6A STATION ROAD",
+    "ECKINGTON",
+    "S21 4FX"
+   ],
+   "district": "S21",
+   "score": 86.3,
+   "stability": 1,
+   "book": {
+    "active": 134,
+    "links": {
+     "verified": 98,
+     "named": 0,
+     "address": 36
+    },
+    "fit": 74,
+    "borrowing": 16,
+    "newBusinesses": 24,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 37,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 29,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 10,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "134 Sheffield companies are tied to it on the register: 74 in Capzy’s industries, 16 already borrowing."
+  },
+  {
+   "slug": "wilson-howe",
+   "key": "10262584",
+   "rank": 18,
+   "shortlisted": true,
+   "name": "WILSON HOWE LIMITED",
+   "tradingName": "Wilson Howe",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "212A BOCKING LANE",
+    "GREENHILL",
+    "S8 7BP"
+   ],
+   "district": "S8",
+   "score": 84.1,
+   "stability": 1,
+   "book": {
+    "active": 129,
+    "links": {
+     "verified": 83,
+     "named": 0,
+     "address": 46
+    },
+    "fit": 70,
+    "borrowing": 13,
+    "newBusinesses": 23,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 32,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 13,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 5
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "129 Sheffield companies are tied to it on the register: 70 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "graeme-hinchliffe-associates",
+   "key": "05278115",
+   "rank": 19,
+   "shortlisted": true,
+   "name": "GRAEME HINCHLIFFE ASSOCIATES LTD",
+   "tradingName": "Graeme Hinchliffe Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "6-8 MANVERS ROAD",
+    "SWALLOWNEST",
+    "S26 4UD"
+   ],
+   "district": "S26",
+   "score": 82,
+   "stability": 0.82,
+   "book": {
+    "active": 130,
+    "links": {
+     "verified": 113,
+     "named": 0,
+     "address": 17
+    },
+    "fit": 71,
+    "borrowing": 12,
+    "newBusinesses": 15,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 30,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 4
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 11,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "130 Sheffield companies are tied to it on the register: 71 in Capzy’s industries, 12 already borrowing."
+  },
+  {
+   "slug": "gravitate-digital-accounting",
+   "key": "gravitate-digital-accounting",
+   "rank": 20,
+   "shortlisted": true,
+   "name": "GRAVITATE DIGITAL ACCOUNTING LIMITED",
+   "tradingName": "Gravitate Digital Accounting",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "UNIT 13E",
+    "92 BURTON ROAD",
+    "S3 8BX"
+   ],
+   "district": "S3",
+   "score": 81,
+   "stability": 0.517,
+   "book": {
+    "active": 133,
+    "links": {
+     "verified": 37,
+     "named": 0,
+     "address": 96
+    },
+    "fit": 51,
+    "borrowing": 19,
+    "newBusinesses": 41,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 48,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 25,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "133 Sheffield companies are tied to it on the register: 51 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "the-johnson-walker-partnership",
+   "key": "05458555",
+   "rank": 21,
+   "shortlisted": false,
+   "name": "THE JOHNSON WALKER PARTNERSHIP LIMITED",
+   "tradingName": "The Johnson Walker Partnership",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "HORIZON HOUSE",
+    "2 WHITING STREET",
+    "S8 9QR"
+   ],
+   "district": "S8",
+   "score": 80.2,
+   "stability": 0.355,
+   "book": {
+    "active": 83,
+    "links": {
+     "verified": 0,
+     "named": 25,
+     "address": 58
+    },
+    "fit": 48,
+    "borrowing": 19,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 21,
+      "borrowing": 12
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "83 Sheffield companies are tied to it on the register: 48 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "brearley-and-co-accountants",
+   "key": "03513060",
+   "rank": 22,
+   "shortlisted": false,
+   "name": "BREARLEY AND CO. ACCOUNTANTS LIMITED",
+   "tradingName": "Brearley and Co. Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "137 LAUGHTON ROAD",
+    "DINNINGTON",
+    "S25 2PP"
+   ],
+   "district": "S25",
+   "score": 79.7,
+   "stability": 0.098,
+   "book": {
+    "active": 76,
+    "links": {
+     "verified": 41,
+     "named": 0,
+     "address": 35
+    },
+    "fit": 37,
+    "borrowing": 13,
+    "newBusinesses": 23,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 17,
+      "borrowing": 8
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "76 Sheffield companies are tied to it on the register: 37 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "royston-parkin",
+   "key": "07094298",
+   "rank": 23,
+   "shortlisted": false,
+   "name": "ROYSTON PARKIN LIMITED",
+   "tradingName": "Royston Parkin",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "2 PRESIDENT BUILDINGS",
+    "SAVILE STREET EAST",
+    "S4 7UQ"
+   ],
+   "district": "S4",
+   "score": 79.5,
+   "stability": 0,
+   "book": {
+    "active": 93,
+    "links": {
+     "verified": 83,
+     "named": 1,
+     "address": 9
+    },
+    "fit": 50,
+    "borrowing": 15,
+    "newBusinesses": 9,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 24,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 16,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "93 Sheffield companies are tied to it on the register: 50 in Capzy’s industries, 15 already borrowing."
+  },
+  {
+   "slug": "taylor-russell-accountancy",
+   "key": "08543484",
+   "rank": 24,
+   "shortlisted": false,
+   "name": "TAYLOR & RUSSELL ACCOUNTANCY LIMITED",
+   "tradingName": "Taylor & Russell Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "UNIT 11 VENTURE ONE BUSINESS PARK LONG ACRE CLOSE",
+    "HOLBROOK",
+    "S20 3FR"
+   ],
+   "district": "S20",
+   "score": 79.5,
+   "stability": 0.095,
+   "book": {
+    "active": 91,
+    "links": {
+     "verified": 86,
+     "named": 0,
+     "address": 5
+    },
+    "fit": 53,
+    "borrowing": 10,
+    "newBusinesses": 19,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 26,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 24,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 10,
+      "borrowing": 6
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "91 Sheffield companies are tied to it on the register: 53 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "brown-rear-accountants",
+   "key": "15508056",
+   "rank": 25,
+   "shortlisted": false,
+   "name": "BROWN & REAR ACCOUNTANTS LIMITED",
+   "tradingName": "Brown & Rear Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "838 ECCLESALL ROAD",
+    "S11 8TD"
+   ],
+   "district": "S11",
+   "score": 79.3,
+   "stability": 0.12,
+   "book": {
+    "active": 138,
+    "links": {
+     "verified": 16,
+     "named": 0,
+     "address": 122
+    },
+    "fit": 63,
+    "borrowing": 13,
+    "newBusinesses": 39,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 35,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 21,
+      "borrowing": 8
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "138 Sheffield companies are tied to it on the register: 63 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "5j-accountants-and-consultants",
+   "key": "14250259",
+   "rank": 26,
+   "shortlisted": false,
+   "name": "5J ACCOUNTANTS AND CONSULTANTS LTD",
+   "tradingName": "5J Accountants and Consultants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "B1 REDLANDS BUSINESS CENTRE",
+    "3 - 5 TAPTON HOUSE ROAD",
+    "S10 5BY"
+   ],
+   "district": "S10",
+   "score": 77,
+   "stability": 0,
+   "book": {
+    "active": 154,
+    "links": {
+     "verified": 3,
+     "named": 0,
+     "address": 151
+    },
+    "fit": 69,
+    "borrowing": 15,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 34,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 32,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 24,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 19,
+      "borrowing": 9
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "154 Sheffield companies are tied to it on the register: 69 in Capzy’s industries, 15 already borrowing."
+  },
+  {
+   "slug": "procter-and-co-accountants",
+   "key": "09232525",
+   "rank": 27,
+   "shortlisted": false,
+   "name": "PROCTER AND CO ACCOUNTANTS LTD",
+   "tradingName": "Procter and Co Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "21A SANDYGATE ROAD",
+    "S10 5NG"
+   ],
+   "district": "S10",
+   "score": 73.3,
+   "stability": 0,
+   "book": {
+    "active": 66,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 66
+    },
+    "fit": 34,
+    "borrowing": 9,
+    "newBusinesses": 10,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 18,
+      "borrowing": 9
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "66 Sheffield companies are tied to it on the register: 34 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "toc-accountants",
+   "key": "toc-accountants",
+   "rank": 28,
+   "shortlisted": false,
+   "name": "TOC ACCOUNTANTS LTD",
+   "tradingName": "TOC Accountants",
+   "hasCompanyRecord": false,
+   "supervisedBy": [],
+   "address": [
+    "524 ADMIN OFFICE",
+    "GRIMESTHORPE ROAD",
+    "S4 8LE"
+   ],
+   "district": "S4",
+   "score": 72,
+   "stability": 0,
+   "book": {
+    "active": 43,
+    "links": {
+     "verified": 12,
+     "named": 0,
+     "address": 31
+    },
+    "fit": 39,
+    "borrowing": 23,
+    "newBusinesses": 20,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 36,
+      "borrowing": 19
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "43 Sheffield companies are tied to it on the register: 39 in Capzy’s industries, 23 already borrowing."
+  },
+  {
+   "slug": "hollis-and-co",
+   "key": "05408277",
+   "rank": 29,
+   "shortlisted": false,
+   "name": "HOLLIS AND CO LIMITED",
+   "tradingName": "Hollis and Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "35 WILKINSON STREET",
+    "S10 2GB"
+   ],
+   "district": "S10",
+   "score": 70.8,
+   "stability": 0,
+   "book": {
+    "active": 66,
+    "links": {
+     "verified": 0,
+     "named": 4,
+     "address": 62
+    },
+    "fit": 22,
+    "borrowing": 12,
+    "newBusinesses": 6,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "66 Sheffield companies are tied to it on the register: 22 in Capzy’s industries, 12 already borrowing."
+  },
+  {
+   "slug": "hollowgate-business-services",
+   "key": "03743497",
+   "rank": 30,
+   "shortlisted": false,
+   "name": "HOLLOWGATE BUSINESS SERVICES LIMITED",
+   "tradingName": "Hollowgate Business Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "UNIT 39",
+    "LIMESTONE COTTAGE LANE",
+    "S6 1NJ"
+   ],
+   "district": "S6",
+   "score": 70.3,
+   "stability": 0,
+   "book": {
+    "active": 41,
+    "links": {
+     "verified": 41,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 28,
+    "borrowing": 12,
+    "newBusinesses": 3,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "41 Sheffield companies are tied to it on the register: 28 in Capzy’s industries, 12 already borrowing."
+  },
+  {
+   "slug": "regal-accounting-services",
+   "key": "07561219",
+   "rank": 31,
+   "shortlisted": false,
+   "name": "REGAL ACCOUNTING SERVICES LTD",
+   "tradingName": "Regal Accounting Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "590 ATTERCLIFFE ROAD",
+    "S9 3QS"
+   ],
+   "district": "S9",
+   "score": 70.2,
+   "stability": 0,
+   "book": {
+    "active": 80,
+    "links": {
+     "verified": 75,
+     "named": 1,
+     "address": 4
+    },
+    "fit": 52,
+    "borrowing": 2,
+    "newBusinesses": 30,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "80 Sheffield companies are tied to it on the register: 52 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "ada-co-accounts",
+   "key": "11748915",
+   "rank": 32,
+   "shortlisted": false,
+   "name": "ADA & CO ACCOUNTS LTD",
+   "tradingName": "ADA & Co Accounts",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "UNIT 6 SHEPCOTE OFFICE VILLAGE",
+    "333 SHEPCOTE LANE",
+    "S9 1TG"
+   ],
+   "district": "S9",
+   "score": 70.2,
+   "stability": 0,
+   "book": {
+    "active": 48,
+    "links": {
+     "verified": 30,
+     "named": 0,
+     "address": 18
+    },
+    "fit": 24,
+    "borrowing": 8,
+    "newBusinesses": 19,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 7
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "48 Sheffield companies are tied to it on the register: 24 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "br-accountancy",
+   "key": "15594990",
+   "rank": 33,
+   "shortlisted": false,
+   "name": "BR ACCOUNTANCY LTD",
+   "tradingName": "BR Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "4 DUKE STREET",
+    "MOSBOROUGH",
+    "S20 5DG"
+   ],
+   "district": "S20",
+   "score": 69.3,
+   "stability": 0,
+   "book": {
+    "active": 85,
+    "links": {
+     "verified": 85,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 39,
+    "borrowing": 6,
+    "newBusinesses": 30,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 33,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "85 Sheffield companies are tied to it on the register: 39 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "shreeve-hallam-jones",
+   "key": "10106324",
+   "rank": 34,
+   "shortlisted": false,
+   "name": "SHREEVE HALLAM JONES LTD",
+   "tradingName": "Shreeve Hallam Jones",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "3 SHARROW LANE",
+    "S11 8AE"
+   ],
+   "district": "S11",
+   "score": 67.9,
+   "stability": 0,
+   "book": {
+    "active": 71,
+    "links": {
+     "verified": 14,
+     "named": 0,
+     "address": 57
+    },
+    "fit": 41,
+    "borrowing": 3,
+    "newBusinesses": 14,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 30,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "71 Sheffield companies are tied to it on the register: 41 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "hewitt-card",
+   "key": "06059987",
+   "rank": 35,
+   "shortlisted": false,
+   "name": "HEWITT CARD LTD",
+   "tradingName": "Hewitt Card",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "201 UPWELL STREET",
+    "S4 8AL"
+   ],
+   "district": "S4",
+   "score": 67.7,
+   "stability": 0,
+   "book": {
+    "active": 35,
+    "links": {
+     "verified": 28,
+     "named": 0,
+     "address": 7
+    },
+    "fit": 19,
+    "borrowing": 14,
+    "newBusinesses": 2,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 4
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "35 Sheffield companies are tied to it on the register: 19 in Capzy’s industries, 14 already borrowing."
+  },
+  {
+   "slug": "hawsons",
+   "key": "02645865",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "HAWSONS LIMITED",
+   "tradingName": "Hawsons",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "PEGASUS HOUSE",
+    "463A GLOSSOP ROAD",
+    "S10 2QD"
+   ],
+   "district": "S10",
+   "score": 67.2,
+   "stability": 0,
+   "book": {
+    "active": 51,
+    "links": {
+     "verified": 0,
+     "named": 2,
+     "address": 49
+    },
+    "fit": 14,
+    "borrowing": 12,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 13,
+      "borrowing": 9
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "51 Sheffield companies are tied to it on the register: 14 in Capzy’s industries, 12 already borrowing."
+  },
+  {
+   "slug": "suel",
+   "key": "01816862",
+   "rank": 37,
+   "shortlisted": false,
+   "name": "SUEL LIMITED",
+   "tradingName": "Suel",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "THE INNOVATION CENTRE",
+    "217 PORTOBELLO",
+    "S1 4DP"
+   ],
+   "district": "S1",
+   "score": 66.7,
+   "stability": 0,
+   "book": {
+    "active": 46,
+    "links": {
+     "verified": 21,
+     "named": 0,
+     "address": 25
+    },
+    "fit": 29,
+    "borrowing": 3,
+    "newBusinesses": 18,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 23,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "46 Sheffield companies are tied to it on the register: 29 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "jones-francis",
+   "key": "10280194",
+   "rank": 38,
+   "shortlisted": false,
+   "name": "JONES FRANCIS LIMITED",
+   "tradingName": "Jones Francis",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "400-402 RICHMOND ROAD",
+    "S13 8LZ"
+   ],
+   "district": "S13",
+   "score": 66.2,
+   "stability": 0,
+   "book": {
+    "active": 57,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 57
+    },
+    "fit": 33,
+    "borrowing": 6,
+    "newBusinesses": 3,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "57 Sheffield companies are tied to it on the register: 33 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "rp-charnock",
+   "key": "09723682",
+   "rank": 39,
+   "shortlisted": false,
+   "name": "RP CHARNOCK LTD",
+   "tradingName": "RP Charnock",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "UNIT 10 DINNINGTON BUSINESS CENTRE",
+    "OUTGANG LANE",
+    "S25 3QX"
+   ],
+   "district": "S25",
+   "score": 65.7,
+   "stability": 0,
+   "book": {
+    "active": 30,
+    "links": {
+     "verified": 30,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 20,
+    "borrowing": 4,
+    "newBusinesses": 16,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "30 Sheffield companies are tied to it on the register: 20 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "a-h-accountancy-services",
+   "key": "14516150",
+   "rank": 40,
+   "shortlisted": false,
+   "name": "A&H ACCOUNTANCY SERVICES LIMITED",
+   "tradingName": "A&H Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "61A BLAGDEN STREET",
+    "S2 5QS"
+   ],
+   "district": "S2",
+   "score": 64.7,
+   "stability": 0,
+   "book": {
+    "active": 55,
+    "links": {
+     "verified": 0,
+     "named": 1,
+     "address": 54
+    },
+    "fit": 30,
+    "borrowing": 9,
+    "newBusinesses": 6,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "55 Sheffield companies are tied to it on the register: 30 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "darbys",
+   "key": "03954669",
+   "rank": 41,
+   "shortlisted": false,
+   "name": "DARBYS LIMITED",
+   "tradingName": "Darbys",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "14-16 MATILDA STREET",
+    "S1 4QD"
+   ],
+   "district": "S1",
+   "score": 64.5,
+   "stability": 0,
+   "book": {
+    "active": 31,
+    "links": {
+     "verified": 29,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 16,
+    "borrowing": 6,
+    "newBusinesses": 8,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "31 Sheffield companies are tied to it on the register: 16 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "hawson-jefferies",
+   "key": "03015374",
+   "rank": 42,
+   "shortlisted": false,
+   "name": "HAWSON JEFFERIES LIMITED",
+   "tradingName": "Hawson Jefferies",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "SUITE 4",
+    "164-170 QUEENS ROAD",
+    "S2 4DH"
+   ],
+   "district": "S2",
+   "score": 64.3,
+   "stability": 0,
+   "book": {
+    "active": 49,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 49
+    },
+    "fit": 21,
+    "borrowing": 10,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "49 Sheffield companies are tied to it on the register: 21 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "halewood-accountancy-services",
+   "key": "13350255",
+   "rank": 43,
+   "shortlisted": false,
+   "name": "HALEWOOD ACCOUNTANCY SERVICES LTD",
+   "tradingName": "Halewood Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "HALEWOOD UNIT C",
+    "918-920 CHESTERFIELD ROAD",
+    "S8 0SH"
+   ],
+   "district": "S8",
+   "score": 64,
+   "stability": 0,
+   "book": {
+    "active": 41,
+    "links": {
+     "verified": 29,
+     "named": 0,
+     "address": 12
+    },
+    "fit": 21,
+    "borrowing": 5,
+    "newBusinesses": 8,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 12,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "41 Sheffield companies are tied to it on the register: 21 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "c-todd-co",
+   "key": "c-todd-co",
+   "rank": 44,
+   "shortlisted": false,
+   "name": "C TODD & CO",
+   "tradingName": "C Todd & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "62 MARKET STREET, OFFICE B5",
+    "ECKINGTON",
+    "S21 4JH"
+   ],
+   "district": "S21",
+   "score": 63.8,
+   "stability": 0,
+   "book": {
+    "active": 71,
+    "links": {
+     "verified": 50,
+     "named": 1,
+     "address": 20
+    },
+    "fit": 32,
+    "borrowing": 10,
+    "newBusinesses": 3,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 23,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "71 Sheffield companies are tied to it on the register: 32 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "nextgen-accounting",
+   "key": "15332509",
+   "rank": 45,
+   "shortlisted": false,
+   "name": "NEXTGEN ACCOUNTING LTD",
+   "tradingName": "Nextgen Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "GROUND FLOOR OFFICES AT UNIT P2 SHEFFIELD AIRPORT BUSINESS PARK",
+    "EUROPA LINK",
+    "S9 1XU"
+   ],
+   "district": "S9",
+   "score": 63.6,
+   "stability": 0,
+   "book": {
+    "active": 63,
+    "links": {
+     "verified": 4,
+     "named": 0,
+     "address": 59
+    },
+    "fit": 5,
+    "borrowing": 18,
+    "newBusinesses": 25,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 46,
+      "borrowing": 17
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "63 Sheffield companies are tied to it on the register: 5 in Capzy’s industries, 18 already borrowing."
+  },
+  {
+   "slug": "holme-lea-accountants",
+   "key": "15320067",
+   "rank": 46,
+   "shortlisted": false,
+   "name": "HOLME LEA ACCOUNTANTS LTD",
+   "tradingName": "Holme LEA Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "UNIT 4 164-170 QUEENS ROAD",
+    "S2 4DH"
+   ],
+   "district": "S2",
+   "score": 62.5,
+   "stability": 0,
+   "book": {
+    "active": 47,
+    "links": {
+     "verified": 25,
+     "named": 0,
+     "address": 22
+    },
+    "fit": 19,
+    "borrowing": 8,
+    "newBusinesses": 10,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "47 Sheffield companies are tied to it on the register: 19 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "stockwell-accounting",
+   "key": "12502389",
+   "rank": 47,
+   "shortlisted": false,
+   "name": "STOCKWELL ACCOUNTING LIMITED",
+   "tradingName": "Stockwell Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "BARDWELL ROAD",
+    "S3 8AS"
+   ],
+   "district": "S3",
+   "score": 62.3,
+   "stability": 0,
+   "book": {
+    "active": 46,
+    "links": {
+     "verified": 45,
+     "named": 0,
+     "address": 1
+    },
+    "fit": 30,
+    "borrowing": 1,
+    "newBusinesses": 24,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "46 Sheffield companies are tied to it on the register: 30 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "claydon-accountancy",
+   "key": "08477976",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "CLAYDON ACCOUNTANCY LIMITED",
+   "tradingName": "Claydon Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "78 CROSS HILL",
+    "ECCLESFIELD",
+    "S35 9TU"
+   ],
+   "district": "S35",
+   "score": 61.9,
+   "stability": 0,
+   "book": {
+    "active": 41,
+    "links": {
+     "verified": 29,
+     "named": 0,
+     "address": 12
+    },
+    "fit": 25,
+    "borrowing": 2,
+    "newBusinesses": 12,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "41 Sheffield companies are tied to it on the register: 25 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "integra-mcvey",
+   "key": "04210838",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "INTEGRA (MCVEY) LIMITED",
+   "tradingName": "Integra (McVey)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "OMEGA COURT",
+    "376 CEMETERY ROAD",
+    "S11 8FT"
+   ],
+   "district": "S11",
+   "score": 61.5,
+   "stability": 0,
+   "book": {
+    "active": 32,
+    "links": {
+     "verified": 10,
+     "named": 21,
+     "address": 1
+    },
+    "fit": 14,
+    "borrowing": 8,
+    "newBusinesses": 2,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "32 Sheffield companies are tied to it on the register: 14 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "rtr-business-services",
+   "key": "06255331",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "RTR BUSINESS SERVICES LIMITED",
+   "tradingName": "RTR Business Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "UNIT 6 ACORN BUSINESS PARK",
+    "WOODSEATS CLOSE",
+    "S8 0TB"
+   ],
+   "district": "S8",
+   "score": 60.4,
+   "stability": 0,
+   "book": {
+    "active": 38,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 38
+    },
+    "fit": 19,
+    "borrowing": 10,
+    "newBusinesses": 2,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "38 Sheffield companies are tied to it on the register: 19 in Capzy’s industries, 10 already borrowing."
+  }
+ ],
+ "setAside": [
+  {
+   "name": "UHY WINGFIELD SLATER LIMITED",
+   "network": "UHY",
+   "activeBook": 86,
+   "address": [
+    "BROADFIELD WAY",
+    "S8 0XF"
+   ]
+  },
+  {
+   "name": "UHY HACKER YOUNG (S.E.) LIMITED",
+   "network": "UHY",
+   "activeBook": 57,
+   "address": [
+    "6 BROADFIELD COURT",
+    "BROADFIELD WAY",
+    "S8 0XF"
+   ]
+  }
+ ],
+ "unconfirmedHubs": [
+  {
+   "party": "IRWIN MITCHELL LLP RIVERSIDE EAST",
+   "companies": 96,
+   "postcode": "S3 8DT"
+  },
+  {
+   "party": "MAXIM OMEGA COURT",
+   "companies": 29,
+   "postcode": "S11 8FT"
+  },
+  {
+   "party": "JONES BURNS & DAVIES 6A STATION ROAD",
+   "companies": 23,
+   "postcode": "S21 4FX"
+  },
+  {
+   "party": "DIRECTOR OF FINANCE MOSBOROUGH HALL HOTEL",
+   "companies": 20,
+   "postcode": "S20 5EA"
+  },
+  {
+   "party": "GRAYWOODS",
+   "companies": 19,
+   "postcode": "S1 2JA"
+  },
+  {
+   "party": "2 ROTHERSIDE COURT",
+   "companies": 18,
+   "postcode": "S21 4HL"
+  },
+  {
+   "party": "JAMES NEILL HOLDINGS LIMITED",
+   "companies": 16,
+   "postcode": "S13 9BR"
+  },
+  {
+   "party": "ABBEY TAYLOR LIMITED",
+   "companies": 15,
+   "postcode": "S4 7WW"
+  },
+  {
+   "party": "WARP FILMS LTD",
+   "companies": 15,
+   "postcode": "S2 5QY"
+  },
+  {
+   "party": "BEV FLANAGAN FINANCIAL LTD",
+   "companies": 14,
+   "postcode": "S1 2DD"
+  },
+  {
+   "party": "OSL CUTTING TECHNOLOGIES LTD BURGESS ROAD",
+   "companies": 12,
+   "postcode": "S9 3WD"
+  },
+  {
+   "party": "JOHN STREET PLATERS",
+   "companies": 10,
+   "postcode": "S4 7QB"
+  },
+  {
+   "party": "BLOCK BUDDY LTD",
+   "companies": 9,
+   "postcode": "S21 4JH"
+  },
+  {
+   "party": "BWGG",
+   "companies": 9,
+   "postcode": "S1 2BJ"
+  },
+  {
+   "party": "WILSON FIELD LIMITED",
+   "companies": 8,
+   "postcode": "S11 9PS"
+  },
+  {
+   "party": "THE CIRCLE",
+   "companies": 7,
+   "postcode": "S1 4FW"
+  },
+  {
+   "party": "SUTTON MCGRATH LTD 5 WESTBROOK COURT",
+   "companies": 6,
+   "postcode": "S11 8YZ"
+  },
+  {
+   "party": "HOLDSWORTH C.C.A.",
+   "companies": 5,
+   "postcode": "S11 8FT"
+  },
+  {
+   "party": "LYNCAGE PROFESSIONAL SERVICES OFFICE 10 SYAC BUILDING",
+   "companies": 5,
+   "postcode": "S3 8JD"
+  },
+  {
+   "party": "WILLIAM COOK HOLDINGS LIMITED",
+   "companies": 5,
+   "postcode": "S9 4UL"
+  }
+ ],
+ "unplacedProviders": [
+  {
+   "provider": "TIDE PLATFORM LTD",
+   "supervisoryBodies": [
+    "Financial Conduct Authority (FCA)"
+   ],
+   "companiesInCity": 686,
+   "companiesNationally": 98138,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "LISHMANS LLP",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 191,
+   "companiesNationally": 244,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "SHIRLEY GRAY",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 72,
+   "companiesNationally": 104,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "DEY & CO. LTD",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 68,
+   "companiesNationally": 369,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PARKINS ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 67,
+   "companiesNationally": 613,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MADE SIMPLE GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 58,
+   "companiesNationally": 19835,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ABSOLUTELY NO NONSENSE ADMIN LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 57,
+   "companiesNationally": 6303,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "FCLS GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 51,
+   "companiesNationally": 10633,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "AACSL ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 39,
+   "companiesNationally": 7679,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ICON OFFICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 36,
+   "companiesNationally": 13592,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ANNA ADMIN LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 31,
+   "companiesNationally": 5990,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "1ST FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 29,
+   "companiesNationally": 25024,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "AM ACCOUNTS SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 27,
+   "companiesNationally": 302,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PKN ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 26,
+   "companiesNationally": 166,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "C.B.S. (SHEFFIELD) LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 25,
+   "companiesNationally": 37,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ALLROUND ACCOUNTANCY SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 24,
+   "companiesNationally": 134,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HEWITTS ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 24,
+   "companiesNationally": 84,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "LRA ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 24,
+   "companiesNationally": 318,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "UPTON & CO ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 24,
+   "companiesNationally": 219,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "XEINADIN GROUP LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 23,
+   "companiesNationally": 8274,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HAMMOND & CO (UK) LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 290,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MICHAEL A JARVIS & CO LTD",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 91,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "RAVEN ACCOUNTANCY SERVICES",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 46,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SMARTLEDGER SOLUTIONS LTD",
+   "supervisoryBodies": [
+    "Institute of Certified Bookkeepers (ICB)"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 4918,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "THE COMPANY WIZARD LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 1180,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "YOUR COMPANY FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 18,
+   "companiesNationally": 10567,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "RAPID FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 17,
+   "companiesNationally": 7157,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MCLEN & CO ACCOUNTANCY LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 136,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PIVOTAL BUSINESS SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 149,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "NMJN ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "Institute of Financial Accountants (IFA)"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 65,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PRIME ACCOUNTS LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 124,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SELF ASSESSMENT AND CORPORATE TAX LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 122,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CRO CORPORATE SERVICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 12,
+   "companiesNationally": 3570,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HT ACCOUNTANTS & CO LLP",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 12,
+   "companiesNationally": 768,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "KSA CONSULTANTS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 12,
+   "companiesNationally": 261,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MOHAMMED RASHID",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 12,
+   "companiesNationally": 93,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "THEFORMATIONCOMPANY UK LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 12,
+   "companiesNationally": 784,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "DOWN 2 EARTH ACCOUNTANCY LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 11,
+   "companiesNationally": 185,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "JOHN LEDGER LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 11,
+   "companiesNationally": 23,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ANGELS ACCOUNTING LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 10,
+   "companiesNationally": 170,
+   "reason": "mostly-elsewhere"
+  }
+ ],
+ "audit": {
+  "passed": true,
+  "checks": [
+   {
+    "name": "Companies exist",
+    "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
+    "checked": 7006,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Companies are in the city",
+    "detail": "Every company shown is registered in one of the city’s postcode districts.",
+    "checked": 7006,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Verified links are on the PSC register",
+    "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
+    "checked": 7006,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named links are in the address",
+    "detail": "Every “care of” company carries the practice’s name in its own registered address.",
+    "checked": 7006,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Sectors follow SIC codes",
+    "detail": "Every company’s sector is the one its first SIC code maps to.",
+    "checked": 7006,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Charges match the register",
+    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
+    "checked": 7006,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Counts recompute",
+    "detail": "Each practice’s headline counts equal a fresh count over its listed companies.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Practice records exist",
+    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named people are current owners",
+    "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
+    "checked": 69,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Scores add up",
+    "detail": "Each score is the sum of its components, and no component exceeds its maximum.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Ranking is consistent",
+    "detail": "Ranks run 1, 2, 3 … in score order, and exactly the top of the list is marked as the shortlist.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Briefs say only what the record says",
+    "detail": "Every figure in every drafted line is a figure from that practice’s record.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   }
+  ]
+ }
+}

@@ -1,6 +1,6 @@
-import { createReadStream, createWriteStream } from 'node:fs';
-import { mkdir, rename, stat } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
+import { createReadStream, createWriteStream, type WriteStream } from 'node:fs';
+import { mkdir, readFile, rename, stat, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { createInterface } from 'node:readline';
 import { once } from 'node:events';
 import { accountancyEvidence } from '@/domain/accountancy';
@@ -9,67 +9,64 @@ import { parsePostcode } from '@/domain/postcode';
 import { emptyStats, readCompanies, type SnapshotStats } from './sources/companies';
 
 export interface Extract {
-  /** Every company registered in the requested postcode areas. */
-  areaCompanies: Company[];
-  /** Every company in the UK with accountancy evidence, for matching "c/o" text to the register. */
+  /** Every company registered in one postcode area. Loaded on request, so a run over many cities holds one at a time. */
+  area(area: string): Promise<Company[]>;
+  /** Every company in the UK with accountancy evidence, for matching "c/o" text and providers to the register. */
   accountancy: Company[];
   stats: SnapshotStats;
 }
 
 /**
- * One pass over the national snapshot (about 5.7 million rows), keeping two small
- * slices. The slices are cached per snapshot, so a second run, or a tweak to the
- * scoring model, takes seconds instead of a minute.
+ * One pass over the national snapshot (about 5.7 million rows), writing one small file
+ * per postcode area. The files are cached per snapshot: a second run, a tweak to the
+ * scoring model, or another city in an area already scanned takes seconds. Asking for
+ * an area that has not been scanned yet costs one more pass.
  */
 export async function extractAreas(zipPath: string, cacheDir: string, areas: readonly string[]): Promise<Extract> {
-  const areaFile = join(cacheDir, `areas-${[...areas].sort().join('-')}.ndjson`);
+  const areaFile = (area: string) => join(cacheDir, `area-${area}.ndjson`);
   const accountancyFile = join(cacheDir, 'accountancy-uk.ndjson');
-  const statsFile = join(cacheDir, `areas-${[...areas].sort().join('-')}.stats.ndjson`);
+  const statsFile = join(cacheDir, 'stats.json');
 
-  if (!(await exists(areaFile)) || !(await exists(accountancyFile)) || !(await exists(statsFile))) {
+  const missing: string[] = [];
+  for (const area of areas) if (!(await exists(areaFile(area)))) missing.push(area);
+  const needsBasics = !(await exists(accountancyFile)) || !(await exists(statsFile));
+
+  if (missing.length > 0 || needsBasics) {
     await mkdir(cacheDir, { recursive: true });
-    const wanted = new Set(areas);
     const stats = emptyStats();
-    const areaOut = createWriteStream(`${areaFile}.part`);
+    const outputs = new Map<string, WriteStream>(missing.map((area) => [area, createWriteStream(`${areaFile(area)}.part`)]));
     const accountancyOut = createWriteStream(`${accountancyFile}.part`);
     for await (const company of readCompanies(zipPath, stats)) {
       const line = `${JSON.stringify(company)}\n`;
-      const area = parsePostcode(company.address.postcode)?.area;
-      if (area && wanted.has(area) && !areaOut.write(line)) await once(areaOut, 'drain');
+      const out = outputs.get(parsePostcode(company.address.postcode)?.area ?? '');
+      if (out && !out.write(line)) await once(out, 'drain');
       if (accountancyEvidence(company) && !accountancyOut.write(line)) await once(accountancyOut, 'drain');
     }
-    await Promise.all([close(areaOut), close(accountancyOut)]);
-    await writeLines(statsFile, [stats]);
-    await rename(`${areaFile}.part`, areaFile);
+    await Promise.all([...outputs.values(), accountancyOut].map(close));
+    // A file gets its final name only when it is complete, so an interrupted scan is never mistaken for a finished one.
+    for (const area of missing) await rename(`${areaFile(area)}.part`, areaFile(area));
     await rename(`${accountancyFile}.part`, accountancyFile);
+    await writeFile(statsFile, JSON.stringify(stats));
   }
 
-  const [areaCompanies, accountancy, stats] = await Promise.all([
-    readLines<Company>(areaFile),
-    readLines<Company>(accountancyFile),
-    readLines<SnapshotStats>(statsFile),
-  ]);
-  return { areaCompanies, accountancy, stats: stats[0] ?? emptyStats() };
+  return {
+    area: (area) => readLines<Company>(areaFile(area)),
+    accountancy: await readLines<Company>(accountancyFile),
+    stats: JSON.parse(await readFile(statsFile, 'utf8')) as SnapshotStats,
+  };
 }
 
-const exists = (path: string) =>
+export const exists = (path: string) =>
   stat(path).then(
     () => true,
     () => false,
   );
 
-function close(stream: NodeJS.WritableStream): Promise<void> {
+export function close(stream: NodeJS.WritableStream): Promise<void> {
   return new Promise((resolve, reject) => {
     stream.once('error', reject);
     stream.end(resolve);
   });
-}
-
-async function writeLines(path: string, items: unknown[]): Promise<void> {
-  await mkdir(dirname(path), { recursive: true });
-  const out = createWriteStream(path);
-  for (const item of items) out.write(`${JSON.stringify(item)}\n`);
-  await close(out);
 }
 
 export async function readLines<T>(path: string): Promise<T[]> {

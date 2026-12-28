@@ -2,8 +2,8 @@
 
 Finds the accountancy practices in a UK city that a business-finance broker should talk
 to first, and gives the partnerships team what they need to open each conversation.
-Built for [Capzy](https://capzy.com/partners/apply). Run for Liverpool; Manchester is
-included to show it travels.
+Built for [Capzy](https://capzy.com/partners/apply). Liverpool is the city it was built
+and checked for; eleven more are published alongside it and can be picked in the app.
 
 ## The idea
 
@@ -24,6 +24,8 @@ charge outstanding, when it was incorporated) and the question "which accountant
 
 ## What the team gets
 
+- **A choice of cities.** The front page lists every city that has been run; pick one,
+  or switch from the menu in the top bar.
 - **The 20**, ranked, with a bench of 30 behind them and a marker on the close calls.
 - **A dossier for each practice**: why it is on the list, who the register names as its
   owner, which product to lead with, an opening line for the phone, an email draft,
@@ -69,6 +71,24 @@ calibrates itself to the city.
 npm run radar -- --city leeds
 ```
 
+The cities in `cities/` are the ones the app offers. Add a file and run the pipeline to
+offer another; delete a file and its folder in `data/published` to drop one.
+
+| City | File | Postcode area |
+| --- | --- | --- |
+| Belfast | `cities/belfast.json` | BT |
+| Birmingham | `cities/birmingham.json` | B |
+| Bristol | `cities/bristol.json` | BS |
+| Cardiff | `cities/cardiff.json` | CF |
+| Edinburgh | `cities/edinburgh.json` | EH |
+| Glasgow | `cities/glasgow.json` | G |
+| Leeds | `cities/leeds.json` | LS |
+| Liverpool | `cities/liverpool.json` | L |
+| Manchester | `cities/manchester.json` | M |
+| Newcastle upon Tyne | `cities/newcastle.json` | NE |
+| Nottingham | `cities/nottingham.json` | NG |
+| Sheffield | `cities/sheffield.json` | S |
+
 ## Run it
 
 Node 22 or later.
@@ -81,15 +101,21 @@ npm run dev
 The app opens on the published Liverpool run in `data/published`, with no database and
 no keys. Team tracking switches on when the two Supabase variables are set (below).
 
-To rebuild the data from the register:
+To rebuild the data from the register, for one city or for all of them:
 
 ```bash
-npm run radar -- --city liverpool --city manchester
+npm run radar -- --city liverpool
+```
+
+```bash
+npm run radar -- --all
 ```
 
 The first run downloads about 3 GB into `.cache` (the company snapshot and the 33 parts
-of the ownership snapshot) and takes a few minutes; later runs reuse it and take seconds.
-One scan serves any number of cities.
+of the ownership snapshot) and takes a few minutes. The register is cut into one cached
+file per postcode area, so later runs take seconds, and adding a city in an area not yet
+scanned costs one more pass. Cities are ranked one at a time, so a run over a dozen
+holds only one city's companies in memory.
 
 ```bash
 npm test          # 53 tests over the model, the brief, the audit and the team store
@@ -126,7 +152,7 @@ src/server/          where the app reads published runs from
 src/team/            team tracking: a store written against a storage port, and its Supabase adapter
 src/app/             the Next.js app (App Router, server components)
 src/components/      interface pieces
-data/published/      the published runs, as JSON
+data/published/      the published runs: a plain JSON summary per city, gzipped dossiers
 supabase/migrations/ the team tables and their access rules
 tests/               the model, the brief, the audit and the team store
 ```
@@ -185,8 +211,9 @@ Without the two variables the app shows the list alone and has no sign-in.
 ## Deploying
 
 On Vercel, import the repository with **Root Directory** set to `partner-radar`, and add
-the two `NEXT_PUBLIC_SUPABASE_*` variables if you want team tracking. The pages are
-prerendered either way.
+the two `NEXT_PUBLIC_SUPABASE_*` variables if you want team tracking. The city pages and
+every shortlisted practice are prerendered; a practice on the bench is rendered the first
+time someone opens it.
 
 ## What it cannot see
 

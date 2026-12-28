@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T08:49:04.384Z",
+ "generatedAt": "2026-12-28T09:57:11.282Z",
  "city": {
   "slug": "manchester",
   "name": "Manchester",
@@ -112,11 +112,11 @@
   }
  },
  "funnel": {
-  "areaCompanies": 198150,
+  "areaCompanies": 137631,
   "cityCompanies": 121670,
   "accountancyEntries": 1206,
-  "practices": 1140,
-  "practicesWithBook": 643,
+  "practices": 1143,
+  "practicesWithBook": 641,
   "companiesWithVerifiedOwner": 25197,
   "companiesVerifiedByPractices": 13276
  },
@@ -1978,7 +1978,7 @@
    ],
    "district": "M14",
    "score": 79.9,
-   "stability": 0.897,
+   "stability": 0.963,
    "book": {
     "active": 245,
     "links": {
@@ -2089,7 +2089,7 @@
    ],
    "district": "M25",
    "score": 79,
-   "stability": 0.93,
+   "stability": 0.95,
    "book": {
     "active": 232,
     "links": {
@@ -2189,120 +2189,9 @@
    "headline": "232 Manchester companies are tied to it on the register: 92 in Capzy’s industries, 31 already borrowing."
   },
   {
-   "slug": "levensons",
-   "key": "08889495",
-   "rank": 19,
-   "shortlisted": true,
-   "name": "LEVENSONS LTD",
-   "tradingName": "Levensons",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ACCA"
-   ],
-   "address": [
-    "RICO HOUSE GEORGE STREET",
-    "PRESTWICH",
-    "M25 9WS"
-   ],
-   "district": "M25",
-   "score": 77.9,
-   "stability": 0.555,
-   "book": {
-    "active": 230,
-    "links": {
-     "verified": 32,
-     "named": 0,
-     "address": 198
-    },
-    "fit": 62,
-    "borrowing": 69,
-    "newBusinesses": 23,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 72,
-      "borrowing": 51
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 68,
-      "borrowing": 10
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 26,
-      "borrowing": 1
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 15,
-      "borrowing": 1
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 13,
-      "borrowing": 1
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 12,
-      "borrowing": 2
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 11,
-      "borrowing": 2
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 6,
-      "borrowing": 1
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 3,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "230 Manchester companies are tied to it on the register: 62 in Capzy’s industries, 69 already borrowing."
-  },
-  {
    "slug": "zaheer-co",
    "key": "zaheer-co",
-   "rank": 20,
+   "rank": 19,
    "shortlisted": true,
    "name": "ZAHEER & CO",
    "tradingName": "Zaheer & Co",
@@ -2316,7 +2205,7 @@
    ],
    "district": "M19",
    "score": 77,
-   "stability": 0.355,
+   "stability": 0.395,
    "book": {
     "active": 309,
     "links": {
@@ -2406,8 +2295,8 @@
   {
    "slug": "u-w",
    "key": "11915558",
-   "rank": 21,
-   "shortlisted": false,
+   "rank": 20,
+   "shortlisted": true,
    "name": "U&W LIMITED",
    "tradingName": "U&W",
    "hasCompanyRecord": true,
@@ -2421,7 +2310,7 @@
    ],
    "district": "M12",
    "score": 76.7,
-   "stability": 0.435,
+   "stability": 0.455,
    "book": {
     "active": 286,
     "links": {
@@ -2487,7 +2376,7 @@
   {
    "slug": "warents-feingold-co",
    "key": "04695277",
-   "rank": 22,
+   "rank": 21,
    "shortlisted": false,
    "name": "WARENTS FEINGOLD & CO LIMITED",
    "tradingName": "Warents Feingold & Co",
@@ -2500,7 +2389,7 @@
    ],
    "district": "M25",
    "score": 76.6,
-   "stability": 0.035,
+   "stability": 0.1,
    "book": {
     "active": 213,
     "links": {
@@ -2596,7 +2485,7 @@
   {
    "slug": "sedulo-accountants",
    "key": "06877348",
-   "rank": 23,
+   "rank": 22,
    "shortlisted": false,
    "name": "SEDULO ACCOUNTANTS LIMITED",
    "tradingName": "Sedulo Accountants",
@@ -2611,7 +2500,7 @@
    ],
    "district": "M3",
    "score": 76.6,
-   "stability": 0.028,
+   "stability": 0.255,
    "book": {
     "active": 177,
     "links": {
@@ -2713,7 +2602,7 @@
   {
    "slug": "burton-and-company-accountants",
    "key": "06553724",
-   "rank": 24,
+   "rank": 23,
    "shortlisted": false,
    "name": "BURTON AND COMPANY (ACCOUNTANTS) LTD",
    "tradingName": "Burton and Company (Accountants)",
@@ -2728,7 +2617,7 @@
    ],
    "district": "M41",
    "score": 76.5,
-   "stability": 0.113,
+   "stability": 0.147,
    "book": {
     "active": 237,
     "links": {
@@ -2830,7 +2719,7 @@
   {
    "slug": "c-k-wong-co",
    "key": "07993849",
-   "rank": 25,
+   "rank": 24,
    "shortlisted": false,
    "name": "C K WONG & CO LIMITED",
    "tradingName": "C K Wong & Co",
@@ -2845,7 +2734,7 @@
    ],
    "district": "M19",
    "score": 76.2,
-   "stability": 0.022,
+   "stability": 0.043,
    "book": {
     "active": 224,
     "links": {
@@ -2941,7 +2830,7 @@
   {
    "slug": "morgan-menzies",
    "key": "08073063",
-   "rank": 26,
+   "rank": 25,
    "shortlisted": false,
    "name": "MORGAN MENZIES LIMITED",
    "tradingName": "Morgan Menzies",
@@ -2953,7 +2842,7 @@
    ],
    "district": "M16",
    "score": 76,
-   "stability": 0.015,
+   "stability": 0.018,
    "book": {
     "active": 180,
     "links": {
@@ -3043,7 +2932,7 @@
   {
    "slug": "echo-tax",
    "key": "15087894",
-   "rank": 27,
+   "rank": 26,
    "shortlisted": false,
    "name": "ECHO TAX LIMITED",
    "tradingName": "Echo Tax",
@@ -3057,7 +2946,7 @@
    ],
    "district": "M1",
    "score": 75.6,
-   "stability": 0.198,
+   "stability": 0.205,
    "book": {
     "active": 278,
     "links": {
@@ -3147,7 +3036,7 @@
   {
    "slug": "acuri",
    "key": "16552762",
-   "rank": 28,
+   "rank": 27,
    "shortlisted": false,
    "name": "ACURI LTD",
    "tradingName": "Acuri",
@@ -3162,7 +3051,7 @@
    ],
    "district": "M25",
    "score": 75.2,
-   "stability": 0.258,
+   "stability": 0.31,
    "book": {
     "active": 582,
     "links": {
@@ -3258,7 +3147,7 @@
   {
    "slug": "dbf-associates",
    "key": "dbf-associates",
-   "rank": 29,
+   "rank": 28,
    "shortlisted": false,
    "name": "DBF ASSOCIATES LTD",
    "tradingName": "DBF Associates",
@@ -3356,7 +3245,7 @@
   {
    "slug": "r-a-secretarial",
    "key": "14706121",
-   "rank": 30,
+   "rank": 29,
    "shortlisted": false,
    "name": "R A SECRETARIAL LIMITED",
    "tradingName": "R A Secretarial",
@@ -3470,7 +3359,7 @@
   {
    "slug": "azam-co-accountants",
    "key": "08308276",
-   "rank": 31,
+   "rank": 30,
    "shortlisted": false,
    "name": "AZAM & CO ACCOUNTANTS LIMITED",
    "tradingName": "Azam & Co Accountants",
@@ -3574,7 +3463,7 @@
   {
    "slug": "digi-accountancy",
    "key": "12593143",
-   "rank": 32,
+   "rank": 31,
    "shortlisted": false,
    "name": "DIGI ACCOUNTANCY LTD",
    "tradingName": "Digi Accountancy",
@@ -3688,123 +3577,9 @@
    "headline": "168 Manchester companies are tied to it on the register: 88 in Capzy’s industries, 14 already borrowing."
   },
   {
-   "slug": "alexander-co-accountancy",
-   "key": "04768039",
-   "rank": 33,
-   "shortlisted": false,
-   "name": "ALEXANDER & CO. (ACCOUNTANCY) LIMITED",
-   "tradingName": "Alexander & Co. (Accountancy)",
-   "hasCompanyRecord": true,
-   "supervisedBy": [],
-   "address": [
-    "129 DEANSGATE",
-    "M3 3WR"
-   ],
-   "district": "M3",
-   "score": 73.7,
-   "stability": 0,
-   "book": {
-    "active": 169,
-    "links": {
-     "verified": 0,
-     "named": 140,
-     "address": 29
-    },
-    "fit": 52,
-    "borrowing": 35,
-    "newBusinesses": 28,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 43,
-      "borrowing": 6
-     },
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 38,
-      "borrowing": 6
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 31,
-      "borrowing": 12
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 22,
-      "borrowing": 2
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 8,
-      "borrowing": 2
-     },
-     {
-      "key": "healthcare",
-      "label": "Healthcare",
-      "count": 8,
-      "borrowing": 5
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 5,
-      "borrowing": 0
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 4,
-      "borrowing": 1
-     },
-     {
-      "key": "workshops-garages",
-      "label": "Workshops & garages",
-      "count": 2,
-      "borrowing": 0
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "recruitment",
-      "label": "Recruitment agencies",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 1
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "169 Manchester companies are tied to it on the register: 52 in Capzy’s industries, 35 already borrowing."
-  },
-  {
    "slug": "rowlinson-rainbow-services",
    "key": "01328213",
-   "rank": 34,
+   "rank": 32,
    "shortlisted": false,
    "name": "ROWLINSON, RAINBOW SERVICES LTD",
    "tradingName": "Rowlinson, Rainbow Services",
@@ -3919,7 +3694,7 @@
   {
    "slug": "parkers-accountants-tax-vat-consultants",
    "key": "09184840",
-   "rank": 35,
+   "rank": 33,
    "shortlisted": false,
    "name": "PARKERS ACCOUNTANTS, TAX & VAT CONSULTANTS LIMITED",
    "tradingName": "Parkers Accountants, Tax & VAT Consultants",
@@ -4027,7 +3802,7 @@
   {
    "slug": "taxbell-associates",
    "key": "10585863",
-   "rank": 36,
+   "rank": 34,
    "shortlisted": false,
    "name": "TAXBELL ASSOCIATES LIMITED",
    "tradingName": "Taxbell Associates",
@@ -4132,7 +3907,7 @@
   {
    "slug": "hsa-associates",
    "key": "03685282",
-   "rank": 37,
+   "rank": 35,
    "shortlisted": false,
    "name": "HSA ASSOCIATES LIMITED",
    "tradingName": "HSA Associates",
@@ -4244,7 +4019,7 @@
   {
    "slug": "topping-partnership-accountants",
    "key": "11359154",
-   "rank": 38,
+   "rank": 36,
    "shortlisted": false,
    "name": "TOPPING PARTNERSHIP (ACCOUNTANTS) LIMITED",
    "tradingName": "Topping Partnership (Accountants)",
@@ -4354,7 +4129,7 @@
   {
    "slug": "sterling-partners",
    "key": "06974542",
-   "rank": 39,
+   "rank": 37,
    "shortlisted": false,
    "name": "STERLING PARTNERS LIMITED",
    "tradingName": "Sterling Partners",
@@ -4472,7 +4247,7 @@
   {
    "slug": "lloyd-michael-accountants",
    "key": "07334713",
-   "rank": 40,
+   "rank": 38,
    "shortlisted": false,
    "name": "LLOYD MICHAEL ACCOUNTANTS LIMITED",
    "tradingName": "Lloyd Michael Accountants",
@@ -4574,7 +4349,7 @@
   {
    "slug": "cwp-accountants",
    "key": "11062295",
-   "rank": 41,
+   "rank": 39,
    "shortlisted": false,
    "name": "CWP ACCOUNTANTS LTD",
    "tradingName": "CWP Accountants",
@@ -4685,7 +4460,7 @@
   {
    "slug": "pro-tax-and-accounting",
    "key": "04636936",
-   "rank": 42,
+   "rank": 40,
    "shortlisted": false,
    "name": "PRO TAX AND ACCOUNTING LTD",
    "tradingName": "Pro Tax and Accounting",
@@ -4756,7 +4531,7 @@
   {
    "slug": "veritas-accountants-advisory",
    "key": "08857016",
-   "rank": 43,
+   "rank": 41,
    "shortlisted": false,
    "name": "VERITAS ACCOUNTANTS & ADVISORY LIMITED",
    "tradingName": "Veritas Accountants & Advisory",
@@ -4853,107 +4628,9 @@
    "headline": "220 Manchester companies are tied to it on the register: 163 in Capzy’s industries, 9 already borrowing."
   },
   {
-   "slug": "calculo",
-   "key": "SC417339",
-   "rank": 44,
-   "shortlisted": false,
-   "name": "CALCULO LTD",
-   "tradingName": "Calculo",
-   "hasCompanyRecord": true,
-   "supervisedBy": [
-    "ACCA"
-   ],
-   "address": [
-    "ONE ST PETER'S SQUARE",
-    "M2 3DE"
-   ],
-   "district": "M2",
-   "score": 71.4,
-   "stability": 0,
-   "book": {
-    "active": 170,
-    "links": {
-     "verified": 8,
-     "named": 4,
-     "address": 158
-    },
-    "fit": 38,
-    "borrowing": 69,
-    "newBusinesses": 6,
-    "confidenceLevel": "high",
-    "sectors": [
-     {
-      "key": "non-trading",
-      "label": "Holding or dormant",
-      "count": 77,
-      "borrowing": 24
-     },
-     {
-      "key": "other-trading",
-      "label": "Other trading",
-      "count": 36,
-      "borrowing": 18
-     },
-     {
-      "key": "professional-services",
-      "label": "Professional services",
-      "count": 21,
-      "borrowing": 10
-     },
-     {
-      "key": "property",
-      "label": "Property",
-      "count": 18,
-      "borrowing": 6
-     },
-     {
-      "key": "hospitality",
-      "label": "Hospitality",
-      "count": 6,
-      "borrowing": 5
-     },
-     {
-      "key": "construction",
-      "label": "Construction",
-      "count": 4,
-      "borrowing": 2
-     },
-     {
-      "key": "manufacturing",
-      "label": "Manufacturing",
-      "count": 4,
-      "borrowing": 2
-     },
-     {
-      "key": "retail",
-      "label": "Retail",
-      "count": 2,
-      "borrowing": 2
-     },
-     {
-      "key": "transport-logistics",
-      "label": "Transport & logistics",
-      "count": 1,
-      "borrowing": 0
-     },
-     {
-      "key": "unclassified",
-      "label": "No SIC code given",
-      "count": 1,
-      "borrowing": 0
-     }
-    ]
-   },
-   "leadProduct": {
-    "key": "business-loans",
-    "label": "Business loans"
-   },
-   "headline": "170 Manchester companies are tied to it on the register: 38 in Capzy’s industries, 69 already borrowing."
-  },
-  {
    "slug": "redstone-accountancy",
    "key": "11852877",
-   "rank": 45,
+   "rank": 42,
    "shortlisted": false,
    "name": "REDSTONE ACCOUNTANCY LIMITED",
    "tradingName": "Redstone Accountancy",
@@ -5055,7 +4732,7 @@
   {
    "slug": "fosters-accountants",
    "key": "05744647",
-   "rank": 46,
+   "rank": 43,
    "shortlisted": false,
    "name": "FOSTERS ACCOUNTANTS LIMITED",
    "tradingName": "Fosters Accountants",
@@ -5166,7 +4843,7 @@
   {
    "slug": "roca-accountants",
    "key": "13889848",
-   "rank": 47,
+   "rank": 44,
    "shortlisted": false,
    "name": "ROCA ACCOUNTANTS LIMITED",
    "tradingName": "Roca Accountants",
@@ -5264,7 +4941,7 @@
   {
    "slug": "sssvat",
    "key": "12945141",
-   "rank": 48,
+   "rank": 45,
    "shortlisted": false,
    "name": "SSSVAT LTD",
    "tradingName": "Sssvat",
@@ -5321,7 +4998,7 @@
   {
    "slug": "richmond-accounting-advisory",
    "key": "06418541",
-   "rank": 49,
+   "rank": 46,
    "shortlisted": false,
    "name": "RICHMOND ACCOUNTING & ADVISORY LTD",
    "tradingName": "Richmond Accounting & Advisory",
@@ -5426,7 +5103,7 @@
   {
    "slug": "burton-varley",
    "key": "09017483",
-   "rank": 50,
+   "rank": 47,
    "shortlisted": false,
    "name": "BURTON VARLEY LTD",
    "tradingName": "Burton Varley",
@@ -5531,6 +5208,326 @@
     "label": "Asset finance"
    },
    "headline": "99 Manchester companies are tied to it on the register: 39 in Capzy’s industries, 31 already borrowing."
+  },
+  {
+   "slug": "ferguson-co-accountants",
+   "key": "09231787",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "FERGUSON & CO ACCOUNTANTS LTD",
+   "tradingName": "Ferguson & Co Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "651 MAULDETH ROAD WEST",
+    "CHORLTON CUM HARDY",
+    "M21 7SA"
+   ],
+   "district": "M21",
+   "score": 69.4,
+   "stability": 0,
+   "book": {
+    "active": 127,
+    "links": {
+     "verified": 47,
+     "named": 0,
+     "address": 80
+    },
+    "fit": 78,
+    "borrowing": 7,
+    "newBusinesses": 42,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 30,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "127 Manchester companies are tied to it on the register: 78 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "jon-child-co",
+   "key": "08946579",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "JON CHILD & CO LIMITED",
+   "tradingName": "Jon Child & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "79 TIB STREET",
+    "M4 1LS"
+   ],
+   "district": "M4",
+   "score": 69,
+   "stability": 0,
+   "book": {
+    "active": 316,
+    "links": {
+     "verified": 7,
+     "named": 0,
+     "address": 309
+    },
+    "fit": 59,
+    "borrowing": 9,
+    "newBusinesses": 45,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 228,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 29,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 20,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "316 Manchester companies are tied to it on the register: 59 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "tree-accountancy",
+   "key": "06869544",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "TREE ACCOUNTANCY LIMITED",
+   "tradingName": "Tree Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "3RD FLOOR EASTGATE",
+    "CASTLE STREET",
+    "M3 4LZ"
+   ],
+   "district": "M3",
+   "score": 68.4,
+   "stability": 0,
+   "book": {
+    "active": 128,
+    "links": {
+     "verified": 37,
+     "named": 2,
+     "address": 89
+    },
+    "fit": 51,
+    "borrowing": 25,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 44,
+      "borrowing": 8
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 24,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 23,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "128 Manchester companies are tied to it on the register: 51 in Capzy’s industries, 25 already borrowing."
   }
  ],
  "setAside": [
@@ -5675,6 +5672,11 @@
    "postcode": "M3 4PF"
   },
   {
+   "party": "ALEXANDER & CO CENTURION HOUSE",
+   "companies": 144,
+   "postcode": "M3 3WR"
+  },
+  {
    "party": "ALLIED LONDON",
    "companies": 135,
    "postcode": "M3 4AP"
@@ -5778,11 +5780,6 @@
    "party": "THE DEBT ADVISOR",
    "companies": 27,
    "postcode": "M2 5WA"
-  },
-  {
-   "party": "MTM 3RD FLOOR",
-   "companies": 24,
-   "postcode": "M2 4WQ"
   }
  ],
  "unplacedProviders": [
@@ -6153,42 +6150,42 @@
    {
     "name": "Companies exist",
     "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
-    "checked": 15388,
+    "checked": 15390,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Companies are in the city",
     "detail": "Every company shown is registered in one of the city’s postcode districts.",
-    "checked": 15388,
+    "checked": 15390,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Verified links are on the PSC register",
     "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
-    "checked": 15388,
+    "checked": 15390,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Named links are in the address",
     "detail": "Every “care of” company carries the practice’s name in its own registered address.",
-    "checked": 15388,
+    "checked": 15390,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Sectors follow SIC codes",
     "detail": "Every company’s sector is the one its first SIC code maps to.",
-    "checked": 15388,
+    "checked": 15390,
     "failures": 0,
     "examples": []
    },
    {
     "name": "Charges match the register",
     "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
-    "checked": 15388,
+    "checked": 15390,
     "failures": 0,
     "examples": []
    },
@@ -6209,7 +6206,7 @@
    {
     "name": "Named people are current owners",
     "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
-    "checked": 74,
+    "checked": 75,
     "failures": 0,
     "examples": []
    },

@@ -1,0 +1,6055 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-28T09:57:07.293Z",
+ "city": {
+  "slug": "leeds",
+  "name": "Leeds",
+  "postTown": "LEEDS",
+  "districts": [
+   "LS1",
+   "LS2",
+   "LS3",
+   "LS4",
+   "LS5",
+   "LS6",
+   "LS7",
+   "LS8",
+   "LS9",
+   "LS10",
+   "LS11",
+   "LS12",
+   "LS13",
+   "LS14",
+   "LS15",
+   "LS16",
+   "LS17",
+   "LS18",
+   "LS19",
+   "LS20",
+   "LS25",
+   "LS26",
+   "LS27"
+  ],
+  "neighbours": [
+   {
+    "district": "LS21",
+    "postTown": "OTLEY"
+   },
+   {
+    "district": "LS22",
+    "postTown": "WETHERBY"
+   },
+   {
+    "district": "LS23",
+    "postTown": "WETHERBY"
+   },
+   {
+    "district": "LS24",
+    "postTown": "TADCASTER"
+   },
+   {
+    "district": "LS28",
+    "postTown": "PUDSEY"
+   },
+   {
+    "district": "LS29",
+    "postTown": "ILKLEY"
+   }
+  ]
+ },
+ "sources": {
+  "companies": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_output.html",
+   "rows": 5692257,
+   "malformedRows": 2
+  },
+  "ownership": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_pscdata.html",
+   "records": 16289288
+  },
+  "capzy": {
+   "url": "https://capzy.com/partners/apply",
+   "readOn": "2026-12-28"
+  }
+ },
+ "model": {
+  "shortlist": 20,
+  "weights": {
+   "fitBook": 35,
+   "borrowing": 30,
+   "newBusinesses": 15,
+   "practice": 20
+  },
+  "fullMarksAt": {
+   "fitBook": 217,
+   "borrowing": 67,
+   "newBusinesses": 107
+  },
+  "fullMarksRank": 3,
+  "newBusinessMonths": 24,
+  "addressWeights": {
+   "high": 1,
+   "medium": 0.75,
+   "low": 0
+  },
+  "stability": {
+   "runs": 400,
+   "wobble": 0.5
+  }
+ },
+ "funnel": {
+  "areaCompanies": 67100,
+  "cityCompanies": 56123,
+  "accountancyEntries": 501,
+  "practices": 490,
+  "practicesWithBook": 287,
+  "companiesWithVerifiedOwner": 9646,
+  "companiesVerifiedByPractices": 5264
+ },
+ "practices": [
+  {
+   "slug": "j-s-white-co",
+   "key": "09336448",
+   "rank": 1,
+   "shortlisted": true,
+   "name": "J S WHITE & CO LIMITED",
+   "tradingName": "J S White & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "25-29 SANDY WAY",
+    "YEADON",
+    "LS19 7EW"
+   ],
+   "district": "LS19",
+   "score": 100,
+   "stability": 1,
+   "book": {
+    "active": 1072,
+    "links": {
+     "verified": 618,
+     "named": 3,
+     "address": 451
+    },
+    "fit": 447,
+    "borrowing": 244,
+    "newBusinesses": 273,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 325,
+      "borrowing": 190
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 259,
+      "borrowing": 15
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 133,
+      "borrowing": 8
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 115,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 59,
+      "borrowing": 6
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 37,
+      "borrowing": 7
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 37,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 35,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 23,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 6,
+      "borrowing": 3
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "1,072 Leeds companies are tied to it on the register: 447 in Capzy’s industries, 244 already borrowing."
+  },
+  {
+   "slug": "malcolm-jones-co",
+   "key": "05955098",
+   "rank": 2,
+   "shortlisted": true,
+   "name": "MALCOLM JONES & CO LIMITED",
+   "tradingName": "Malcolm Jones & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "WEST HILL HOUSE ALLERTON HILL",
+    "CHAPEL ALLERTON",
+    "LS7 3QB"
+   ],
+   "district": "LS7",
+   "score": 97.8,
+   "stability": 1,
+   "book": {
+    "active": 400,
+    "links": {
+     "verified": 12,
+     "named": 11,
+     "address": 377
+    },
+    "fit": 217,
+    "borrowing": 59,
+    "newBusinesses": 71,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 110,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 74,
+      "borrowing": 41
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 67,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 49,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 36,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 30,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "400 Leeds companies are tied to it on the register: 217 in Capzy’s industries, 59 already borrowing."
+  },
+  {
+   "slug": "richmonds-accountants",
+   "key": "08834188",
+   "rank": 3,
+   "shortlisted": true,
+   "name": "RICHMONDS ACCOUNTANTS LIMITED",
+   "tradingName": "Richmonds Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "UNIT-9 GEMINI BUSINESS PARK",
+    "SHEEPSCAR WAY",
+    "LS7 3JB"
+   ],
+   "district": "LS7",
+   "score": 97.3,
+   "stability": 1,
+   "book": {
+    "active": 368,
+    "links": {
+     "verified": 323,
+     "named": 0,
+     "address": 45
+    },
+    "fit": 171,
+    "borrowing": 57,
+    "newBusinesses": 107,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 77,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 60,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 60,
+      "borrowing": 26
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 56,
+      "borrowing": 9
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 30,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 26,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "368 Leeds companies are tied to it on the register: 171 in Capzy’s industries, 57 already borrowing."
+  },
+  {
+   "slug": "hzs-accountants",
+   "key": "09775669",
+   "rank": 4,
+   "shortlisted": true,
+   "name": "HZS ACCOUNTANTS LTD",
+   "tradingName": "HZS Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "21 HYDE PARK ROAD",
+    "LS6 1PY"
+   ],
+   "district": "LS6",
+   "score": 96,
+   "stability": 1,
+   "book": {
+    "active": 586,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 586
+    },
+    "fit": 333,
+    "borrowing": 50,
+    "newBusinesses": 197,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 158,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 120,
+      "borrowing": 40
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 101,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 52,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 38,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 32,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 25,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "586 Leeds companies are tied to it on the register: 333 in Capzy’s industries, 50 already borrowing."
+  },
+  {
+   "slug": "cutler-co",
+   "key": "07872704",
+   "rank": 5,
+   "shortlisted": true,
+   "name": "CUTLER & CO LIMITED",
+   "tradingName": "Cutler & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "BROOK HOUSE CHURCH LANE",
+    "GARFORTH",
+    "LS25 1HB"
+   ],
+   "district": "LS25",
+   "score": 94.6,
+   "stability": 1,
+   "book": {
+    "active": 292,
+    "links": {
+     "verified": 137,
+     "named": 2,
+     "address": 153
+    },
+    "fit": 150,
+    "borrowing": 64,
+    "newBusinesses": 46,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 69,
+      "borrowing": 48
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 64,
+      "borrowing": 3
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 57,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 24,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 19,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 16,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 13,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "292 Leeds companies are tied to it on the register: 150 in Capzy’s industries, 64 already borrowing."
+  },
+  {
+   "slug": "brown-butler",
+   "key": "10916906",
+   "rank": 6,
+   "shortlisted": true,
+   "name": "BROWN BUTLER LIMITED",
+   "tradingName": "Brown Butler",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "LEIGH HOUSE",
+    "28-32 ST PAUL'S STREET",
+    "LS1 2JT"
+   ],
+   "district": "LS1",
+   "score": 90.1,
+   "stability": 1,
+   "book": {
+    "active": 330,
+    "links": {
+     "verified": 41,
+     "named": 23,
+     "address": 266
+    },
+    "fit": 99,
+    "borrowing": 67,
+    "newBusinesses": 23,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 87,
+      "borrowing": 9
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 71,
+      "borrowing": 15
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 68,
+      "borrowing": 24
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 30,
+      "borrowing": 5
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 21,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 3
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "330 Leeds companies are tied to it on the register: 99 in Capzy’s industries, 67 already borrowing."
+  },
+  {
+   "slug": "wine-co",
+   "key": "wine-co",
+   "rank": 7,
+   "shortlisted": true,
+   "name": "WINE & CO",
+   "tradingName": "Wine & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "20-22 BRIDGE END",
+    "LS1 4DJ"
+   ],
+   "district": "LS1",
+   "score": 88.4,
+   "stability": 1,
+   "book": {
+    "active": 351,
+    "links": {
+     "verified": 255,
+     "named": 2,
+     "address": 94
+    },
+    "fit": 113,
+    "borrowing": 96,
+    "newBusinesses": 70,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 97,
+      "borrowing": 52
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 80,
+      "borrowing": 12
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 58,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 35,
+      "borrowing": 12
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 23,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 16,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 2
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "351 Leeds companies are tied to it on the register: 113 in Capzy’s industries, 96 already borrowing."
+  },
+  {
+   "slug": "impala-accountancy",
+   "key": "11374158",
+   "rank": 8,
+   "shortlisted": true,
+   "name": "IMPALA ACCOUNTANCY LIMITED",
+   "tradingName": "Impala Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "OFFICE 010 UPPER WORTLEY BUSINESS CENTRE",
+    "127 UPPER WORTLEY ROAD",
+    "LS12 4JG"
+   ],
+   "district": "LS12",
+   "score": 88,
+   "stability": 1,
+   "book": {
+    "active": 291,
+    "links": {
+     "verified": 268,
+     "named": 0,
+     "address": 23
+    },
+    "fit": 173,
+    "borrowing": 20,
+    "newBusinesses": 53,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 84,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 67,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 34,
+      "borrowing": 14
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 20,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "291 Leeds companies are tied to it on the register: 173 in Capzy’s industries, 20 already borrowing."
+  },
+  {
+   "slug": "djh-leeds",
+   "key": "05794139",
+   "rank": 9,
+   "shortlisted": true,
+   "name": "DJH LEEDS LIMITED",
+   "tradingName": "DJH Leeds",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "1 VICTORIA COURT, BANK SQUARE",
+    "MORLEY",
+    "LS27 9SE"
+   ],
+   "district": "LS27",
+   "score": 85.5,
+   "stability": 1,
+   "book": {
+    "active": 239,
+    "links": {
+     "verified": 72,
+     "named": 0,
+     "address": 167
+    },
+    "fit": 76,
+    "borrowing": 29,
+    "newBusinesses": 59,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 93,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 42,
+      "borrowing": 21
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 24,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 24,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "239 Leeds companies are tied to it on the register: 76 in Capzy’s industries, 29 already borrowing."
+  },
+  {
+   "slug": "aml-accountants",
+   "key": "13938226",
+   "rank": 10,
+   "shortlisted": true,
+   "name": "AML ACCOUNTANTS LTD",
+   "tradingName": "AML Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "7 SHEEPSCAR COURT",
+    "NORTHSIDE BUSINESS PARK",
+    "LS7 2BB"
+   ],
+   "district": "LS7",
+   "score": 85.3,
+   "stability": 1,
+   "book": {
+    "active": 231,
+    "links": {
+     "verified": 199,
+     "named": 0,
+     "address": 32
+    },
+    "fit": 112,
+    "borrowing": 40,
+    "newBusinesses": 82,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 44,
+      "borrowing": 7
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 41,
+      "borrowing": 17
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 36,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 33,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 27,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "231 Leeds companies are tied to it on the register: 112 in Capzy’s industries, 40 already borrowing."
+  },
+  {
+   "slug": "deacon-basra-consultants",
+   "key": "07823634",
+   "rank": 11,
+   "shortlisted": true,
+   "name": "DEACON BASRA CONSULTANTS LIMITED",
+   "tradingName": "Deacon Basra Consultants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "5 IVEGATE",
+    "YEADON",
+    "LS19 7RE"
+   ],
+   "district": "LS19",
+   "score": 83.3,
+   "stability": 1,
+   "book": {
+    "active": 208,
+    "links": {
+     "verified": 190,
+     "named": 0,
+     "address": 18
+    },
+    "fit": 103,
+    "borrowing": 16,
+    "newBusinesses": 57,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 52,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 35,
+      "borrowing": 13
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "208 Leeds companies are tied to it on the register: 103 in Capzy’s industries, 16 already borrowing."
+  },
+  {
+   "slug": "the-accounting-company-leeds",
+   "key": "05424420",
+   "rank": 12,
+   "shortlisted": true,
+   "name": "THE ACCOUNTING COMPANY (LEEDS) LIMITED",
+   "tradingName": "The Accounting Company (Leeds)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "172 EASTERLY ROAD",
+    "LS8 3AD"
+   ],
+   "district": "LS8",
+   "score": 82.8,
+   "stability": 1,
+   "book": {
+    "active": 169,
+    "links": {
+     "verified": 144,
+     "named": 0,
+     "address": 25
+    },
+    "fit": 86,
+    "borrowing": 22,
+    "newBusinesses": 35,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 53,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 25,
+      "borrowing": 17
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "169 Leeds companies are tied to it on the register: 86 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "richard-smedley",
+   "key": "04735706",
+   "rank": 13,
+   "shortlisted": true,
+   "name": "RICHARD SMEDLEY LIMITED",
+   "tradingName": "Richard Smedley",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "RICHMOND HOUSE LAWNSWOOD BUSINESS PARK",
+    "REDVERS CLOSE",
+    "LS16 6QY"
+   ],
+   "district": "LS16",
+   "score": 82.4,
+   "stability": 1,
+   "book": {
+    "active": 169,
+    "links": {
+     "verified": 37,
+     "named": 2,
+     "address": 130
+    },
+    "fit": 80,
+    "borrowing": 27,
+    "newBusinesses": 23,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 40,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 35,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 35,
+      "borrowing": 12
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 17,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "169 Leeds companies are tied to it on the register: 80 in Capzy’s industries, 27 already borrowing."
+  },
+  {
+   "slug": "syers-mcgill",
+   "key": "12401689",
+   "rank": 14,
+   "shortlisted": true,
+   "name": "SYERS MCGILL LIMITED",
+   "tradingName": "Syers McGill",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "9 KERRY STREET",
+    "HORSFORTH",
+    "LS18 4AW"
+   ],
+   "district": "LS18",
+   "score": 81.7,
+   "stability": 1,
+   "book": {
+    "active": 167,
+    "links": {
+     "verified": 3,
+     "named": 0,
+     "address": 164
+    },
+    "fit": 69,
+    "borrowing": 28,
+    "newBusinesses": 23,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 49,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 27,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 24,
+      "borrowing": 13
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 22,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "167 Leeds companies are tied to it on the register: 69 in Capzy’s industries, 28 already borrowing."
+  },
+  {
+   "slug": "b-m-howarth",
+   "key": "04141195",
+   "rank": 15,
+   "shortlisted": true,
+   "name": "B M HOWARTH LIMITED",
+   "tradingName": "B M Howarth",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "TOWNEND HOUSE",
+    "8 SPRINGWELL COURT",
+    "LS12 1AL"
+   ],
+   "district": "LS12",
+   "score": 79.8,
+   "stability": 0.995,
+   "book": {
+    "active": 146,
+    "links": {
+     "verified": 136,
+     "named": 0,
+     "address": 10
+    },
+    "fit": 60,
+    "borrowing": 23,
+    "newBusinesses": 25,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 42,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 26,
+      "borrowing": 13
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 16,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "146 Leeds companies are tied to it on the register: 60 in Capzy’s industries, 23 already borrowing."
+  },
+  {
+   "slug": "hca-accountants",
+   "key": "06208449",
+   "rank": 16,
+   "shortlisted": true,
+   "name": "HCA ACCOUNTANTS LTD",
+   "tradingName": "HCA Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "PARK HOUSE",
+    "WILMINGTON STREET",
+    "LS7 2BP"
+   ],
+   "district": "LS7",
+   "score": 79.2,
+   "stability": 0.912,
+   "book": {
+    "active": 166,
+    "links": {
+     "verified": 31,
+     "named": 8,
+     "address": 127
+    },
+    "fit": 69,
+    "borrowing": 14,
+    "newBusinesses": 46,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 46,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 31,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 24,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 20,
+      "borrowing": 10
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "166 Leeds companies are tied to it on the register: 69 in Capzy’s industries, 14 already borrowing."
+  },
+  {
+   "slug": "abacus-tax-advisors",
+   "key": "09494119",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "ABACUS TAX ADVISORS LTD",
+   "tradingName": "Abacus Tax Advisors",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "9 NORVILLE TERRACE",
+    "LS6 1BS"
+   ],
+   "district": "LS6",
+   "score": 79.1,
+   "stability": 0.915,
+   "book": {
+    "active": 136,
+    "links": {
+     "verified": 93,
+     "named": 1,
+     "address": 42
+    },
+    "fit": 61,
+    "borrowing": 19,
+    "newBusinesses": 30,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 39,
+      "borrowing": 15
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 15,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "136 Leeds companies are tied to it on the register: 61 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "qh-associates",
+   "key": "08515477",
+   "rank": 18,
+   "shortlisted": true,
+   "name": "QH ASSOCIATES LTD",
+   "tradingName": "QH Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "208 ROUNDHAY ROAD",
+    "LS8 5AA"
+   ],
+   "district": "LS8",
+   "score": 78.9,
+   "stability": 0.723,
+   "book": {
+    "active": 128,
+    "links": {
+     "verified": 128,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 67,
+    "borrowing": 11,
+    "newBusinesses": 74,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 32,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 20,
+      "borrowing": 9
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "128 Leeds companies are tied to it on the register: 67 in Capzy’s industries, 11 already borrowing."
+  },
+  {
+   "slug": "beldenn",
+   "key": "14542327",
+   "rank": 19,
+   "shortlisted": true,
+   "name": "BELDENN LIMITED",
+   "tradingName": "Beldenn",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "UNIT 2 AXIS COURT",
+    "NEPSHAW LANE SOUTH",
+    "LS27 7UY"
+   ],
+   "district": "LS27",
+   "score": 78.5,
+   "stability": 0.657,
+   "book": {
+    "active": 205,
+    "links": {
+     "verified": 123,
+     "named": 1,
+     "address": 81
+    },
+    "fit": 112,
+    "borrowing": 26,
+    "newBusinesses": 24,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 48,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 42,
+      "borrowing": 7
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 26,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 25,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 19,
+      "borrowing": 8
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "205 Leeds companies are tied to it on the register: 112 in Capzy’s industries, 26 already borrowing."
+  },
+  {
+   "slug": "leon-and-company",
+   "key": "leon-and-company",
+   "rank": 20,
+   "shortlisted": true,
+   "name": "LEON AND COMPANY",
+   "tradingName": "Leon and Company",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "100 HIGH ASH DRIVE",
+    "LS17 8RE"
+   ],
+   "district": "LS17",
+   "score": 78.1,
+   "stability": 0.552,
+   "book": {
+    "active": 188,
+    "links": {
+     "verified": 55,
+     "named": 4,
+     "address": 129
+    },
+    "fit": 64,
+    "borrowing": 35,
+    "newBusinesses": 35,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 55,
+      "borrowing": 27
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 47,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 28,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 21,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "188 Leeds companies are tied to it on the register: 64 in Capzy’s industries, 35 already borrowing."
+  },
+  {
+   "slug": "bauer-financial",
+   "key": "09803347",
+   "rank": 21,
+   "shortlisted": false,
+   "name": "BAUER FINANCIAL LTD",
+   "tradingName": "Bauer Financial",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "2 MANOR COURT",
+    "MANOR MILL LANE",
+    "LS11 8LQ"
+   ],
+   "district": "LS11",
+   "score": 77.8,
+   "stability": 0.53,
+   "book": {
+    "active": 113,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 113
+    },
+    "fit": 57,
+    "borrowing": 21,
+    "newBusinesses": 18,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 29,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 22,
+      "borrowing": 12
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "113 Leeds companies are tied to it on the register: 57 in Capzy’s industries, 21 already borrowing."
+  },
+  {
+   "slug": "elevair-tax-advisory",
+   "key": "17547831",
+   "rank": 22,
+   "shortlisted": false,
+   "name": "ELEVAIR TAX & ADVISORY LIMITED",
+   "tradingName": "Elevair Tax & Advisory",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "GROUND FLOOR, TECHNO CENTRE",
+    "STATION ROAD",
+    "LS18 5BJ"
+   ],
+   "district": "LS18",
+   "score": 76.6,
+   "stability": 0.31,
+   "book": {
+    "active": 275,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 275
+    },
+    "fit": 110,
+    "borrowing": 47,
+    "newBusinesses": 25,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 54,
+      "borrowing": 6
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 47,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 47,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 36,
+      "borrowing": 17
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 28,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 2
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "275 Leeds companies are tied to it on the register: 110 in Capzy’s industries, 47 already borrowing."
+  },
+  {
+   "slug": "whiteside",
+   "key": "05329064",
+   "rank": 23,
+   "shortlisted": false,
+   "name": "WHITESIDE LIMITED",
+   "tradingName": "Whiteside",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "LISTER HOUSE LISTER HILL",
+    "HORSFORTH",
+    "LS18 5AZ"
+   ],
+   "district": "LS18",
+   "score": 76.1,
+   "stability": 0.253,
+   "book": {
+    "active": 89,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 89
+    },
+    "fit": 25,
+    "borrowing": 32,
+    "newBusinesses": 22,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 39,
+      "borrowing": 29
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "89 Leeds companies are tied to it on the register: 25 in Capzy’s industries, 32 already borrowing."
+  },
+  {
+   "slug": "care-accountancy",
+   "key": "07243351",
+   "rank": 24,
+   "shortlisted": false,
+   "name": "CARE ACCOUNTANCY LTD",
+   "tradingName": "Care Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "94 STREET LANE",
+    "LS8 2AL"
+   ],
+   "district": "LS8",
+   "score": 75.6,
+   "stability": 0.043,
+   "book": {
+    "active": 95,
+    "links": {
+     "verified": 58,
+     "named": 1,
+     "address": 36
+    },
+    "fit": 49,
+    "borrowing": 13,
+    "newBusinesses": 34,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 15,
+      "borrowing": 10
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 14,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "95 Leeds companies are tied to it on the register: 49 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "northern-accountants",
+   "key": "06231215",
+   "rank": 25,
+   "shortlisted": false,
+   "name": "NORTHERN ACCOUNTANTS LTD",
+   "tradingName": "Northern Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "OLYMPUS HOUSE",
+    "2 HOWLEY PARK BUSINESS VILLAGE",
+    "LS27 0BZ"
+   ],
+   "district": "LS27",
+   "score": 74.9,
+   "stability": 0,
+   "book": {
+    "active": 97,
+    "links": {
+     "verified": 39,
+     "named": 9,
+     "address": 49
+    },
+    "fit": 37,
+    "borrowing": 20,
+    "newBusinesses": 19,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 21,
+      "borrowing": 4
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 20,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 18,
+      "borrowing": 8
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "97 Leeds companies are tied to it on the register: 37 in Capzy’s industries, 20 already borrowing."
+  },
+  {
+   "slug": "hentons-york",
+   "key": "11155433",
+   "rank": 26,
+   "shortlisted": false,
+   "name": "HENTONS (YORK) LTD",
+   "tradingName": "Hentons (York)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "NORTHGATE",
+    "118 NORTH STREET",
+    "LS2 7PN"
+   ],
+   "district": "LS2",
+   "score": 74.6,
+   "stability": 0.01,
+   "book": {
+    "active": 135,
+    "links": {
+     "verified": 21,
+     "named": 12,
+     "address": 102
+    },
+    "fit": 44,
+    "borrowing": 25,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 32,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 27,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 7
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 16,
+      "borrowing": 8
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "135 Leeds companies are tied to it on the register: 44 in Capzy’s industries, 25 already borrowing."
+  },
+  {
+   "slug": "blenheim-advisory",
+   "key": "12995591",
+   "rank": 27,
+   "shortlisted": false,
+   "name": "BLENHEIM ADVISORY LIMITED",
+   "tradingName": "Blenheim Advisory",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "3 FEAST FIELD",
+    "HORSFORTH",
+    "LS18 4TJ"
+   ],
+   "district": "LS18",
+   "score": 74,
+   "stability": 0.005,
+   "book": {
+    "active": 135,
+    "links": {
+     "verified": 54,
+     "named": 0,
+     "address": 81
+    },
+    "fit": 58,
+    "borrowing": 8,
+    "newBusinesses": 40,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 32,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 19,
+      "borrowing": 5
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "135 Leeds companies are tied to it on the register: 58 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "sedulo-accountants",
+   "key": "06877348",
+   "rank": 28,
+   "shortlisted": false,
+   "name": "SEDULO ACCOUNTANTS LIMITED",
+   "tradingName": "Sedulo Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "23 PARK SQUARE",
+    "LS1 2ND"
+   ],
+   "district": "LS1",
+   "score": 73.9,
+   "stability": 0,
+   "book": {
+    "active": 97,
+    "links": {
+     "verified": 72,
+     "named": 4,
+     "address": 21
+    },
+    "fit": 38,
+    "borrowing": 20,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 25,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 22,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 6
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "97 Leeds companies are tied to it on the register: 38 in Capzy’s industries, 20 already borrowing."
+  },
+  {
+   "slug": "sw-p",
+   "key": "09887984",
+   "rank": 29,
+   "shortlisted": false,
+   "name": "SW&P LTD",
+   "tradingName": "SW&P",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "DALE HOUSE 64 FINK HILL",
+    "HORSFORTH",
+    "LS18 4DH"
+   ],
+   "district": "LS18",
+   "score": 73.6,
+   "stability": 0,
+   "book": {
+    "active": 109,
+    "links": {
+     "verified": 20,
+     "named": 0,
+     "address": 89
+    },
+    "fit": 58,
+    "borrowing": 11,
+    "newBusinesses": 18,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 31,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "109 Leeds companies are tied to it on the register: 58 in Capzy’s industries, 11 already borrowing."
+  },
+  {
+   "slug": "taxset-accountants",
+   "key": "11980739",
+   "rank": 30,
+   "shortlisted": false,
+   "name": "TAXSET ACCOUNTANTS LIMITED",
+   "tradingName": "Taxset Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "HARROGATE ROAD",
+    "LS7 4NZ"
+   ],
+   "district": "LS7",
+   "score": 73.4,
+   "stability": 0.095,
+   "book": {
+    "active": 147,
+    "links": {
+     "verified": 89,
+     "named": 58,
+     "address": 0
+    },
+    "fit": 86,
+    "borrowing": 4,
+    "newBusinesses": 56,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 32,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 27,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 25,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 22,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "147 Leeds companies are tied to it on the register: 86 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "lyel-accountants",
+   "key": "11714547",
+   "rank": 31,
+   "shortlisted": false,
+   "name": "LYEL ACCOUNTANTS LTD",
+   "tradingName": "Lyel Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "ANNEX G, OAKTREE HOUSE",
+    "408 OAKWOOD LANE",
+    "LS8 3LG"
+   ],
+   "district": "LS8",
+   "score": 72.8,
+   "stability": 0,
+   "book": {
+    "active": 109,
+    "links": {
+     "verified": 60,
+     "named": 0,
+     "address": 49
+    },
+    "fit": 57,
+    "borrowing": 9,
+    "newBusinesses": 22,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 25,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "109 Leeds companies are tied to it on the register: 57 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "fortus",
+   "key": "12039572",
+   "rank": 32,
+   "shortlisted": false,
+   "name": "FORTUS LIMITED",
+   "tradingName": "Fortus",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "CENTRAL HOUSE",
+    "47 ST. PAULS STREET",
+    "LS1 2TE"
+   ],
+   "district": "LS1",
+   "score": 72,
+   "stability": 0,
+   "book": {
+    "active": 102,
+    "links": {
+     "verified": 28,
+     "named": 0,
+     "address": 74
+    },
+    "fit": 39,
+    "borrowing": 18,
+    "newBusinesses": 8,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 21,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 21,
+      "borrowing": 10
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "102 Leeds companies are tied to it on the register: 39 in Capzy’s industries, 18 already borrowing."
+  },
+  {
+   "slug": "kja-kilner-johnson",
+   "key": "07318875",
+   "rank": 33,
+   "shortlisted": false,
+   "name": "KJA KILNER JOHNSON LIMITED",
+   "tradingName": "KJA Kilner Johnson",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "4 REDCOTE LANE",
+    "KIRKSTALL",
+    "LS4 2AL"
+   ],
+   "district": "LS4",
+   "score": 70.2,
+   "stability": 0,
+   "book": {
+    "active": 60,
+    "links": {
+     "verified": 50,
+     "named": 0,
+     "address": 10
+    },
+    "fit": 28,
+    "borrowing": 19,
+    "newBusinesses": 8,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 18,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 9
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "60 Leeds companies are tied to it on the register: 28 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "l-j-bookkeeping",
+   "key": "06144877",
+   "rank": 34,
+   "shortlisted": false,
+   "name": "L  & J BOOKKEEPING LIMITED",
+   "tradingName": "L & J Bookkeeping",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "129 ALLENBY ROAD",
+    "LS11 5RR"
+   ],
+   "district": "LS11",
+   "score": 69.9,
+   "stability": 0,
+   "book": {
+    "active": 79,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 79
+    },
+    "fit": 60,
+    "borrowing": 5,
+    "newBusinesses": 25,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 57,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 4
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "79 Leeds companies are tied to it on the register: 60 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "shenward-leeds",
+   "key": "07687760",
+   "rank": 35,
+   "shortlisted": false,
+   "name": "SHENWARD (LEEDS) LIMITED",
+   "tradingName": "Shenward (Leeds)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "JOSEPHS WELL SUITE 2C",
+    "HANOVER WALK",
+    "LS3 1AB"
+   ],
+   "district": "LS3",
+   "score": 69.4,
+   "stability": 0,
+   "book": {
+    "active": 63,
+    "links": {
+     "verified": 36,
+     "named": 6,
+     "address": 21
+    },
+    "fit": 32,
+    "borrowing": 12,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 4
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "63 Leeds companies are tied to it on the register: 32 in Capzy’s industries, 12 already borrowing."
+  },
+  {
+   "slug": "armstrong-watson-scotland",
+   "key": "SC735788",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "ARMSTRONG WATSON (SCOTLAND) LIMITED",
+   "tradingName": "Armstrong Watson (Scotland)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "THIRD FLOOR",
+    "10 SOUTH PARADE",
+    "LS1 5QS"
+   ],
+   "district": "LS1",
+   "score": 69.4,
+   "stability": 0,
+   "book": {
+    "active": 113,
+    "links": {
+     "verified": 61,
+     "named": 7,
+     "address": 45
+    },
+    "fit": 47,
+    "borrowing": 22,
+    "newBusinesses": 11,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 32,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 21,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 14,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 8
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "113 Leeds companies are tied to it on the register: 47 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "huntfilm",
+   "key": "04987418",
+   "rank": 37,
+   "shortlisted": false,
+   "name": "HUNTFILM LIMITED",
+   "tradingName": "Huntfilm",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "TEMPLAR HOUSE 4225 PARK APPROACH",
+    "THORPE PARK",
+    "LS15 8GB"
+   ],
+   "district": "LS15",
+   "score": 69.4,
+   "stability": 0,
+   "book": {
+    "active": 102,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 102
+    },
+    "fit": 32,
+    "borrowing": 14,
+    "newBusinesses": 9,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 23,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 22,
+      "borrowing": 8
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "102 Leeds companies are tied to it on the register: 32 in Capzy’s industries, 14 already borrowing."
+  },
+  {
+   "slug": "debitscredits-co-uk",
+   "key": "12510513",
+   "rank": 38,
+   "shortlisted": false,
+   "name": "DEBITSCREDITS.CO.UK LIMITED",
+   "tradingName": "Debitscredits.Co.UK",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "64C, ACCOUNTS OFFICE",
+    "ROSEVILLE ROAD",
+    "LS8 5DR"
+   ],
+   "district": "LS8",
+   "score": 68.8,
+   "stability": 0,
+   "book": {
+    "active": 76,
+    "links": {
+     "verified": 66,
+     "named": 0,
+     "address": 10
+    },
+    "fit": 49,
+    "borrowing": 4,
+    "newBusinesses": 53,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "76 Leeds companies are tied to it on the register: 49 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "p-g-accounting-services",
+   "key": "04372092",
+   "rank": 39,
+   "shortlisted": false,
+   "name": "P G ACCOUNTING SERVICES LIMITED",
+   "tradingName": "P G Accounting Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "SUITE 4, CROSSGATES HOUSE 67 CROSSGATES SHOPPING CENTRE",
+    "STATION ROAD",
+    "LS15 8EU"
+   ],
+   "district": "LS15",
+   "score": 68.8,
+   "stability": 0,
+   "book": {
+    "active": 86,
+    "links": {
+     "verified": 83,
+     "named": 0,
+     "address": 3
+    },
+    "fit": 41,
+    "borrowing": 13,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 22,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 21,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "86 Leeds companies are tied to it on the register: 41 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "uwm-accountants",
+   "key": "06683679",
+   "rank": 40,
+   "shortlisted": false,
+   "name": "UWM ACCOUNTANTS LIMITED",
+   "tradingName": "UWM Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "UWM HOUSE",
+    "6 FUSION COURT",
+    "LS25 2GH"
+   ],
+   "district": "LS25",
+   "score": 68.2,
+   "stability": 0,
+   "book": {
+    "active": 71,
+    "links": {
+     "verified": 52,
+     "named": 0,
+     "address": 19
+    },
+    "fit": 32,
+    "borrowing": 15,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 27,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "71 Leeds companies are tied to it on the register: 32 in Capzy’s industries, 15 already borrowing."
+  },
+  {
+   "slug": "jcfh",
+   "key": "13152004",
+   "rank": 41,
+   "shortlisted": false,
+   "name": "JCFH LTD",
+   "tradingName": "JCFH",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "10 THE CRESCENT",
+    "LS16 6AA"
+   ],
+   "district": "LS16",
+   "score": 67.5,
+   "stability": 0,
+   "book": {
+    "active": 73,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 73
+    },
+    "fit": 21,
+    "borrowing": 22,
+    "newBusinesses": 4,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 28,
+      "borrowing": 14
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "73 Leeds companies are tied to it on the register: 21 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "a-j-associates",
+   "key": "16425801",
+   "rank": 42,
+   "shortlisted": false,
+   "name": "A & J ASSOCIATES LTD",
+   "tradingName": "A & J Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "282 HAREHILLS LANE",
+    "LS9 7BD"
+   ],
+   "district": "LS9",
+   "score": 67.5,
+   "stability": 0,
+   "book": {
+    "active": 123,
+    "links": {
+     "verified": 73,
+     "named": 0,
+     "address": 50
+    },
+    "fit": 70,
+    "borrowing": 16,
+    "newBusinesses": 37,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 26,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 11
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "123 Leeds companies are tied to it on the register: 70 in Capzy’s industries, 16 already borrowing."
+  },
+  {
+   "slug": "sb-advisory-uk",
+   "key": "06877234",
+   "rank": 43,
+   "shortlisted": false,
+   "name": "SB ADVISORY (UK) LTD",
+   "tradingName": "SB Advisory (UK)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "10 TOWN GATE",
+    "GUISELEY",
+    "LS20 9JA"
+   ],
+   "district": "LS20",
+   "score": 67.3,
+   "stability": 0,
+   "book": {
+    "active": 57,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 57
+    },
+    "fit": 31,
+    "borrowing": 10,
+    "newBusinesses": 10,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 5
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "57 Leeds companies are tied to it on the register: 31 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "nigel-wyatt-co",
+   "key": "03292417",
+   "rank": 44,
+   "shortlisted": false,
+   "name": "NIGEL WYATT & CO. LIMITED",
+   "tradingName": "Nigel Wyatt & Co.",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "125 MAIN STREET",
+    "GARFORTH",
+    "LS25 1AF"
+   ],
+   "district": "LS25",
+   "score": 67.2,
+   "stability": 0,
+   "book": {
+    "active": 69,
+    "links": {
+     "verified": 32,
+     "named": 0,
+     "address": 37
+    },
+    "fit": 44,
+    "borrowing": 7,
+    "newBusinesses": 10,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "69 Leeds companies are tied to it on the register: 44 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "dwilkinson-company",
+   "key": "15587081",
+   "rank": 45,
+   "shortlisted": false,
+   "name": "DWILKINSON&COMPANY LIMITED",
+   "tradingName": "Dwilkinson&Company",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "1 RIVERSIDE WAY",
+    "LS1 4BN"
+   ],
+   "district": "LS1",
+   "score": 66.9,
+   "stability": 0,
+   "book": {
+    "active": 89,
+    "links": {
+     "verified": 0,
+     "named": 58,
+     "address": 31
+    },
+    "fit": 33,
+    "borrowing": 21,
+    "newBusinesses": 11,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 24,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 16,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 12
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "89 Leeds companies are tied to it on the register: 33 in Capzy’s industries, 21 already borrowing."
+  },
+  {
+   "slug": "brass-tax-accounting",
+   "key": "08842682",
+   "rank": 46,
+   "shortlisted": false,
+   "name": "BRASS TAX ACCOUNTING LIMITED",
+   "tradingName": "Brass Tax Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "D4 JOSEPHS WELL",
+    "HANOVER WALK",
+    "LS3 1AB"
+   ],
+   "district": "LS3",
+   "score": 66.8,
+   "stability": 0,
+   "book": {
+    "active": 61,
+    "links": {
+     "verified": 13,
+     "named": 0,
+     "address": 48
+    },
+    "fit": 32,
+    "borrowing": 8,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 21,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "61 Leeds companies are tied to it on the register: 32 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "not-just-numbers",
+   "key": "07631667",
+   "rank": 47,
+   "shortlisted": false,
+   "name": "NOT JUST NUMBERS LIMITED",
+   "tradingName": "NOT Just Numbers",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "CIMA"
+   ],
+   "address": [
+    "SELBY ROAD",
+    "LS15 4LG"
+   ],
+   "district": "LS15",
+   "score": 65.6,
+   "stability": 0,
+   "book": {
+    "active": 97,
+    "links": {
+     "verified": 47,
+     "named": 25,
+     "address": 25
+    },
+    "fit": 47,
+    "borrowing": 6,
+    "newBusinesses": 8,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 29,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 25,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 8,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "97 Leeds companies are tied to it on the register: 47 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "four-accountancy",
+   "key": "09637835",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "FOUR ACCOUNTANCY LTD",
+   "tradingName": "Four Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "4 TINSHILL LANE",
+    "LS16 7AP"
+   ],
+   "district": "LS16",
+   "score": 64.9,
+   "stability": 0,
+   "book": {
+    "active": 45,
+    "links": {
+     "verified": 0,
+     "named": 2,
+     "address": 43
+    },
+    "fit": 25,
+    "borrowing": 9,
+    "newBusinesses": 9,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 15,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "45 Leeds companies are tied to it on the register: 25 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "cad-accounting",
+   "key": "08067501",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "CAD ACCOUNTING LTD",
+   "tradingName": "CAD Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "5 FLORENCE WHITLEY SQUARE",
+    "CROSSGATES",
+    "LS15 8DR"
+   ],
+   "district": "LS15",
+   "score": 64.6,
+   "stability": 0,
+   "book": {
+    "active": 76,
+    "links": {
+     "verified": 15,
+     "named": 0,
+     "address": 61
+    },
+    "fit": 34,
+    "borrowing": 4,
+    "newBusinesses": 22,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 32,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "76 Leeds companies are tied to it on the register: 34 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "kirk-newsholme",
+   "key": "03492421",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "KIRK NEWSHOLME LTD",
+   "tradingName": "Kirk Newsholme",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "4315 PARK APPROACH",
+    "THORPE PARK",
+    "LS15 8GB"
+   ],
+   "district": "LS15",
+   "score": 64.2,
+   "stability": 0,
+   "book": {
+    "active": 68,
+    "links": {
+     "verified": 48,
+     "named": 1,
+     "address": 19
+    },
+    "fit": 16,
+    "borrowing": 13,
+    "newBusinesses": 8,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 29,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "68 Leeds companies are tied to it on the register: 16 in Capzy’s industries, 13 already borrowing."
+  }
+ ],
+ "setAside": [
+  {
+   "name": "AZETS HOLDINGS LIMITED",
+   "network": "AZETS",
+   "activeBook": 106,
+   "address": [
+    "12 KING STREET",
+    "LS1 2HL"
+   ]
+  },
+  {
+   "name": "PKF LITTLEJOHN ADVISORY LIMITED 4TH FLOOR",
+   "network": "PKF",
+   "activeBook": 59,
+   "address": [
+    "LS1 2HL"
+   ]
+  },
+  {
+   "name": "RSM UK RESTRUCTURING ADVISORY LLP",
+   "network": "RSM",
+   "activeBook": 47,
+   "address": [
+    "LS1 4DL"
+   ]
+  },
+  {
+   "name": "XEINADIN GROUP LIMITED",
+   "network": "XEINADIN",
+   "activeBook": 23,
+   "address": []
+  },
+  {
+   "name": "ERNST & YOUNG LLP",
+   "network": "ERNST YOUNG",
+   "activeBook": 20,
+   "address": [
+    "LS11 5QR"
+   ]
+  },
+  {
+   "name": "FORVIS MAZARS LLP",
+   "network": "FORVIS MAZARS",
+   "activeBook": 15,
+   "address": [
+    "LS1 4AP"
+   ]
+  },
+  {
+   "name": "GRANT THORNTON",
+   "network": "GRANT THORNTON",
+   "activeBook": 9,
+   "address": [
+    "LS2 8LA"
+   ]
+  },
+  {
+   "name": "PRICEWATERHOUSECOOPERS",
+   "network": "PRICEWATERHOUSECOOPERS",
+   "activeBook": 7,
+   "address": [
+    "LS1 2SN"
+   ]
+  }
+ ],
+ "unconfirmedHubs": [
+  {
+   "party": "CLEVER ACCOUNTS LTD BROOKFIELD COURT",
+   "companies": 199,
+   "postcode": "LS25 1NB"
+  },
+  {
+   "party": "CLARK BUSINESS RECOVERY LIMITED 8 FUSION COURT",
+   "companies": 134,
+   "postcode": "LS25 2GH"
+  },
+  {
+   "party": "EMS LTD 2ND FLOOR TORONTO SQUARE",
+   "companies": 117,
+   "postcode": "LS1 2HJ"
+  },
+  {
+   "party": "CLOUGH CORPORATE SOLUTIONS LIMITED 2ND FLOOR",
+   "companies": 95,
+   "postcode": "LS1 2NG"
+  },
+  {
+   "party": "GROUND FLOOR ST PAUL'S HOUSE",
+   "companies": 84,
+   "postcode": "LS1 2ND"
+  },
+  {
+   "party": "INTERPATH LTD 4TH FLOOR TAILORS CORNER",
+   "companies": 64,
+   "postcode": "LS1 4DP"
+  },
+  {
+   "party": "PINSENT MASONS LLP",
+   "companies": 43,
+   "postcode": "LS1 5AB"
+  },
+  {
+   "party": "GEOFFREY MARTIN & CO",
+   "companies": 27,
+   "postcode": "LS1 2SP"
+  },
+  {
+   "party": "FRP ADVISORY TRADING LIMITED",
+   "companies": 24,
+   "postcode": "LS1 5PS"
+  },
+  {
+   "party": "PURE GYM LIMITED",
+   "companies": 20,
+   "postcode": "LS2 8LY"
+  },
+  {
+   "party": "WALKER SMALE THE OLD SMITHY",
+   "companies": 18,
+   "postcode": "LS16 9AU"
+  },
+  {
+   "party": "REGENERATE GROUP 2ND FLOOR MARSHALLS MILL",
+   "companies": 17,
+   "postcode": "LS11 9YJ"
+  },
+  {
+   "party": "HILL HOMES HOLDINGS LTD",
+   "companies": 15,
+   "postcode": "LS1 4PR"
+  },
+  {
+   "party": "WILSON PITTS",
+   "companies": 15,
+   "postcode": "LS14 1PQ"
+  },
+  {
+   "party": "PROGENY LAW AND TAX",
+   "companies": 13,
+   "postcode": "LS1 4DL"
+  },
+  {
+   "party": "BAKER TILLY",
+   "companies": 9,
+   "postcode": "LS1 5SN"
+  },
+  {
+   "party": "INSOLVENCY ONE",
+   "companies": 9,
+   "postcode": "LS1 4PR"
+  },
+  {
+   "party": "ELS ADVISORY LIMITED",
+   "companies": 8,
+   "postcode": "LS7 3PD"
+  },
+  {
+   "party": "FACULTATIEVE TECHNOLOGIES LTD",
+   "companies": 8,
+   "postcode": "LS10 2DD"
+  },
+  {
+   "party": "SULZER (UK) HOLDINGS LIMITED",
+   "companies": 8,
+   "postcode": "LS11 8BR"
+  },
+  {
+   "party": "BLACKS SOLICITORS LLP CITY POINT",
+   "companies": 7,
+   "postcode": "LS1 2HL"
+  },
+  {
+   "party": "DINE OR DASH",
+   "companies": 7,
+   "postcode": "LS11 5LQ"
+  },
+  {
+   "party": "ELEMENTS RING RD",
+   "companies": 7,
+   "postcode": "LS12 6AB"
+  },
+  {
+   "party": "REMA TIP TOP HOLDINGS",
+   "companies": 7,
+   "postcode": "LS11 5XS"
+  },
+  {
+   "party": "WILSON & CO. JOSEPHS WELL",
+   "companies": 7,
+   "postcode": "LS3 1AB"
+  }
+ ],
+ "unplacedProviders": [
+  {
+   "provider": "TIDE PLATFORM LTD",
+   "supervisoryBodies": [
+    "Financial Conduct Authority (FCA)"
+   ],
+   "companiesInCity": 910,
+   "companiesNationally": 98138,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CLEVER ACCOUNTS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 298,
+   "companiesNationally": 628,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "MADE SIMPLE GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 166,
+   "companiesNationally": 19835,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "FCLS GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 97,
+   "companiesNationally": 10633,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ANNA ADMIN LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 73,
+   "companiesNationally": 5990,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ABSOLUTELY NO NONSENSE ADMIN LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 59,
+   "companiesNationally": 6303,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ICON OFFICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 55,
+   "companiesNationally": 13592,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "EASYTAX ACC SERVICES",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 50,
+   "companiesNationally": 253,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "1ST FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 47,
+   "companiesNationally": 25024,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "AACSL ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 47,
+   "companiesNationally": 7679,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "EMBASSY ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 43,
+   "companiesNationally": 262,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MAYDEN GROUP LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 36,
+   "companiesNationally": 588,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CRO CORPORATE SERVICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 30,
+   "companiesNationally": 3570,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ONLINE FILINGS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 27,
+   "companiesNationally": 4184,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ALLUCEO PARTNERS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 26,
+   "companiesNationally": 44,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "R STRIDE & CO LLP",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 24,
+   "companiesNationally": 266,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "GOSTLING LIGHTHOUSE LLP",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 23,
+   "companiesNationally": 395,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "RAPID FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 23,
+   "companiesNationally": 7157,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "YOUR COMPANY FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 23,
+   "companiesNationally": 10567,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MAHMOOD RIZVI ACCOUNTANCY SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Institute of Financial Accountants (IFA)"
+   ],
+   "companiesInCity": 22,
+   "companiesNationally": 170,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "TRUETAX SYSTEMS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 22,
+   "companiesNationally": 185,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BOHORUNS BUSINESS SOLUTIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 21,
+   "companiesNationally": 31,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "PAYSTREAM ACCOUNTING SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 2584,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "LIMA ACCOUNTANCY SERVICES LTD",
+   "supervisoryBodies": [
+    "Institute of Financial Accountants (IFA)"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 64,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "WS ACCOUNTANCY LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 404,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PARTNER ACCOUNTANCY LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 17,
+   "companiesNationally": 112,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SMARTLEDGER SOLUTIONS LTD",
+   "supervisoryBodies": [
+    "Institute of Certified Bookkeepers (ICB)"
+   ],
+   "companiesInCity": 17,
+   "companiesNationally": 4918,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "THE CONSULTING WITH NUMBERS GROUP LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 17,
+   "companiesNationally": 139,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "A WIGGLESWORTH AND COMPANY LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 16,
+   "companiesNationally": 161,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SMITH BUTLER LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 16,
+   "companiesNationally": 399,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "TOREVELL DENT LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 16,
+   "companiesNationally": 167,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BK PLUS LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 717,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CROWN CHAMBERS LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 174,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HAIGH HUDSON LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 372,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HUSSAINS CPA LTD",
+   "supervisoryBodies": [
+    "Association of International Accountants (AIA)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 399,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "KSA CONSULTANTS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 261,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "S & M ACCOUNTANTS",
+   "supervisoryBodies": [
+    "Association of International Accountants (AIA)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 260,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BRAYS OF WETHERBY LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 160,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "DAAWIE & MITHA LLP",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 395,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "INNFRASTRUCTURE LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 77,
+   "reason": "mostly-elsewhere"
+  }
+ ],
+ "audit": {
+  "passed": true,
+  "checks": [
+   {
+    "name": "Companies exist",
+    "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
+    "checked": 8753,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Companies are in the city",
+    "detail": "Every company shown is registered in one of the city’s postcode districts.",
+    "checked": 8753,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Verified links are on the PSC register",
+    "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
+    "checked": 8753,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named links are in the address",
+    "detail": "Every “care of” company carries the practice’s name in its own registered address.",
+    "checked": 8753,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Sectors follow SIC codes",
+    "detail": "Every company’s sector is the one its first SIC code maps to.",
+    "checked": 8753,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Charges match the register",
+    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
+    "checked": 8753,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Counts recompute",
+    "detail": "Each practice’s headline counts equal a fresh count over its listed companies.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Practice records exist",
+    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named people are current owners",
+    "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
+    "checked": 64,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Scores add up",
+    "detail": "Each score is the sum of its components, and no component exceeds its maximum.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Ranking is consistent",
+    "detail": "Ranks run 1, 2, 3 … in score order, and exactly the top of the list is marked as the shortlist.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Briefs say only what the record says",
+    "detail": "Every figure in every drafted line is a figure from that practice’s record.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   }
+  ]
+ }
+}

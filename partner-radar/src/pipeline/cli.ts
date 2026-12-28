@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { CAPZY_SOURCE } from '@/config/capzy';
@@ -18,8 +18,10 @@ const HELP = `Partner Radar: find the accountancy practices to talk to first, fr
 
   npm run radar -- --city liverpool
   npm run radar -- --city liverpool --city manchester
+  npm run radar -- --all
 
   --city <slug>   A city defined in cities/<slug>.json. Repeat for several; one scan serves them all.
+  --all           Every city in cities/. This is the monthly refresh.
   --out <dir>     Where to write the published JSON (default: data/published).
   --cache <dir>   Where downloads and extracts are kept between runs (default: .cache).
 
@@ -29,21 +31,27 @@ async function main(): Promise<void> {
   const { values } = parseArgs({
     options: {
       city: { type: 'string', multiple: true },
+      all: { type: 'boolean', default: false },
       out: { type: 'string', default: 'data/published' },
       cache: { type: 'string', default: '.cache' },
       help: { type: 'boolean', short: 'h', default: false },
     },
   });
-  if (values.help || !values.city?.length) {
+  const slugs = values.all
+    ? (await readdir(resolve('cities')))
+        .filter((file) => file.endsWith('.json'))
+        .map((file) => file.slice(0, -'.json'.length))
+        .sort()
+    : (values.city ?? []);
+  if (values.help || slugs.length === 0) {
     console.log(HELP);
     return;
   }
   const started = Date.now();
   const step = (message: string) => console.log(`[${((Date.now() - started) / 1000).toFixed(0).padStart(4)}s] ${message}`);
 
-  const cities = await Promise.all(values.city.map(async (slug) => JSON.parse(await readFile(resolve('cities', `${slug}.json`), 'utf8')) as CityDefinition));
+  const cities = await Promise.all(slugs.map(async (slug) => JSON.parse(await readFile(resolve('cities', `${slug}.json`), 'utf8')) as CityDefinition));
   const areas = [...new Set(cities.flatMap((c) => c.postcodeAreas))].sort();
-  const areaKey = areas.join('-');
 
   step('Finding the latest Companies House snapshots');
   const [companiesFile, ownershipParts] = await Promise.all([latestCompaniesSnapshot(), latestOwnershipSnapshot()]);
@@ -53,34 +61,37 @@ async function main(): Promise<void> {
   const companiesDir = join(values.cache, `companies-${companiesFile.snapshotDate}`);
   const zip = await downloadOnce(companiesFile.url, join(companiesDir, companiesFile.fileName));
   const extract = await extractAreas(zip, companiesDir, areas);
-  step(
-    `  ${extract.stats.rows.toLocaleString('en-GB')} companies read, ${extract.areaCompanies.length.toLocaleString('en-GB')} in these areas, ${extract.stats.malformed} malformed rows skipped`,
-  );
+  step(`  ${extract.stats.rows.toLocaleString('en-GB')} companies read, ${extract.stats.malformed} malformed rows skipped`);
 
   step(`Ownership snapshot ${ownershipDate}: downloading and scanning ${ownershipParts.length} parts`);
-  const wanted = new Set([...extract.areaCompanies, ...extract.accountancy].map((c) => c.number));
-  const ownership = await extractOwnership(ownershipParts, join(values.cache, `ownership-${ownershipDate}`), areaKey, wanted);
+  const ownership = await extractOwnership({
+    parts: ownershipParts,
+    cacheDir: join(values.cache, `ownership-${ownershipDate}`),
+    areas,
+    companiesIn: extract.area,
+    accountancy: extract.accountancy,
+  });
   step(
-    `  ${ownership.records.toLocaleString('en-GB')} ownership records read, ${ownership.owners.length.toLocaleString('en-GB')} kept, ${ownership.verifiers.length.toLocaleString('en-GB')} identity-verification providers`,
+    `  ${ownership.records.toLocaleString('en-GB')} ownership records read, ${ownership.verifiers.length.toLocaleString('en-GB')} identity-verification providers`,
   );
 
   const nationalAccountancy = indexNationalAccountancy(extract.accountancy);
-  const rawCompanies = new Map<string, Company>([...extract.accountancy, ...extract.areaCompanies].map((c) => [c.number, c]));
   const publisher = filePublisher(values.out);
 
   let failed = false;
   for (const city of cities) {
-    step(`${city.name}: ranking`);
-    const result = runRadar({
-      city,
-      asOf: companiesFile.snapshotDate,
-      areaCompanies: extract.areaCompanies,
-      nationalAccountancy,
-      owners: ownership.owners,
-      verifiers: ownership.verifiers,
-    });
+    // One city's data at a time: a run over a dozen cities never holds more than the largest of them.
+    const areaCompanies = (await Promise.all(city.postcodeAreas.map(extract.area))).flat();
+    const inArea = new Set(areaCompanies.map((c) => c.number));
+    const owners = [
+      ...(await Promise.all(city.postcodeAreas.map(ownership.area))).flat(),
+      // An accountancy entry inside the area already has its owners in the area's file.
+      ...ownership.accountancy.filter((o) => !inArea.has(o.companyNumber)),
+    ];
+    step(`${city.name}: ranking ${areaCompanies.length.toLocaleString('en-GB')} companies in ${city.postcodeAreas.join(', ')}`);
+    const result = runRadar({ city, asOf: companiesFile.snapshotDate, areaCompanies, nationalAccountancy, owners, verifiers: ownership.verifiers });
     const built = buildRun(result, {
-      owners: ownership.owners,
+      owners,
       sicLabels: extract.stats.sicLabels,
       generatedAt: new Date().toISOString(),
       sources: {
@@ -95,7 +106,8 @@ async function main(): Promise<void> {
       },
     });
 
-    const verdict = audit({ summary: built.summary, details: built.details, companies: rawCompanies, owners: ownership.owners });
+    const rawCompanies = new Map<string, Company>([...extract.accountancy, ...areaCompanies].map((c) => [c.number, c]));
+    const verdict = audit({ summary: built.summary, details: built.details, companies: rawCompanies, owners });
     for (const c of verdict.checks) {
       console.log(
         `        ${c.failures === 0 ? 'pass' : 'FAIL'}  ${c.name}: ${c.checked.toLocaleString('en-GB')} checked${c.failures ? `, ${c.failures} failed` : ''}`,
@@ -110,7 +122,7 @@ async function main(): Promise<void> {
     const run = { ...built.summary, audit: verdict };
     await publisher.publish(run, built.details);
     step(`${city.name}: published to ${publisher.name}`);
-    for (const p of run.practices.filter((x) => x.shortlisted)) {
+    for (const p of run.practices.filter((x) => x.shortlisted).slice(0, 5)) {
       console.log(`        ${String(p.rank).padStart(2)}  ${p.score.toFixed(1).padStart(5)}  ${p.name}`);
     }
   }

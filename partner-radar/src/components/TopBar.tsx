@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { CityIndex, RunSummary } from '@/domain/published';
 import { formatDate } from '@/app/format';
+import { CityMenu } from './CityMenu';
 import { AccountMenu } from './team/AccountMenu';
 import styles from './TopBar.module.css';
 
@@ -8,17 +9,11 @@ export function TopBar({ run, cities }: { run: RunSummary; cities: CityIndex }) 
   const passed = run.audit.checks.filter((c) => c.failures === 0).length;
   return (
     <header className={styles.bar}>
-      <Link href={`/${run.city.slug}`} className={styles.brand}>
+      <Link href="/" className={styles.brand}>
         Partner Radar <span className={styles.for}>for Capzy</span>
       </Link>
 
-      <nav aria-label="City" className={styles.cities}>
-        {cities.map((city) => (
-          <Link key={city.slug} href={`/${city.slug}`} className={styles.city} aria-current={city.slug === run.city.slug ? 'page' : undefined}>
-            {city.name}
-          </Link>
-        ))}
-      </nav>
+      <CityMenu cities={cities.map(({ slug, name }) => ({ slug, name }))} current={run.city.slug} />
 
       <div className={styles.meta}>
         <span className={styles.snapshot}>

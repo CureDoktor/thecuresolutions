@@ -51,7 +51,7 @@ const pct = (share: number) => `${Math.round(share * 100)}%`;
  * The register never states that relationship, so the answer is a confidence level with
  * the facts behind it — never a claim.
  */
-export function siteAssessor(baseline: FilingBaseline, asOf: string, model = MODEL.attribution): SiteAssessor {
+export function siteAssessor(baseline: FilingBaseline, asOf: string, cityVerifiedRate: number, model = MODEL.attribution): SiteAssessor {
   return (site: Site, clients: Company[], named: Company[], lead): SiteAssessment => {
     const active = clients.filter(isActive);
     const reasons: string[] = [];
@@ -76,7 +76,10 @@ export function siteAssessor(baseline: FilingBaseline, asOf: string, model = MOD
         ],
       };
     }
-    if (lead.verifiedByLead >= model.verifiedMin && lead.verifiedByLead / lead.verifiedByAnyone >= model.verifiedShare) {
+    // How much of this address the practice verified, against how much of the city any provider verified.
+    const coverage = lead.verifiedByLead / Math.max(1, lead.siteCompanies);
+    const coverageFloor = cityVerifiedRate * model.verifiedCoverage;
+    if (lead.verifiedByLead >= model.verifiedMin && lead.verifiedByLead / lead.verifiedByAnyone >= model.verifiedShare && coverage >= coverageFloor) {
       reasons.push(
         `Of the ${lead.verifiedByAnyone} companies here whose owners verified their identity through a provider, ${lead.verifiedByLead} did so through this practice`,
       );
@@ -96,6 +99,15 @@ export function siteAssessor(baseline: FilingBaseline, asOf: string, model = MOD
       );
     }
     if (reasons.length > 0) return { level: 'high', reasons };
+
+    if (lead.isProvider && lead.siteCompanies >= model.verifiedCoverageMinCompanies && coverage < coverageFloor) {
+      return {
+        level: 'low',
+        reasons: [
+          `This practice verifies owners’ identities, yet did so for only ${lead.verifiedByLead} of the ${lead.siteCompanies} companies registered here (${pct(coverage)}, against ${pct(cityVerifiedRate)} city-wide through any provider), so most of them are probably not its clients; only companies tied to the practice by name or verification are counted`,
+        ],
+      };
+    }
 
     const namedOnly = 'only companies tied to the practice by name or verification are counted';
     if (!lead.established) {

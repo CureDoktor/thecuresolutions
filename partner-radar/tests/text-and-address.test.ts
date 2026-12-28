@@ -23,6 +23,9 @@ describe('readable names', () => {
     expect(readableName('BWM ACCOUNTANTS LIMITED')).toBe('BWM Accountants Limited');
     expect(readableName('SUE MATTHEWS & CO LTD')).toBe('Sue Matthews & Co Ltd');
     expect(readableName("IP'S ASSOCIATES LIMITED")).toBe("IP's Associates Limited");
+    expect(readableName('STUART MCBAIN LTD')).toBe('Stuart McBain Ltd');
+    expect(readableName('MANEELY MC CANN LIMITED')).toBe('Maneely Mc Cann Limited');
+    expect(readableName('THE WATERFRONT PRACTICE LTD')).toBe('The Waterfront Practice Ltd');
   });
   it('drops the legal suffix for a trading name', () => {
     expect(tradingName('CORBETT & CO ACCOUNTANTS LIMITED')).toBe('Corbett & Co Accountants');

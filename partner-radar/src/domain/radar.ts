@@ -80,6 +80,9 @@ export function runRadar(input: RadarInput, model = MODEL): RadarResult {
   const companies = input.areaCompanies.filter((c) => inCity(city, c));
   const baseline = filingBaseline(companies);
   const cityNumbers = new Set(companies.map((c) => c.number));
+  const companiesWithVerifiedOwner = new Set(
+    input.owners.filter((o) => o.verification && o.ceasedOn === null && cityNumbers.has(o.companyNumber)).map((o) => o.companyNumber),
+  ).size;
 
   const discovery = discoverPractices({
     cityName: input.city.name,
@@ -92,7 +95,7 @@ export function runRadar(input: RadarInput, model = MODEL): RadarResult {
     hub: { min: model.attribution.verifiedMin, share: model.attribution.verifiedShare },
     confirmations: input.city.confirmedAccountants,
     namedMin: model.attribution.namedMin,
-    assess: siteAssessor(baseline, input.asOf, model.attribution),
+    assess: siteAssessor(baseline, input.asOf, companiesWithVerifiedOwner / Math.max(1, companies.length), model.attribution),
   });
 
   const setAside: SetAside[] = [];
@@ -131,9 +134,7 @@ export function runRadar(input: RadarInput, model = MODEL): RadarResult {
       accountancyEntries: discovery.entities.length,
       practices: discovery.practices.length,
       practicesWithBook: pool.filter((c) => c.footprint.active > 0).length + setAside.filter((s) => s.activeBook > 0).length,
-      companiesWithVerifiedOwner: new Set(
-        input.owners.filter((o) => o.verification && o.ceasedOn === null && cityNumbers.has(o.companyNumber)).map((o) => o.companyNumber),
-      ).size,
+      companiesWithVerifiedOwner,
       companiesVerifiedByPractices: new Set(discovery.practices.flatMap((p) => p.verified.map((c) => c.number))).size,
     },
     ranked: pool.map((c, i) => ({ ...c, stability: stability.get(c) ?? 0, rank: i + 1 })),

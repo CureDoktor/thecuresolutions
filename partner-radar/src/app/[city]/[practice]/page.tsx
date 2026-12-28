@@ -19,7 +19,8 @@ const SECTOR_ORDER = (key: string) => (FIT_SECTORS.has(key) ? 0 : key === 'prope
 export async function generateStaticParams() {
   const cities = await listCities();
   const runs = await Promise.all(cities.map((c) => getRun(c.slug)));
-  return runs.flatMap((run) => (run ? run.practices.map((p) => ({ city: run.city.slug, practice: p.slug })) : []));
+  // The shortlists are built ahead of time; a practice on the bench is rendered the first time someone opens it.
+  return runs.flatMap((run) => (run ? run.practices.filter((p) => p.shortlisted).map((p) => ({ city: run.city.slug, practice: p.slug })) : []));
 }
 
 export async function generateMetadata({ params }: PageProps<'/[city]/[practice]'>): Promise<Metadata> {
