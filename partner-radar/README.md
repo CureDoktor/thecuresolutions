@@ -112,6 +112,24 @@ To switch it on, the site needs a GitHub token that may start workflows:
 2. On Vercel, in the `partner-radar` project: Settings, Environment Variables, add
    `RADAR_GITHUB_TOKEN` with that token, then redeploy.
 
+### Comparing a run with the live register
+
+A run is built from a downloaded copy of the register. With a Companies House API key,
+the run also asks the live register about each of its twenty: is the company still
+there, under that name, active, at that postcode, and does it still name the same
+owners? The answer is published with the run, so the front page shows how far a new city
+has been checked without anybody doing it by hand. A difference does not stop the run;
+it is shown on the city page and in the practice's dossier, because a practice can simply
+have moved since the copy was taken. If the comparison cannot be finished, the run is
+published without it and claims nothing.
+
+The key is free: register at `developer.company-information.service.gov.uk`, create a
+Live application and a REST key. Add it to the repository as an Actions secret named
+`COMPANIES_HOUSE_API_KEY` (Settings, Secrets and variables, Actions). For a run from a
+terminal, set it in the environment. It reads the register; it contacts no practice.
+
+This does not check whose clients the companies at an address are. Nothing automatic can.
+
 The repository is read from the deployment's own Git settings. Outside Vercel, set
 `RADAR_GITHUB_REPOSITORY` (`owner/name`) as well. Without the token the cities are still
 listed, with the command to run one by hand.
@@ -153,7 +171,7 @@ scanned costs one more pass. Cities are ranked one at a time, so a run over a do
 holds only one city's companies in memory.
 
 ```bash
-npm test          # 74 tests over the model, the brief, the audit, the team store and runs
+npm test          # 79 tests over the model, the brief, the audit, the live check, the team store and runs
 npm run typecheck
 npm run lint
 npm run format

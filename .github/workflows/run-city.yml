@@ -57,6 +57,9 @@ jobs:
         run: npm ci
 
       - name: Read the register and rank the city
+        env:
+          # Optional. With it, the twenty are also compared with the live register through Companies House's free API.
+          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
         run: npm run radar -- --city "$CITY"
 
       - name: Publish the run

@@ -5,6 +5,7 @@ import { CAPZY_SOURCE } from '@/config/capzy';
 import { audit } from '@/domain/audit';
 import type { CityDefinition } from '@/domain/city';
 import type { Company } from '@/domain/company';
+import { compareWithLive, type LiveComparison } from '@/domain/livecheck';
 import { indexNationalAccountancy } from '@/domain/practices';
 import { runRadar } from '@/domain/radar';
 import { buildRun } from './build';
@@ -13,6 +14,7 @@ import { extractOwnership } from './owners';
 import { filePublisher } from './publish';
 import { bulkBaseUrl, latestCompaniesSnapshot, latestOwnershipSnapshot } from './sources/catalog';
 import { downloadOnce } from './sources/download';
+import { liveRegister } from './sources/live';
 
 const HELP = `Partner Radar: find the accountancy practices to talk to first, from the public register.
 
@@ -121,8 +123,33 @@ async function main(): Promise<void> {
       step(`${city.name}: audit failed, nothing published`);
       continue;
     }
-    const run = { ...built.summary, audit: verdict };
-    await publisher.publish(run, built.details);
+    // With an API key, the shortlist is also held against the live register. A comparison that
+    // cannot be finished is left out altogether: the run is published without it and says so.
+    let live: LiveComparison | null = null;
+    const key = process.env.COMPANIES_HOUSE_API_KEY;
+    if (key) {
+      try {
+        live = await compareWithLive(
+          built.details.filter((p) => p.shortlisted),
+          liveRegister(key),
+          built.summary.generatedAt.slice(0, 10),
+        );
+        const { matched, noRecord, differences } = live.summary;
+        step(`${city.name}: compared with the live register: ${matched} match, ${noRecord} have no company record, ${differences.length} differ`);
+        for (const d of differences) console.log(`        differs  ${d.name}: ${d.what.join(' ')}`);
+      } catch (error) {
+        step(
+          `${city.name}: the comparison with the live register was not finished (${error instanceof Error ? error.message : 'unknown error'}); publishing without it`,
+        );
+      }
+    }
+    const checkedOn = live?.summary.checkedOn ?? '';
+    const details = built.details.map((p) => {
+      const found = live?.bySlug.get(p.slug);
+      return found ? { ...p, live: { checkedOn, differences: found } } : p;
+    });
+    const run = { ...built.summary, audit: verdict, liveCheck: live?.summary ?? null };
+    await publisher.publish(run, details);
     step(`${city.name}: published to ${publisher.name}`);
     for (const p of run.practices.filter((x) => x.shortlisted).slice(0, 5)) {
       console.log(`        ${String(p.rank).padStart(2)}  ${p.score.toFixed(1).padStart(5)}  ${p.name}`);
