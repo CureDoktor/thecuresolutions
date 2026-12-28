@@ -16,7 +16,7 @@ const AREAS_WITH_LETTERED_DISTRICTS = new Set(['E', 'EC', 'N', 'NW', 'SE', 'SW',
 export function parsePostcode(raw: string): Postcode | null {
   const m = POSTCODE.exec(raw.trim().toUpperCase());
   if (!m) return null;
-  const [, area, rest, inward] = m as unknown as [string, string, string, string];
+  const [, area = '', rest = '', inward = ''] = m;
   if (/[A-Z]$/.test(rest) && !AREAS_WITH_LETTERED_DISTRICTS.has(area)) return null;
   const district = area + rest;
   return { full: `${district} ${inward}`, area, district };

@@ -64,7 +64,7 @@ export function placeLines(address: RegisteredAddress): string[] {
   return [address.line1, address.line2].map((l) => l.trim()).filter((l) => l && !CARE_OF.test(l));
 }
 
-export function premisesKind(normalisedLine: string): PremisesKind {
+function premisesKind(normalisedLine: string): PremisesKind {
   if (UNIT_WORDS.test(normalisedLine)) return 'unit';
   if (/^\d+[A-Z]?\b/.test(normalisedLine)) return 'street';
   return 'building';

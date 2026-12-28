@@ -20,7 +20,7 @@ export interface Session {
  * The auth service knows people by email address only. A sign-in name with no "@" is a
  * username, kept as an address at a reserved domain that can never receive mail.
  */
-export const USERNAME_DOMAIN = 'partner-radar.invalid';
+const USERNAME_DOMAIN = 'partner-radar.invalid';
 
 /** The address the auth service holds for what somebody typed into the sign-in form. */
 export function signInAddress(typed: string): string {

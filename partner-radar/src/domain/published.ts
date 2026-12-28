@@ -22,7 +22,7 @@ const scoreComponent = z.object({
 const sectorCount = z.object({ key: z.string(), label: z.string(), count: z.number(), borrowing: z.number() });
 
 /** What the ranked list needs for one practice. */
-export const practiceSummary = z.object({
+const practiceSummary = z.object({
   slug: z.string(),
   /**
    * What identifies the practice from one run to the next: its company number, or its

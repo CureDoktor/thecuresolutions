@@ -1,0 +1,60 @@
+# Runs Partner Radar's checks on every pull request and every push to main that touches it,
+# so a change that breaks the types, the tests or the build is seen before it is merged.
+name: Checks
+
+on:
+  pull_request:
+    paths:
+      - partner-radar/**
+      - .github/workflows/checks.yml
+  push:
+    branches: [main]
+    paths:
+      - partner-radar/**
+      - .github/workflows/checks.yml
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Types, lint, tests and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: partner-radar
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: partner-radar/package-lock.json
+
+      - name: Install
+        run: npm ci
+
+      - name: Types
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Formatting
+        run: npm run format:check
+
+      - name: Tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+        env:
+          NEXT_TELEMETRY_DISABLED: 1

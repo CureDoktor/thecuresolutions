@@ -4,7 +4,7 @@ import type { Site, SiteAssessment, SiteAssessor } from './practices';
 
 /** Accounts categories that mean "nothing to compare": no accounts yet, or dormant. */
 const NOT_A_FILING_STYLE = new Set(['', 'NO ACCOUNTS FILED', 'DORMANT']);
-export const hasFiledAccounts = (c: Company): boolean => !NOT_A_FILING_STYLE.has(c.accounts.category);
+const hasFiledAccounts = (c: Company): boolean => !NOT_A_FILING_STYLE.has(c.accounts.category);
 
 /** City-wide share of each accounts category among active companies that have filed. */
 export type FilingBaseline = ReadonlyMap<string, number>;
@@ -28,7 +28,7 @@ export interface HouseStyle {
 }
 
 /** The most common accounts category among companies that have filed, with its share. */
-export function dominantFiling(companies: readonly Company[], baseline: FilingBaseline): HouseStyle | null {
+function dominantFiling(companies: readonly Company[], baseline: FilingBaseline): HouseStyle | null {
   const filers = companies.filter((c) => isActive(c) && hasFiledAccounts(c));
   if (filers.length === 0) return null;
   const counts = new Map<string, number>();

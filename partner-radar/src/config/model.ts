@@ -107,5 +107,3 @@ export const MODEL = {
     'SMITH WILLIAMSON',
   ],
 } as const;
-
-export type ModelConfig = typeof MODEL;

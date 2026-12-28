@@ -27,7 +27,7 @@ charge outstanding, when it was incorporated) and the question "which accountant
 
 - **A choice of cities.** The front page lists every city that has been run; pick one,
   or switch from the menu in the top bar.
-- **A button that runs another city.** Fifty-two more are described and ready. A team
+- **A button that runs another city.** Sixty-five are described; the ones not yet run wait with a Run button. A team
   member presses Run, the real pipeline runs on a GitHub machine for a few minutes, and
   the city appears once it has passed the audit.
 - **The 20**, ranked, with a bench of 30 behind them and a marker on the close calls.
@@ -84,8 +84,8 @@ calibrates itself to the city.
 npm run radar -- --city leeds
 ```
 
-`cities/` holds every city the app offers: 65 of them. Thirteen have been run and are
-published; the rest wait on the front page with a Run button. Leicester was the first
+`cities/` holds every city the app offers: 65 of them. The ones that have been run are
+published; the rest wait on the front page with a Run button.
 run from the button, on 28 December 2026: 4 minutes 45 seconds on the GitHub machine,
 and the result was identical, place for place, to a run that had been read by hand. Each of the 65 was checked
 against the register before it was added: its post town is spelt the way companies there
@@ -171,7 +171,7 @@ scanned costs one more pass. Cities are ranked one at a time, so a run over a do
 holds only one city's companies in memory.
 
 ```bash
-npm test          # 79 tests over the model, the brief, the audit, the live check, the team store and runs
+npm test          # 102 tests
 npm run typecheck
 npm run lint
 npm run format
@@ -197,23 +197,34 @@ file, [`src/config/model.ts`](src/config/model.ts), written to be read and chang
 ## How it is built
 
 ```
-cities/              one small JSON file per city
-src/config/          the judgement calls, and what Capzy offers
-src/domain/          the model: pure functions over register rows, no I/O
-src/pipeline/        reads the bulk files, runs the model, audits, publishes
-src/server/          where the app reads published runs from
-src/team/            team tracking: a store written against a storage port, and its Supabase adapter
-src/app/             the Next.js app (App Router, server components)
-src/components/      interface pieces
-data/published/      the published runs: a plain JSON summary per city, gzipped dossiers
-supabase/migrations/ the team tables and their access rules
-tests/               the model, the brief, the audit and the team store
+cities/                   one small JSON file per city on offer
+src/config/               the judgement calls, and what Capzy offers
+src/domain/               the model: pure functions over register rows, no I/O
+src/domain/practices/     who is a practice and whose companies are whose, one file per job
+src/pipeline/             reads the bulk files, runs the model, audits, publishes
+src/pipeline/sources/     the two bulk files and the live register API
+src/server/               what the app's server reads and calls: published runs, the team list, GitHub
+src/team/                 team tracking: a store written against a storage port, and its Supabase adapter
+src/app/                  the Next.js app (App Router, server components) and its one API route
+src/components/           interface pieces
+data/published/           the published runs: a plain JSON summary per city, gzipped dossiers
+supabase/migrations/      the team tables and their access rules
+tests/                    102 tests; see below
+../.github/workflows/     checks on every pull request, and the workflow that runs a city
 ```
 
 The domain layer knows nothing about files, networks or React, which is what makes it
 testable and what lets the audit re-derive a run independently. The pipeline and the app
 meet at one contract, [`src/domain/published.ts`](src/domain/published.ts), which the
 pipeline writes and the app validates on the way in.
+
+**What the tests cover.** The model end to end on made-up register rows (who is found,
+what is tied to whom, how an address is read, how a practice is scored); the brief and
+the audit; the comparison with the live register and its API client; the server's team
+check and GitHub runner, with the network stood in for; the run API's answers; the team
+store; and a contract test that every city file and every published run in the
+repository still fits the shape the app reads. `.github/workflows/checks.yml` runs
+types, lint, formatting, tests and a production build on every pull request.
 
 **Two kinds of data, kept apart.** What the register says lives in the repository as
 audited JSON: every version of the list is a commit, and the pages are prerendered from

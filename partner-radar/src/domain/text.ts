@@ -179,11 +179,6 @@ export function tradingName(registered: string): string {
   return readableName(registered.replace(/\s+(LIMITED|LTD\.?|LLP|PLC)\s*$/i, ''));
 }
 
-const pluralRules = new Intl.PluralRules('en-GB');
-export function plural(count: number, one: string, other: string): string {
-  return `${count.toLocaleString('en-GB')} ${pluralRules.select(count) === 'one' ? one : other}`;
-}
-
 export function slugify(text: string): string {
   return normalise(text).toLowerCase().replace(/ /g, '-');
 }
