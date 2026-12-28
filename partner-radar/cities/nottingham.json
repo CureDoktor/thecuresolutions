@@ -1,0 +1,7 @@
+{
+  "slug": "nottingham",
+  "name": "Nottingham",
+  "postTown": "NOTTINGHAM",
+  "postcodeAreas": ["NG"],
+  "review": { "snapshot": "2026-12-28", "checkedOn": "2026-12-28", "places": 5 }
+}

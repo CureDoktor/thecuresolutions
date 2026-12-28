@@ -1,0 +1,5261 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-28T10:31:44.797Z",
+ "city": {
+  "slug": "cardiff",
+  "name": "Cardiff",
+  "postTown": "CARDIFF",
+  "districts": [
+   "CF1",
+   "CF3",
+   "CF5",
+   "CF10",
+   "CF11",
+   "CF14",
+   "CF15",
+   "CF23",
+   "CF24"
+  ],
+  "neighbours": [
+   {
+    "district": "CF31",
+    "postTown": "BRIDGEND"
+   },
+   {
+    "district": "CF32",
+    "postTown": "BRIDGEND"
+   },
+   {
+    "district": "CF33",
+    "postTown": "BRIDGEND"
+   },
+   {
+    "district": "CF34",
+    "postTown": "MAESTEG"
+   },
+   {
+    "district": "CF35",
+    "postTown": "BRIDGEND"
+   },
+   {
+    "district": "CF36",
+    "postTown": "PORTHCAWL"
+   },
+   {
+    "district": "CF37",
+    "postTown": "PONTYPRIDD"
+   },
+   {
+    "district": "CF38",
+    "postTown": "PONTYPRIDD"
+   },
+   {
+    "district": "CF39",
+    "postTown": "PORTH"
+   },
+   {
+    "district": "CF40",
+    "postTown": "TONYPANDY"
+   },
+   {
+    "district": "CF41",
+    "postTown": "PENTRE"
+   },
+   {
+    "district": "CF42",
+    "postTown": "TREORCHY"
+   },
+   {
+    "district": "CF43",
+    "postTown": "FERNDALE"
+   },
+   {
+    "district": "CF44",
+    "postTown": "ABERDARE"
+   },
+   {
+    "district": "CF45",
+    "postTown": "MOUNTAIN ASH"
+   },
+   {
+    "district": "CF46",
+    "postTown": "TREHARRIS"
+   },
+   {
+    "district": "CF47",
+    "postTown": "MERTHYR TYDFIL"
+   },
+   {
+    "district": "CF48",
+    "postTown": "MERTHYR TYDFIL"
+   },
+   {
+    "district": "CF61",
+    "postTown": "LLANTWIT MAJOR"
+   },
+   {
+    "district": "CF62",
+    "postTown": "BARRY"
+   },
+   {
+    "district": "CF63",
+    "postTown": "BARRY"
+   },
+   {
+    "district": "CF64",
+    "postTown": "PENARTH"
+   },
+   {
+    "district": "CF71",
+    "postTown": "COWBRIDGE"
+   },
+   {
+    "district": "CF72",
+    "postTown": "PONTYCLUN"
+   },
+   {
+    "district": "CF81",
+    "postTown": "BARGOED"
+   },
+   {
+    "district": "CF82",
+    "postTown": "HENGOED"
+   },
+   {
+    "district": "CF83",
+    "postTown": "CAERPHILLY"
+   }
+  ],
+  "review": {
+   "checkedOn": "2026-12-28",
+   "places": 5
+  }
+ },
+ "sources": {
+  "companies": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_output.html",
+   "rows": 5692257,
+   "malformedRows": 2
+  },
+  "ownership": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_pscdata.html",
+   "records": 16289288
+  },
+  "capzy": {
+   "url": "https://capzy.com/partners/apply",
+   "readOn": "2026-12-28"
+  }
+ },
+ "model": {
+  "shortlist": 20,
+  "weights": {
+   "fitBook": 35,
+   "borrowing": 30,
+   "newBusinesses": 15,
+   "practice": 20
+  },
+  "fullMarksAt": {
+   "fitBook": 82,
+   "borrowing": 61,
+   "newBusinesses": 47.25
+  },
+  "fullMarksRank": 3,
+  "newBusinessMonths": 24,
+  "addressWeights": {
+   "high": 1,
+   "medium": 0.75,
+   "low": 0
+  },
+  "stability": {
+   "runs": 400,
+   "wobble": 0.5
+  }
+ },
+ "funnel": {
+  "areaCompanies": 83216,
+  "cityCompanies": 56073,
+  "accountancyEntries": 359,
+  "practices": 374,
+  "practicesWithBook": 181,
+  "companiesWithVerifiedOwner": 6749,
+  "companiesVerifiedByPractices": 2395
+ },
+ "practices": [
+  {
+   "slug": "hayvenhursts",
+   "key": "03262151",
+   "rank": 1,
+   "shortlisted": true,
+   "name": "HAYVENHURSTS LIMITED",
+   "tradingName": "Hayvenhursts",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "FAIRWAY HOUSE LINKS BUSINESS PARK",
+    "ST. MELLONS",
+    "CF3 0LT"
+   ],
+   "district": "CF3",
+   "score": 100,
+   "stability": 1,
+   "book": {
+    "active": 291,
+    "links": {
+     "verified": 145,
+     "named": 5,
+     "address": 141
+    },
+    "fit": 119,
+    "borrowing": 61,
+    "newBusinesses": 58,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 89,
+      "borrowing": 15
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 58,
+      "borrowing": 26
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 31,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 29,
+      "borrowing": 6
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 25,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 11,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "291 Cardiff companies are tied to it on the register: 119 in Capzy’s industries, 61 already borrowing."
+  },
+  {
+   "slug": "hodge-bakshi",
+   "key": "07199071",
+   "rank": 2,
+   "shortlisted": true,
+   "name": "HODGE BAKSHI LIMITED",
+   "tradingName": "Hodge Bakshi",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "CHURCHGATE HOUSE 3 CHURCH ROAD",
+    "WHITCHURCH",
+    "CF14 2DX"
+   ],
+   "district": "CF14",
+   "score": 98.6,
+   "stability": 1,
+   "book": {
+    "active": 241,
+    "links": {
+     "verified": 127,
+     "named": 1,
+     "address": 113
+    },
+    "fit": 82,
+    "borrowing": 62,
+    "newBusinesses": 33,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 86,
+      "borrowing": 37
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 47,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 25,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 22,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 19,
+      "borrowing": 6
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 16,
+      "borrowing": 9
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "241 Cardiff companies are tied to it on the register: 82 in Capzy’s industries, 62 already borrowing."
+  },
+  {
+   "slug": "staffer-mayled-co",
+   "key": "08674336",
+   "rank": 3,
+   "shortlisted": true,
+   "name": "STAFFER MAYLED & CO LIMITED",
+   "tradingName": "Staffer Mayled & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "UNIT 32 CARDIFF BUSINESS PARK",
+    "LAMBOURNE CRESCENT",
+    "CF14 5GG"
+   ],
+   "district": "CF14",
+   "score": 96.8,
+   "stability": 1,
+   "book": {
+    "active": 305,
+    "links": {
+     "verified": 242,
+     "named": 0,
+     "address": 63
+    },
+    "fit": 247,
+    "borrowing": 80,
+    "newBusinesses": 20,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 226,
+      "borrowing": 59
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 21,
+      "borrowing": 14
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "305 Cardiff companies are tied to it on the register: 247 in Capzy’s industries, 80 already borrowing."
+  },
+  {
+   "slug": "sak2020",
+   "key": "12535881",
+   "rank": 4,
+   "shortlisted": true,
+   "name": "SAK2020 LIMITED",
+   "tradingName": "SAK2020",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "BROADWAY HOUSE",
+    "BROADWAY",
+    "CF24 1PU"
+   ],
+   "district": "CF24",
+   "score": 93.7,
+   "stability": 1,
+   "book": {
+    "active": 153,
+    "links": {
+     "verified": 125,
+     "named": 0,
+     "address": 28
+    },
+    "fit": 77,
+    "borrowing": 30,
+    "newBusinesses": 39,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 32,
+      "borrowing": 18
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 25,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 21,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 20,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "153 Cardiff companies are tied to it on the register: 77 in Capzy’s industries, 30 already borrowing."
+  },
+  {
+   "slug": "jk-enterprises-uk",
+   "key": "07894103",
+   "rank": 5,
+   "shortlisted": true,
+   "name": "JK ENTERPRISES (UK) LTD",
+   "tradingName": "JK Enterprises (UK)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "THE EMBASSY",
+    "389 NEWPORT ROAD",
+    "CF24 1TP"
+   ],
+   "district": "CF24",
+   "score": 91.2,
+   "stability": 1,
+   "book": {
+    "active": 161,
+    "links": {
+     "verified": 66,
+     "named": 0,
+     "address": 95
+    },
+    "fit": 64,
+    "borrowing": 23,
+    "newBusinesses": 49,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 43,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 27,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 26,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 23,
+      "borrowing": 12
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "161 Cardiff companies are tied to it on the register: 64 in Capzy’s industries, 23 already borrowing."
+  },
+  {
+   "slug": "accounted-for",
+   "key": "05852513",
+   "rank": 6,
+   "shortlisted": true,
+   "name": "ACCOUNTED FOR LIMITED",
+   "tradingName": "Accounted for",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "RHYMNEY RIVER BRIDGE ROAD",
+    "CF23 9FP"
+   ],
+   "district": "CF23",
+   "score": 90.4,
+   "stability": 1,
+   "book": {
+    "active": 122,
+    "links": {
+     "verified": 97,
+     "named": 5,
+     "address": 20
+    },
+    "fit": 43,
+    "borrowing": 52,
+    "newBusinesses": 19,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 43,
+      "borrowing": 34
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 25,
+      "borrowing": 8
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 14,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "122 Cardiff companies are tied to it on the register: 43 in Capzy’s industries, 52 already borrowing."
+  },
+  {
+   "slug": "b-p-u",
+   "key": "03723948",
+   "rank": 7,
+   "shortlisted": true,
+   "name": "B P U LIMITED",
+   "tradingName": "B P U",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "RADNOR HOUSE GREENWOOD CLOSE",
+    "CARDIFF GATE BUSINESS PARK",
+    "CF23 8AA"
+   ],
+   "district": "CF23",
+   "score": 90.2,
+   "stability": 1,
+   "book": {
+    "active": 190,
+    "links": {
+     "verified": 98,
+     "named": 0,
+     "address": 92
+    },
+    "fit": 64,
+    "borrowing": 43,
+    "newBusinesses": 11,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 50,
+      "borrowing": 10
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 44,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 28,
+      "borrowing": 11
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 22,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 14,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 5
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "190 Cardiff companies are tied to it on the register: 64 in Capzy’s industries, 43 already borrowing."
+  },
+  {
+   "slug": "premier-company-services-uk",
+   "key": "06821842",
+   "rank": 8,
+   "shortlisted": true,
+   "name": "PREMIER COMPANY SERVICES UK LIMITED",
+   "tradingName": "Premier Company Services UK",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "39 CARDIFF ROAD",
+    "LLANDAFF",
+    "CF5 2DP"
+   ],
+   "district": "CF5",
+   "score": 84.4,
+   "stability": 1,
+   "book": {
+    "active": 117,
+    "links": {
+     "verified": 76,
+     "named": 0,
+     "address": 41
+    },
+    "fit": 62,
+    "borrowing": 18,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 28,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 13,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "117 Cardiff companies are tied to it on the register: 62 in Capzy’s industries, 18 already borrowing."
+  },
+  {
+   "slug": "dhb-accountants",
+   "key": "07560555",
+   "rank": 9,
+   "shortlisted": true,
+   "name": "DHB ACCOUNTANTS LIMITED",
+   "tradingName": "DHB Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "110 WHITCHURCH ROAD",
+    "CF14 3LY"
+   ],
+   "district": "CF14",
+   "score": 82.8,
+   "stability": 1,
+   "book": {
+    "active": 98,
+    "links": {
+     "verified": 79,
+     "named": 0,
+     "address": 19
+    },
+    "fit": 41,
+    "borrowing": 21,
+    "newBusinesses": 15,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 23,
+      "borrowing": 5
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 21,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 16,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 7
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "98 Cardiff companies are tied to it on the register: 41 in Capzy’s industries, 21 already borrowing."
+  },
+  {
+   "slug": "the-waterfront-accountancy-group",
+   "key": "05825178",
+   "rank": 10,
+   "shortlisted": true,
+   "name": "THE WATERFRONT ACCOUNTANCY GROUP LTD",
+   "tradingName": "The Waterfront Accountancy Group",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "7-8 RALEIGH WALK",
+    "BRIGANTINE PLACE",
+    "CF10 4LN"
+   ],
+   "district": "CF10",
+   "score": 82,
+   "stability": 1,
+   "book": {
+    "active": 136,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 136
+    },
+    "fit": 76,
+    "borrowing": 30,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 35,
+      "borrowing": 7
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 29,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 21,
+      "borrowing": 12
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "136 Cardiff companies are tied to it on the register: 76 in Capzy’s industries, 30 already borrowing."
+  },
+  {
+   "slug": "sivapalan-co",
+   "key": "08791809",
+   "rank": 11,
+   "shortlisted": true,
+   "name": "SIVAPALAN & CO LTD",
+   "tradingName": "Sivapalan & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "168 CITY ROAD",
+    "CF24 3JE"
+   ],
+   "district": "CF24",
+   "score": 81.5,
+   "stability": 1,
+   "book": {
+    "active": 87,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 87
+    },
+    "fit": 33,
+    "borrowing": 17,
+    "newBusinesses": 25,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 18,
+      "borrowing": 9
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 5,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "87 Cardiff companies are tied to it on the register: 33 in Capzy’s industries, 17 already borrowing."
+  },
+  {
+   "slug": "agnitio-accountants",
+   "key": "08580433",
+   "rank": 12,
+   "shortlisted": true,
+   "name": "AGNITIO ACCOUNTANTS LTD",
+   "tradingName": "Agnitio Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "SUITE G05 (GROUND FLOOR) (C/O AGNITIO) REGUS",
+    "MALTHOUSE AVENUE",
+    "CF23 8RU"
+   ],
+   "district": "CF23",
+   "score": 78.3,
+   "stability": 1,
+   "book": {
+    "active": 65,
+    "links": {
+     "verified": 39,
+     "named": 0,
+     "address": 26
+    },
+    "fit": 29,
+    "borrowing": 21,
+    "newBusinesses": 9,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 20,
+      "borrowing": 16
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "65 Cardiff companies are tied to it on the register: 29 in Capzy’s industries, 21 already borrowing."
+  },
+  {
+   "slug": "cooper-healey-coates",
+   "key": "09363461",
+   "rank": 13,
+   "shortlisted": true,
+   "name": "COOPER HEALEY COATES LIMITED",
+   "tradingName": "Cooper Healey Coates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "374 COWBRIDGE ROAD EAST",
+    "CF5 1JJ"
+   ],
+   "district": "CF5",
+   "score": 78.1,
+   "stability": 1,
+   "book": {
+    "active": 69,
+    "links": {
+     "verified": 43,
+     "named": 2,
+     "address": 24
+    },
+    "fit": 33,
+    "borrowing": 13,
+    "newBusinesses": 16,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "69 Cardiff companies are tied to it on the register: 33 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "llewellyns",
+   "key": "07006091",
+   "rank": 14,
+   "shortlisted": true,
+   "name": "LLEWELLYNS LIMITED",
+   "tradingName": "Llewellyns",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "1ST FLOOR, BROOK HOUSE",
+    "BROOK ROAD",
+    "CF14 1DU"
+   ],
+   "district": "CF14",
+   "score": 77,
+   "stability": 1,
+   "book": {
+    "active": 76,
+    "links": {
+     "verified": 76,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 34,
+    "borrowing": 13,
+    "newBusinesses": 11,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 16,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 8,
+      "borrowing": 4
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "76 Cardiff companies are tied to it on the register: 34 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "chp-accountants",
+   "key": "12712445",
+   "rank": 15,
+   "shortlisted": true,
+   "name": "CHP ACCOUNTANTS LIMITED",
+   "tradingName": "CHP Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "CLIFTON HOUSE",
+    "FOUR ELMS ROAD",
+    "CF24 1LE"
+   ],
+   "district": "CF24",
+   "score": 74.9,
+   "stability": 1,
+   "book": {
+    "active": 74,
+    "links": {
+     "verified": 5,
+     "named": 3,
+     "address": 66
+    },
+    "fit": 36,
+    "borrowing": 10,
+    "newBusinesses": 9,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 18,
+      "borrowing": 9
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "74 Cardiff companies are tied to it on the register: 36 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "sdp-accountants",
+   "key": "16016732",
+   "rank": 16,
+   "shortlisted": true,
+   "name": "SDP ACCOUNTANTS LTD",
+   "tradingName": "SDP Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "111B COWBRIDGE ROAD WEST",
+    "CF5 5TA"
+   ],
+   "district": "CF5",
+   "score": 73.6,
+   "stability": 0.978,
+   "book": {
+    "active": 89,
+    "links": {
+     "verified": 80,
+     "named": 0,
+     "address": 9
+    },
+    "fit": 54,
+    "borrowing": 5,
+    "newBusinesses": 48,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 20,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 13,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "89 Cardiff companies are tied to it on the register: 54 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "m-raza-co",
+   "key": "04719050",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "M RAZA & CO LTD.",
+   "tradingName": "M Raza & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "2 MUNDY PLACE",
+    "CF24 4BZ"
+   ],
+   "district": "CF24",
+   "score": 73.4,
+   "stability": 1,
+   "book": {
+    "active": 45,
+    "links": {
+     "verified": 44,
+     "named": 0,
+     "address": 1
+    },
+    "fit": 27,
+    "borrowing": 10,
+    "newBusinesses": 11,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "45 Cardiff companies are tied to it on the register: 27 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "vpa-accounts-tax",
+   "key": "15498192",
+   "rank": 18,
+   "shortlisted": true,
+   "name": "VPA ACCOUNTS & TAX LIMITED",
+   "tradingName": "VPA Accounts & Tax",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "476A COWBRIDGE ROAD EAST",
+    "CF5 1BL"
+   ],
+   "district": "CF5",
+   "score": 71.4,
+   "stability": 0.99,
+   "book": {
+    "active": 63,
+    "links": {
+     "verified": 12,
+     "named": 0,
+     "address": 51
+    },
+    "fit": 35,
+    "borrowing": 11,
+    "newBusinesses": 16,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 18,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "63 Cardiff companies are tied to it on the register: 35 in Capzy’s industries, 11 already borrowing."
+  },
+  {
+   "slug": "a-i-associates",
+   "key": "12341826",
+   "rank": 19,
+   "shortlisted": true,
+   "name": "A & I ASSOCIATES LTD",
+   "tradingName": "A & I Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "158 WHITCHURCH ROAD",
+    "CF14 3NA"
+   ],
+   "district": "CF14",
+   "score": 68,
+   "stability": 0.76,
+   "book": {
+    "active": 40,
+    "links": {
+     "verified": 35,
+     "named": 1,
+     "address": 4
+    },
+    "fit": 29,
+    "borrowing": 2,
+    "newBusinesses": 35,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "40 Cardiff companies are tied to it on the register: 29 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "parker-co-accountants",
+   "key": "09428236",
+   "rank": 20,
+   "shortlisted": true,
+   "name": "PARKER & CO ACCOUNTANTS LIMITED",
+   "tradingName": "Parker & Co Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "90 CRWYS ROAD",
+    "CATHAYS",
+    "CF24 4NP"
+   ],
+   "district": "CF24",
+   "score": 65.5,
+   "stability": 0.285,
+   "book": {
+    "active": 29,
+    "links": {
+     "verified": 25,
+     "named": 0,
+     "address": 4
+    },
+    "fit": 14,
+    "borrowing": 8,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "29 Cardiff companies are tied to it on the register: 14 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "goldstar-accountants",
+   "key": "04270811",
+   "rank": 21,
+   "shortlisted": false,
+   "name": "GOLDSTAR ACCOUNTANTS LIMITED",
+   "tradingName": "Goldstar Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "474 COWBRIDGE ROAD EAST",
+    "CF5 1BJ"
+   ],
+   "district": "CF5",
+   "score": 65.4,
+   "stability": 0.378,
+   "book": {
+    "active": 38,
+    "links": {
+     "verified": 6,
+     "named": 0,
+     "address": 32
+    },
+    "fit": 16,
+    "borrowing": 5,
+    "newBusinesses": 12,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "38 Cardiff companies are tied to it on the register: 16 in Capzy’s industries, 5 already borrowing."
+  },
+  {
+   "slug": "williams-ross",
+   "key": "04703823",
+   "rank": 22,
+   "shortlisted": false,
+   "name": "WILLIAMS ROSS LIMITED",
+   "tradingName": "Williams Ross",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "4 YNYS BRIDGE COURT",
+    "GWAELOD Y GARTH",
+    "CF15 9SS"
+   ],
+   "district": "CF15",
+   "score": 65.3,
+   "stability": 0.253,
+   "book": {
+    "active": 38,
+    "links": {
+     "verified": 12,
+     "named": 0,
+     "address": 26
+    },
+    "fit": 16,
+    "borrowing": 8,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 6
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "38 Cardiff companies are tied to it on the register: 16 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "roger-thomas",
+   "key": "09172997",
+   "rank": 23,
+   "shortlisted": false,
+   "name": "ROGER THOMAS LIMITED",
+   "tradingName": "Roger Thomas",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "10 HENLLYS ROAD",
+    "CYNCOED",
+    "CF23 6NL"
+   ],
+   "district": "CF23",
+   "score": 65,
+   "stability": 0.273,
+   "book": {
+    "active": 33,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 33
+    },
+    "fit": 17,
+    "borrowing": 9,
+    "newBusinesses": 3,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "33 Cardiff companies are tied to it on the register: 17 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "hsj-accountants",
+   "key": "09112090",
+   "rank": 24,
+   "shortlisted": false,
+   "name": "HSJ ACCOUNTANTS LTD",
+   "tradingName": "HSJ Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "GROUND FLOOR TRADE 11 WESTGATE HOUSE",
+    "WOMANBY STREET",
+    "CF10 1BR"
+   ],
+   "district": "CF10",
+   "score": 63.5,
+   "stability": 0.013,
+   "book": {
+    "active": 31,
+    "links": {
+     "verified": 22,
+     "named": 0,
+     "address": 9
+    },
+    "fit": 10,
+    "borrowing": 8,
+    "newBusinesses": 8,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "31 Cardiff companies are tied to it on the register: 10 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "mwr-accountants-bristol",
+   "key": "11065217",
+   "rank": 25,
+   "shortlisted": false,
+   "name": "MWR ACCOUNTANTS BRISTOL LIMITED",
+   "tradingName": "MWR Accountants Bristol",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "292 NORTH ROAD",
+    "CF14 3BN"
+   ],
+   "district": "CF14",
+   "score": 63.3,
+   "stability": 0,
+   "book": {
+    "active": 57,
+    "links": {
+     "verified": 0,
+     "named": 12,
+     "address": 45
+    },
+    "fit": 21,
+    "borrowing": 6,
+    "newBusinesses": 7,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "57 Cardiff companies are tied to it on the register: 21 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "grd-accounting-business-services",
+   "key": "14868137",
+   "rank": 26,
+   "shortlisted": false,
+   "name": "GRD ACCOUNTING & BUSINESS SERVICES LTD",
+   "tradingName": "GRD Accounting & Business Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "83 SPENCER DAVID WAY",
+    "ST. MELLONS",
+    "CF3 0QB"
+   ],
+   "district": "CF3",
+   "score": 61.9,
+   "stability": 0.063,
+   "book": {
+    "active": 45,
+    "links": {
+     "verified": 45,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 27,
+    "borrowing": 3,
+    "newBusinesses": 18,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "45 Cardiff companies are tied to it on the register: 27 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "supreme-consultants",
+   "key": "14000780",
+   "rank": 27,
+   "shortlisted": false,
+   "name": "SUPREME CONSULTANTS LTD",
+   "tradingName": "Supreme Consultants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "T206 TITAN HOUSE CARDIFF BAY BUSINESS CENTRE",
+    "TITAN ROAD",
+    "CF24 5BS"
+   ],
+   "district": "CF24",
+   "score": 61.7,
+   "stability": 0.007,
+   "book": {
+    "active": 46,
+    "links": {
+     "verified": 46,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 24,
+    "borrowing": 3,
+    "newBusinesses": 22,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "46 Cardiff companies are tied to it on the register: 24 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "llama-accounting",
+   "key": "10543756",
+   "rank": 28,
+   "shortlisted": false,
+   "name": "LLAMA ACCOUNTING LTD",
+   "tradingName": "Llama Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "MOY ROAD INDUSTRIAL ESTATE",
+    "CF15 7QR"
+   ],
+   "district": "CF15",
+   "score": 61.5,
+   "stability": 0,
+   "book": {
+    "active": 33,
+    "links": {
+     "verified": 19,
+     "named": 14,
+     "address": 0
+    },
+    "fit": 21,
+    "borrowing": 3,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "33 Cardiff companies are tied to it on the register: 21 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "williams-lester-accounting-group",
+   "key": "05796983",
+   "rank": 29,
+   "shortlisted": false,
+   "name": "WILLIAMS LESTER ACCOUNTING GROUP LIMITED",
+   "tradingName": "Williams Lester Accounting Group",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "12 CWRT Y PARC, EARLSWOOD ROAD",
+    "LLANISHEN",
+    "CF14 5GH"
+   ],
+   "district": "CF14",
+   "score": 61.5,
+   "stability": 0,
+   "book": {
+    "active": 39,
+    "links": {
+     "verified": 22,
+     "named": 4,
+     "address": 13
+    },
+    "fit": 21,
+    "borrowing": 3,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "39 Cardiff companies are tied to it on the register: 21 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "moulani-accountancy",
+   "key": "06701224",
+   "rank": 30,
+   "shortlisted": false,
+   "name": "MOULANI ACCOUNTANCY LIMITED",
+   "tradingName": "Moulani Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "26 HEOL ST. DENYS",
+    "LISVANE",
+    "CF14 0RU"
+   ],
+   "district": "CF14",
+   "score": 60.3,
+   "stability": 0,
+   "book": {
+    "active": 31,
+    "links": {
+     "verified": 31,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 18,
+    "borrowing": 3,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "31 Cardiff companies are tied to it on the register: 18 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "capital-management-1992",
+   "key": "08996204",
+   "rank": 31,
+   "shortlisted": false,
+   "name": "CAPITAL MANAGEMENT 1992 LTD",
+   "tradingName": "Capital Management 1992",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [],
+   "district": null,
+   "score": 59.3,
+   "stability": 0,
+   "book": {
+    "active": 25,
+    "links": {
+     "verified": 25,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 13,
+    "borrowing": 6,
+    "newBusinesses": 2,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 8,
+      "borrowing": 4
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "25 Cardiff companies are tied to it on the register: 13 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "no-nonsense-accountancy",
+   "key": "07163397",
+   "rank": 32,
+   "shortlisted": false,
+   "name": "NO NONSENSE ACCOUNTANCY LTD",
+   "tradingName": "No Nonsense Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "8 RALEIGH WALK",
+    "BRIGANTINE PLACE",
+    "CF10 4LN"
+   ],
+   "district": "CF10",
+   "score": 59.1,
+   "stability": 0,
+   "book": {
+    "active": 36,
+    "links": {
+     "verified": 11,
+     "named": 0,
+     "address": 25
+    },
+    "fit": 23,
+    "borrowing": 1,
+    "newBusinesses": 9,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "36 Cardiff companies are tied to it on the register: 23 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "clearsight-accounting",
+   "key": "15445817",
+   "rank": 33,
+   "shortlisted": false,
+   "name": "CLEARSIGHT ACCOUNTING LIMITED",
+   "tradingName": "Clearsight Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "CLEARSIGHT ACCOUNTING LIMITED, DUNLEAVY HOUSE",
+    "DUNLEAVY DRIVE",
+    "CF11 0SN"
+   ],
+   "district": "CF11",
+   "score": 59,
+   "stability": 0.003,
+   "book": {
+    "active": 64,
+    "links": {
+     "verified": 53,
+     "named": 0,
+     "address": 11
+    },
+    "fit": 32,
+    "borrowing": 1,
+    "newBusinesses": 23,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "64 Cardiff companies are tied to it on the register: 32 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "pro-tax-and-accounting",
+   "key": "04636936",
+   "rank": 34,
+   "shortlisted": false,
+   "name": "PRO TAX AND ACCOUNTING LTD",
+   "tradingName": "Pro Tax and Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "MILLGROVE HOUSE T107",
+    "PARC TY GLAS LLANISHEN",
+    "CF14 5DU"
+   ],
+   "district": "CF14",
+   "score": 58.9,
+   "stability": 0,
+   "book": {
+    "active": 38,
+    "links": {
+     "verified": 38,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 16,
+    "borrowing": 1,
+    "newBusinesses": 18,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "38 Cardiff companies are tied to it on the register: 16 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "hls-accounting",
+   "key": "13762504",
+   "rank": 35,
+   "shortlisted": false,
+   "name": "HLS ACCOUNTING LIMITED",
+   "tradingName": "HLS Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "59 LLWYN Y PIA ROAD",
+    "CF14 0SX"
+   ],
+   "district": "CF14",
+   "score": 56.4,
+   "stability": 0,
+   "book": {
+    "active": 25,
+    "links": {
+     "verified": 25,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 14,
+    "borrowing": 2,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "25 Cardiff companies are tied to it on the register: 14 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "bk-plus",
+   "key": "09701168",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "BK PLUS LIMITED",
+   "tradingName": "BK Plus",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "RHYMNEY RIVER BRIDGE ROAD",
+    "CF23 9FP"
+   ],
+   "district": "CF23",
+   "score": 56.2,
+   "stability": 0,
+   "book": {
+    "active": 18,
+    "links": {
+     "verified": 0,
+     "named": 18,
+     "address": 0
+    },
+    "fit": 9,
+    "borrowing": 4,
+    "newBusinesses": 4,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "18 Cardiff companies are tied to it on the register: 9 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "jata-accountants",
+   "key": "14325028",
+   "rank": 37,
+   "shortlisted": false,
+   "name": "JATA ACCOUNTANTS LIMITED",
+   "tradingName": "Jata Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "FORGESIDE HOUSE CARDIFF BAY BUSINESS CENTRE",
+    "FORGESIDE CLOSE",
+    "CF24 5FA"
+   ],
+   "district": "CF24",
+   "score": 55,
+   "stability": 0,
+   "book": {
+    "active": 31,
+    "links": {
+     "verified": 26,
+     "named": 0,
+     "address": 5
+    },
+    "fit": 11,
+    "borrowing": 7,
+    "newBusinesses": 4,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "31 Cardiff companies are tied to it on the register: 11 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "gs-verde-tax-accountants",
+   "key": "07107090",
+   "rank": 38,
+   "shortlisted": false,
+   "name": "GS VERDE TAX & ACCOUNTANTS LIMITED",
+   "tradingName": "GS Verde Tax & Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "EAST TYNDALL STREET",
+    "CF24 5EA"
+   ],
+   "district": "CF24",
+   "score": 53.5,
+   "stability": 0,
+   "book": {
+    "active": 18,
+    "links": {
+     "verified": 6,
+     "named": 12,
+     "address": 0
+    },
+    "fit": 6,
+    "borrowing": 3,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "invoice-finance",
+    "label": "Invoice finance"
+   },
+   "headline": "18 Cardiff companies are tied to it on the register: 6 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "darwin-accounting-financial-services",
+   "key": "15912249",
+   "rank": 39,
+   "shortlisted": false,
+   "name": "DARWIN ACCOUNTING & FINANCIAL SERVICES LTD",
+   "tradingName": "Darwin Accounting & Financial Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "14-18 CITY ROAD",
+    "CF24 3DL"
+   ],
+   "district": "CF24",
+   "score": 52.9,
+   "stability": 0,
+   "book": {
+    "active": 21,
+    "links": {
+     "verified": 21,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 12,
+    "borrowing": 4,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "21 Cardiff companies are tied to it on the register: 12 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "johns-jones-lo",
+   "key": "04102349",
+   "rank": 40,
+   "shortlisted": false,
+   "name": "JOHNS JONES & LO LIMITED",
+   "tradingName": "Johns Jones & LO",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "16 LAMBOURNE CRESCENT, CARDIFF BUSINESS PARK",
+    "LLANISHEN",
+    "CF14 5GF"
+   ],
+   "district": "CF14",
+   "score": 52.6,
+   "stability": 0,
+   "book": {
+    "active": 25,
+    "links": {
+     "verified": 19,
+     "named": 0,
+     "address": 6
+    },
+    "fit": 9,
+    "borrowing": 4,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "25 Cardiff companies are tied to it on the register: 9 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "stas",
+   "key": "05799699",
+   "rank": 41,
+   "shortlisted": false,
+   "name": "STAS LTD",
+   "tradingName": "Stas",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "253 COWBRIDGE ROAD WEST",
+    "CF5 5TD"
+   ],
+   "district": "CF5",
+   "score": 52.4,
+   "stability": 0,
+   "book": {
+    "active": 16,
+    "links": {
+     "verified": 14,
+     "named": 2,
+     "address": 0
+    },
+    "fit": 7,
+    "borrowing": 4,
+    "newBusinesses": 2,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "16 Cardiff companies are tied to it on the register: 7 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "gs-griffiths-accountants",
+   "key": "11988332",
+   "rank": 42,
+   "shortlisted": false,
+   "name": "GS GRIFFITHS ACCOUNTANTS LTD",
+   "tradingName": "GS Griffiths Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "6 OCEAN WAY",
+    "CF24 5HG"
+   ],
+   "district": "CF24",
+   "score": 51.3,
+   "stability": 0,
+   "book": {
+    "active": 16,
+    "links": {
+     "verified": 0,
+     "named": 11,
+     "address": 5
+    },
+    "fit": 5,
+    "borrowing": 4,
+    "newBusinesses": 3,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "16 Cardiff companies are tied to it on the register: 5 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "marsh-vision",
+   "key": "07897865",
+   "rank": 43,
+   "shortlisted": false,
+   "name": "MARSH VISION LIMITED",
+   "tradingName": "Marsh Vision",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "5TH FLOOR HODGE HOUSE",
+    "114-116 ST MARY STREET",
+    "CF10 1DY"
+   ],
+   "district": "CF10",
+   "score": 50.4,
+   "stability": 0,
+   "book": {
+    "active": 30,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 30
+    },
+    "fit": 9,
+    "borrowing": 8,
+    "newBusinesses": 0,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "30 Cardiff companies are tied to it on the register: 9 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "robert-gooch-co-accountants",
+   "key": "06538643",
+   "rank": 44,
+   "shortlisted": false,
+   "name": "ROBERT GOOCH & CO ACCOUNTANTS LTD",
+   "tradingName": "Robert Gooch & Co Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "2A STATION ROAD",
+    "RADYR",
+    "CF15 8AA"
+   ],
+   "district": "CF15",
+   "score": 50.2,
+   "stability": 0,
+   "book": {
+    "active": 12,
+    "links": {
+     "verified": 12,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 5,
+    "borrowing": 2,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "12 Cardiff companies are tied to it on the register: 5 in Capzy’s industries, 2 already borrowing."
+  },
+  {
+   "slug": "a-p-baker-co",
+   "key": "09315506",
+   "rank": 45,
+   "shortlisted": false,
+   "name": "A.P. BAKER & CO. LIMITED",
+   "tradingName": "A.P. Baker & Co.",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "493A CAERPHILLY ROAD",
+    "CF14 4SN"
+   ],
+   "district": "CF14",
+   "score": 50.1,
+   "stability": 0,
+   "book": {
+    "active": 17,
+    "links": {
+     "verified": 15,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 5,
+    "borrowing": 4,
+    "newBusinesses": 2,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 8,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "17 Cardiff companies are tied to it on the register: 5 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "criseren-management",
+   "key": "08519680",
+   "rank": 46,
+   "shortlisted": false,
+   "name": "CRISEREN MANAGEMENT LIMITED",
+   "tradingName": "Criseren Management",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "15 ST. ANDREWS CRESCENT",
+    "CF10 3DB"
+   ],
+   "district": "CF10",
+   "score": 48.9,
+   "stability": 0,
+   "book": {
+    "active": 22,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 22
+    },
+    "fit": 6,
+    "borrowing": 4,
+    "newBusinesses": 4,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "22 Cardiff companies are tied to it on the register: 6 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "nes-accountancy",
+   "key": "08027557",
+   "rank": 47,
+   "shortlisted": false,
+   "name": "NES ACCOUNTANCY LIMITED",
+   "tradingName": "NES Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "UNIT 3, TY CEFN",
+    "14-16 RECTORY ROAD",
+    "CF5 1QL"
+   ],
+   "district": "CF5",
+   "score": 48.2,
+   "stability": 0,
+   "book": {
+    "active": 17,
+    "links": {
+     "verified": 15,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 7,
+    "borrowing": 3,
+    "newBusinesses": 1,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "17 Cardiff companies are tied to it on the register: 7 in Capzy’s industries, 3 already borrowing."
+  },
+  {
+   "slug": "advantage-accountancy-advisory",
+   "key": "10708266",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "ADVANTAGE ACCOUNTANCY & ADVISORY LTD",
+   "tradingName": "Advantage Accountancy & Advisory",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "ADVANTAGE ACCOUNTANCY & ADVISORY LTD SECOND FLOOR, AVALON HOUSE",
+    "5-7 CATHEDRAL ROAD",
+    "CF11 9HA"
+   ],
+   "district": "CF11",
+   "score": 47.8,
+   "stability": 0,
+   "book": {
+    "active": 16,
+    "links": {
+     "verified": 0,
+     "named": 1,
+     "address": 15
+    },
+    "fit": 5,
+    "borrowing": 6,
+    "newBusinesses": 1,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 3,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "16 Cardiff companies are tied to it on the register: 5 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "taxassist-accountants",
+   "key": "05361812",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "TAXASSIST ACCOUNTANTS LIMITED",
+   "tradingName": "Taxassist Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "196 CAERPHILLY ROAD",
+    "CF14 4NR"
+   ],
+   "district": "CF14",
+   "score": 47.8,
+   "stability": 0,
+   "book": {
+    "active": 20,
+    "links": {
+     "verified": 0,
+     "named": 11,
+     "address": 9
+    },
+    "fit": 8,
+    "borrowing": 1,
+    "newBusinesses": 3,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "20 Cardiff companies are tied to it on the register: 8 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "tambi-haj-issa",
+   "key": "tambi-haj-issa",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "TAMBI HAJ ISSA",
+   "tradingName": "Tambi HAJ Issa",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [],
+   "district": null,
+   "score": 47.5,
+   "stability": 0,
+   "book": {
+    "active": 16,
+    "links": {
+     "verified": 16,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 13,
+    "borrowing": 1,
+    "newBusinesses": 6,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "16 Cardiff companies are tied to it on the register: 13 in Capzy’s industries, 1 already borrowing."
+  }
+ ],
+ "setAside": [
+  {
+   "name": "XEINADIN GROUP LIMITED",
+   "network": "XEINADIN",
+   "activeBook": 372,
+   "address": [
+    "SUITE 2D BUILDING 1 EASTERN BUSINESS PARK",
+    "ST MELLONS",
+    "CF3 5EA"
+   ]
+  },
+  {
+   "name": "AZETS",
+   "network": "AZETS",
+   "activeBook": 21,
+   "address": [
+    "CF23 8AB"
+   ]
+  },
+  {
+   "name": "AZETS TY DERW",
+   "network": "AZETS",
+   "activeBook": 9,
+   "address": [
+    "CF23 8AB"
+   ]
+  }
+ ],
+ "unconfirmedHubs": [
+  {
+   "party": "ACUITY LAW",
+   "companies": 46,
+   "postcode": "CF10 5BT"
+  },
+  {
+   "party": "RESOURCE LIMITED THE MALTINGS",
+   "companies": 40,
+   "postcode": "CF24 5EA"
+  },
+  {
+   "party": "BERRY SMITH LLP HAYWOOD HOUSE",
+   "companies": 34,
+   "postcode": "CF10 3GA"
+  },
+  {
+   "party": "GELDARDS LLP 4 CAPITAL QUARTER",
+   "companies": 29,
+   "postcode": "CF10 4BZ"
+  },
+  {
+   "party": "DOYLE DAVIES",
+   "companies": 13,
+   "postcode": "CF15 9SS"
+  },
+  {
+   "party": "HEAD QUARTERS HAIR TRANSPLANTS",
+   "companies": 10,
+   "postcode": "CF10 2GE"
+  },
+  {
+   "party": "WHITEOAK MORRIS LTD",
+   "companies": 6,
+   "postcode": "CF11 9LJ"
+  },
+  {
+   "party": "CLIFTON HOUSE PARTNERSHIP",
+   "companies": 5,
+   "postcode": "CF24 1LE"
+  },
+  {
+   "party": "CONCIERGE OFFICE CENTURY WHARF",
+   "companies": 5,
+   "postcode": "CF10 5NG"
+  },
+  {
+   "party": "FOX GROUP (MOVING & STORAGE)",
+   "companies": 5,
+   "postcode": "CF14 5DJ"
+  }
+ ],
+ "unplacedProviders": [
+  {
+   "provider": "TIDE PLATFORM LTD",
+   "supervisoryBodies": [
+    "Financial Conduct Authority (FCA)"
+   ],
+   "companiesInCity": 767,
+   "companiesNationally": 98138,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ICON OFFICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 496,
+   "companiesNationally": 13592,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SMARTLEDGER SOLUTIONS LTD",
+   "supervisoryBodies": [
+    "Institute of Certified Bookkeepers (ICB)"
+   ],
+   "companiesInCity": 137,
+   "companiesNationally": 4918,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "FCLS GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 134,
+   "companiesNationally": 10633,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "MADE SIMPLE GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 104,
+   "companiesNationally": 19835,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "1ST FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 75,
+   "companiesNationally": 25024,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "YOUR COMPANY FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 65,
+   "companiesNationally": 10567,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CFS INTERNATIONAL FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 64,
+   "companiesNationally": 4074,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ANNA ADMIN LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 62,
+   "companiesNationally": 5990,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "STARTITUP",
+   "supervisoryBodies": [
+    "Institute of Certified Bookkeepers (ICB)"
+   ],
+   "companiesInCity": 56,
+   "companiesNationally": 2792,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HELPAYMENTS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 50,
+   "companiesNationally": 1451,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MINT FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 48,
+   "companiesNationally": 5188,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SAZ FINANCIAL SOLUTIONS",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 48,
+   "companiesNationally": 1145,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ABSOLUTELY NO NONSENSE ADMIN LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 47,
+   "companiesNationally": 6303,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "JARA FINANCE LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 34,
+   "companiesNationally": 165,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "JRS BUSINESS SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 32,
+   "companiesNationally": 176,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "EVERY LITTLE HELPS",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 30,
+   "companiesNationally": 89,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "AACSL ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 27,
+   "companiesNationally": 7679,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CADRE ADVISORY LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 25,
+   "companiesNationally": 51,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "TAXREADS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 25,
+   "companiesNationally": 1968,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "RAPID FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 23,
+   "companiesNationally": 7157,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "TAX HOUSE (NEWPORT) LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 23,
+   "companiesNationally": 142,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "LLOYDS ACCOUNTING LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 22,
+   "companiesNationally": 361,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PEACHEYS CA LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 22,
+   "companiesNationally": 310,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ASCEND ACCOUNTS LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 21,
+   "companiesNationally": 630,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HOPETEX LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 21,
+   "companiesNationally": 2396,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ONLINE FILINGS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 21,
+   "companiesNationally": 4184,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "DW ACCOUNTANCY SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 72,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MACEY OWEN LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 110,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "R J FINANCIAL ACCOUNTING SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 297,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "GNANESHWARI KUMAR",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 23,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "Z.D.P. LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 128,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "EDMONDS AND CO",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 18,
+   "companiesNationally": 49,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "FS SOLUTIONS ACCOUNTING LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 18,
+   "companiesNationally": 787,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SSSVAT LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 16,
+   "companiesNationally": 1689,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CLARKE ACCOUNTANCY SERVICES",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 39,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "DE TEMPETE LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 478,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "NUMBER CARE ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 111,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "DANIEL PERRIN & CO LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 152,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "JSO ACCOUNTANCY LTD",
+   "supervisoryBodies": [
+    "Institute of Financial Accountants (IFA)"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 107,
+   "reason": "mostly-elsewhere"
+  }
+ ],
+ "audit": {
+  "passed": true,
+  "checks": [
+   {
+    "name": "Companies exist",
+    "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
+    "checked": 3325,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Companies are in the city",
+    "detail": "Every company shown is registered in one of the city’s postcode districts.",
+    "checked": 3325,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Verified links are on the PSC register",
+    "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
+    "checked": 3325,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named links are in the address",
+    "detail": "Every “care of” company carries the practice’s name in its own registered address.",
+    "checked": 3325,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Sectors follow SIC codes",
+    "detail": "Every company’s sector is the one its first SIC code maps to.",
+    "checked": 3325,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Charges match the register",
+    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
+    "checked": 3325,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Counts recompute",
+    "detail": "Each practice’s headline counts equal a fresh count over its listed companies.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Practice records exist",
+    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "No record overlooked",
+    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named people are current owners",
+    "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
+    "checked": 70,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Scores add up",
+    "detail": "Each score is the sum of its components, and no component exceeds its maximum.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Ranking is consistent",
+    "detail": "Ranks run 1, 2, 3 … in score order, and exactly the top of the list is marked as the shortlist.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Briefs say only what the record says",
+    "detail": "Every figure in every drafted line is a figure from that practice’s record.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+.next
+.cache
+data/published
+package-lock.json
+AGENTS.md

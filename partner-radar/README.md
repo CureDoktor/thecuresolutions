@@ -1,0 +1,283 @@
+# Partner Radar
+
+Finds the accountancy practices in a UK city that a business-finance broker should talk
+to first, and gives the partnerships team what they need to open each conversation.
+Built for [Capzy](https://capzy.com/partners/apply). Liverpool is the city it was built
+and checked for; eleven more are published alongside it and can be picked in the app.
+The app says, city by city, how far each list has been compared with the live register.
+
+## The idea
+
+An accountant's client list is private. Two things about it are not:
+
+1. **Who verified the owner's identity.** When a company owner verifies their identity
+   through a firm, Companies House publishes the firm's name and the body that supervises
+   it on the owner's public record. In Liverpool that firm is an accountancy practice for
+   8,567 of the 12,214 companies verified this way. This is a link the register states
+   outright, and it reaches clients wherever they are registered.
+2. **Whose office a company is registered at.** Hundreds of companies give their
+   accountant's office as their registered address, some of them writing "c/o" and the
+   practice's name.
+
+Join those to what the register says about each company (its industry, whether it has a
+charge outstanding, when it was incorporated) and the question "which accountant?" becomes
+"which accountant's clients trade in the industries Capzy funds, and already borrow?"
+
+## What the team gets
+
+- **A choice of cities.** The front page lists every city that has been run; pick one,
+  or switch from the menu in the top bar.
+- **The 20**, ranked, with a bench of 30 behind them and a marker on the close calls.
+- **A dossier for each practice**: why it is on the list, who the register names as its
+  owner, which product to lead with, an opening line for the phone, an email draft,
+  questions to ask, and answers to the objections an accountant will raise.
+- **The book**, drawn one mark per company. Every mark is a real company and opens its
+  Companies House record.
+- **The method**, with its limits and the audit results, on a page of its own.
+- **A CSV** of the shortlist for a CRM.
+- **Team tracking**: signed-in teammates record a stage for each practice, who has taken
+  it, and notes after a call. Changes appear for everyone as they happen.
+
+## The three rules
+
+**Don't contact anyone.** The pipeline reads two bulk files that Companies House publishes
+for download, and nothing else. It scrapes no websites and queries no directories. The app
+has no send button: messages are drafts to copy, and team tracking only records what
+people on the team did themselves.
+
+**Make sure everything in there is true.**
+
+- Every fact is a register row, and every practice and company links to its live record.
+- What the register states (verification, "c/o") is kept apart from what is read into it
+  (a shared address). Each shared address carries a confidence level and the reasons.
+- Drafted messages are assembled from the facts, not generated, and say about Capzy only
+  what Capzy's own partner page says ([`src/config/capzy.ts`](src/config/capzy.ts)).
+- Before a run is published, an independent audit re-derives it from the raw rows: about
+  80,000 checks for Liverpool. If one fails, nothing is published. The first Manchester
+  run was stopped by one check in 15,388 (a company that wrote "Williamson and Croft" for
+  Williamson Croft); the audit was reading the name too literally, and was corrected.
+- Running ten more cities found a gap the audit could not see: it checked every stated
+  fact, but not the statement that a practice has no company record. Seventeen practices,
+  none of them in Liverpool's 20, were described as partnerships with no record when the
+  register held one (a limited liability partnership files no SIC code, so the link was
+  missed). A practice is now tied to the entry holding its exact registered name, the
+  wording says only what the run saw, and a thirteenth check guards it.
+- The 20 Liverpool practices were also compared with the live Companies House site on
+  28 December 2026: every name, status, postcode and named owner matched. The first five
+  of each other city were compared the same way. That comparison cannot tell whose
+  clients the companies at a shared address are, and each city's page says how far its
+  list has been checked.
+
+**Build it so we could run it for another city.** A city is a four-line file. The
+districts that make it up are worked out from the register, and the scoring scale
+calibrates itself to the city.
+
+```jsonc
+// cities/leeds.json
+{ "slug": "leeds", "name": "Leeds", "postTown": "LEEDS", "postcodeAreas": ["LS"] }
+```
+
+```bash
+npm run radar -- --city leeds
+```
+
+The cities in `cities/` are the ones the app offers. Add a file and run the pipeline to
+offer another; delete a file and its folder in `data/published` to drop one.
+
+| City | File | Postcode area |
+| --- | --- | --- |
+| Belfast | `cities/belfast.json` | BT |
+| Birmingham | `cities/birmingham.json` | B |
+| Bristol | `cities/bristol.json` | BS |
+| Cardiff | `cities/cardiff.json` | CF |
+| Edinburgh | `cities/edinburgh.json` | EH |
+| Glasgow | `cities/glasgow.json` | G |
+| Leeds | `cities/leeds.json` | LS |
+| Liverpool | `cities/liverpool.json` | L |
+| Manchester | `cities/manchester.json` | M |
+| Newcastle upon Tyne | `cities/newcastle.json` | NE |
+| Nottingham | `cities/nottingham.json` | NG |
+| Sheffield | `cities/sheffield.json` | S |
+
+A new city starts unreviewed. When somebody has compared its list with the live register,
+they record it in the city file, and the app shows it. The record names the register
+snapshot it was made against, so it lapses by itself when the city is run on newer data.
+
+```jsonc
+"review": { "snapshot": "2026-12-28", "checkedOn": "2026-12-28", "places": 5 }
+```
+
+## Run it
+
+Node 22 or later.
+
+```bash
+npm install
+npm run dev
+```
+
+The app opens on the published Liverpool run in `data/published`, with no database and
+no keys. Team tracking switches on when the two Supabase variables are set (below).
+
+To rebuild the data from the register, for one city or for all of them:
+
+```bash
+npm run radar -- --city liverpool
+```
+
+```bash
+npm run radar -- --all
+```
+
+The first run downloads about 3 GB into `.cache` (the company snapshot and the 33 parts
+of the ownership snapshot) and takes a few minutes. The register is cut into one cached
+file per postcode area, so later runs take seconds, and adding a city in an area not yet
+scanned costs one more pass. Cities are ranked one at a time, so a run over a dozen
+holds only one city's companies in memory.
+
+```bash
+npm test          # 53 tests over the model, the brief, the audit and the team store
+npm run typecheck
+npm run lint
+npm run format
+```
+
+## How it decides
+
+The method page in the app explains this in full for the team. In short:
+
+| Step | What happens | Where |
+| --- | --- | --- |
+| City | A postcode district is in the city when most companies there give the city as their post town | `src/domain/city.ts` |
+| Practices | Companies with an accountancy SIC code, identity-verification providers that an accountancy body supervises, and names written after "c/o" | `src/domain/practices.ts` |
+| Book | Companies tied to a practice by verification, by "c/o", or by a shared address at a stated confidence | `src/domain/attribution.ts`, `src/domain/footprint.ts` |
+| Score | Out of 100: companies in Capzy's nine industries (35), companies with a charge outstanding (30), new businesses (15), the practice's own standing (20) | `src/domain/scoring.ts` |
+| Stress test | Each weight is redrawn within ±50%, 400 times; every practice shows how often it stays in the top 20 | `src/domain/scoring.ts` |
+| Brief | The conversation kit, assembled from the facts | `src/domain/brief.ts` |
+| Audit | Re-derives the published run from raw rows | `src/domain/audit.ts` |
+
+Every judgement call (weights, thresholds, the list of national firms set aside) is in one
+file, [`src/config/model.ts`](src/config/model.ts), written to be read and changed.
+
+## How it is built
+
+```
+cities/              one small JSON file per city
+src/config/          the judgement calls, and what Capzy offers
+src/domain/          the model: pure functions over register rows, no I/O
+src/pipeline/        reads the bulk files, runs the model, audits, publishes
+src/server/          where the app reads published runs from
+src/team/            team tracking: a store written against a storage port, and its Supabase adapter
+src/app/             the Next.js app (App Router, server components)
+src/components/      interface pieces
+data/published/      the published runs: a plain JSON summary per city, gzipped dossiers
+supabase/migrations/ the team tables and their access rules
+tests/               the model, the brief, the audit and the team store
+```
+
+The domain layer knows nothing about files, networks or React, which is what makes it
+testable and what lets the audit re-derive a run independently. The pipeline and the app
+meet at one contract, [`src/domain/published.ts`](src/domain/published.ts), which the
+pipeline writes and the app validates on the way in.
+
+**Two kinds of data, kept apart.** What the register says lives in the repository as
+audited JSON: every version of the list is a commit, and the pages are prerendered from
+it. What the team writes lives in Supabase, because several people write it at once. The
+list never depends on the database, and the database never holds a fact about a practice.
+
+**Stack:** Next.js 16 (cache components), React 19, TypeScript in strict mode, Supabase
+(Auth, Postgres with row-level security, Realtime), Zod, Vitest. No UI framework and no
+CSS framework: CSS Modules over a small set of tokens.
+
+## Team tracking on Supabase
+
+Supabase holds three small tables: who is on the team, where each practice has got to,
+and notes. The browser talks to it with the publishable key and the signed-in person's own
+session; what they may read and write is decided in the database, by the row-level
+security policies in [`supabase/migrations`](supabase/migrations).
+
+- Signing in is not enough. An account sees and writes nothing until it is added to
+  `radar_members`, and nobody can add themselves.
+- Members read everything, change any practice's stage and owner, and write notes under
+  their own name. They can delete only their own notes.
+- Who changed a row, and when, is stamped by the database.
+- Tracking is stored against a practice's company number, so it survives the next run of
+  the pipeline even if the practice changes rank.
+
+Set it up:
+
+1. Create a Supabase project and apply
+   `supabase/migrations/20261228000000_team_tracking.sql`.
+2. Put the project's URL and publishable key in `.env.local` (see `.env.example`):
+   `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. Both are safe in
+   the browser.
+3. Add a teammate. In the Supabase dashboard: Authentication, Users, Add user (email and
+   password, auto-confirm). Then, in the SQL editor:
+
+   ```sql
+   insert into public.radar_members (user_id, display_name)
+   select id, 'Ana Kovač' from auth.users where email = 'ana@capzy.com';
+   ```
+
+   To remove someone, delete their row; their notes stay, shown as from a former teammate.
+
+It is also worth turning off public sign-ups and turning on leaked-password protection in
+the project's Auth settings. Neither is needed for the rules above to hold.
+
+Without the two variables the app shows the list alone and has no sign-in.
+
+## Deploying
+
+The app is a second Vercel project on the same repository; the static site at the
+repository root stays the first.
+
+1. Get `partner-radar/` onto the branch Vercel deploys (normally `main`).
+2. In Vercel: Add New, Project, import the repository again, and set **Root Directory**
+   to `partner-radar`. The framework is detected as Next.js; leave the build settings
+   alone.
+3. Add the two `NEXT_PUBLIC_SUPABASE_*` variables if you want team tracking, then
+   deploy. Without them the app deploys as the list alone.
+4. Add the team as described under [Team tracking](#team-tracking-on-supabase).
+
+There is nothing else to host. The pipeline does not run on the server: it runs on a
+machine, writes `data/published`, and the commit is the release. To refresh the data, run
+`npm run radar -- --all`, commit and push.
+
+The city pages and every shortlisted practice are prerendered; a practice on the bench is
+rendered the first time someone opens it, from the files in `data/published`.
+
+Do not add `partner-radar/` to the `.vercelignore` at the repository root. Vercel's CLI
+reads that file from the directory being deployed, not from a project's Root Directory
+(checked in `@vercel/client` 19.1.8), so the line would remove the app from its own
+build. The root `vercel.json` redirects `/partner-radar/*` instead, so the static site
+does not serve these files.
+
+## What it cannot see
+
+Stated plainly in the app as well:
+
+- A practice that verifies no identities and whose clients register at their own
+  addresses shows a smaller book than it has. The counts are a floor.
+- It cannot tell whose clients the companies at a shared address are. A small accountancy
+  company registered at a larger firm's office, or at a formation agent's, can be read as
+  the occupier. Such a book is marked "Address only" in the list, carries a warning in
+  its dossier, and is the first thing to check by hand in a new city.
+- A practice is tied to its own register entry by an accountancy SIC code or by its exact
+  registered name. A limited liability partnership files no SIC code, so one that
+  verifies no identities, and that nobody writes "c/o", is not found at all.
+- Two companies are treated as one firm when they share a brand and the register ties
+  them (same address, a shared owner, one owning the other). Sister companies with
+  nothing in common on the register are listed separately.
+- A verifier is usually the owner's accountant, but can be a formation agent or a
+  solicitor. Only verifiers that are accountancy practices are ranked.
+- The free bulk data names owners, not every director or partner.
+- Whether a practice already has a finance partner is not on the register.
+
+## Where it could go next
+
+- The Companies House API (free, needs a key) adds directors and the lender behind each
+  charge, which would sharpen "lead with" from an industry to a named product.
+- Monthly runs, kept side by side, would show which practices are growing.
+- Filters on the list by stage and by owner, once the team has a few weeks of tracking.
+- The same link works in reverse: a client company's record shows who its accountant
+  probably is, which is useful the moment a business applies for funding.

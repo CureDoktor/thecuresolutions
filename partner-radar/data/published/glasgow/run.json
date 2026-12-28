@@ -1,0 +1,6214 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-28T10:31:50.571Z",
+ "city": {
+  "slug": "glasgow",
+  "name": "Glasgow",
+  "postTown": "GLASGOW",
+  "districts": [
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "G5",
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G20",
+   "G21",
+   "G22",
+   "G23",
+   "G31",
+   "G32",
+   "G33",
+   "G34",
+   "G40",
+   "G41",
+   "G42",
+   "G43",
+   "G44",
+   "G45",
+   "G46",
+   "G51",
+   "G52",
+   "G53",
+   "G60",
+   "G61",
+   "G62",
+   "G63",
+   "G64",
+   "G65",
+   "G66",
+   "G67",
+   "G68",
+   "G69",
+   "G71",
+   "G72",
+   "G73",
+   "G74",
+   "G75",
+   "G76",
+   "G77",
+   "G78"
+  ],
+  "neighbours": [
+   {
+    "district": "G81",
+    "postTown": "CLYDEBANK"
+   },
+   {
+    "district": "G82",
+    "postTown": "DUMBARTON"
+   },
+   {
+    "district": "G83",
+    "postTown": "ALEXANDRIA"
+   },
+   {
+    "district": "G84",
+    "postTown": "HELENSBURGH"
+   }
+  ],
+  "review": {
+   "checkedOn": "2026-12-28",
+   "places": 5
+  }
+ },
+ "sources": {
+  "companies": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_output.html",
+   "rows": 5692257,
+   "malformedRows": 2
+  },
+  "ownership": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_pscdata.html",
+   "records": 16289288
+  },
+  "capzy": {
+   "url": "https://capzy.com/partners/apply",
+   "readOn": "2026-12-28"
+  }
+ },
+ "model": {
+  "shortlist": 20,
+  "weights": {
+   "fitBook": 35,
+   "borrowing": 30,
+   "newBusinesses": 15,
+   "practice": 20
+  },
+  "fullMarksAt": {
+   "fitBook": 305,
+   "borrowing": 136,
+   "newBusinesses": 162
+  },
+  "fullMarksRank": 3,
+  "newBusinessMonths": 24,
+  "addressWeights": {
+   "high": 1,
+   "medium": 0.75,
+   "low": 0
+  },
+  "stability": {
+   "runs": 400,
+   "wobble": 0.5
+  }
+ },
+ "funnel": {
+  "areaCompanies": 83433,
+  "cityCompanies": 79671,
+  "accountancyEntries": 727,
+  "practices": 721,
+  "practicesWithBook": 408,
+  "companiesWithVerifiedOwner": 16069,
+  "companiesVerifiedByPractices": 10807
+ },
+ "practices": [
+  {
+   "slug": "atkinson-donnelly",
+   "key": "SO301508",
+   "rank": 1,
+   "shortlisted": true,
+   "name": "ATKINSON DONNELLY LLP",
+   "tradingName": "Atkinson Donnelly",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "1 CAMBUSLANG COURT",
+    "CAMBUSLANG",
+    "G32 8FH"
+   ],
+   "district": "G32",
+   "score": 100,
+   "stability": 1,
+   "book": {
+    "active": 970,
+    "links": {
+     "verified": 414,
+     "named": 0,
+     "address": 556
+    },
+    "fit": 305,
+    "borrowing": 313,
+    "newBusinesses": 238,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 393,
+      "borrowing": 235
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 174,
+      "borrowing": 17
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 114,
+      "borrowing": 17
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 95,
+      "borrowing": 16
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 79,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 46,
+      "borrowing": 17
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 32,
+      "borrowing": 4
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "970 Glasgow companies are tied to it on the register: 305 in Capzy’s industries, 313 already borrowing."
+  },
+  {
+   "slug": "bk-plus",
+   "key": "09701168",
+   "rank": 2,
+   "shortlisted": true,
+   "name": "BK PLUS LIMITED",
+   "tradingName": "BK Plus",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "6TH FLOOR GORDON CHAMBERS",
+    "90 MITCHELL STREET",
+    "G1 3NQ"
+   ],
+   "district": "G1",
+   "score": 98.4,
+   "stability": 1,
+   "book": {
+    "active": 959,
+    "links": {
+     "verified": 60,
+     "named": 1,
+     "address": 898
+    },
+    "fit": 378,
+    "borrowing": 186,
+    "newBusinesses": 95,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 325,
+      "borrowing": 43
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 135,
+      "borrowing": 69
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 120,
+      "borrowing": 12
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 106,
+      "borrowing": 18
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 90,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 82,
+      "borrowing": 23
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 38,
+      "borrowing": 7
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 23,
+      "borrowing": 6
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 18,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "959 Glasgow companies are tied to it on the register: 378 in Capzy’s industries, 186 already borrowing."
+  },
+  {
+   "slug": "oharas-accountants",
+   "key": "SC371533",
+   "rank": 3,
+   "shortlisted": true,
+   "name": "O'HARAS ACCOUNTANTS LIMITED",
+   "tradingName": "O'Haras Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "RADLEIGH HOUSE 1 GOLF ROAD",
+    "CLARKSTON",
+    "G76 7HU"
+   ],
+   "district": "G76",
+   "score": 95.6,
+   "stability": 1,
+   "book": {
+    "active": 545,
+    "links": {
+     "verified": 253,
+     "named": 3,
+     "address": 289
+    },
+    "fit": 222,
+    "borrowing": 130,
+    "newBusinesses": 76,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 120,
+      "borrowing": 21
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 113,
+      "borrowing": 8
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 90,
+      "borrowing": 46
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 66,
+      "borrowing": 22
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 43,
+      "borrowing": 17
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 43,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 18,
+      "borrowing": 5
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 16,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 10,
+      "borrowing": 3
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 2
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "545 Glasgow companies are tied to it on the register: 222 in Capzy’s industries, 130 already borrowing."
+  },
+  {
+   "slug": "sophisa",
+   "key": "SC486473",
+   "rank": 4,
+   "shortlisted": true,
+   "name": "SOPHISA LIMITED",
+   "tradingName": "Sophisa",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "2ND FLOOR",
+    "22-24 BLYTHSWOOD SQUARE",
+    "G2 4BG"
+   ],
+   "district": "G2",
+   "score": 94.3,
+   "stability": 1,
+   "book": {
+    "active": 538,
+    "links": {
+     "verified": 300,
+     "named": 0,
+     "address": 238
+    },
+    "fit": 297,
+    "borrowing": 58,
+    "newBusinesses": 141,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 112,
+      "borrowing": 9
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 101,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 82,
+      "borrowing": 27
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 75,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 57,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 38,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 15,
+      "borrowing": 3
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 4
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "538 Glasgow companies are tied to it on the register: 297 in Capzy’s industries, 58 already borrowing."
+  },
+  {
+   "slug": "horizon-business-advisors",
+   "key": "SC621508",
+   "rank": 5,
+   "shortlisted": true,
+   "name": "HORIZON BUSINESS ADVISORS LTD.",
+   "tradingName": "Horizon Business Advisors",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "5 LA BELLE PLACE",
+    "G3 7LH"
+   ],
+   "district": "G3",
+   "score": 93.7,
+   "stability": 1,
+   "book": {
+    "active": 529,
+    "links": {
+     "verified": 431,
+     "named": 92,
+     "address": 6
+    },
+    "fit": 258,
+    "borrowing": 57,
+    "newBusinesses": 162,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 129,
+      "borrowing": 3
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 126,
+      "borrowing": 13
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 84,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 60,
+      "borrowing": 33
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 36,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 23,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "529 Glasgow companies are tied to it on the register: 258 in Capzy’s industries, 57 already borrowing."
+  },
+  {
+   "slug": "stevenson-kyles-services",
+   "key": "SC062213",
+   "rank": 6,
+   "shortlisted": true,
+   "name": "STEVENSON & KYLES (SERVICES) LIMITED",
+   "tradingName": "Stevenson & Kyles (Services)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "25 SANDYFORD PLACE",
+    "G3 7NG"
+   ],
+   "district": "G3",
+   "score": 90.6,
+   "stability": 1,
+   "book": {
+    "active": 356,
+    "links": {
+     "verified": 272,
+     "named": 2,
+     "address": 82
+    },
+    "fit": 185,
+    "borrowing": 83,
+    "newBusinesses": 50,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 75,
+      "borrowing": 12
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 67,
+      "borrowing": 28
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 62,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 40,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 28,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 24,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 23,
+      "borrowing": 9
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 18,
+      "borrowing": 9
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "356 Glasgow companies are tied to it on the register: 185 in Capzy’s industries, 83 already borrowing."
+  },
+  {
+   "slug": "chok-wong",
+   "key": "SC811271",
+   "rank": 7,
+   "shortlisted": true,
+   "name": "CHOK WONG LIMITED",
+   "tradingName": "Chok Wong",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "9 ROYAL CRESCENT",
+    "G3 7SP"
+   ],
+   "district": "G3",
+   "score": 90,
+   "stability": 1,
+   "book": {
+    "active": 789,
+    "links": {
+     "verified": 638,
+     "named": 0,
+     "address": 151
+    },
+    "fit": 421,
+    "borrowing": 70,
+    "newBusinesses": 204,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 332,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 144,
+      "borrowing": 48
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 128,
+      "borrowing": 8
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 95,
+      "borrowing": 6
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 38,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "789 Glasgow companies are tied to it on the register: 421 in Capzy’s industries, 70 already borrowing."
+  },
+  {
+   "slug": "advantage-accounting-scotland",
+   "key": "SC355723",
+   "rank": 8,
+   "shortlisted": true,
+   "name": "ADVANTAGE ACCOUNTING (SCOTLAND) LIMITED",
+   "tradingName": "Advantage Accounting (Scotland)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "PAVILION 2 FINNIESTON BUSINESS PARK",
+    "MINERVA WAY",
+    "G3 8AU"
+   ],
+   "district": "G3",
+   "score": 88.5,
+   "stability": 1,
+   "book": {
+    "active": 360,
+    "links": {
+     "verified": 281,
+     "named": 1,
+     "address": 78
+    },
+    "fit": 163,
+    "borrowing": 61,
+    "newBusinesses": 60,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 98,
+      "borrowing": 11
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 50,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 49,
+      "borrowing": 8
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 47,
+      "borrowing": 23
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 37,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 36,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 14,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 2
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "360 Glasgow companies are tied to it on the register: 163 in Capzy’s industries, 61 already borrowing."
+  },
+  {
+   "slug": "robb-ferguson-chartered-accountants",
+   "key": "robb-ferguson-chartered-accountants",
+   "rank": 9,
+   "shortlisted": true,
+   "name": "ROBB FERGUSON CHARTERED ACCOUNTANTS",
+   "tradingName": "Robb Ferguson Chartered Accountants",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "70 WEST REGENT STREET",
+    "G2 2QZ"
+   ],
+   "district": "G2",
+   "score": 87.1,
+   "stability": 0.99,
+   "book": {
+    "active": 516,
+    "links": {
+     "verified": 360,
+     "named": 117,
+     "address": 39
+    },
+    "fit": 186,
+    "borrowing": 136,
+    "newBusinesses": 43,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 124,
+      "borrowing": 21
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 108,
+      "borrowing": 19
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 91,
+      "borrowing": 33
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 43,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 41,
+      "borrowing": 8
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 32,
+      "borrowing": 17
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 25,
+      "borrowing": 14
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 19,
+      "borrowing": 5
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 17,
+      "borrowing": 5
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 7,
+      "borrowing": 4
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "516 Glasgow companies are tied to it on the register: 186 in Capzy’s industries, 136 already borrowing."
+  },
+  {
+   "slug": "clydegrove-accountants",
+   "key": "SC286890",
+   "rank": 10,
+   "shortlisted": true,
+   "name": "CLYDEGROVE ACCOUNTANTS LIMITED",
+   "tradingName": "Clydegrove Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "910 TOLLCROSS ROAD",
+    "TOLLCROSS",
+    "G32 8PE"
+   ],
+   "district": "G32",
+   "score": 85.1,
+   "stability": 1,
+   "book": {
+    "active": 381,
+    "links": {
+     "verified": 380,
+     "named": 0,
+     "address": 1
+    },
+    "fit": 251,
+    "borrowing": 19,
+    "newBusinesses": 82,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 138,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 84,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 33,
+      "borrowing": 15
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 33,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "381 Glasgow companies are tied to it on the register: 251 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "ballantyne-company",
+   "key": "SC107966",
+   "rank": 11,
+   "shortlisted": true,
+   "name": "BALLANTYNE & COMPANY LIMITED",
+   "tradingName": "Ballantyne & Company",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "206 C/O BALLANTYNE & CO",
+    "ST VINCENT STREET",
+    "G2 5SG"
+   ],
+   "district": "G2",
+   "score": 84.9,
+   "stability": 1,
+   "book": {
+    "active": 273,
+    "links": {
+     "verified": 193,
+     "named": 1,
+     "address": 79
+    },
+    "fit": 130,
+    "borrowing": 41,
+    "newBusinesses": 64,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 59,
+      "borrowing": 9
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 48,
+      "borrowing": 18
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 36,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 34,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 26,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 23,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "273 Glasgow companies are tied to it on the register: 130 in Capzy’s industries, 41 already borrowing."
+  },
+  {
+   "slug": "kpp-glasgow-south",
+   "key": "SC450079",
+   "rank": 12,
+   "shortlisted": true,
+   "name": "KPP GLASGOW SOUTH LTD",
+   "tradingName": "KPP Glasgow South",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "UNIT 3 MORRIS PARK",
+    "37 ROSYTH ROAD",
+    "G5 0YE"
+   ],
+   "district": "G5",
+   "score": 84.1,
+   "stability": 1,
+   "book": {
+    "active": 324,
+    "links": {
+     "verified": 146,
+     "named": 82,
+     "address": 96
+    },
+    "fit": 144,
+    "borrowing": 31,
+    "newBusinesses": 69,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 117,
+      "borrowing": 9
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 38,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 33,
+      "borrowing": 12
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 30,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 29,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 14,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 12,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "324 Glasgow companies are tied to it on the register: 144 in Capzy’s industries, 31 already borrowing."
+  },
+  {
+   "slug": "clyde-business-services",
+   "key": "SC501094",
+   "rank": 13,
+   "shortlisted": true,
+   "name": "CLYDE BUSINESS SERVICES LTD",
+   "tradingName": "Clyde Business Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "159 KING STREET",
+    "RUTHERGLEN",
+    "G73 1BZ"
+   ],
+   "district": "G73",
+   "score": 83.6,
+   "stability": 1,
+   "book": {
+    "active": 305,
+    "links": {
+     "verified": 286,
+     "named": 0,
+     "address": 19
+    },
+    "fit": 166,
+    "borrowing": 22,
+    "newBusinesses": 87,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 83,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 81,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 51,
+      "borrowing": 18
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 22,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "305 Glasgow companies are tied to it on the register: 166 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "ogilvie-munro-corporate-finance",
+   "key": "SC226791",
+   "rank": 14,
+   "shortlisted": true,
+   "name": "OGILVIE MUNRO CORPORATE FINANCE LIMITED",
+   "tradingName": "Ogilvie Munro Corporate Finance",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "14 NEWTON PLACE",
+    "G3 7PY"
+   ],
+   "district": "G3",
+   "score": 83.5,
+   "stability": 1,
+   "book": {
+    "active": 256,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 256
+    },
+    "fit": 102,
+    "borrowing": 41,
+    "newBusinesses": 66,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 60,
+      "borrowing": 27
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 51,
+      "borrowing": 3
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 43,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 34,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 28,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "256 Glasgow companies are tied to it on the register: 102 in Capzy’s industries, 41 already borrowing."
+  },
+  {
+   "slug": "mclay-mcalister-mcgibbon",
+   "key": "SO300796",
+   "rank": 15,
+   "shortlisted": true,
+   "name": "MCLAY MCALISTER & MCGIBBON LLP",
+   "tradingName": "McLay McAlister & McGibbon",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "145 ST. VINCENT STREET",
+    "G2 5JF"
+   ],
+   "district": "G2",
+   "score": 83.4,
+   "stability": 1,
+   "book": {
+    "active": 301,
+    "links": {
+     "verified": 289,
+     "named": 6,
+     "address": 6
+    },
+    "fit": 100,
+    "borrowing": 57,
+    "newBusinesses": 33,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 101,
+      "borrowing": 14
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 54,
+      "borrowing": 24
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 44,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 24,
+      "borrowing": 6
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 23,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "301 Glasgow companies are tied to it on the register: 100 in Capzy’s industries, 57 already borrowing."
+  },
+  {
+   "slug": "curle-co-scotland",
+   "key": "SC766122",
+   "rank": 16,
+   "shortlisted": true,
+   "name": "CURLE & CO (SCOTLAND) LTD",
+   "tradingName": "Curle & Co (Scotland)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "22 BACKBRAE STREET",
+    "KILSYTH",
+    "G65 0NH"
+   ],
+   "district": "G65",
+   "score": 82.1,
+   "stability": 0.765,
+   "book": {
+    "active": 380,
+    "links": {
+     "verified": 230,
+     "named": 8,
+     "address": 142
+    },
+    "fit": 218,
+    "borrowing": 42,
+    "newBusinesses": 63,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 107,
+      "borrowing": 9
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 87,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 47,
+      "borrowing": 13
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 30,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 27,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 24,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 17,
+      "borrowing": 3
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 12,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "380 Glasgow companies are tied to it on the register: 218 in Capzy’s industries, 42 already borrowing."
+  },
+  {
+   "slug": "armstrong-watson-scotland",
+   "key": "SC735788",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "ARMSTRONG WATSON (SCOTLAND) LIMITED",
+   "tradingName": "Armstrong Watson (Scotland)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "CALEDONIA HOUSE",
+    "89 SEAWARD STREET",
+    "G41 1HJ"
+   ],
+   "district": "G41",
+   "score": 81.4,
+   "stability": 0.618,
+   "book": {
+    "active": 362,
+    "links": {
+     "verified": 177,
+     "named": 0,
+     "address": 185
+    },
+    "fit": 158,
+    "borrowing": 93,
+    "newBusinesses": 18,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 69,
+      "borrowing": 9
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 64,
+      "borrowing": 14
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 59,
+      "borrowing": 31
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 46,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 36,
+      "borrowing": 7
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 23,
+      "borrowing": 6
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 19,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 16,
+      "borrowing": 4
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 12,
+      "borrowing": 6
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "362 Glasgow companies are tied to it on the register: 158 in Capzy’s industries, 93 already borrowing."
+  },
+  {
+   "slug": "a-and-a-accounting",
+   "key": "SC199199",
+   "rank": 18,
+   "shortlisted": true,
+   "name": "A AND A ACCOUNTING LTD.",
+   "tradingName": "A and A Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "1037 SAUCHIEHALL STREET",
+    "G3 7TZ"
+   ],
+   "district": "G3",
+   "score": 80.9,
+   "stability": 0.897,
+   "book": {
+    "active": 214,
+    "links": {
+     "verified": 174,
+     "named": 3,
+     "address": 37
+    },
+    "fit": 96,
+    "borrowing": 33,
+    "newBusinesses": 48,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 66,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 41,
+      "borrowing": 21
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 25,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "214 Glasgow companies are tied to it on the register: 96 in Capzy’s industries, 33 already borrowing."
+  },
+  {
+   "slug": "accelerate-accountants",
+   "key": "SC649401",
+   "rank": 19,
+   "shortlisted": true,
+   "name": "ACCELERATE ACCOUNTANTS LTD",
+   "tradingName": "Accelerate Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "153 QUEEN STREET",
+    "FIRST FLOOR, FRONT",
+    "G1 3BJ"
+   ],
+   "district": "G1",
+   "score": 80.9,
+   "stability": 0.66,
+   "book": {
+    "active": 277,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 277
+    },
+    "fit": 140,
+    "borrowing": 16,
+    "newBusinesses": 91,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 54,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 46,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 46,
+      "borrowing": 7
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 45,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 25,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 23,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "277 Glasgow companies are tied to it on the register: 140 in Capzy’s industries, 16 already borrowing."
+  },
+  {
+   "slug": "key-professional-partnership",
+   "key": "SC407164",
+   "rank": 20,
+   "shortlisted": true,
+   "name": "KEY PROFESSIONAL PARTNERSHIP LTD",
+   "tradingName": "Key Professional Partnership",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "UNIT 3, KPP CHARTERED ACCOUNTANTS MORRIS PARK",
+    "37 ROSYTH ROAD",
+    "G5 0YE"
+   ],
+   "district": "G5",
+   "score": 80.7,
+   "stability": 0.912,
+   "book": {
+    "active": 231,
+    "links": {
+     "verified": 162,
+     "named": 0,
+     "address": 69
+    },
+    "fit": 120,
+    "borrowing": 25,
+    "newBusinesses": 48,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 78,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 29,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 25,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 25,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 22,
+      "borrowing": 9
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 3
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "231 Glasgow companies are tied to it on the register: 120 in Capzy’s industries, 25 already borrowing."
+  },
+  {
+   "slug": "thp-glasgow",
+   "key": "SC596861",
+   "rank": 21,
+   "shortlisted": false,
+   "name": "THP GLASGOW LIMITED",
+   "tradingName": "THP Glasgow",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "82 BERKELEY STREET",
+    "G3 7DS"
+   ],
+   "district": "G3",
+   "score": 80.2,
+   "stability": 0.393,
+   "book": {
+    "active": 369,
+    "links": {
+     "verified": 188,
+     "named": 0,
+     "address": 181
+    },
+    "fit": 105,
+    "borrowing": 25,
+    "newBusinesses": 55,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 187,
+      "borrowing": 4
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 47,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 37,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 30,
+      "borrowing": 9
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 27,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 19,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "369 Glasgow companies are tied to it on the register: 105 in Capzy’s industries, 25 already borrowing."
+  },
+  {
+   "slug": "dains-accountants-scotland",
+   "key": "SC461079",
+   "rank": 22,
+   "shortlisted": false,
+   "name": "DAINS ACCOUNTANTS (SCOTLAND) LIMITED",
+   "tradingName": "Dains Accountants (Scotland)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW",
+    "ICAS"
+   ],
+   "address": [
+    "169 WEST GEORGE STREET",
+    "G2 2LB"
+   ],
+   "district": "G2",
+   "score": 80,
+   "stability": 0.44,
+   "book": {
+    "active": 200,
+    "links": {
+     "verified": 51,
+     "named": 134,
+     "address": 15
+    },
+    "fit": 75,
+    "borrowing": 54,
+    "newBusinesses": 21,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 58,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 37,
+      "borrowing": 14
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 30,
+      "borrowing": 5
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 29,
+      "borrowing": 17
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 19,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "200 Glasgow companies are tied to it on the register: 75 in Capzy’s industries, 54 already borrowing."
+  },
+  {
+   "slug": "business-edge-solutions",
+   "key": "SC483458",
+   "rank": 23,
+   "shortlisted": false,
+   "name": "BUSINESS EDGE SOLUTIONS LTD",
+   "tradingName": "Business Edge Solutions",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "331 PAISLEY ROAD WEST",
+    "G51 1LU"
+   ],
+   "district": "G51",
+   "score": 78.7,
+   "stability": 0.25,
+   "book": {
+    "active": 205,
+    "links": {
+     "verified": 203,
+     "named": 0,
+     "address": 2
+    },
+    "fit": 136,
+    "borrowing": 10,
+    "newBusinesses": 115,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 52,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 48,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 45,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 13,
+      "borrowing": 6
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "205 Glasgow companies are tied to it on the register: 136 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "khokhar-mcadam",
+   "key": "SC427256",
+   "rank": 24,
+   "shortlisted": false,
+   "name": "KHOKHAR MCADAM LTD",
+   "tradingName": "Khokhar McAdam",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "1 EAGLE STREET",
+    "G4 9XA"
+   ],
+   "district": "G4",
+   "score": 77.2,
+   "stability": 0,
+   "book": {
+    "active": 165,
+    "links": {
+     "verified": 56,
+     "named": 0,
+     "address": 109
+    },
+    "fit": 59,
+    "borrowing": 35,
+    "newBusinesses": 32,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 42,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 33,
+      "borrowing": 9
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 31,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 23,
+      "borrowing": 13
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 12,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "165 Glasgow companies are tied to it on the register: 59 in Capzy’s industries, 35 already borrowing."
+  },
+  {
+   "slug": "gilliland-company",
+   "key": "gilliland-company",
+   "rank": 25,
+   "shortlisted": false,
+   "name": "GILLILAND & COMPANY",
+   "tradingName": "Gilliland & Company",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "216 WEST GEORGE STREET",
+    "G2 2PQ"
+   ],
+   "district": "G2",
+   "score": 76.7,
+   "stability": 0.055,
+   "book": {
+    "active": 254,
+    "links": {
+     "verified": 144,
+     "named": 2,
+     "address": 108
+    },
+    "fit": 94,
+    "borrowing": 59,
+    "newBusinesses": 28,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 59,
+      "borrowing": 12
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 50,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 46,
+      "borrowing": 17
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 25,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 20,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 19,
+      "borrowing": 5
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "254 Glasgow companies are tied to it on the register: 94 in Capzy’s industries, 59 already borrowing."
+  },
+  {
+   "slug": "avid-accountants",
+   "key": "SC463459",
+   "rank": 26,
+   "shortlisted": false,
+   "name": "AVID ACCOUNTANTS LTD",
+   "tradingName": "Avid Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "21 BLYTHSWOOD SQUARE",
+    "G2 4BL"
+   ],
+   "district": "G2",
+   "score": 76,
+   "stability": 0.02,
+   "book": {
+    "active": 221,
+    "links": {
+     "verified": 173,
+     "named": 45,
+     "address": 3
+    },
+    "fit": 122,
+    "borrowing": 7,
+    "newBusinesses": 113,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 49,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 46,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 35,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 28,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 25,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "221 Glasgow companies are tied to it on the register: 122 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "haris-co-uk",
+   "key": "SC260778",
+   "rank": 27,
+   "shortlisted": false,
+   "name": "HARIS & CO (UK) LTD.",
+   "tradingName": "Haris & Co (UK)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "41 MORRISON STREET",
+    "G5 8LB"
+   ],
+   "district": "G5",
+   "score": 75.8,
+   "stability": 0,
+   "book": {
+    "active": 227,
+    "links": {
+     "verified": 208,
+     "named": 0,
+     "address": 19
+    },
+    "fit": 110,
+    "borrowing": 9,
+    "newBusinesses": 81,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 58,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 52,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 34,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 31,
+      "borrowing": 7
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "227 Glasgow companies are tied to it on the register: 110 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "oak-accountancy-solutions",
+   "key": "SC396479",
+   "rank": 28,
+   "shortlisted": false,
+   "name": "OAK ACCOUNTANCY SOLUTIONS LTD",
+   "tradingName": "Oak Accountancy Solutions",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "12 PANKHURST PLACE",
+    "EAST KILBRIDE",
+    "G74 4BH"
+   ],
+   "district": "G74",
+   "score": 75.8,
+   "stability": 0,
+   "book": {
+    "active": 169,
+    "links": {
+     "verified": 69,
+     "named": 0,
+     "address": 100
+    },
+    "fit": 72,
+    "borrowing": 17,
+    "newBusinesses": 56,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 51,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 33,
+      "borrowing": 12
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 28,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 23,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "169 Glasgow companies are tied to it on the register: 72 in Capzy’s industries, 17 already borrowing."
+  },
+  {
+   "slug": "pmb-taxation-services",
+   "key": "SC247712",
+   "rank": 29,
+   "shortlisted": false,
+   "name": "PMB TAXATION SERVICES LIMITED",
+   "tradingName": "PMB Taxation Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ATT"
+   ],
+   "address": [
+    "6B HUNTER STREET",
+    "EAST KILBRIDE",
+    "G74 4LZ"
+   ],
+   "district": "G74",
+   "score": 75.4,
+   "stability": 0,
+   "book": {
+    "active": 147,
+    "links": {
+     "verified": 116,
+     "named": 1,
+     "address": 30
+    },
+    "fit": 83,
+    "borrowing": 17,
+    "newBusinesses": 37,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 38,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 31,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 23,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 6
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "147 Glasgow companies are tied to it on the register: 83 in Capzy’s industries, 17 already borrowing."
+  },
+  {
+   "slug": "wbg-services",
+   "key": "SO301911",
+   "rank": 30,
+   "shortlisted": false,
+   "name": "WBG SERVICES LLP",
+   "tradingName": "WBG Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "168 BATH STREET",
+    "G2 4TP"
+   ],
+   "district": "G2",
+   "score": 74.3,
+   "stability": 0,
+   "book": {
+    "active": 168,
+    "links": {
+     "verified": 61,
+     "named": 0,
+     "address": 107
+    },
+    "fit": 77,
+    "borrowing": 33,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 43,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 27,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 21,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 20,
+      "borrowing": 11
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 14,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "168 Glasgow companies are tied to it on the register: 77 in Capzy’s industries, 33 already borrowing."
+  },
+  {
+   "slug": "nelson-gilmour-smith",
+   "key": "SC412217",
+   "rank": 31,
+   "shortlisted": false,
+   "name": "NELSON GILMOUR SMITH LIMITED",
+   "tradingName": "Nelson Gilmour Smith",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "33 KITTOCH STREET",
+    "EAST KILBRIDE",
+    "G74 4JW"
+   ],
+   "district": "G74",
+   "score": 74.3,
+   "stability": 0,
+   "book": {
+    "active": 172,
+    "links": {
+     "verified": 18,
+     "named": 46,
+     "address": 108
+    },
+    "fit": 85,
+    "borrowing": 21,
+    "newBusinesses": 15,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 38,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 27,
+      "borrowing": 12
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 26,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 24,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 21,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "172 Glasgow companies are tied to it on the register: 85 in Capzy’s industries, 21 already borrowing."
+  },
+  {
+   "slug": "burgoyne-carey-chartered-accountants",
+   "key": "burgoyne-carey-chartered-accountants",
+   "rank": 32,
+   "shortlisted": false,
+   "name": "BURGOYNE CAREY CHARTERED ACCOUNTANTS",
+   "tradingName": "Burgoyne Carey Chartered Accountants",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "3 DAVA STREET",
+    "G51 2JA"
+   ],
+   "district": "G51",
+   "score": 73.4,
+   "stability": 0,
+   "book": {
+    "active": 220,
+    "links": {
+     "verified": 52,
+     "named": 48,
+     "address": 120
+    },
+    "fit": 116,
+    "borrowing": 28,
+    "newBusinesses": 26,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 63,
+      "borrowing": 7
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 36,
+      "borrowing": 12
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 33,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 23,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "220 Glasgow companies are tied to it on the register: 116 in Capzy’s industries, 28 already borrowing."
+  },
+  {
+   "slug": "kilbryde-accounting-and-taxation-services",
+   "key": "SC455656",
+   "rank": 33,
+   "shortlisted": false,
+   "name": "KILBRYDE ACCOUNTING AND TAXATION SERVICES LTD.",
+   "tradingName": "Kilbryde Accounting and Taxation Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "ROOM 33, E K BUSINESS CENTRE",
+    "14 STROUD ROAD",
+    "G75 0YA"
+   ],
+   "district": "G75",
+   "score": 72.8,
+   "stability": 0,
+   "book": {
+    "active": 127,
+    "links": {
+     "verified": 108,
+     "named": 0,
+     "address": 19
+    },
+    "fit": 70,
+    "borrowing": 17,
+    "newBusinesses": 21,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 26,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 21,
+      "borrowing": 8
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 20,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "127 Glasgow companies are tied to it on the register: 70 in Capzy’s industries, 17 already borrowing."
+  },
+  {
+   "slug": "clarity-accounting-scotland",
+   "key": "SC758900",
+   "rank": 34,
+   "shortlisted": false,
+   "name": "CLARITY ACCOUNTING (SCOTLAND) LIMITED",
+   "tradingName": "Clarity Accounting (Scotland)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "234 WEST GEORGE STREET",
+    "G2 4QY"
+   ],
+   "district": "G2",
+   "score": 72,
+   "stability": 0,
+   "book": {
+    "active": 249,
+    "links": {
+     "verified": 116,
+     "named": 123,
+     "address": 10
+    },
+    "fit": 98,
+    "borrowing": 19,
+    "newBusinesses": 51,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 103,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 33,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 25,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 22,
+      "borrowing": 11
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "249 Glasgow companies are tied to it on the register: 98 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "robertson-craig",
+   "key": "SO307688",
+   "rank": 35,
+   "shortlisted": false,
+   "name": "ROBERTSON CRAIG LLP",
+   "tradingName": "Robertson Craig",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "3 CLAIRMONT GARDENS",
+    "G3 7LW"
+   ],
+   "district": "G3",
+   "score": 71.8,
+   "stability": 0,
+   "book": {
+    "active": 238,
+    "links": {
+     "verified": 97,
+     "named": 3,
+     "address": 138
+    },
+    "fit": 66,
+    "borrowing": 48,
+    "newBusinesses": 16,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 64,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 56,
+      "borrowing": 22
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 48,
+      "borrowing": 8
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 40,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "238 Glasgow companies are tied to it on the register: 66 in Capzy’s industries, 48 already borrowing."
+  },
+  {
+   "slug": "thomas-barrie-co",
+   "key": "SO302635",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "THOMAS BARRIE & CO. LLP",
+   "tradingName": "Thomas Barrie & Co.",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "1A CADOGAN STREET",
+    "G2 6QE"
+   ],
+   "district": "G2",
+   "score": 71.5,
+   "stability": 0,
+   "book": {
+    "active": 117,
+    "links": {
+     "verified": 87,
+     "named": 13,
+     "address": 17
+    },
+    "fit": 53,
+    "borrowing": 22,
+    "newBusinesses": 14,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 38,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 15,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "117 Glasgow companies are tied to it on the register: 53 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "hawthorn-tax",
+   "key": "SC712744",
+   "rank": 37,
+   "shortlisted": false,
+   "name": "HAWTHORN TAX LTD",
+   "tradingName": "Hawthorn Tax",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "CIOT"
+   ],
+   "address": [
+    "SUITE 4.1, 25 BOTHWELL STREET",
+    "G2 6NL"
+   ],
+   "district": "G2",
+   "score": 71.2,
+   "stability": 0,
+   "book": {
+    "active": 111,
+    "links": {
+     "verified": 59,
+     "named": 48,
+     "address": 4
+    },
+    "fit": 38,
+    "borrowing": 19,
+    "newBusinesses": 36,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 27,
+      "borrowing": 16
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 22,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "111 Glasgow companies are tied to it on the register: 38 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "dm-mcnaught-co",
+   "key": "SC318943",
+   "rank": 38,
+   "shortlisted": false,
+   "name": "DM MCNAUGHT & CO LTD.",
+   "tradingName": "DM McNaught & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "166 BUCHANAN STREET",
+    "G1 2LW"
+   ],
+   "district": "G1",
+   "score": 70.3,
+   "stability": 0,
+   "book": {
+    "active": 131,
+    "links": {
+     "verified": 0,
+     "named": 118,
+     "address": 13
+    },
+    "fit": 50,
+    "borrowing": 12,
+    "newBusinesses": 36,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 48,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 22,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "131 Glasgow companies are tied to it on the register: 50 in Capzy’s industries, 12 already borrowing."
+  },
+  {
+   "slug": "narplan",
+   "key": "SO302526",
+   "rank": 39,
+   "shortlisted": false,
+   "name": "NARPLAN LLP",
+   "tradingName": "Narplan",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "NARPLAN HOUSE 63 MAIN STREET",
+    "RUTHERGLEN",
+    "G73 2JH"
+   ],
+   "district": "G73",
+   "score": 69.6,
+   "stability": 0,
+   "book": {
+    "active": 139,
+    "links": {
+     "verified": 127,
+     "named": 0,
+     "address": 12
+    },
+    "fit": 50,
+    "borrowing": 15,
+    "newBusinesses": 18,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 39,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 25,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 25,
+      "borrowing": 8
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "139 Glasgow companies are tied to it on the register: 50 in Capzy’s industries, 15 already borrowing."
+  },
+  {
+   "slug": "gerber-landa-gee",
+   "key": "SC585518",
+   "rank": 40,
+   "shortlisted": false,
+   "name": "GERBER LANDA & GEE LIMITED",
+   "tradingName": "Gerber Landa & GEE",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "PAVILION 1 FINNIESTON BUSINESS PARK",
+    "MINERVA WAY",
+    "G3 8AU"
+   ],
+   "district": "G3",
+   "score": 69,
+   "stability": 0,
+   "book": {
+    "active": 120,
+    "links": {
+     "verified": 36,
+     "named": 3,
+     "address": 81
+    },
+    "fit": 52,
+    "borrowing": 18,
+    "newBusinesses": 9,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 25,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 23,
+      "borrowing": 7
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 20,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "120 Glasgow companies are tied to it on the register: 52 in Capzy’s industries, 18 already borrowing."
+  },
+  {
+   "slug": "n-k-accounts",
+   "key": "SC461582",
+   "rank": 41,
+   "shortlisted": false,
+   "name": "N K ACCOUNTS LTD",
+   "tradingName": "N K Accounts",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "THE SINCLAIR BUILDING 18 - 20 EAGLE STREET",
+    "UNIT 1/1, 1ST FLOOR",
+    "G4 9XA"
+   ],
+   "district": "G4",
+   "score": 69,
+   "stability": 0,
+   "book": {
+    "active": 92,
+    "links": {
+     "verified": 53,
+     "named": 0,
+     "address": 39
+    },
+    "fit": 48,
+    "borrowing": 13,
+    "newBusinesses": 21,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 25,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 5
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "92 Glasgow companies are tied to it on the register: 48 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "t-b-dunn-co",
+   "key": "t-b-dunn-co",
+   "rank": 42,
+   "shortlisted": false,
+   "name": "T B DUNN & CO",
+   "tradingName": "T B Dunn & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAS"
+   ],
+   "address": [
+    "GROUND FLOOR (PART) UNIT 8000 ACADEMY BUSINESS PARK",
+    "51 GOWER STREET",
+    "G51 1PR"
+   ],
+   "district": "G51",
+   "score": 68.8,
+   "stability": 0,
+   "book": {
+    "active": 157,
+    "links": {
+     "verified": 99,
+     "named": 0,
+     "address": 58
+    },
+    "fit": 78,
+    "borrowing": 26,
+    "newBusinesses": 14,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 33,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 30,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 25,
+      "borrowing": 10
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 18,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 18,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "157 Glasgow companies are tied to it on the register: 78 in Capzy’s industries, 26 already borrowing."
+  },
+  {
+   "slug": "gondal-yousaf-co",
+   "key": "SC727035",
+   "rank": 43,
+   "shortlisted": false,
+   "name": "GONDAL YOUSAF & CO LTD",
+   "tradingName": "Gondal Yousaf & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "298-300 MAXWELL ROAD",
+    "G41 1PJ"
+   ],
+   "district": "G41",
+   "score": 68.7,
+   "stability": 0,
+   "book": {
+    "active": 116,
+    "links": {
+     "verified": 116,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 64,
+    "borrowing": 19,
+    "newBusinesses": 39,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 36,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 25,
+      "borrowing": 16
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "116 Glasgow companies are tied to it on the register: 64 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "k-malik-co",
+   "key": "SC203159",
+   "rank": 44,
+   "shortlisted": false,
+   "name": "K. MALIK & CO LTD.",
+   "tradingName": "K. Malik & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "59 JAMES STREET",
+    "G40 1BZ"
+   ],
+   "district": "G40",
+   "score": 68.6,
+   "stability": 0,
+   "book": {
+    "active": 81,
+    "links": {
+     "verified": 71,
+     "named": 0,
+     "address": 10
+    },
+    "fit": 52,
+    "borrowing": 10,
+    "newBusinesses": 26,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 7
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "81 Glasgow companies are tied to it on the register: 52 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "independent-accountants-in-scotland",
+   "key": "SC267054",
+   "rank": 45,
+   "shortlisted": false,
+   "name": "INDEPENDENT ACCOUNTANTS IN SCOTLAND LIMITED",
+   "tradingName": "Independent Accountants in Scotland",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "IAIS LEVEL ONE",
+    "211 DUMBARTON ROAD",
+    "G11 6AA"
+   ],
+   "district": "G11",
+   "score": 67.3,
+   "stability": 0,
+   "book": {
+    "active": 92,
+    "links": {
+     "verified": 10,
+     "named": 0,
+     "address": 82
+    },
+    "fit": 64,
+    "borrowing": 13,
+    "newBusinesses": 6,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 26,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 17,
+      "borrowing": 5
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 8,
+      "borrowing": 4
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "92 Glasgow companies are tied to it on the register: 64 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "kerr-accountancy-glasgow",
+   "key": "SC694254",
+   "rank": 46,
+   "shortlisted": false,
+   "name": "KERR ACCOUNTANCY (GLASGOW) LIMITED",
+   "tradingName": "Kerr Accountancy (Glasgow)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "79 MILL STREET",
+    "RUTHERGLEN",
+    "G73 2LD"
+   ],
+   "district": "G73",
+   "score": 67.3,
+   "stability": 0,
+   "book": {
+    "active": 86,
+    "links": {
+     "verified": 51,
+     "named": 1,
+     "address": 34
+    },
+    "fit": 29,
+    "borrowing": 16,
+    "newBusinesses": 22,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 26,
+      "borrowing": 7
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 18,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "86 Glasgow companies are tied to it on the register: 29 in Capzy’s industries, 16 already borrowing."
+  },
+  {
+   "slug": "borland-co",
+   "key": "SC391842",
+   "rank": 47,
+   "shortlisted": false,
+   "name": "BORLAND & CO LIMITED",
+   "tradingName": "Borland & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "23 ST. JAMES AVENUE",
+    "G74 5QD"
+   ],
+   "district": "G74",
+   "score": 67.3,
+   "stability": 0,
+   "book": {
+    "active": 77,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 77
+    },
+    "fit": 48,
+    "borrowing": 11,
+    "newBusinesses": 16,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 6
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "77 Glasgow companies are tied to it on the register: 48 in Capzy’s industries, 11 already borrowing."
+  },
+  {
+   "slug": "amins-consultancy",
+   "key": "SC453032",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "AMIN'S CONSULTANCY LTD",
+   "tradingName": "Amin's Consultancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "32 ST. ANDREWS ROAD",
+    "G41 1PF"
+   ],
+   "district": "G41",
+   "score": 66.9,
+   "stability": 0,
+   "book": {
+    "active": 90,
+    "links": {
+     "verified": 90,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 50,
+    "borrowing": 7,
+    "newBusinesses": 31,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 27,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 17,
+      "borrowing": 5
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "90 Glasgow companies are tied to it on the register: 50 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "taxkings",
+   "key": "SC346205",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "TAXKINGS LIMITED",
+   "tradingName": "Taxkings",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "4TH FLOOR",
+    "176 BATH STREET",
+    "G2 4HG"
+   ],
+   "district": "G2",
+   "score": 66.9,
+   "stability": 0,
+   "book": {
+    "active": 77,
+    "links": {
+     "verified": 29,
+     "named": 16,
+     "address": 32
+    },
+    "fit": 37,
+    "borrowing": 15,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 20,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 12
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "77 Glasgow companies are tied to it on the register: 37 in Capzy’s industries, 15 already borrowing."
+  },
+  {
+   "slug": "ro5-accountants",
+   "key": "SC717863",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "RO5 ACCOUNTANTS LIMITED",
+   "tradingName": "RO5 Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "66A VICTORIA STREET",
+    "BLANTYRE",
+    "G72 0BS"
+   ],
+   "district": "G72",
+   "score": 66.5,
+   "stability": 0,
+   "book": {
+    "active": 77,
+    "links": {
+     "verified": 77,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 34,
+    "borrowing": 9,
+    "newBusinesses": 37,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 20,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 20,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "77 Glasgow companies are tied to it on the register: 34 in Capzy’s industries, 9 already borrowing."
+  }
+ ],
+ "setAside": [
+  {
+   "name": "BDO LLP 2 ATLANTIC SQUARE",
+   "network": "BDO",
+   "activeBook": 82,
+   "address": [
+    "G2 8NJ"
+   ]
+  },
+  {
+   "name": "BEGBIES TRAYNOR",
+   "network": "BEGBIES TRAYNOR",
+   "activeBook": 53,
+   "address": [
+    "G2 6LU"
+   ]
+  },
+  {
+   "name": "GRANT THORNTON UK ADVISORY & TAX LLP",
+   "network": "GRANT THORNTON",
+   "activeBook": 50,
+   "address": [
+    "G2 7JS"
+   ]
+  },
+  {
+   "name": "KPMG LLP",
+   "network": "KPMG",
+   "activeBook": 28,
+   "address": [
+    "G2 2LJ"
+   ]
+  },
+  {
+   "name": "BTG BEGBIES TRAYNOR (CENTRAL) LLP",
+   "network": "BTG BEGBIES TRAYNOR",
+   "activeBook": 23,
+   "address": [
+    "G2 6LU"
+   ]
+  },
+  {
+   "name": "FORVIS MAZARS LLP",
+   "network": "FORVIS MAZARS",
+   "activeBook": 6,
+   "address": [
+    "G1 3DN"
+   ]
+  },
+  {
+   "name": "XEINADIN CORPORATE RECOVERY LIMITED",
+   "network": "XEINADIN",
+   "activeBook": 0,
+   "address": []
+  }
+ ],
+ "unconfirmedHubs": [
+  {
+   "party": "JOHNSTON CARMICHAEL",
+   "companies": 297,
+   "postcode": "G2 2ND"
+  },
+  {
+   "party": "MCLAY",
+   "companies": 222,
+   "postcode": "G2 5JF"
+  },
+  {
+   "party": "GALLONE AND CO",
+   "companies": 205,
+   "postcode": "G3 7PY"
+  },
+  {
+   "party": "INTERPATH LTD",
+   "companies": 91,
+   "postcode": "G2 5HF"
+  },
+  {
+   "party": "D M MCNAUGHT & CO LTD",
+   "companies": 80,
+   "postcode": "G1 2LW"
+  },
+  {
+   "party": "FRP ADVISORY TRADING LIMITED",
+   "companies": 65,
+   "postcode": "G2 5SG"
+  },
+  {
+   "party": "REVOLUTION RTI LIMITED SUITE 341",
+   "companies": 64,
+   "postcode": "G2 6LD"
+  },
+  {
+   "party": "BRODIES LLP",
+   "companies": 60,
+   "postcode": "G1 3BX"
+  },
+  {
+   "party": "GRAINGER CORPORATE RESCUE & RECOVERY THIRD FLOOR",
+   "companies": 52,
+   "postcode": "G2 2BX"
+  },
+  {
+   "party": "CLOCH SOLICITORS",
+   "companies": 32,
+   "postcode": "G2 6PH"
+  },
+  {
+   "party": "10TH FLOOR",
+   "companies": 30,
+   "postcode": "G3 8HB"
+  },
+  {
+   "party": "CLYDE OFFICES",
+   "companies": 30,
+   "postcode": "G2 1BP"
+  },
+  {
+   "party": "TLT LLP",
+   "companies": 26,
+   "postcode": "G2 6SE"
+  },
+  {
+   "party": "AAB BUSINESS & TAX ADVISORY LLP",
+   "companies": 24,
+   "postcode": "G3 8HB"
+  },
+  {
+   "party": "DWF LLP",
+   "companies": 24,
+   "postcode": "G2 7BW"
+  },
+  {
+   "party": "ALEXANDER SLOAN",
+   "companies": 22,
+   "postcode": "G2 5SG"
+  },
+  {
+   "party": "LINDSAYS",
+   "companies": 21,
+   "postcode": "G1 3DN"
+  },
+  {
+   "party": "MACDONALD HENDERSON WELLINGTON PLACE",
+   "companies": 21,
+   "postcode": "G2 2BA"
+  },
+  {
+   "party": "HARPER MACLEOD LLP THE CADORO",
+   "companies": 20,
+   "postcode": "G1 3PE"
+  },
+  {
+   "party": "MILLER DEVELOPMENTS",
+   "companies": 19,
+   "postcode": "G2 2LW"
+  },
+  {
+   "party": "BELLWETHER GREEN",
+   "companies": 15,
+   "postcode": "G2 2ND"
+  },
+  {
+   "party": "HAYBURN LANE PROPERTY",
+   "companies": 14,
+   "postcode": "G11 5LN"
+  },
+  {
+   "party": "HKIP LLP MERCANTILE BUILDINGS",
+   "companies": 14,
+   "postcode": "G2 6TS"
+  },
+  {
+   "party": "GRAINGER CORPORATE RESCUE & RECOVERY",
+   "companies": 13,
+   "postcode": "G2 2BX"
+  },
+  {
+   "party": "HORIZONCA",
+   "companies": 12,
+   "postcode": "G3 7LH"
+  }
+ ],
+ "unplacedProviders": [
+  {
+   "provider": "TIDE PLATFORM LTD",
+   "supervisoryBodies": [
+    "Financial Conduct Authority (FCA)"
+   ],
+   "companiesInCity": 1503,
+   "companiesNationally": 98138,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "MADE SIMPLE GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 267,
+   "companiesNationally": 19835,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ICON OFFICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 240,
+   "companiesNationally": 13592,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "RAPID FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 145,
+   "companiesNationally": 7157,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "TBA & ASSOCIATES - TAX BUSINESS ADVISORS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 74,
+   "companiesNationally": 368,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ABSOLUTELY NO NONSENSE ADMIN LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 72,
+   "companiesNationally": 6303,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ANNA ADMIN LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 72,
+   "companiesNationally": 5990,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "MINT FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 72,
+   "companiesNationally": 5188,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "1ST FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 68,
+   "companiesNationally": 25024,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ONLINE FILINGS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 68,
+   "companiesNationally": 4184,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "WYNNE WYNNE SOLUTIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 59,
+   "companiesNationally": 177,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SMARTLEDGER SOLUTIONS LTD",
+   "supervisoryBodies": [
+    "Institute of Certified Bookkeepers (ICB)"
+   ],
+   "companiesInCity": 57,
+   "companiesNationally": 4918,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CLYDE ACCOUNTING SOLUTIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 36,
+   "companiesNationally": 77,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "RGA SCOTLAND LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 35,
+   "companiesNationally": 229,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "GORDON FERGUSON & CO LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants of Scotland (ICAS)"
+   ],
+   "companiesInCity": 33,
+   "companiesNationally": 423,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "YOUR COMPANY FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 33,
+   "companiesNationally": 10567,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "EPCOT & CO GLOBAL LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 31,
+   "companiesNationally": 1812,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "FCLS GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 30,
+   "companiesNationally": 10633,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "PAYSTREAM ACCOUNTING SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 30,
+   "companiesNationally": 2584,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "TURNER ACCOUNTANCY LTD.",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants of Scotland (ICAS)"
+   ],
+   "companiesInCity": 29,
+   "companiesNationally": 104,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "J S MACKIE & CO. LTD.",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 28,
+   "companiesNationally": 431,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "WRC VAW LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants of Scotland (ICAS)"
+   ],
+   "companiesInCity": 27,
+   "companiesNationally": 174,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CALAILA TAX SERVICES LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 26,
+   "companiesNationally": 366,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "WILLIAM GILLON",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 25,
+   "companiesNationally": 72,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HOPETEX LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 23,
+   "companiesNationally": 2396,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "STARTITUP",
+   "supervisoryBodies": [
+    "Institute of Certified Bookkeepers (ICB)"
+   ],
+   "companiesInCity": 23,
+   "companiesNationally": 2792,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "I A STEWART & CO LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants of Scotland (ICAS)"
+   ],
+   "companiesInCity": 22,
+   "companiesNationally": 294,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "KG BUSINESS SERVICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 22,
+   "companiesNationally": 155,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "RELAX ACCOUNTING LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 22,
+   "companiesNationally": 71,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HT ACCOUNTANTS & CO LLP",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 21,
+   "companiesNationally": 768,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SEAVOR LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 21,
+   "companiesNationally": 273,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BB ACCOUNTING SOLUTION LTD",
+   "supervisoryBodies": [
+    "Institute of Financial Accountants (IFA)"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 48,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BROOKSON LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 3457,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CLEMENTS",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants of Scotland (ICAS)"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 55,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "QUALITY FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 2208,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "GRAHAM & CO. (ACCOUNTANTS) LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants of Scotland (ICAS)"
+   ],
+   "companiesInCity": 17,
+   "companiesNationally": 71,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "WILLIAM DUNCAN + CO LTD",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants of Scotland (ICAS)"
+   ],
+   "companiesInCity": 17,
+   "companiesNationally": 145,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "BRWA ACCOUNTING LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 16,
+   "companiesNationally": 716,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "GARDINER & CO LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 16,
+   "companiesNationally": 79,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "AFFABLE ACCOUNTANCY LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)",
+    "HMRC"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 144,
+   "reason": "mostly-elsewhere"
+  }
+ ],
+ "audit": {
+  "passed": true,
+  "checks": [
+   {
+    "name": "Companies exist",
+    "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
+    "checked": 13560,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Companies are in the city",
+    "detail": "Every company shown is registered in one of the city’s postcode districts.",
+    "checked": 13560,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Verified links are on the PSC register",
+    "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
+    "checked": 13560,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named links are in the address",
+    "detail": "Every “care of” company carries the practice’s name in its own registered address.",
+    "checked": 13560,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Sectors follow SIC codes",
+    "detail": "Every company’s sector is the one its first SIC code maps to.",
+    "checked": 13560,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Charges match the register",
+    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
+    "checked": 13560,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Counts recompute",
+    "detail": "Each practice’s headline counts equal a fresh count over its listed companies.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Practice records exist",
+    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "No record overlooked",
+    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named people are current owners",
+    "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
+    "checked": 78,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Scores add up",
+    "detail": "Each score is the sum of its components, and no component exceeds its maximum.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Ranking is consistent",
+    "detail": "Ranks run 1, 2, 3 … in score order, and exactly the top of the list is marked as the shortlist.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Briefs say only what the record says",
+    "detail": "Every figure in every drafted line is a figure from that practice’s record.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   }
+  ]
+ }
+}

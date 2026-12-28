@@ -1,0 +1,6092 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-28T10:32:03.399Z",
+ "city": {
+  "slug": "nottingham",
+  "name": "Nottingham",
+  "postTown": "NOTTINGHAM",
+  "districts": [
+   "NG1",
+   "NG2",
+   "NG3",
+   "NG4",
+   "NG5",
+   "NG6",
+   "NG7",
+   "NG8",
+   "NG9",
+   "NG10",
+   "NG11",
+   "NG12",
+   "NG13",
+   "NG14",
+   "NG15",
+   "NG16"
+  ],
+  "neighbours": [
+   {
+    "district": "NG17",
+    "postTown": "SUTTON IN ASHFIELD"
+   },
+   {
+    "district": "NG18",
+    "postTown": "MANSFIELD"
+   },
+   {
+    "district": "NG19",
+    "postTown": "MANSFIELD"
+   },
+   {
+    "district": "NG20",
+    "postTown": "MANSFIELD"
+   },
+   {
+    "district": "NG21",
+    "postTown": "MANSFIELD"
+   },
+   {
+    "district": "NG22",
+    "postTown": "NEWARK"
+   },
+   {
+    "district": "NG23",
+    "postTown": "NEWARK"
+   },
+   {
+    "district": "NG24",
+    "postTown": "NEWARK"
+   },
+   {
+    "district": "NG25",
+    "postTown": "SOUTHWELL"
+   },
+   {
+    "district": "NG31",
+    "postTown": "GRANTHAM"
+   },
+   {
+    "district": "NG32",
+    "postTown": "GRANTHAM"
+   },
+   {
+    "district": "NG33",
+    "postTown": "GRANTHAM"
+   },
+   {
+    "district": "NG34",
+    "postTown": "SLEAFORD"
+   }
+  ],
+  "review": {
+   "checkedOn": "2026-12-28",
+   "places": 5
+  }
+ },
+ "sources": {
+  "companies": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_output.html",
+   "rows": 5692257,
+   "malformedRows": 2
+  },
+  "ownership": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_pscdata.html",
+   "records": 16289288
+  },
+  "capzy": {
+   "url": "https://capzy.com/partners/apply",
+   "readOn": "2026-12-28"
+  }
+ },
+ "model": {
+  "shortlist": 20,
+  "weights": {
+   "fitBook": 35,
+   "borrowing": 30,
+   "newBusinesses": 15,
+   "practice": 20
+  },
+  "fullMarksAt": {
+   "fitBook": 205,
+   "borrowing": 84,
+   "newBusinesses": 75
+  },
+  "fullMarksRank": 3,
+  "newBusinessMonths": 24,
+  "addressWeights": {
+   "high": 1,
+   "medium": 0.75,
+   "low": 0
+  },
+  "stability": {
+   "runs": 400,
+   "wobble": 0.5
+  }
+ },
+ "funnel": {
+  "areaCompanies": 70828,
+  "cityCompanies": 49260,
+  "accountancyEntries": 467,
+  "practices": 453,
+  "practicesWithBook": 277,
+  "companiesWithVerifiedOwner": 9051,
+  "companiesVerifiedByPractices": 4976
+ },
+ "practices": [
+  {
+   "slug": "l-j-hanbury",
+   "key": "05267066",
+   "rank": 1,
+   "shortlisted": true,
+   "name": "L J HANBURY LTD",
+   "tradingName": "L J Hanbury",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "2 ORCHARD PLACE",
+    "NOTTINGHAM BUSINESS PARK",
+    "NG8 6PX"
+   ],
+   "district": "NG8",
+   "score": 100,
+   "stability": 1,
+   "book": {
+    "active": 546,
+    "links": {
+     "verified": 99,
+     "named": 0,
+     "address": 447
+    },
+    "fit": 254,
+    "borrowing": 84,
+    "newBusinesses": 75,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 143,
+      "borrowing": 11
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 84,
+      "borrowing": 12
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 81,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 81,
+      "borrowing": 42
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 64,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 25,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 14,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 14,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 14,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "546 Nottingham companies are tied to it on the register: 254 in Capzy’s industries, 84 already borrowing."
+  },
+  {
+   "slug": "higson-co-nottingham",
+   "key": "11356874",
+   "rank": 2,
+   "shortlisted": true,
+   "name": "HIGSON & CO (NOTTINGHAM) LIMITED",
+   "tradingName": "Higson & Co (Nottingham)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "WHITE HOUSE",
+    "WOLLATON STREET",
+    "NG1 5GF"
+   ],
+   "district": "NG1",
+   "score": 99.3,
+   "stability": 1,
+   "book": {
+    "active": 522,
+    "links": {
+     "verified": 0,
+     "named": 11,
+     "address": 511
+    },
+    "fit": 204,
+    "borrowing": 106,
+    "newBusinesses": 62,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 126,
+      "borrowing": 12
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 121,
+      "borrowing": 60
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 67,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 55,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 54,
+      "borrowing": 10
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 31,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 20,
+      "borrowing": 6
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 11,
+      "borrowing": 5
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "522 Nottingham companies are tied to it on the register: 204 in Capzy’s industries, 106 already borrowing."
+  },
+  {
+   "slug": "castle-accounting",
+   "key": "10964399",
+   "rank": 3,
+   "shortlisted": true,
+   "name": "CASTLE ACCOUNTING LIMITED",
+   "tradingName": "Castle Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "18 THE ROPEWALK",
+    "NG1 5DT"
+   ],
+   "district": "NG1",
+   "score": 96.5,
+   "stability": 1,
+   "book": {
+    "active": 358,
+    "links": {
+     "verified": 95,
+     "named": 0,
+     "address": 263
+    },
+    "fit": 147,
+    "borrowing": 79,
+    "newBusinesses": 57,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 85,
+      "borrowing": 47
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 64,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 61,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 57,
+      "borrowing": 14
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 43,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "358 Nottingham companies are tied to it on the register: 147 in Capzy’s industries, 79 already borrowing."
+  },
+  {
+   "slug": "akhters",
+   "key": "06457973",
+   "rank": 4,
+   "shortlisted": true,
+   "name": "AKHTER'S LIMITED",
+   "tradingName": "Akhter's",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "64 CASTLE BOULEVARD",
+    "NG7 1FN"
+   ],
+   "district": "NG7",
+   "score": 96.4,
+   "stability": 1,
+   "book": {
+    "active": 479,
+    "links": {
+     "verified": 83,
+     "named": 0,
+     "address": 396
+    },
+    "fit": 205,
+    "borrowing": 49,
+    "newBusinesses": 168,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 108,
+      "borrowing": 38
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 86,
+      "borrowing": 5
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 80,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 48,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 46,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 38,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 33,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "479 Nottingham companies are tied to it on the register: 205 in Capzy’s industries, 49 already borrowing."
+  },
+  {
+   "slug": "rogers-spencer",
+   "key": "05736138",
+   "rank": 5,
+   "shortlisted": true,
+   "name": "ROGERS SPENCER LIMITED",
+   "tradingName": "Rogers Spencer",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "NEWSTEAD HOUSE",
+    "PELHAM ROAD",
+    "NG5 1AP"
+   ],
+   "district": "NG5",
+   "score": 96,
+   "stability": 1,
+   "book": {
+    "active": 391,
+    "links": {
+     "verified": 118,
+     "named": 3,
+     "address": 270
+    },
+    "fit": 173,
+    "borrowing": 77,
+    "newBusinesses": 38,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 103,
+      "borrowing": 11
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 61,
+      "borrowing": 33
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 52,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 46,
+      "borrowing": 7
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 40,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 23,
+      "borrowing": 7
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 19,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 3
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "391 Nottingham companies are tied to it on the register: 173 in Capzy’s industries, 77 already borrowing."
+  },
+  {
+   "slug": "marshall-smalley-accountants",
+   "key": "04452842",
+   "rank": 6,
+   "shortlisted": true,
+   "name": "MARSHALL SMALLEY ACCOUNTANTS LIMITED",
+   "tradingName": "Marshall Smalley Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "22A MAIN ROAD",
+    "GEDLING",
+    "NG4 3HP"
+   ],
+   "district": "NG4",
+   "score": 94,
+   "stability": 1,
+   "book": {
+    "active": 301,
+    "links": {
+     "verified": 240,
+     "named": 0,
+     "address": 61
+    },
+    "fit": 146,
+    "borrowing": 52,
+    "newBusinesses": 63,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 80,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 46,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 44,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 43,
+      "borrowing": 30
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 30,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "301 Nottingham companies are tied to it on the register: 146 in Capzy’s industries, 52 already borrowing."
+  },
+  {
+   "slug": "pells",
+   "key": "pells",
+   "rank": 7,
+   "shortlisted": true,
+   "name": "PELLS",
+   "tradingName": "Pells",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "1 DERBY ROAD",
+    "EASTWOOD",
+    "NG16 3PA"
+   ],
+   "district": "NG16",
+   "score": 92.9,
+   "stability": 1,
+   "book": {
+    "active": 487,
+    "links": {
+     "verified": 91,
+     "named": 2,
+     "address": 394
+    },
+    "fit": 254,
+    "borrowing": 71,
+    "newBusinesses": 83,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 110,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 109,
+      "borrowing": 9
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 72,
+      "borrowing": 36
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 50,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 46,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 24,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 23,
+      "borrowing": 9
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 21,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "487 Nottingham companies are tied to it on the register: 254 in Capzy’s industries, 71 already borrowing."
+  },
+  {
+   "slug": "botham-accounting",
+   "key": "06756782",
+   "rank": 8,
+   "shortlisted": true,
+   "name": "BOTHAM ACCOUNTING LIMITED",
+   "tradingName": "Botham Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "3 - 5 COLLEGE STREET",
+    "NG1 5AQ"
+   ],
+   "district": "NG1",
+   "score": 92.5,
+   "stability": 1,
+   "book": {
+    "active": 243,
+    "links": {
+     "verified": 50,
+     "named": 0,
+     "address": 193
+    },
+    "fit": 123,
+    "borrowing": 82,
+    "newBusinesses": 23,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 64,
+      "borrowing": 21
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 63,
+      "borrowing": 32
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 32,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 24,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 23,
+      "borrowing": 15
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 20,
+      "borrowing": 5
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "243 Nottingham companies are tied to it on the register: 123 in Capzy’s industries, 82 already borrowing."
+  },
+  {
+   "slug": "atkinson-evans",
+   "key": "04430668",
+   "rank": 9,
+   "shortlisted": true,
+   "name": "ATKINSON EVANS LIMITED",
+   "tradingName": "Atkinson Evans",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "10 ARNOT HILL ROAD",
+    "NG5 6LJ"
+   ],
+   "district": "NG5",
+   "score": 90.4,
+   "stability": 1,
+   "book": {
+    "active": 277,
+    "links": {
+     "verified": 250,
+     "named": 21,
+     "address": 6
+    },
+    "fit": 134,
+    "borrowing": 51,
+    "newBusinesses": 27,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 74,
+      "borrowing": 9
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 44,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 36,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 36,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 31,
+      "borrowing": 16
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 20,
+      "borrowing": 6
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 12,
+      "borrowing": 4
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "277 Nottingham companies are tied to it on the register: 134 in Capzy’s industries, 51 already borrowing."
+  },
+  {
+   "slug": "fletcher-co-uk",
+   "key": "05601246",
+   "rank": 10,
+   "shortlisted": true,
+   "name": "FLETCHER & CO (UK) LIMITED",
+   "tradingName": "Fletcher & Co (UK)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "STAFFORDSHIRE HOUSE",
+    "BEECHDALE ROAD",
+    "NG8 3FH"
+   ],
+   "district": "NG8",
+   "score": 90.2,
+   "stability": 1,
+   "book": {
+    "active": 266,
+    "links": {
+     "verified": 239,
+     "named": 0,
+     "address": 27
+    },
+    "fit": 140,
+    "borrowing": 36,
+    "newBusinesses": 46,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 55,
+      "borrowing": 11
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 53,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 39,
+      "borrowing": 22
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 34,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 26,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "266 Nottingham companies are tied to it on the register: 140 in Capzy’s industries, 36 already borrowing."
+  },
+  {
+   "slug": "watson-knipe",
+   "key": "05481898",
+   "rank": 11,
+   "shortlisted": true,
+   "name": "WATSON KNIPE LIMITED",
+   "tradingName": "Watson Knipe",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "10 MILTON COURT",
+    "RAVENSHEAD",
+    "NG15 9BD"
+   ],
+   "district": "NG15",
+   "score": 89.6,
+   "stability": 1,
+   "book": {
+    "active": 245,
+    "links": {
+     "verified": 12,
+     "named": 0,
+     "address": 233
+    },
+    "fit": 91,
+    "borrowing": 61,
+    "newBusinesses": 31,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 80,
+      "borrowing": 55
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 39,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 35,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 29,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 22,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "245 Nottingham companies are tied to it on the register: 91 in Capzy’s industries, 61 already borrowing."
+  },
+  {
+   "slug": "anthon-marlow",
+   "key": "anthon-marlow",
+   "rank": 12,
+   "shortlisted": true,
+   "name": "ANTHON MARLOW",
+   "tradingName": "Anthon Marlow",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "6 CLINTON AVENUE",
+    "NG5 1AW"
+   ],
+   "district": "NG5",
+   "score": 89.2,
+   "stability": 1,
+   "book": {
+    "active": 364,
+    "links": {
+     "verified": 136,
+     "named": 0,
+     "address": 228
+    },
+    "fit": 148,
+    "borrowing": 69,
+    "newBusinesses": 51,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 117,
+      "borrowing": 15
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 82,
+      "borrowing": 12
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 58,
+      "borrowing": 30
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 41,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 23,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "364 Nottingham companies are tied to it on the register: 148 in Capzy’s industries, 69 already borrowing."
+  },
+  {
+   "slug": "brooks-mayfield",
+   "key": "10246051",
+   "rank": 13,
+   "shortlisted": true,
+   "name": "BROOKS MAYFIELD LIMITED",
+   "tradingName": "Brooks Mayfield",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "12 BRIDGFORD ROAD",
+    "WEST BRIDGFORD",
+    "NG2 6AB"
+   ],
+   "district": "NG2",
+   "score": 89.2,
+   "stability": 1,
+   "book": {
+    "active": 269,
+    "links": {
+     "verified": 222,
+     "named": 1,
+     "address": 46
+    },
+    "fit": 116,
+    "borrowing": 55,
+    "newBusinesses": 21,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 64,
+      "borrowing": 10
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 49,
+      "borrowing": 17
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 39,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 37,
+      "borrowing": 8
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 28,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 15,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "269 Nottingham companies are tied to it on the register: 116 in Capzy’s industries, 55 already borrowing."
+  },
+  {
+   "slug": "gb-bookkeeping",
+   "key": "05995748",
+   "rank": 14,
+   "shortlisted": true,
+   "name": "GB BOOKKEEPING LIMITED",
+   "tradingName": "GB Bookkeeping",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "UNIT 7 WHEATCROFT BUSINESS PARK LANDMERE LANE",
+    "EDWALTON",
+    "NG12 4DG"
+   ],
+   "district": "NG12",
+   "score": 85.6,
+   "stability": 1,
+   "book": {
+    "active": 194,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 194
+    },
+    "fit": 84,
+    "borrowing": 24,
+    "newBusinesses": 69,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 68,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 31,
+      "borrowing": 19
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 20,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "194 Nottingham companies are tied to it on the register: 84 in Capzy’s industries, 24 already borrowing."
+  },
+  {
+   "slug": "iliffe-poulter",
+   "key": "07406632",
+   "rank": 15,
+   "shortlisted": true,
+   "name": "ILIFFE POULTER LTD",
+   "tradingName": "Iliffe Poulter",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "1A BONINGTON ROAD",
+    "MAPPERLEY",
+    "NG3 5JR"
+   ],
+   "district": "NG3",
+   "score": 84.4,
+   "stability": 1,
+   "book": {
+    "active": 226,
+    "links": {
+     "verified": 80,
+     "named": 1,
+     "address": 145
+    },
+    "fit": 89,
+    "borrowing": 30,
+    "newBusinesses": 28,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 57,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 41,
+      "borrowing": 17
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 39,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 28,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "226 Nottingham companies are tied to it on the register: 89 in Capzy’s industries, 30 already borrowing."
+  },
+  {
+   "slug": "jacksons-business-services",
+   "key": "04581754",
+   "rank": 16,
+   "shortlisted": true,
+   "name": "JACKSONS BUSINESS SERVICES LIMITED",
+   "tradingName": "Jacksons Business Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "H1 ASH TREE COURT",
+    "MELLORS WAY",
+    "NG8 6PY"
+   ],
+   "district": "NG8",
+   "score": 84.1,
+   "stability": 1,
+   "book": {
+    "active": 189,
+    "links": {
+     "verified": 135,
+     "named": 0,
+     "address": 54
+    },
+    "fit": 99,
+    "borrowing": 38,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 48,
+      "borrowing": 9
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 39,
+      "borrowing": 10
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 27,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 22,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 15,
+      "borrowing": 9
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "189 Nottingham companies are tied to it on the register: 99 in Capzy’s industries, 38 already borrowing."
+  },
+  {
+   "slug": "ashmore-mcgill-cca",
+   "key": "04898003",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "ASHMORE & MCGILL CCA LTD",
+   "tradingName": "Ashmore & McGill CCA",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "1 FISHER LANE",
+    "BINGHAM",
+    "NG13 8BQ"
+   ],
+   "district": "NG13",
+   "score": 83.3,
+   "stability": 0.968,
+   "book": {
+    "active": 220,
+    "links": {
+     "verified": 52,
+     "named": 6,
+     "address": 162
+    },
+    "fit": 112,
+    "borrowing": 20,
+    "newBusinesses": 28,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 67,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 32,
+      "borrowing": 6
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 23,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 9
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "220 Nottingham companies are tied to it on the register: 112 in Capzy’s industries, 20 already borrowing."
+  },
+  {
+   "slug": "page-kirk",
+   "key": "OC332369",
+   "rank": 18,
+   "shortlisted": true,
+   "name": "PAGE KIRK LLP",
+   "tradingName": "Page Kirk",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "SHERWOOD HOUSE",
+    "7 GREGORY BOULEVARD",
+    "NG7 6LB"
+   ],
+   "district": "NG7",
+   "score": 83,
+   "stability": 0.998,
+   "book": {
+    "active": 178,
+    "links": {
+     "verified": 57,
+     "named": 0,
+     "address": 121
+    },
+    "fit": 79,
+    "borrowing": 33,
+    "newBusinesses": 19,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 42,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 31,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 24,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 22,
+      "borrowing": 13
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "178 Nottingham companies are tied to it on the register: 79 in Capzy’s industries, 33 already borrowing."
+  },
+  {
+   "slug": "g-p-s-holdings",
+   "key": "10560382",
+   "rank": 19,
+   "shortlisted": true,
+   "name": "G P & S HOLDINGS LIMITED",
+   "tradingName": "G P & S Holdings",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "LYNDHURST",
+    "1 CRANMER STREET",
+    "NG10 1NJ"
+   ],
+   "district": "NG10",
+   "score": 81.9,
+   "stability": 0.76,
+   "book": {
+    "active": 173,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 173
+    },
+    "fit": 63,
+    "borrowing": 46,
+    "newBusinesses": 11,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 52,
+      "borrowing": 7
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 34,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 24,
+      "borrowing": 17
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 19,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 4
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "173 Nottingham companies are tied to it on the register: 63 in Capzy’s industries, 46 already borrowing."
+  },
+  {
+   "slug": "optimise-accountants",
+   "key": "04856185",
+   "rank": 20,
+   "shortlisted": true,
+   "name": "OPTIMISE ACCOUNTANTS LIMITED",
+   "tradingName": "Optimise Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ATT"
+   ],
+   "address": [
+    "OFFICE 15 BRAMLEY HOUSE 2A",
+    "BRAMLEY ROAD",
+    "NG10 3SX"
+   ],
+   "district": "NG10",
+   "score": 81.3,
+   "stability": 0.535,
+   "book": {
+    "active": 194,
+    "links": {
+     "verified": 26,
+     "named": 1,
+     "address": 167
+    },
+    "fit": 24,
+    "borrowing": 115,
+    "newBusinesses": 18,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 149,
+      "borrowing": 112
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "194 Nottingham companies are tied to it on the register: 24 in Capzy’s industries, 115 already borrowing."
+  },
+  {
+   "slug": "phipp-co-accountants",
+   "key": "02177482",
+   "rank": 21,
+   "shortlisted": false,
+   "name": "PHIPP & CO (ACCOUNTANTS) LIMITED",
+   "tradingName": "Phipp & Co (Accountants)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "6 NOTTINGHAM ROAD",
+    "LONG EATON",
+    "NG10 1HP"
+   ],
+   "district": "NG10",
+   "score": 80,
+   "stability": 0.18,
+   "book": {
+    "active": 162,
+    "links": {
+     "verified": 0,
+     "named": 2,
+     "address": 160
+    },
+    "fit": 93,
+    "borrowing": 29,
+    "newBusinesses": 7,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 44,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 30,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 28,
+      "borrowing": 11
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 18,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 14,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "162 Nottingham companies are tied to it on the register: 93 in Capzy’s industries, 29 already borrowing."
+  },
+  {
+   "slug": "smith-cookson-accountants",
+   "key": "04687702",
+   "rank": 22,
+   "shortlisted": false,
+   "name": "SMITH COOKSON ACCOUNTANTS LIMITED",
+   "tradingName": "Smith Cookson Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "4 YORKE STREET",
+    "HUCKNALL",
+    "NG15 7BT"
+   ],
+   "district": "NG15",
+   "score": 79.4,
+   "stability": 0,
+   "book": {
+    "active": 127,
+    "links": {
+     "verified": 78,
+     "named": 0,
+     "address": 49
+    },
+    "fit": 70,
+    "borrowing": 27,
+    "newBusinesses": 12,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 27,
+      "borrowing": 6
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 20,
+      "borrowing": 4
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 19,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 15,
+      "borrowing": 8
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "127 Nottingham companies are tied to it on the register: 70 in Capzy’s industries, 27 already borrowing."
+  },
+  {
+   "slug": "kysn-tax-comp",
+   "key": "16159381",
+   "rank": 23,
+   "shortlisted": false,
+   "name": "KYSN TAX&COMP LTD",
+   "tradingName": "Kysn Tax&Comp",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "263 NOTTINGHAM ROAD",
+    "NG7 7DA"
+   ],
+   "district": "NG7",
+   "score": 78.6,
+   "stability": 0.247,
+   "book": {
+    "active": 243,
+    "links": {
+     "verified": 102,
+     "named": 0,
+     "address": 141
+    },
+    "fit": 158,
+    "borrowing": 29,
+    "newBusinesses": 62,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 43,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 39,
+      "borrowing": 16
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 35,
+      "borrowing": 3
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 29,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 17,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "243 Nottingham companies are tied to it on the register: 158 in Capzy’s industries, 29 already borrowing."
+  },
+  {
+   "slug": "hicloud-accounting",
+   "key": "11475884",
+   "rank": 24,
+   "shortlisted": false,
+   "name": "HICLOUD ACCOUNTING LIMITED",
+   "tradingName": "Hicloud Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "UNIT 7 LANDMERE LANE",
+    "EDWALTON",
+    "NG12 4DG"
+   ],
+   "district": "NG12",
+   "score": 78.3,
+   "stability": 0,
+   "book": {
+    "active": 152,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 152
+    },
+    "fit": 78,
+    "borrowing": 19,
+    "newBusinesses": 14,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 48,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 24,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 23,
+      "borrowing": 15
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "152 Nottingham companies are tied to it on the register: 78 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "jta-accountants",
+   "key": "10923422",
+   "rank": 25,
+   "shortlisted": false,
+   "name": "JTA ACCOUNTANTS LIMITED",
+   "tradingName": "JTA Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "TFC HOUSE",
+    "22 NUTHALL ROAD",
+    "NG8 5AT"
+   ],
+   "district": "NG8",
+   "score": 78.1,
+   "stability": 0.165,
+   "book": {
+    "active": 133,
+    "links": {
+     "verified": 114,
+     "named": 0,
+     "address": 19
+    },
+    "fit": 70,
+    "borrowing": 9,
+    "newBusinesses": 65,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 33,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 18,
+      "borrowing": 8
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "133 Nottingham companies are tied to it on the register: 70 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "newtons-accountants",
+   "key": "03652939",
+   "rank": 26,
+   "shortlisted": false,
+   "name": "NEWTONS ACCOUNTANTS LIMITED",
+   "tradingName": "Newtons Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "470 HUCKNALL ROAD",
+    "NG5 1FX"
+   ],
+   "district": "NG5",
+   "score": 78,
+   "stability": 0,
+   "book": {
+    "active": 128,
+    "links": {
+     "verified": 41,
+     "named": 1,
+     "address": 86
+    },
+    "fit": 46,
+    "borrowing": 32,
+    "newBusinesses": 13,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 29,
+      "borrowing": 14
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 27,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 26,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "128 Nottingham companies are tied to it on the register: 46 in Capzy’s industries, 32 already borrowing."
+  },
+  {
+   "slug": "cramar",
+   "key": "04204684",
+   "rank": 27,
+   "shortlisted": false,
+   "name": "CRAMAR LIMITED",
+   "tradingName": "Cramar",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "SUITE 8, STAPLEFORD BUSINESS HUB 1 TOTON LANE",
+    "STAPLEFORD",
+    "NG9 7JQ"
+   ],
+   "district": "NG9",
+   "score": 78,
+   "stability": 0.072,
+   "book": {
+    "active": 149,
+    "links": {
+     "verified": 113,
+     "named": 2,
+     "address": 34
+    },
+    "fit": 76,
+    "borrowing": 10,
+    "newBusinesses": 45,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 37,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 35,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 25,
+      "borrowing": 7
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "149 Nottingham companies are tied to it on the register: 76 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "blake-landa-co",
+   "key": "06918137",
+   "rank": 28,
+   "shortlisted": false,
+   "name": "BLAKE LANDA & CO LIMITED",
+   "tradingName": "Blake Landa & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "99A HIGH ROAD",
+    "BEESTON",
+    "NG9 2LH"
+   ],
+   "district": "NG9",
+   "score": 77.8,
+   "stability": 0.005,
+   "book": {
+    "active": 132,
+    "links": {
+     "verified": 0,
+     "named": 1,
+     "address": 131
+    },
+    "fit": 95,
+    "borrowing": 13,
+    "newBusinesses": 17,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 74,
+      "borrowing": 5
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "132 Nottingham companies are tied to it on the register: 95 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "p-j-hamson-co",
+   "key": "05405924",
+   "rank": 29,
+   "shortlisted": false,
+   "name": "P J HAMSON & CO. LIMITED",
+   "tradingName": "P J Hamson & Co.",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "99 WILSTHORPE ROAD",
+    "LONG EATON",
+    "NG10 3LE"
+   ],
+   "district": "NG10",
+   "score": 77.4,
+   "stability": 0,
+   "book": {
+    "active": 101,
+    "links": {
+     "verified": 83,
+     "named": 0,
+     "address": 18
+    },
+    "fit": 49,
+    "borrowing": 22,
+    "newBusinesses": 20,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 23,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 23,
+      "borrowing": 11
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "101 Nottingham companies are tied to it on the register: 49 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "evans-accountants",
+   "key": "04072462",
+   "rank": 30,
+   "shortlisted": false,
+   "name": "EVANS ACCOUNTANTS LIMITED",
+   "tradingName": "Evans Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "12 POPLARS COURT",
+    "LENTON LANE",
+    "NG7 2RR"
+   ],
+   "district": "NG7",
+   "score": 76.3,
+   "stability": 0,
+   "book": {
+    "active": 99,
+    "links": {
+     "verified": 49,
+     "named": 0,
+     "address": 50
+    },
+    "fit": 53,
+    "borrowing": 18,
+    "newBusinesses": 18,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 23,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 9
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "99 Nottingham companies are tied to it on the register: 53 in Capzy’s industries, 18 already borrowing."
+  },
+  {
+   "slug": "wright-vigar",
+   "key": "04521280",
+   "rank": 31,
+   "shortlisted": false,
+   "name": "WRIGHT VIGAR LIMITED",
+   "tradingName": "Wright Vigar",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "ALEXANDRA HOUSE",
+    "43 ALEXANDRA STREET",
+    "NG5 1AY"
+   ],
+   "district": "NG5",
+   "score": 76.3,
+   "stability": 0,
+   "book": {
+    "active": 116,
+    "links": {
+     "verified": 74,
+     "named": 0,
+     "address": 42
+    },
+    "fit": 51,
+    "borrowing": 25,
+    "newBusinesses": 10,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 30,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 19,
+      "borrowing": 5
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 15,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 6
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "116 Nottingham companies are tied to it on the register: 51 in Capzy’s industries, 25 already borrowing."
+  },
+  {
+   "slug": "d-k-rumsby-co",
+   "key": "03941558",
+   "rank": 32,
+   "shortlisted": false,
+   "name": "D.K. RUMSBY & CO LIMITED",
+   "tradingName": "D.K. Rumsby & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "3 COLWICK QUAYS BUSINESS PARK",
+    "COLWICK",
+    "NG4 2JY"
+   ],
+   "district": "NG4",
+   "score": 76.3,
+   "stability": 0,
+   "book": {
+    "active": 119,
+    "links": {
+     "verified": 59,
+     "named": 0,
+     "address": 60
+    },
+    "fit": 53,
+    "borrowing": 22,
+    "newBusinesses": 12,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 31,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 8
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "119 Nottingham companies are tied to it on the register: 53 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "girlings-co-accountants",
+   "key": "17073543",
+   "rank": 33,
+   "shortlisted": false,
+   "name": "GIRLINGS & CO ACCOUNTANTS LTD",
+   "tradingName": "Girlings & Co Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "11 HIGH STREET",
+    "RUDDINGTON",
+    "NG11 6DT"
+   ],
+   "district": "NG11",
+   "score": 76.2,
+   "stability": 0.07,
+   "book": {
+    "active": 260,
+    "links": {
+     "verified": 96,
+     "named": 0,
+     "address": 164
+    },
+    "fit": 124,
+    "borrowing": 32,
+    "newBusinesses": 40,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 64,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 50,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 38,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 33,
+      "borrowing": 17
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 29,
+      "borrowing": 4
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "260 Nottingham companies are tied to it on the register: 124 in Capzy’s industries, 32 already borrowing."
+  },
+  {
+   "slug": "harrisons-accounting-services",
+   "key": "04549935",
+   "rank": 34,
+   "shortlisted": false,
+   "name": "HARRISONS ACCOUNTING SERVICES LIMITED",
+   "tradingName": "Harrisons Accounting Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "19-21 MAIN ROAD",
+    "GEDLING",
+    "NG4 3HQ"
+   ],
+   "district": "NG4",
+   "score": 75.4,
+   "stability": 0,
+   "book": {
+    "active": 111,
+    "links": {
+     "verified": 24,
+     "named": 0,
+     "address": 87
+    },
+    "fit": 63,
+    "borrowing": 14,
+    "newBusinesses": 16,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 25,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 24,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 19,
+      "borrowing": 9
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "111 Nottingham companies are tied to it on the register: 63 in Capzy’s industries, 14 already borrowing."
+  },
+  {
+   "slug": "lemans",
+   "key": "lemans",
+   "rank": 35,
+   "shortlisted": false,
+   "name": "LEMANS",
+   "tradingName": "Lemans",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "29 ARBORETUM STREET",
+    "NG1 4JA"
+   ],
+   "district": "NG1",
+   "score": 75.3,
+   "stability": 0,
+   "book": {
+    "active": 176,
+    "links": {
+     "verified": 79,
+     "named": 0,
+     "address": 97
+    },
+    "fit": 75,
+    "borrowing": 37,
+    "newBusinesses": 10,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 41,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 40,
+      "borrowing": 15
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 20,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 19,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 13,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "176 Nottingham companies are tied to it on the register: 75 in Capzy’s industries, 37 already borrowing."
+  },
+  {
+   "slug": "keith-willis-associates",
+   "key": "03159651",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "KEITH WILLIS ASSOCIATES LIMITED",
+   "tradingName": "Keith Willis Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "BARKER GATE",
+    "NG1 1JU"
+   ],
+   "district": "NG1",
+   "score": 75.2,
+   "stability": 0,
+   "book": {
+    "active": 108,
+    "links": {
+     "verified": 42,
+     "named": 66,
+     "address": 0
+    },
+    "fit": 44,
+    "borrowing": 17,
+    "newBusinesses": 21,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 35,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 17,
+      "borrowing": 9
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "108 Nottingham companies are tied to it on the register: 44 in Capzy’s industries, 17 already borrowing."
+  },
+  {
+   "slug": "bexons-accountants",
+   "key": "07221131",
+   "rank": 37,
+   "shortlisted": false,
+   "name": "BEXONS ACCOUNTANTS LIMITED",
+   "tradingName": "Bexons Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "23 RECTORY ROAD",
+    "WEST BRIDGFORD",
+    "NG2 6BE"
+   ],
+   "district": "NG2",
+   "score": 74.6,
+   "stability": 0,
+   "book": {
+    "active": 105,
+    "links": {
+     "verified": 57,
+     "named": 0,
+     "address": 48
+    },
+    "fit": 57,
+    "borrowing": 14,
+    "newBusinesses": 15,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 23,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 21,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 17,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "105 Nottingham companies are tied to it on the register: 57 in Capzy’s industries, 14 already borrowing."
+  },
+  {
+   "slug": "coalesco-accountants",
+   "key": "05460026",
+   "rank": 38,
+   "shortlisted": false,
+   "name": "COALESCO ACCOUNTANTS LIMITED",
+   "tradingName": "Coalesco Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "156 RUSSELL DRIVE",
+    "NG8 2BE"
+   ],
+   "district": "NG8",
+   "score": 74.5,
+   "stability": 0,
+   "book": {
+    "active": 150,
+    "links": {
+     "verified": 0,
+     "named": 5,
+     "address": 145
+    },
+    "fit": 79,
+    "borrowing": 18,
+    "newBusinesses": 19,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 41,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 33,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 18,
+      "borrowing": 13
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "150 Nottingham companies are tied to it on the register: 79 in Capzy’s industries, 18 already borrowing."
+  },
+  {
+   "slug": "ash-accounting-bingham",
+   "key": "10085910",
+   "rank": 39,
+   "shortlisted": false,
+   "name": "ASH ACCOUNTING (BINGHAM) LIMITED",
+   "tradingName": "ASH Accounting (Bingham)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "1 FAIRFIELD STREET",
+    "BINGHAM",
+    "NG13 8FB"
+   ],
+   "district": "NG13",
+   "score": 74.3,
+   "stability": 0,
+   "book": {
+    "active": 118,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 118
+    },
+    "fit": 71,
+    "borrowing": 8,
+    "newBusinesses": 26,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 28,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 27,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 20,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "118 Nottingham companies are tied to it on the register: 71 in Capzy’s industries, 8 already borrowing."
+  },
+  {
+   "slug": "global-payroll-services",
+   "key": "04096543",
+   "rank": 40,
+   "shortlisted": false,
+   "name": "GLOBAL PAYROLL SERVICES LTD",
+   "tradingName": "Global Payroll Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "TENBY PLACE 102 SELBY ROAD",
+    "WEST BRIDGFORD",
+    "NG2 7BA"
+   ],
+   "district": "NG2",
+   "score": 73.8,
+   "stability": 0,
+   "book": {
+    "active": 184,
+    "links": {
+     "verified": 18,
+     "named": 0,
+     "address": 166
+    },
+    "fit": 86,
+    "borrowing": 6,
+    "newBusinesses": 25,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 77,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 68,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "184 Nottingham companies are tied to it on the register: 86 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "smiths-bookeeping-accountancy-services",
+   "key": "04178657",
+   "rank": 41,
+   "shortlisted": false,
+   "name": "SMITH'S BOOKEEPING & ACCOUNTANCY SERVICES LIMITED",
+   "tradingName": "Smith's Bookeeping & Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "2 VALMONT ROAD",
+    "NG5 1GA"
+   ],
+   "district": "NG5",
+   "score": 72.3,
+   "stability": 0,
+   "book": {
+    "active": 107,
+    "links": {
+     "verified": 31,
+     "named": 0,
+     "address": 76
+    },
+    "fit": 44,
+    "borrowing": 12,
+    "newBusinesses": 17,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 43,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 10,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "107 Nottingham companies are tied to it on the register: 44 in Capzy’s industries, 12 already borrowing."
+  },
+  {
+   "slug": "ng-accounting",
+   "key": "09399330",
+   "rank": 42,
+   "shortlisted": false,
+   "name": "NG ACCOUNTING LIMITED",
+   "tradingName": "NG Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "UNIT 4A, LANGLEY HOUSE",
+    "WHEATCROFT BUSINESS PARK",
+    "NG12 4DG"
+   ],
+   "district": "NG12",
+   "score": 70.9,
+   "stability": 0,
+   "book": {
+    "active": 99,
+    "links": {
+     "verified": 35,
+     "named": 2,
+     "address": 62
+    },
+    "fit": 45,
+    "borrowing": 17,
+    "newBusinesses": 5,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 25,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 8
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "99 Nottingham companies are tied to it on the register: 45 in Capzy’s industries, 17 already borrowing."
+  },
+  {
+   "slug": "jon-dawson-co",
+   "key": "07513414",
+   "rank": 43,
+   "shortlisted": false,
+   "name": "JON DAWSON & CO LIMITED",
+   "tradingName": "Jon Dawson & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "UNIT C17 KESTREL BUSINESS CENTRE PRIVATE ROAD 2",
+    "COLWICK INDUSTRIAL ESTATE",
+    "NG4 2JR"
+   ],
+   "district": "NG4",
+   "score": 70.2,
+   "stability": 0,
+   "book": {
+    "active": 123,
+    "links": {
+     "verified": 30,
+     "named": 30,
+     "address": 63
+    },
+    "fit": 45,
+    "borrowing": 10,
+    "newBusinesses": 12,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 34,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 30,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 13,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "123 Nottingham companies are tied to it on the register: 45 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "noy-partners-accountants",
+   "key": "03845808",
+   "rank": 44,
+   "shortlisted": false,
+   "name": "NOY & PARTNERS ACCOUNTANTS LIMITED",
+   "tradingName": "NOY & Partners Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "17 FARRINGTON WAY",
+    "NG16 3BF"
+   ],
+   "district": "NG16",
+   "score": 69.7,
+   "stability": 0,
+   "book": {
+    "active": 78,
+    "links": {
+     "verified": 70,
+     "named": 0,
+     "address": 8
+    },
+    "fit": 39,
+    "borrowing": 18,
+    "newBusinesses": 4,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 21,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 12,
+      "borrowing": 6
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "78 Nottingham companies are tied to it on the register: 39 in Capzy’s industries, 18 already borrowing."
+  },
+  {
+   "slug": "mellor-oxland",
+   "key": "OC340185",
+   "rank": 45,
+   "shortlisted": false,
+   "name": "MELLOR OXLAND LLP",
+   "tradingName": "Mellor Oxland",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "HINE HOUSE",
+    "25 REGENT STREET",
+    "NG1 5BS"
+   ],
+   "district": "NG1",
+   "score": 69.5,
+   "stability": 0,
+   "book": {
+    "active": 73,
+    "links": {
+     "verified": 10,
+     "named": 0,
+     "address": 63
+    },
+    "fit": 33,
+    "borrowing": 15,
+    "newBusinesses": 8,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 13,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 4
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "73 Nottingham companies are tied to it on the register: 33 in Capzy’s industries, 15 already borrowing."
+  },
+  {
+   "slug": "r-j-stevenson-nottingham",
+   "key": "07291479",
+   "rank": 46,
+   "shortlisted": false,
+   "name": "R.J. STEVENSON (NOTTINGHAM) LIMITED",
+   "tradingName": "R.J. Stevenson (Nottingham)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "28 HIGH STREET",
+    "ARNOLD",
+    "NG5 7DZ"
+   ],
+   "district": "NG5",
+   "score": 68.3,
+   "stability": 0,
+   "book": {
+    "active": 70,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 70
+    },
+    "fit": 31,
+    "borrowing": 10,
+    "newBusinesses": 14,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 18,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 14,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "70 Nottingham companies are tied to it on the register: 31 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "9ine-accounting",
+   "key": "05186723",
+   "rank": 47,
+   "shortlisted": false,
+   "name": "9INE ACCOUNTING LIMITED",
+   "tradingName": "9INE Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "76 BRIDGFORD ROAD",
+    "WEST BRIDGFORD",
+    "NG2 6AX"
+   ],
+   "district": "NG2",
+   "score": 67.1,
+   "stability": 0,
+   "book": {
+    "active": 81,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 81
+    },
+    "fit": 30,
+    "borrowing": 10,
+    "newBusinesses": 10,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 21,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 7
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "81 Nottingham companies are tied to it on the register: 30 in Capzy’s industries, 10 already borrowing."
+  },
+  {
+   "slug": "solutions-accountants-and-financial-services",
+   "key": "07963164",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "SOLUTIONS ACCOUNTANTS AND FINANCIAL SERVICES LTD",
+   "tradingName": "Solutions Accountants and Financial Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "149 RADFORD ROAD",
+    "NG7 5EH"
+   ],
+   "district": "NG7",
+   "score": 66.8,
+   "stability": 0,
+   "book": {
+    "active": 59,
+    "links": {
+     "verified": 59,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 37,
+    "borrowing": 6,
+    "newBusinesses": 16,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "59 Nottingham companies are tied to it on the register: 37 in Capzy’s industries, 6 already borrowing."
+  },
+  {
+   "slug": "immediate-accounting-solutions",
+   "key": "09890538",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "IMMEDIATE ACCOUNTING SOLUTIONS LIMITED",
+   "tradingName": "Immediate Accounting Solutions",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "131A MIDDLETON BOULEVARD",
+    "NG8 1FW"
+   ],
+   "district": "NG8",
+   "score": 66.6,
+   "stability": 0,
+   "book": {
+    "active": 68,
+    "links": {
+     "verified": 40,
+     "named": 0,
+     "address": 28
+    },
+    "fit": 43,
+    "borrowing": 4,
+    "newBusinesses": 35,
+    "confidenceLevel": "medium",
+    "sectors": [
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "68 Nottingham companies are tied to it on the register: 43 in Capzy’s industries, 4 already borrowing."
+  },
+  {
+   "slug": "gregory-priestley-stewart",
+   "key": "03692298",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "GREGORY PRIESTLEY & STEWART LIMITED",
+   "tradingName": "Gregory Priestley & Stewart",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "LYNDHURST 1 CRANMER STREET",
+    "LONG EATON",
+    "NG10 1NJ"
+   ],
+   "district": "NG10",
+   "score": 66.1,
+   "stability": 0,
+   "book": {
+    "active": 60,
+    "links": {
+     "verified": 2,
+     "named": 2,
+     "address": 56
+    },
+    "fit": 33,
+    "borrowing": 16,
+    "newBusinesses": 2,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 12,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 9,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "60 Nottingham companies are tied to it on the register: 33 in Capzy’s industries, 16 already borrowing."
+  }
+ ],
+ "setAside": [
+  {
+   "name": "XEINADIN GROUP LIMITED",
+   "network": "XEINADIN",
+   "activeBook": 258,
+   "address": [
+    "CABOURN HOUSE",
+    "STATION STREET",
+    "NG13 8AQ"
+   ]
+  },
+  {
+   "name": "UHY HACKER YOUNG (S.E.) LIMITED",
+   "network": "UHY",
+   "activeBook": 187,
+   "address": [
+    "14 PARK ROW",
+    "NG1 6GR"
+   ]
+  }
+ ],
+ "unconfirmedHubs": [
+  {
+   "party": "BRIDGEWOOD FINANCIAL SOLUTIONS LIMITED",
+   "companies": 233,
+   "postcode": "NG1 6EE"
+  },
+  {
+   "party": "AGA RANGEMASTER",
+   "companies": 47,
+   "postcode": "NG10 2GD"
+  },
+  {
+   "party": "FRP ADVISORY TRADING LIMITED",
+   "companies": 24,
+   "postcode": "NG1 7AR"
+  },
+  {
+   "party": "FEATHERMEN CONSULTING 33 CARLTON BUSINESS CENTRE",
+   "companies": 21,
+   "postcode": "NG4 3AA"
+  },
+  {
+   "party": "CAVARI",
+   "companies": 13,
+   "postcode": "NG7 2NR"
+  },
+  {
+   "party": "KCA",
+   "companies": 13,
+   "postcode": "NG7 7DA"
+  },
+  {
+   "party": "BROWNE JACOBSON LLP MOWBRAY HOUSE",
+   "companies": 12,
+   "postcode": "NG2 1BJ"
+  },
+  {
+   "party": "INTERPATH LTD",
+   "companies": 12,
+   "postcode": "NG1 6EE"
+  },
+  {
+   "party": "LEGAL SERVICES",
+   "companies": 7,
+   "postcode": "NG1 4FQ"
+  },
+  {
+   "party": "POPPLESTON ALLEN",
+   "companies": 7,
+   "postcode": "NG1 1LS"
+  },
+  {
+   "party": "CASSIN MONNET SCHUMAN",
+   "companies": 6,
+   "postcode": "NG1 1JU"
+  },
+  {
+   "party": "FIBRE TECHNOLOGY LTD",
+   "companies": 5,
+   "postcode": "NG16 6NT"
+  },
+  {
+   "party": "MKG FOODS OLD COACH ROAD",
+   "companies": 5,
+   "postcode": "NG8 4LJ"
+  },
+  {
+   "party": "QUOTIENT SCIENCES LIMITED TRENT HOUSE",
+   "companies": 5,
+   "postcode": "NG11 6JS"
+  },
+  {
+   "party": "STUDY INN",
+   "companies": 5,
+   "postcode": "NG1 5EN"
+  }
+ ],
+ "unplacedProviders": [
+  {
+   "provider": "TIDE PLATFORM LTD",
+   "supervisoryBodies": [
+    "Financial Conduct Authority (FCA)"
+   ],
+   "companiesInCity": 883,
+   "companiesNationally": 98138,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "FCLS GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 441,
+   "companiesNationally": 10633,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "MADE SIMPLE GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 158,
+   "companiesNationally": 19835,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "VALUE ADDED ACCOUNTANCY LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 113,
+   "companiesNationally": 573,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "AACSL ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 64,
+   "companiesNationally": 7679,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ABSOLUTELY NO NONSENSE ADMIN LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 44,
+   "companiesNationally": 6303,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "1ST FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 43,
+   "companiesNationally": 25024,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "YOUR COMPANY FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 37,
+   "companiesNationally": 10567,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MOHAMMED RASHID",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 35,
+   "companiesNationally": 93,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ANNA ADMIN LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 32,
+   "companiesNationally": 5990,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ICON OFFICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 31,
+   "companiesNationally": 13592,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MOTIF ACCOUNTING LEICS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 30,
+   "companiesNationally": 762,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ONLINE FILINGS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 28,
+   "companiesNationally": 4184,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SEVEN7SEVEN",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 28,
+   "companiesNationally": 43,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "GILROY FINANCE GROUP LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 26,
+   "companiesNationally": 174,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PARAGON TAX SOLUTIONS LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 25,
+   "companiesNationally": 226,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "FRANKLINS ACCOUNTANCY AUDIT & TAX LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 24,
+   "companiesNationally": 165,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "KLN ACCOUNTANCY SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 24,
+   "companiesNationally": 438,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MARTYN CAWTHORNE",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 24,
+   "companiesNationally": 26,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "RAPID FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 23,
+   "companiesNationally": 7157,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MINT FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 5188,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SSSVAT LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 20,
+   "companiesNationally": 1689,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SMARTLEDGER SOLUTIONS LTD",
+   "supervisoryBodies": [
+    "Institute of Certified Bookkeepers (ICB)"
+   ],
+   "companiesInCity": 19,
+   "companiesNationally": 4918,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HEWITT CARD LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 18,
+   "companiesNationally": 277,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SEMILLIAM LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 18,
+   "companiesNationally": 146,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MABE ALLEN LLP",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 16,
+   "companiesNationally": 92,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HAWORTH ASSOCIATES LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 67,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "JOHNSON TIDSALL LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 299,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PAYSTREAM ACCOUNTING SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 15,
+   "companiesNationally": 2584,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "PEDLEY ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 14,
+   "companiesNationally": 131,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "A BUTLER & CO LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 249,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "DARBYS LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 534,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HAMMOND & CO (UK) LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 290,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "HSKS GREENHALGH LTD",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 119,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MINTAX LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 168,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SF ACCOUNTANT LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 529,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "WRIGHT, SHAW AND PARTNERS",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 13,
+   "companiesNationally": 15,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ACCTAX ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 11,
+   "companiesNationally": 311,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ANDERSON & CO ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 11,
+   "companiesNationally": 77,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "EPCOT & CO GLOBAL LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 11,
+   "companiesNationally": 1812,
+   "reason": "mostly-elsewhere"
+  }
+ ],
+ "audit": {
+  "passed": true,
+  "checks": [
+   {
+    "name": "Companies exist",
+    "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
+    "checked": 9813,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Companies are in the city",
+    "detail": "Every company shown is registered in one of the city’s postcode districts.",
+    "checked": 9813,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Verified links are on the PSC register",
+    "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
+    "checked": 9813,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named links are in the address",
+    "detail": "Every “care of” company carries the practice’s name in its own registered address.",
+    "checked": 9813,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Sectors follow SIC codes",
+    "detail": "Every company’s sector is the one its first SIC code maps to.",
+    "checked": 9813,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Charges match the register",
+    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
+    "checked": 9813,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Counts recompute",
+    "detail": "Each practice’s headline counts equal a fresh count over its listed companies.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Practice records exist",
+    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "No record overlooked",
+    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named people are current owners",
+    "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
+    "checked": 75,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Scores add up",
+    "detail": "Each score is the sum of its components, and no component exceeds its maximum.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Ranking is consistent",
+    "detail": "Ranks run 1, 2, 3 … in score order, and exactly the top of the list is marked as the shortlist.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Briefs say only what the record says",
+    "detail": "Every figure in every drafted line is a figure from that practice’s record.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   }
+  ]
+ }
+}

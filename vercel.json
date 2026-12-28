@@ -308,6 +308,11 @@
       "source": "/design-engineer-planet/:path*",
       "destination": "/developer-planet/:path*",
       "permanent": true
+    },
+    {
+      "source": "/partner-radar/:path*",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }

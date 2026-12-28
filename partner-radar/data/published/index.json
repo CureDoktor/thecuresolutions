@@ -1,0 +1,134 @@
+[
+ {
+  "slug": "belfast",
+  "name": "Belfast",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:31:34.438Z",
+  "shortlisted": 20,
+  "companies": 26276,
+  "practices": 224,
+  "first": "Maneely Mc Cann",
+  "reviewedPlaces": 5
+ },
+ {
+  "slug": "birmingham",
+  "name": "Birmingham",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:31:39.167Z",
+  "shortlisted": 20,
+  "companies": 100564,
+  "practices": 1023,
+  "first": "Brindleys",
+  "reviewedPlaces": 5
+ },
+ {
+  "slug": "bristol",
+  "name": "Bristol",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:31:42.299Z",
+  "shortlisted": 20,
+  "companies": 62842,
+  "practices": 650,
+  "first": "MA (A&T) Services",
+  "reviewedPlaces": 5
+ },
+ {
+  "slug": "cardiff",
+  "name": "Cardiff",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:31:44.797Z",
+  "shortlisted": 20,
+  "companies": 56073,
+  "practices": 374,
+  "first": "Hayvenhursts",
+  "reviewedPlaces": 5
+ },
+ {
+  "slug": "edinburgh",
+  "name": "Edinburgh",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:31:47.368Z",
+  "shortlisted": 20,
+  "companies": 62941,
+  "practices": 363,
+  "first": "RBS Enterprise",
+  "reviewedPlaces": 5
+ },
+ {
+  "slug": "glasgow",
+  "name": "Glasgow",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:31:50.571Z",
+  "shortlisted": 20,
+  "companies": 79671,
+  "practices": 721,
+  "first": "Atkinson Donnelly",
+  "reviewedPlaces": 5
+ },
+ {
+  "slug": "leeds",
+  "name": "Leeds",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:31:52.853Z",
+  "shortlisted": 20,
+  "companies": 56123,
+  "practices": 491,
+  "first": "J S White & Co",
+  "reviewedPlaces": 5
+ },
+ {
+  "slug": "liverpool",
+  "name": "Liverpool",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:31:54.953Z",
+  "shortlisted": 20,
+  "companies": 51429,
+  "practices": 345,
+  "first": "Bibby & Co (North West)",
+  "reviewedPlaces": 20
+ },
+ {
+  "slug": "manchester",
+  "name": "Manchester",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:31:59.091Z",
+  "shortlisted": 20,
+  "companies": 121670,
+  "practices": 1144,
+  "first": "Haffner Hoff",
+  "reviewedPlaces": 5
+ },
+ {
+  "slug": "newcastle",
+  "name": "Newcastle upon Tyne",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:32:01.225Z",
+  "shortlisted": 20,
+  "companies": 25828,
+  "practices": 236,
+  "first": "Jaccountancy (UK)",
+  "reviewedPlaces": 5
+ },
+ {
+  "slug": "nottingham",
+  "name": "Nottingham",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:32:03.399Z",
+  "shortlisted": 20,
+  "companies": 49260,
+  "practices": 453,
+  "first": "L J Hanbury",
+  "reviewedPlaces": 5
+ },
+ {
+  "slug": "sheffield",
+  "name": "Sheffield",
+  "snapshotDate": "2026-12-28",
+  "generatedAt": "2026-12-28T10:32:05.770Z",
+  "shortlisted": 20,
+  "companies": 38704,
+  "practices": 368,
+  "first": "Brown McLeod",
+  "reviewedPlaces": 5
+ }
+]

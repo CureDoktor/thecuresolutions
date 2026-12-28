@@ -1,0 +1,16 @@
+{
+  "detector": {
+    "ignoreRules": [
+      "cream-palette"
+    ],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "instrument sans",
+        "createdAt": "2026-12-28T08:11:07.367Z",
+        "reason": "Capzy's own UI typeface, read from capzy.com; this is a tool for Capzy's team"
+      }
+    ]
+  }
+}

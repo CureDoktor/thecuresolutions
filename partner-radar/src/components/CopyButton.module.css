@@ -1,0 +1,77 @@
+.button {
+  display: inline-grid;
+  align-items: center;
+  justify-items: center;
+  padding: 6px 14px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: var(--surface);
+  font-family: var(--font-display);
+  font-size: var(--step-0);
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform var(--duration-press) var(--ease-out),
+    background-color var(--duration-state) ease,
+    border-color var(--duration-state) ease;
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.button[data-copied] {
+  border-color: var(--brand);
+  background: var(--brand);
+}
+
+/* Both labels share one cell, so the button never changes width when they swap. */
+.idle,
+.done {
+  grid-area: 1 / 1;
+  transition:
+    opacity var(--duration-state) var(--ease-out),
+    filter var(--duration-state) var(--ease-out),
+    transform var(--duration-state) var(--ease-out);
+}
+
+.done,
+.button[data-copied] .idle {
+  opacity: 0;
+  filter: blur(2px);
+}
+
+.done {
+  transform: translateY(4px);
+}
+
+.button[data-copied] .idle {
+  transform: translateY(-4px);
+}
+
+.button[data-copied] .done {
+  opacity: 1;
+  filter: none;
+  transform: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .button:not([data-copied]):hover {
+    background: var(--mist);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .idle,
+  .done,
+  .button[data-copied] .idle {
+    transform: none;
+    filter: none;
+  }
+}
+
+@media print {
+  .button {
+    display: none;
+  }
+}

@@ -1,0 +1,6254 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-28T10:31:59.091Z",
+ "city": {
+  "slug": "manchester",
+  "name": "Manchester",
+  "postTown": "MANCHESTER",
+  "districts": [
+   "M1",
+   "M2",
+   "M3",
+   "M4",
+   "M8",
+   "M9",
+   "M11",
+   "M12",
+   "M13",
+   "M14",
+   "M15",
+   "M16",
+   "M17",
+   "M18",
+   "M19",
+   "M20",
+   "M21",
+   "M22",
+   "M23",
+   "M24",
+   "M25",
+   "M26",
+   "M27",
+   "M28",
+   "M29",
+   "M30",
+   "M31",
+   "M32",
+   "M34",
+   "M35",
+   "M38",
+   "M40",
+   "M41",
+   "M43",
+   "M44",
+   "M45",
+   "M46",
+   "M60",
+   "M90"
+  ],
+  "neighbours": [
+   {
+    "district": "M5",
+    "postTown": "SALFORD"
+   },
+   {
+    "district": "M6",
+    "postTown": "SALFORD"
+   },
+   {
+    "district": "M7",
+    "postTown": "SALFORD"
+   },
+   {
+    "district": "M33",
+    "postTown": "SALE"
+   },
+   {
+    "district": "M50",
+    "postTown": "SALFORD"
+   }
+  ],
+  "review": {
+   "checkedOn": "2026-12-28",
+   "places": 5
+  }
+ },
+ "sources": {
+  "companies": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_output.html",
+   "rows": 5692257,
+   "malformedRows": 2
+  },
+  "ownership": {
+   "snapshotDate": "2026-12-28",
+   "url": "https://download.companieshouse.gov.uk/en_pscdata.html",
+   "records": 16289288
+  },
+  "capzy": {
+   "url": "https://capzy.com/partners/apply",
+   "readOn": "2026-12-28"
+  }
+ },
+ "model": {
+  "shortlist": 20,
+  "weights": {
+   "fitBook": 35,
+   "borrowing": 30,
+   "newBusinesses": 15,
+   "practice": 20
+  },
+  "fullMarksAt": {
+   "fitBook": 231,
+   "borrowing": 287,
+   "newBusinesses": 235
+  },
+  "fullMarksRank": 3,
+  "newBusinessMonths": 24,
+  "addressWeights": {
+   "high": 1,
+   "medium": 0.75,
+   "low": 0
+  },
+  "stability": {
+   "runs": 400,
+   "wobble": 0.5
+  }
+ },
+ "funnel": {
+  "areaCompanies": 137631,
+  "cityCompanies": 121670,
+  "accountancyEntries": 1206,
+  "practices": 1144,
+  "practicesWithBook": 622,
+  "companiesWithVerifiedOwner": 25197,
+  "companiesVerifiedByPractices": 12964
+ },
+ "practices": [
+  {
+   "slug": "haffner-hoff",
+   "key": "12024729",
+   "rank": 1,
+   "shortlisted": true,
+   "name": "HAFFNER HOFF LIMITED",
+   "tradingName": "Haffner Hoff",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "2ND FLOOR - PARKGATES BURY NEW ROAD",
+    "PRESTWICH",
+    "M25 0TL"
+   ],
+   "district": "M25",
+   "score": 100,
+   "stability": 1,
+   "book": {
+    "active": 1441,
+    "links": {
+     "verified": 569,
+     "named": 13,
+     "address": 859
+    },
+    "fit": 231,
+    "borrowing": 519,
+    "newBusinesses": 235,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 672,
+      "borrowing": 394
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 305,
+      "borrowing": 34
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 222,
+      "borrowing": 67
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 60,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 52,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 46,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 39,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 11,
+      "borrowing": 7
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "1,441 Manchester companies are tied to it on the register: 231 in Capzy’s industries, 519 already borrowing."
+  },
+  {
+   "slug": "g-a-harris-co",
+   "key": "04478782",
+   "rank": 2,
+   "shortlisted": true,
+   "name": "G A HARRIS & CO LIMITED",
+   "tradingName": "G A Harris & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "BRULIMAR HOUSE",
+    "JUBILEE ROAD",
+    "M24 2LX"
+   ],
+   "district": "M24",
+   "score": 99.7,
+   "stability": 1,
+   "book": {
+    "active": 1006,
+    "links": {
+     "verified": 459,
+     "named": 7,
+     "address": 540
+    },
+    "fit": 229,
+    "borrowing": 287,
+    "newBusinesses": 216,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 374,
+      "borrowing": 237
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 271,
+      "borrowing": 23
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 130,
+      "borrowing": 14
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 50,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 49,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 44,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 27,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 24,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 11,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "1,006 Manchester companies are tied to it on the register: 229 in Capzy’s industries, 287 already borrowing."
+  },
+  {
+   "slug": "ams-accounts-mcr",
+   "key": "07662746",
+   "rank": 3,
+   "shortlisted": true,
+   "name": "AMS ACCOUNTS (MCR) LIMITED",
+   "tradingName": "AMS Accounts (MCR)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "1 HARDMAN STREET",
+    "SPINNINGFIELDS",
+    "M3 3HF"
+   ],
+   "district": "M3",
+   "score": 93.9,
+   "stability": 1,
+   "book": {
+    "active": 982,
+    "links": {
+     "verified": 262,
+     "named": 5,
+     "address": 715
+    },
+    "fit": 570,
+    "borrowing": 124,
+    "newBusinesses": 128,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 356,
+      "borrowing": 24
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 182,
+      "borrowing": 13
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 121,
+      "borrowing": 52
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 106,
+      "borrowing": 11
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 86,
+      "borrowing": 12
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 42,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 39,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 30,
+      "borrowing": 7
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 3
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "982 Manchester companies are tied to it on the register: 570 in Capzy’s industries, 124 already borrowing."
+  },
+  {
+   "slug": "chartwell-accountants-business-consultants",
+   "key": "OC420440",
+   "rank": 4,
+   "shortlisted": true,
+   "name": "CHARTWELL ACCOUNTANTS & BUSINESS CONSULTANTS LLP",
+   "tradingName": "Chartwell Accountants & Business Consultants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "GROUND FLOOR, 47 BURY NEW ROAD",
+    "PRESTWICH",
+    "M25 9JY"
+   ],
+   "district": "M25",
+   "score": 89.5,
+   "stability": 1,
+   "book": {
+    "active": 492,
+    "links": {
+     "verified": 182,
+     "named": 52,
+     "address": 258
+    },
+    "fit": 94,
+    "borrowing": 225,
+    "newBusinesses": 65,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 246,
+      "borrowing": 179
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 70,
+      "borrowing": 17
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 64,
+      "borrowing": 5
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 29,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 20,
+      "borrowing": 13
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 18,
+      "borrowing": 6
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "492 Manchester companies are tied to it on the register: 94 in Capzy’s industries, 225 already borrowing."
+  },
+  {
+   "slug": "lopian-gross-barnett-co",
+   "key": "lopian-gross-barnett-co",
+   "rank": 5,
+   "shortlisted": true,
+   "name": "LOPIAN GROSS BARNETT & CO",
+   "tradingName": "Lopian Gross Barnett & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "1ST FLOOR CLOISTER HOUSE RIVERSIDE",
+    "NEW BAILEY STREET",
+    "M3 5FS"
+   ],
+   "district": "M3",
+   "score": 88.9,
+   "stability": 1,
+   "book": {
+    "active": 793,
+    "links": {
+     "verified": 271,
+     "named": 1,
+     "address": 521
+    },
+    "fit": 169,
+    "borrowing": 343,
+    "newBusinesses": 74,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 251,
+      "borrowing": 88
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 241,
+      "borrowing": 141
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 107,
+      "borrowing": 29
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 83,
+      "borrowing": 51
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 32,
+      "borrowing": 9
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 25,
+      "borrowing": 11
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 23,
+      "borrowing": 7
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 16,
+      "borrowing": 5
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "793 Manchester companies are tied to it on the register: 169 in Capzy’s industries, 343 already borrowing."
+  },
+  {
+   "slug": "dhd-co-accountants-business-advisors",
+   "key": "05511336",
+   "rank": 6,
+   "shortlisted": true,
+   "name": "DHD & CO ACCOUNTANTS & BUSINESS ADVISORS LTD",
+   "tradingName": "DHD & Co Accountants & Business Advisors",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "651A MAULDETH ROAD WEST",
+    "CHORLTON",
+    "M21 7SA"
+   ],
+   "district": "M21",
+   "score": 88.2,
+   "stability": 1,
+   "book": {
+    "active": 460,
+    "links": {
+     "verified": 101,
+     "named": 1,
+     "address": 358
+    },
+    "fit": 192,
+    "borrowing": 59,
+    "newBusinesses": 100,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 127,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 82,
+      "borrowing": 29
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 58,
+      "borrowing": 6
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 33,
+      "borrowing": 7
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 33,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 30,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 26,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "460 Manchester companies are tied to it on the register: 192 in Capzy’s industries, 59 already borrowing."
+  },
+  {
+   "slug": "fft",
+   "key": "04510195",
+   "rank": 7,
+   "shortlisted": true,
+   "name": "FFT LIMITED",
+   "tradingName": "FFT",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "REEDHAM HOUSE",
+    "31 KING STREET WEST",
+    "M3 2PJ"
+   ],
+   "district": "M3",
+   "score": 85.5,
+   "stability": 1,
+   "book": {
+    "active": 413,
+    "links": {
+     "verified": 193,
+     "named": 2,
+     "address": 218
+    },
+    "fit": 109,
+    "borrowing": 102,
+    "newBusinesses": 49,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 114,
+      "borrowing": 24
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 110,
+      "borrowing": 56
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 77,
+      "borrowing": 9
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 37,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 28,
+      "borrowing": 9
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 12,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "413 Manchester companies are tied to it on the register: 109 in Capzy’s industries, 102 already borrowing."
+  },
+  {
+   "slug": "royce-peeling-green",
+   "key": "04816267",
+   "rank": 8,
+   "shortlisted": true,
+   "name": "ROYCE PEELING GREEN LIMITED",
+   "tradingName": "Royce Peeling Green",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "THE COPPER ROOM DEVA CITY OFFICE PARK",
+    "TRINITY WAY",
+    "M3 7BG"
+   ],
+   "district": "M3",
+   "score": 84.8,
+   "stability": 1,
+   "book": {
+    "active": 482,
+    "links": {
+     "verified": 124,
+     "named": 2,
+     "address": 356
+    },
+    "fit": 114,
+    "borrowing": 118,
+    "newBusinesses": 25,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 152,
+      "borrowing": 36
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 120,
+      "borrowing": 15
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 84,
+      "borrowing": 32
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 37,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 22,
+      "borrowing": 7
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 19,
+      "borrowing": 7
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 12,
+      "borrowing": 4
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 12,
+      "borrowing": 6
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 7,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "482 Manchester companies are tied to it on the register: 114 in Capzy’s industries, 118 already borrowing."
+  },
+  {
+   "slug": "champion-consulting",
+   "key": "01580135",
+   "rank": 9,
+   "shortlisted": true,
+   "name": "CHAMPION CONSULTING LIMITED",
+   "tradingName": "Champion Consulting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "1 WORSLEY COURT HIGH STREET",
+    "WORSLEY",
+    "M28 3NJ"
+   ],
+   "district": "M28",
+   "score": 83.9,
+   "stability": 1,
+   "book": {
+    "active": 362,
+    "links": {
+     "verified": 198,
+     "named": 0,
+     "address": 164
+    },
+    "fit": 125,
+    "borrowing": 59,
+    "newBusinesses": 56,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 136,
+      "borrowing": 13
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 76,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 50,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 49,
+      "borrowing": 29
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 22,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "362 Manchester companies are tied to it on the register: 125 in Capzy’s industries, 59 already borrowing."
+  },
+  {
+   "slug": "philip-martin",
+   "key": "04917602",
+   "rank": 10,
+   "shortlisted": true,
+   "name": "PHILIP MARTIN LIMITED",
+   "tradingName": "Philip Martin",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "CROWN HOUSE",
+    "4 HIGH STREET",
+    "M29 8AL"
+   ],
+   "district": "M29",
+   "score": 83.5,
+   "stability": 1,
+   "book": {
+    "active": 282,
+    "links": {
+     "verified": 255,
+     "named": 0,
+     "address": 27
+    },
+    "fit": 133,
+    "borrowing": 61,
+    "newBusinesses": 39,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 72,
+      "borrowing": 31
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 70,
+      "borrowing": 11
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 46,
+      "borrowing": 7
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 31,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "282 Manchester companies are tied to it on the register: 133 in Capzy’s industries, 61 already borrowing."
+  },
+  {
+   "slug": "middleton-accountancy-services",
+   "key": "04260616",
+   "rank": 11,
+   "shortlisted": true,
+   "name": "MIDDLETON ACCOUNTANCY SERVICES LIMITED",
+   "tradingName": "Middleton Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "211 MANCHESTER NEW ROAD",
+    "MIDDLETON",
+    "M24 1JT"
+   ],
+   "district": "M24",
+   "score": 83.5,
+   "stability": 1,
+   "book": {
+    "active": 286,
+    "links": {
+     "verified": 11,
+     "named": 0,
+     "address": 275
+    },
+    "fit": 146,
+    "borrowing": 42,
+    "newBusinesses": 64,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 78,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 50,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 34,
+      "borrowing": 23
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 31,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 26,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "286 Manchester companies are tied to it on the register: 146 in Capzy’s industries, 42 already borrowing."
+  },
+  {
+   "slug": "edwards-veeder",
+   "key": "OC301091",
+   "rank": 12,
+   "shortlisted": true,
+   "name": "EDWARDS VEEDER LLP",
+   "tradingName": "Edwards Veeder",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "ALEX HOUSE",
+    "260-268 CHAPEL STREET",
+    "M3 5JZ"
+   ],
+   "district": "M3",
+   "score": 83.3,
+   "stability": 0.998,
+   "book": {
+    "active": 292,
+    "links": {
+     "verified": 70,
+     "named": 9,
+     "address": 213
+    },
+    "fit": 117,
+    "borrowing": 83,
+    "newBusinesses": 27,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 80,
+      "borrowing": 21
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 43,
+      "borrowing": 21
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 41,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 37,
+      "borrowing": 10
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 23,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 20,
+      "borrowing": 4
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 12,
+      "borrowing": 6
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 11,
+      "borrowing": 6
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 3
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "292 Manchester companies are tied to it on the register: 117 in Capzy’s industries, 83 already borrowing."
+  },
+  {
+   "slug": "chadwick-company-manchester",
+   "key": "04351426",
+   "rank": 13,
+   "shortlisted": true,
+   "name": "CHADWICK & COMPANY (MANCHESTER) LIMITED",
+   "tradingName": "Chadwick & Company (Manchester)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "CAPITAL HOUSE 272 MANCHESTER ROAD",
+    "DROYLSDEN",
+    "M43 6PW"
+   ],
+   "district": "M43",
+   "score": 82.8,
+   "stability": 1,
+   "book": {
+    "active": 336,
+    "links": {
+     "verified": 50,
+     "named": 3,
+     "address": 283
+    },
+    "fit": 149,
+    "borrowing": 47,
+    "newBusinesses": 38,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 92,
+      "borrowing": 8
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 53,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 40,
+      "borrowing": 16
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 32,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 31,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 28,
+      "borrowing": 4
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 23,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 9,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "336 Manchester companies are tied to it on the register: 149 in Capzy’s industries, 47 already borrowing."
+  },
+  {
+   "slug": "cadishead-accountancy-services",
+   "key": "04332699",
+   "rank": 14,
+   "shortlisted": true,
+   "name": "CADISHEAD ACCOUNTANCY SERVICES LIMITED",
+   "tradingName": "Cadishead Accountancy Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "BRITANNIC HOUSE 657 LIVERPOOL ROAD",
+    "IRLAM",
+    "M44 5XD"
+   ],
+   "district": "M44",
+   "score": 82.1,
+   "stability": 1,
+   "book": {
+    "active": 274,
+    "links": {
+     "verified": 193,
+     "named": 0,
+     "address": 81
+    },
+    "fit": 136,
+    "borrowing": 45,
+    "newBusinesses": 40,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 61,
+      "borrowing": 6
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 52,
+      "borrowing": 7
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 40,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 36,
+      "borrowing": 21
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 22,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 14,
+      "borrowing": 4
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "274 Manchester companies are tied to it on the register: 136 in Capzy’s industries, 45 already borrowing."
+  },
+  {
+   "slug": "williamson-croft-accountants",
+   "key": "10332044",
+   "rank": 15,
+   "shortlisted": true,
+   "name": "WILLIAMSON CROFT ACCOUNTANTS LIMITED",
+   "tradingName": "Williamson Croft Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "20 YORK STREET",
+    "M2 3BB"
+   ],
+   "district": "M2",
+   "score": 81.7,
+   "stability": 0.975,
+   "book": {
+    "active": 288,
+    "links": {
+     "verified": 69,
+     "named": 205,
+     "address": 14
+    },
+    "fit": 84,
+    "borrowing": 76,
+    "newBusinesses": 39,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 86,
+      "borrowing": 36
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 61,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 56,
+      "borrowing": 11
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 43,
+      "borrowing": 12
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 4,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "288 Manchester companies are tied to it on the register: 84 in Capzy’s industries, 76 already borrowing."
+  },
+  {
+   "slug": "j-a-guest",
+   "key": "07549615",
+   "rank": 16,
+   "shortlisted": true,
+   "name": "J A GUEST LIMITED",
+   "tradingName": "J A Guest",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "91 PRINCESS STREET",
+    "M1 4HT"
+   ],
+   "district": "M1",
+   "score": 81.2,
+   "stability": 1,
+   "book": {
+    "active": 255,
+    "links": {
+     "verified": 63,
+     "named": 0,
+     "address": 192
+    },
+    "fit": 125,
+    "borrowing": 30,
+    "newBusinesses": 77,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 84,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 30,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 28,
+      "borrowing": 16
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 26,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 26,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 18,
+      "borrowing": 3
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "255 Manchester companies are tied to it on the register: 125 in Capzy’s industries, 30 already borrowing."
+  },
+  {
+   "slug": "dbf-associates",
+   "key": "08017518",
+   "rank": 17,
+   "shortlisted": true,
+   "name": "DBF ASSOCIATES LTD",
+   "tradingName": "DBF Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "10 PARK PLACE",
+    "M4 4EY"
+   ],
+   "district": "M4",
+   "score": 80.8,
+   "stability": 1,
+   "book": {
+    "active": 256,
+    "links": {
+     "verified": 86,
+     "named": 0,
+     "address": 170
+    },
+    "fit": 109,
+    "borrowing": 33,
+    "newBusinesses": 77,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 67,
+      "borrowing": 4
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 58,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 58,
+      "borrowing": 17
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 28,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 19,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 3,
+      "borrowing": 2
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "256 Manchester companies are tied to it on the register: 109 in Capzy’s industries, 33 already borrowing."
+  },
+  {
+   "slug": "clearcut-accounting",
+   "key": "07266430",
+   "rank": 18,
+   "shortlisted": true,
+   "name": "CLEARCUT ACCOUNTING LIMITED",
+   "tradingName": "Clearcut Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ATT"
+   ],
+   "address": [
+    "SUITE 2, PARKWAY 5 PARKWAY BUSINESS CENTRE",
+    "300 PRINCESS ROAD",
+    "M14 7HR"
+   ],
+   "district": "M14",
+   "score": 80.2,
+   "stability": 0.917,
+   "book": {
+    "active": 246,
+    "links": {
+     "verified": 71,
+     "named": 6,
+     "address": 169
+    },
+    "fit": 146,
+    "borrowing": 24,
+    "newBusinesses": 55,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 77,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 36,
+      "borrowing": 18
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 35,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 28,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 25,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "246 Manchester companies are tied to it on the register: 146 in Capzy’s industries, 24 already borrowing."
+  },
+  {
+   "slug": "bass-accountants",
+   "key": "13613260",
+   "rank": 19,
+   "shortlisted": true,
+   "name": "BASS ACCOUNTANTS LIMITED",
+   "tradingName": "Bass Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AIA"
+   ],
+   "address": [
+    "67 WINDSOR ROAD",
+    "PRESTWICH",
+    "M25 0DB"
+   ],
+   "district": "M25",
+   "score": 79,
+   "stability": 0.795,
+   "book": {
+    "active": 232,
+    "links": {
+     "verified": 93,
+     "named": 0,
+     "address": 139
+    },
+    "fit": 92,
+    "borrowing": 31,
+    "newBusinesses": 66,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 64,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 43,
+      "borrowing": 19
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 32,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 30,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 22,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "232 Manchester companies are tied to it on the register: 92 in Capzy’s industries, 31 already borrowing."
+  },
+  {
+   "slug": "zaheer-co",
+   "key": "zaheer-co",
+   "rank": 20,
+   "shortlisted": true,
+   "name": "ZAHEER & CO",
+   "tradingName": "Zaheer & Co",
+   "hasCompanyRecord": false,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "63 KINGSWAY",
+    "M19 2LL"
+   ],
+   "district": "M19",
+   "score": 77,
+   "stability": 0.307,
+   "book": {
+    "active": 309,
+    "links": {
+     "verified": 309,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 167,
+    "borrowing": 22,
+    "newBusinesses": 132,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 70,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 68,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 42,
+      "borrowing": 11
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 36,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 30,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 25,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "309 Manchester companies are tied to it on the register: 167 in Capzy’s industries, 22 already borrowing."
+  },
+  {
+   "slug": "u-w",
+   "key": "11915558",
+   "rank": 21,
+   "shortlisted": false,
+   "name": "U&W LIMITED",
+   "tradingName": "U&W",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "UNIVERSAL SQUARE BUILDING 5, 5TH FLOOR",
+    "DEVONSHIRE STREET NORTH",
+    "M12 6JH"
+   ],
+   "district": "M12",
+   "score": 76.7,
+   "stability": 0.42,
+   "book": {
+    "active": 286,
+    "links": {
+     "verified": 237,
+     "named": 0,
+     "address": 49
+    },
+    "fit": 14,
+    "borrowing": 178,
+    "newBusinesses": 72,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 247,
+      "borrowing": 161
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 20,
+      "borrowing": 9
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 6
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "286 Manchester companies are tied to it on the register: 14 in Capzy’s industries, 178 already borrowing."
+  },
+  {
+   "slug": "warents-feingold-co",
+   "key": "04695277",
+   "rank": 22,
+   "shortlisted": false,
+   "name": "WARENTS FEINGOLD & CO LIMITED",
+   "tradingName": "Warents Feingold & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "349 BURY OLD ROAD",
+    "PRESTWICH",
+    "M25 1PY"
+   ],
+   "district": "M25",
+   "score": 76.6,
+   "stability": 0.035,
+   "book": {
+    "active": 213,
+    "links": {
+     "verified": 26,
+     "named": 0,
+     "address": 187
+    },
+    "fit": 88,
+    "borrowing": 32,
+    "newBusinesses": 32,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 79,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 30,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 30,
+      "borrowing": 18
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 16,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "213 Manchester companies are tied to it on the register: 88 in Capzy’s industries, 32 already borrowing."
+  },
+  {
+   "slug": "sedulo-accountants",
+   "key": "06877348",
+   "rank": 23,
+   "shortlisted": false,
+   "name": "SEDULO ACCOUNTANTS LIMITED",
+   "tradingName": "Sedulo Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "REGENCY COURT",
+    "62-66 DEANSGATE",
+    "M3 2EN"
+   ],
+   "district": "M3",
+   "score": 76.6,
+   "stability": 0.028,
+   "book": {
+    "active": 177,
+    "links": {
+     "verified": 96,
+     "named": 13,
+     "address": 68
+    },
+    "fit": 63,
+    "borrowing": 45,
+    "newBusinesses": 32,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 53,
+      "borrowing": 7
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 37,
+      "borrowing": 13
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 23,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 16,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 15,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 3
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 7,
+      "borrowing": 4
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "177 Manchester companies are tied to it on the register: 63 in Capzy’s industries, 45 already borrowing."
+  },
+  {
+   "slug": "burton-and-company-accountants",
+   "key": "06553724",
+   "rank": 24,
+   "shortlisted": false,
+   "name": "BURTON AND COMPANY (ACCOUNTANTS) LTD",
+   "tradingName": "Burton and Company (Accountants)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "76C DAVYHULME ROAD",
+    "URMSTON",
+    "M41 7DN"
+   ],
+   "district": "M41",
+   "score": 76.5,
+   "stability": 0.092,
+   "book": {
+    "active": 237,
+    "links": {
+     "verified": 144,
+     "named": 4,
+     "address": 89
+    },
+    "fit": 108,
+    "borrowing": 21,
+    "newBusinesses": 37,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 82,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 29,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 23,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 23,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 23,
+      "borrowing": 9
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 17,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "237 Manchester companies are tied to it on the register: 108 in Capzy’s industries, 21 already borrowing."
+  },
+  {
+   "slug": "c-k-wong-co",
+   "key": "07993849",
+   "rank": 25,
+   "shortlisted": false,
+   "name": "C K WONG & CO LIMITED",
+   "tradingName": "C K Wong & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "CKW CHARTERED CERTIFIED ACCOUNTANTS",
+    "469 KINGSWAY",
+    "M19 1NR"
+   ],
+   "district": "M19",
+   "score": 76.2,
+   "stability": 0,
+   "book": {
+    "active": 224,
+    "links": {
+     "verified": 65,
+     "named": 1,
+     "address": 158
+    },
+    "fit": 109,
+    "borrowing": 19,
+    "newBusinesses": 39,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 57,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 42,
+      "borrowing": 4
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 37,
+      "borrowing": 13
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "224 Manchester companies are tied to it on the register: 109 in Capzy’s industries, 19 already borrowing."
+  },
+  {
+   "slug": "morgan-menzies",
+   "key": "08073063",
+   "rank": 26,
+   "shortlisted": false,
+   "name": "MORGAN MENZIES LIMITED",
+   "tradingName": "Morgan Menzies",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "62 SEYMOUR GROVE",
+    "M16 0LN"
+   ],
+   "district": "M16",
+   "score": 76,
+   "stability": 0,
+   "book": {
+    "active": 180,
+    "links": {
+     "verified": 138,
+     "named": 0,
+     "address": 42
+    },
+    "fit": 107,
+    "borrowing": 17,
+    "newBusinesses": 47,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 35,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 32,
+      "borrowing": 9
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 26,
+      "borrowing": 5
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 15,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "180 Manchester companies are tied to it on the register: 107 in Capzy’s industries, 17 already borrowing."
+  },
+  {
+   "slug": "echo-tax",
+   "key": "15087894",
+   "rank": 27,
+   "shortlisted": false,
+   "name": "ECHO TAX LIMITED",
+   "tradingName": "Echo Tax",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ATT"
+   ],
+   "address": [
+    "101 PRINCESS STREET",
+    "M1 6DD"
+   ],
+   "district": "M1",
+   "score": 75.6,
+   "stability": 0.098,
+   "book": {
+    "active": 278,
+    "links": {
+     "verified": 12,
+     "named": 262,
+     "address": 4
+    },
+    "fit": 226,
+    "borrowing": 15,
+    "newBusinesses": 81,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 195,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 26,
+      "borrowing": 12
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "278 Manchester companies are tied to it on the register: 226 in Capzy’s industries, 15 already borrowing."
+  },
+  {
+   "slug": "acuri",
+   "key": "16552762",
+   "rank": 28,
+   "shortlisted": false,
+   "name": "ACURI LTD",
+   "tradingName": "Acuri",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "IFA"
+   ],
+   "address": [
+    "1ST FLOOR RICO HOUSE GEORGE STREET",
+    "PRESTWICH",
+    "M25 9WS"
+   ],
+   "district": "M25",
+   "score": 75.2,
+   "stability": 0.228,
+   "book": {
+    "active": 582,
+    "links": {
+     "verified": 58,
+     "named": 0,
+     "address": 524
+    },
+    "fit": 51,
+    "borrowing": 280,
+    "newBusinesses": 76,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 182,
+      "borrowing": 133
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 171,
+      "borrowing": 122
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 136,
+      "borrowing": 16
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 42,
+      "borrowing": 4
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 18,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "582 Manchester companies are tied to it on the register: 51 in Capzy’s industries, 280 already borrowing."
+  },
+  {
+   "slug": "alexander-co",
+   "key": "OC340289",
+   "rank": 29,
+   "shortlisted": false,
+   "name": "ALEXANDER & CO LLP",
+   "tradingName": "Alexander & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "129 DEANSGATE",
+    "M3 3WR"
+   ],
+   "district": "M3",
+   "score": 74.9,
+   "stability": 0,
+   "book": {
+    "active": 181,
+    "links": {
+     "verified": 25,
+     "named": 126,
+     "address": 30
+    },
+    "fit": 56,
+    "borrowing": 39,
+    "newBusinesses": 29,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 46,
+      "borrowing": 6
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 43,
+      "borrowing": 6
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 32,
+      "borrowing": 13
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 23,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "181 Manchester companies are tied to it on the register: 56 in Capzy’s industries, 39 already borrowing."
+  },
+  {
+   "slug": "r-a-secretarial",
+   "key": "14706121",
+   "rank": 30,
+   "shortlisted": false,
+   "name": "R A SECRETARIAL LIMITED",
+   "tradingName": "R A Secretarial",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "51 LORD STREET",
+    "M3 1HE"
+   ],
+   "district": "M3",
+   "score": 74.5,
+   "stability": 0,
+   "book": {
+    "active": 242,
+    "links": {
+     "verified": 77,
+     "named": 0,
+     "address": 165
+    },
+    "fit": 112,
+    "borrowing": 38,
+    "newBusinesses": 49,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 76,
+      "borrowing": 31
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 36,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 32,
+      "borrowing": 3
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 30,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "242 Manchester companies are tied to it on the register: 112 in Capzy’s industries, 38 already borrowing."
+  },
+  {
+   "slug": "azam-co-accountants",
+   "key": "08308276",
+   "rank": 31,
+   "shortlisted": false,
+   "name": "AZAM & CO ACCOUNTANTS LIMITED",
+   "tradingName": "Azam & Co Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "141 CHEETHAM HILL ROAD",
+    "M8 8LY"
+   ],
+   "district": "M8",
+   "score": 74.5,
+   "stability": 0,
+   "book": {
+    "active": 156,
+    "links": {
+     "verified": 156,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 79,
+    "borrowing": 13,
+    "newBusinesses": 89,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 51,
+      "borrowing": 2
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 40,
+      "borrowing": 2
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 21,
+      "borrowing": 9
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "156 Manchester companies are tied to it on the register: 79 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "digi-accountancy",
+   "key": "12593143",
+   "rank": 32,
+   "shortlisted": false,
+   "name": "DIGI ACCOUNTANCY LTD",
+   "tradingName": "Digi Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "2-4 LITTLE PETER STREET",
+    "M15 4PS"
+   ],
+   "district": "M15",
+   "score": 74.1,
+   "stability": 0,
+   "book": {
+    "active": 168,
+    "links": {
+     "verified": 113,
+     "named": 53,
+     "address": 2
+    },
+    "fit": 88,
+    "borrowing": 14,
+    "newBusinesses": 53,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 40,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 40,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 19,
+      "borrowing": 10
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "168 Manchester companies are tied to it on the register: 88 in Capzy’s industries, 14 already borrowing."
+  },
+  {
+   "slug": "rowlinson-rainbow-services",
+   "key": "01328213",
+   "rank": 33,
+   "shortlisted": false,
+   "name": "ROWLINSON, RAINBOW SERVICES LTD",
+   "tradingName": "Rowlinson, Rainbow Services",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "5-7 NEW ROAD",
+    "RADCLIFFE",
+    "M26 1LS"
+   ],
+   "district": "M26",
+   "score": 73.7,
+   "stability": 0,
+   "book": {
+    "active": 194,
+    "links": {
+     "verified": 163,
+     "named": 0,
+     "address": 31
+    },
+    "fit": 78,
+    "borrowing": 21,
+    "newBusinesses": 28,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 74,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 23,
+      "borrowing": 13
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 17,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "194 Manchester companies are tied to it on the register: 78 in Capzy’s industries, 21 already borrowing."
+  },
+  {
+   "slug": "parkers-accountants-tax-vat-consultants",
+   "key": "09184840",
+   "rank": 34,
+   "shortlisted": false,
+   "name": "PARKERS ACCOUNTANTS, TAX & VAT CONSULTANTS LIMITED",
+   "tradingName": "Parkers Accountants, Tax & VAT Consultants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "28-30 WILBRAHAM ROAD",
+    "M14 7DW"
+   ],
+   "district": "M14",
+   "score": 73.6,
+   "stability": 0,
+   "book": {
+    "active": 173,
+    "links": {
+     "verified": 0,
+     "named": 0,
+     "address": 173
+    },
+    "fit": 92,
+    "borrowing": 13,
+    "newBusinesses": 45,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 50,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 29,
+      "borrowing": 1
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 26,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 26,
+      "borrowing": 9
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 15,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "173 Manchester companies are tied to it on the register: 92 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "taxbell-associates",
+   "key": "10585863",
+   "rank": 35,
+   "shortlisted": false,
+   "name": "TAXBELL ASSOCIATES LIMITED",
+   "tradingName": "Taxbell Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [
+    "CALICO HOUSE LEVENSHULME TRADING ESTATE",
+    "PRINTWORKS LANE",
+    "M19 3JP"
+   ],
+   "district": "M19",
+   "score": 73.5,
+   "stability": 0,
+   "book": {
+    "active": 117,
+    "links": {
+     "verified": 73,
+     "named": 6,
+     "address": 38
+    },
+    "fit": 60,
+    "borrowing": 21,
+    "newBusinesses": 50,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 34,
+      "borrowing": 17
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 18,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 16,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "117 Manchester companies are tied to it on the register: 60 in Capzy’s industries, 21 already borrowing."
+  },
+  {
+   "slug": "hsa-associates",
+   "key": "03685282",
+   "rank": 36,
+   "shortlisted": false,
+   "name": "HSA ASSOCIATES LIMITED",
+   "tradingName": "HSA Associates",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT",
+    "ICAEW"
+   ],
+   "address": [
+    "89 CHORLEY ROAD",
+    "SWINTON",
+    "M27 4AA"
+   ],
+   "district": "M27",
+   "score": 73.1,
+   "stability": 0,
+   "book": {
+    "active": 161,
+    "links": {
+     "verified": 97,
+     "named": 0,
+     "address": 64
+    },
+    "fit": 89,
+    "borrowing": 20,
+    "newBusinesses": 18,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 48,
+      "borrowing": 3
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 35,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 13,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 13,
+      "borrowing": 2
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 13,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 5
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "161 Manchester companies are tied to it on the register: 89 in Capzy’s industries, 20 already borrowing."
+  },
+  {
+   "slug": "topping-partnership-accountants",
+   "key": "11359154",
+   "rank": 37,
+   "shortlisted": false,
+   "name": "TOPPING PARTNERSHIP (ACCOUNTANTS) LIMITED",
+   "tradingName": "Topping Partnership (Accountants)",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "WATERSIDE",
+    "M17 1WD"
+   ],
+   "district": "M17",
+   "score": 73,
+   "stability": 0,
+   "book": {
+    "active": 183,
+    "links": {
+     "verified": 104,
+     "named": 67,
+     "address": 12
+    },
+    "fit": 58,
+    "borrowing": 30,
+    "newBusinesses": 22,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 52,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 45,
+      "borrowing": 5
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 27,
+      "borrowing": 14
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 19,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 14,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "183 Manchester companies are tied to it on the register: 58 in Capzy’s industries, 30 already borrowing."
+  },
+  {
+   "slug": "lloyd-michael-accountants",
+   "key": "07334713",
+   "rank": 38,
+   "shortlisted": false,
+   "name": "LLOYD MICHAEL ACCOUNTANTS LIMITED",
+   "tradingName": "Lloyd Michael Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "334 SLADE LANE",
+    "M19 2BL"
+   ],
+   "district": "M19",
+   "score": 72.2,
+   "stability": 0,
+   "book": {
+    "active": 124,
+    "links": {
+     "verified": 7,
+     "named": 0,
+     "address": 117
+    },
+    "fit": 42,
+    "borrowing": 35,
+    "newBusinesses": 26,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 44,
+      "borrowing": 24
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 19,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 19,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 14,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 12,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "124 Manchester companies are tied to it on the register: 42 in Capzy’s industries, 35 already borrowing."
+  },
+  {
+   "slug": "cwp-accountants",
+   "key": "11062295",
+   "rank": 39,
+   "shortlisted": false,
+   "name": "CWP ACCOUNTANTS LTD",
+   "tradingName": "CWP Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "UNIT 1A",
+    "85 GREENGATE",
+    "M3 7NA"
+   ],
+   "district": "M3",
+   "score": 72.2,
+   "stability": 0,
+   "book": {
+    "active": 137,
+    "links": {
+     "verified": 123,
+     "named": 0,
+     "address": 14
+    },
+    "fit": 54,
+    "borrowing": 28,
+    "newBusinesses": 22,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 31,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 31,
+      "borrowing": 19
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 23,
+      "borrowing": 5
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 20,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "137 Manchester companies are tied to it on the register: 54 in Capzy’s industries, 28 already borrowing."
+  },
+  {
+   "slug": "pro-tax-and-accounting",
+   "key": "04636936",
+   "rank": 40,
+   "shortlisted": false,
+   "name": "PRO TAX AND ACCOUNTING LTD",
+   "tradingName": "Pro Tax and Accounting",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "AAT"
+   ],
+   "address": [],
+   "district": null,
+   "score": 71.8,
+   "stability": 0.068,
+   "book": {
+    "active": 196,
+    "links": {
+     "verified": 196,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 191,
+    "borrowing": 1,
+    "newBusinesses": 184,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 179,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "196 Manchester companies are tied to it on the register: 191 in Capzy’s industries, 1 already borrowing."
+  },
+  {
+   "slug": "veritas-accountants-advisory",
+   "key": "08857016",
+   "rank": 41,
+   "shortlisted": false,
+   "name": "VERITAS ACCOUNTANTS & ADVISORY LIMITED",
+   "tradingName": "Veritas Accountants & Advisory",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "THE LEXICON SECOND FLOOR",
+    "MOUNT STREET",
+    "M2 5NT"
+   ],
+   "district": "M2",
+   "score": 71.6,
+   "stability": 0,
+   "book": {
+    "active": 220,
+    "links": {
+     "verified": 38,
+     "named": 0,
+     "address": 182
+    },
+    "fit": 163,
+    "borrowing": 9,
+    "newBusinesses": 10,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 145,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 17,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 16,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 16,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "220 Manchester companies are tied to it on the register: 163 in Capzy’s industries, 9 already borrowing."
+  },
+  {
+   "slug": "redstone-accountancy",
+   "key": "11852877",
+   "rank": 42,
+   "shortlisted": false,
+   "name": "REDSTONE ACCOUNTANCY LIMITED",
+   "tradingName": "Redstone Accountancy",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "ECCLES",
+    "M30 9PS"
+   ],
+   "district": "M30",
+   "score": 71,
+   "stability": 0,
+   "book": {
+    "active": 114,
+    "links": {
+     "verified": 58,
+     "named": 56,
+     "address": 0
+    },
+    "fit": 46,
+    "borrowing": 26,
+    "newBusinesses": 24,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 29,
+      "borrowing": 18
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 26,
+      "borrowing": 3
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 22,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 15,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 2,
+      "borrowing": 2
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 1,
+      "borrowing": 1
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "114 Manchester companies are tied to it on the register: 46 in Capzy’s industries, 26 already borrowing."
+  },
+  {
+   "slug": "sterling-partners",
+   "key": "06974542",
+   "rank": 43,
+   "shortlisted": false,
+   "name": "STERLING PARTNERS LIMITED",
+   "tradingName": "Sterling Partners",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "2ND FLOOR, GROVE HOUSE 774-780 WILMSLOW ROAD",
+    "DIDSBURY",
+    "M20 2DR"
+   ],
+   "district": "M20",
+   "score": 70.9,
+   "stability": 0,
+   "book": {
+    "active": 123,
+    "links": {
+     "verified": 59,
+     "named": 0,
+     "address": 64
+    },
+    "fit": 59,
+    "borrowing": 23,
+    "newBusinesses": 16,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 35,
+      "borrowing": 4
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 20,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 20,
+      "borrowing": 13
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 1
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "123 Manchester companies are tied to it on the register: 59 in Capzy’s industries, 23 already borrowing."
+  },
+  {
+   "slug": "fosters-accountants",
+   "key": "05744647",
+   "rank": 44,
+   "shortlisted": false,
+   "name": "FOSTERS ACCOUNTANTS LIMITED",
+   "tradingName": "Fosters Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "BLACK HORSE CHAMBERS 231 ELLIOTT STREET",
+    "TYLDESLEY",
+    "M29 8DG"
+   ],
+   "district": "M29",
+   "score": 70.6,
+   "stability": 0,
+   "book": {
+    "active": 144,
+    "links": {
+     "verified": 107,
+     "named": 0,
+     "address": 37
+    },
+    "fit": 80,
+    "borrowing": 13,
+    "newBusinesses": 20,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 43,
+      "borrowing": 2
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 37,
+      "borrowing": 1
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 17,
+      "borrowing": 6
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 7,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 4,
+      "borrowing": 2
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "144 Manchester companies are tied to it on the register: 80 in Capzy’s industries, 13 already borrowing."
+  },
+  {
+   "slug": "roca-accountants",
+   "key": "13889848",
+   "rank": 45,
+   "shortlisted": false,
+   "name": "ROCA ACCOUNTANTS LIMITED",
+   "tradingName": "Roca Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "WORSLEY",
+    "M28 2NN"
+   ],
+   "district": "M28",
+   "score": 70.2,
+   "stability": 0,
+   "book": {
+    "active": 162,
+    "links": {
+     "verified": 7,
+     "named": 155,
+     "address": 0
+    },
+    "fit": 56,
+    "borrowing": 33,
+    "newBusinesses": 67,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 43,
+      "borrowing": 26
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 33,
+      "borrowing": 1
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 30,
+      "borrowing": 5
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 30,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "162 Manchester companies are tied to it on the register: 56 in Capzy’s industries, 33 already borrowing."
+  },
+  {
+   "slug": "sssvat",
+   "key": "12945141",
+   "rank": 46,
+   "shortlisted": false,
+   "name": "SSSVAT LTD",
+   "tradingName": "Sssvat",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [],
+   "district": null,
+   "score": 70,
+   "stability": 0.04,
+   "book": {
+    "active": 293,
+    "links": {
+     "verified": 293,
+     "named": 0,
+     "address": 0
+    },
+    "fit": 254,
+    "borrowing": 0,
+    "newBusinesses": 278,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 253,
+      "borrowing": 0
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 29,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "293 Manchester companies are tied to it on the register: 254 in Capzy’s industries, 0 already borrowing."
+  },
+  {
+   "slug": "richmond-accounting-advisory",
+   "key": "06418541",
+   "rank": 47,
+   "shortlisted": false,
+   "name": "RICHMOND ACCOUNTING & ADVISORY LTD",
+   "tradingName": "Richmond Accounting & Advisory",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "SUITE 22C, CITY TOWER",
+    "PICCADILLY PLAZA",
+    "M1 4BT"
+   ],
+   "district": "M1",
+   "score": 69.9,
+   "stability": 0,
+   "book": {
+    "active": 141,
+    "links": {
+     "verified": 29,
+     "named": 0,
+     "address": 112
+    },
+    "fit": 56,
+    "borrowing": 23,
+    "newBusinesses": 12,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 42,
+      "borrowing": 3
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 35,
+      "borrowing": 11
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 13,
+      "borrowing": 1
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 11,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 10,
+      "borrowing": 2
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 8,
+      "borrowing": 2
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 1,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "141 Manchester companies are tied to it on the register: 56 in Capzy’s industries, 23 already borrowing."
+  },
+  {
+   "slug": "burton-varley",
+   "key": "09017483",
+   "rank": 48,
+   "shortlisted": false,
+   "name": "BURTON VARLEY LTD",
+   "tradingName": "Burton Varley",
+   "hasCompanyRecord": true,
+   "supervisedBy": [],
+   "address": [
+    "THE ROYALS",
+    "353 ALTRINCHAM ROAD",
+    "M22 4BJ"
+   ],
+   "district": "M22",
+   "score": 69.5,
+   "stability": 0,
+   "book": {
+    "active": 99,
+    "links": {
+     "verified": 70,
+     "named": 3,
+     "address": 26
+    },
+    "fit": 39,
+    "borrowing": 31,
+    "newBusinesses": 14,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 25,
+      "borrowing": 8
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 24,
+      "borrowing": 12
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 11,
+      "borrowing": 4
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 8,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 6,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 6,
+      "borrowing": 3
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 5,
+      "borrowing": 3
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 3,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 2,
+      "borrowing": 1
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 2,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "asset-finance",
+    "label": "Asset finance"
+   },
+   "headline": "99 Manchester companies are tied to it on the register: 39 in Capzy’s industries, 31 already borrowing."
+  },
+  {
+   "slug": "ferguson-co-accountants",
+   "key": "09231787",
+   "rank": 49,
+   "shortlisted": false,
+   "name": "FERGUSON & CO ACCOUNTANTS LTD",
+   "tradingName": "Ferguson & Co Accountants",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ACCA"
+   ],
+   "address": [
+    "651 MAULDETH ROAD WEST",
+    "CHORLTON CUM HARDY",
+    "M21 7SA"
+   ],
+   "district": "M21",
+   "score": 69.4,
+   "stability": 0,
+   "book": {
+    "active": 127,
+    "links": {
+     "verified": 47,
+     "named": 0,
+     "address": 80
+    },
+    "fit": 78,
+    "borrowing": 7,
+    "newBusinesses": 42,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 30,
+      "borrowing": 2
+     },
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 21,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 14,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 14,
+      "borrowing": 5
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 12,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 10,
+      "borrowing": 0
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 9,
+      "borrowing": 0
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "transport-logistics",
+      "label": "Transport & logistics",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 3,
+      "borrowing": 0
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "127 Manchester companies are tied to it on the register: 78 in Capzy’s industries, 7 already borrowing."
+  },
+  {
+   "slug": "jon-child-co",
+   "key": "08946579",
+   "rank": 50,
+   "shortlisted": false,
+   "name": "JON CHILD & CO LIMITED",
+   "tradingName": "Jon Child & Co",
+   "hasCompanyRecord": true,
+   "supervisedBy": [
+    "ICAEW"
+   ],
+   "address": [
+    "79 TIB STREET",
+    "M4 1LS"
+   ],
+   "district": "M4",
+   "score": 69,
+   "stability": 0,
+   "book": {
+    "active": 316,
+    "links": {
+     "verified": 7,
+     "named": 0,
+     "address": 309
+    },
+    "fit": 59,
+    "borrowing": 9,
+    "newBusinesses": 45,
+    "confidenceLevel": "high",
+    "sectors": [
+     {
+      "key": "other-trading",
+      "label": "Other trading",
+      "count": 228,
+      "borrowing": 3
+     },
+     {
+      "key": "professional-services",
+      "label": "Professional services",
+      "count": 29,
+      "borrowing": 0
+     },
+     {
+      "key": "non-trading",
+      "label": "Holding or dormant",
+      "count": 20,
+      "borrowing": 1
+     },
+     {
+      "key": "hospitality",
+      "label": "Hospitality",
+      "count": 10,
+      "borrowing": 1
+     },
+     {
+      "key": "retail",
+      "label": "Retail",
+      "count": 9,
+      "borrowing": 1
+     },
+     {
+      "key": "manufacturing",
+      "label": "Manufacturing",
+      "count": 5,
+      "borrowing": 0
+     },
+     {
+      "key": "property",
+      "label": "Property",
+      "count": 5,
+      "borrowing": 2
+     },
+     {
+      "key": "unclassified",
+      "label": "No SIC code given",
+      "count": 4,
+      "borrowing": 0
+     },
+     {
+      "key": "healthcare",
+      "label": "Healthcare",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "recruitment",
+      "label": "Recruitment agencies",
+      "count": 2,
+      "borrowing": 0
+     },
+     {
+      "key": "construction",
+      "label": "Construction",
+      "count": 1,
+      "borrowing": 0
+     },
+     {
+      "key": "workshops-garages",
+      "label": "Workshops & garages",
+      "count": 1,
+      "borrowing": 1
+     }
+    ]
+   },
+   "leadProduct": {
+    "key": "business-loans",
+    "label": "Business loans"
+   },
+   "headline": "316 Manchester companies are tied to it on the register: 59 in Capzy’s industries, 9 already borrowing."
+  }
+ ],
+ "setAside": [
+  {
+   "name": "GRANT THORNTON UK ADVISORY & TAX LLP",
+   "network": "GRANT THORNTON",
+   "activeBook": 442,
+   "address": [
+    "M3 3EB"
+   ]
+  },
+  {
+   "name": "XEINADIN GROUP LIMITED",
+   "network": "XEINADIN",
+   "activeBook": 151,
+   "address": [
+    "100 BARBIROLLI SQUARE",
+    "M2 3BD"
+   ]
+  },
+  {
+   "name": "XEINADIN CORPORATE RECOVERY LIMITED",
+   "network": "XEINADIN",
+   "activeBook": 89,
+   "address": [
+    "100 BARBIROLLI SQUARE",
+    "M2 3BD"
+   ]
+  },
+  {
+   "name": "BEGBIES TRAYNOR",
+   "network": "BEGBIES TRAYNOR",
+   "activeBook": 66,
+   "address": [
+    "M3 3BP"
+   ]
+  },
+  {
+   "name": "BTG BEGBIES TRAYNOR (CENTRAL) LLP",
+   "network": "BTG BEGBIES TRAYNOR",
+   "activeBook": 46,
+   "address": [
+    "M3 4LY"
+   ]
+  },
+  {
+   "name": "AZETS HOLDINGS LIMITED",
+   "network": "AZETS",
+   "activeBook": 39,
+   "address": [
+    "98 KING STREET",
+    "M2 4WU"
+   ]
+  },
+  {
+   "name": "FORVIS MAZARS LLP",
+   "network": "FORVIS MAZARS",
+   "activeBook": 31,
+   "address": [
+    "M2 3DE"
+   ]
+  },
+  {
+   "name": "KPMG LLP",
+   "network": "KPMG",
+   "activeBook": 29,
+   "address": [
+    "M2 3AE"
+   ]
+  },
+  {
+   "name": "RSM UK RESTRUCTURING ADVISORY LLP",
+   "network": "RSM",
+   "activeBook": 13,
+   "address": [
+    "M1 4PB"
+   ]
+  },
+  {
+   "name": "CROWE U.K LLP",
+   "network": "CROWE",
+   "activeBook": 11,
+   "address": [
+    "M2 5NT"
+   ]
+  },
+  {
+   "name": "CROWE UK LLP ST GEORGE'S HOUSE",
+   "network": "CROWE",
+   "activeBook": 10,
+   "address": [
+    "M2 3NQ"
+   ]
+  },
+  {
+   "name": "ERNST & YOUNG LLP",
+   "network": "ERNST YOUNG",
+   "activeBook": 10,
+   "address": [
+    "M2 3EY"
+   ]
+  },
+  {
+   "name": "UHY HACKER YOUNG (S.E.) LIMITED",
+   "network": "UHY",
+   "activeBook": 7,
+   "address": [
+    "79 OXFORD STREET",
+    "M1 6HT"
+   ]
+  },
+  {
+   "name": "UHY HACKER YOUNG (S.E.) LIMITED",
+   "network": "UHY",
+   "activeBook": 3,
+   "address": [
+    "79 OXFORD STREET",
+    "M1 6HT"
+   ]
+  },
+  {
+   "name": "XEINADIN CORPORATE FINANCE LIMITED",
+   "network": "XEINADIN",
+   "activeBook": 0,
+   "address": []
+  }
+ ],
+ "unconfirmedHubs": [
+  {
+   "party": "ACCOUNTS AND LEGAL",
+   "companies": 204,
+   "postcode": "M2 4AH"
+  },
+  {
+   "party": "SCANLANS PROPERTY MANAGEMENT CARVERS WAREHOUSE SUITE 2B",
+   "companies": 197,
+   "postcode": "M1 2HG"
+  },
+  {
+   "party": "CG & CO",
+   "companies": 155,
+   "postcode": "M3 4PF"
+  },
+  {
+   "party": "ALLIED LONDON",
+   "companies": 135,
+   "postcode": "M3 4AP"
+  },
+  {
+   "party": "DJH ST GEORGE'S HOUSE",
+   "companies": 104,
+   "postcode": "M2 3NQ"
+  },
+  {
+   "party": "DWF COMPANY SECRETARIAL SERVICES LIMITED 1 SCOTT PLACE",
+   "companies": 103,
+   "postcode": "M3 3AA"
+  },
+  {
+   "party": "FKGB",
+   "companies": 68,
+   "postcode": "M12 6JH"
+  },
+  {
+   "party": "FRP ADVISORY TRADING LIMITED 2ND FLOOR ABBEY HOUSE",
+   "companies": 65,
+   "postcode": "M2 4AB"
+  },
+  {
+   "party": "ZENITH MANAGEMENT",
+   "companies": 54,
+   "postcode": "M4 6BB"
+  },
+  {
+   "party": "ALBANY SPC SERVICES LTD 3RD FLOOR",
+   "companies": 52,
+   "postcode": "M1 4HB"
+  },
+  {
+   "party": "MARSHALL PETERS BARTLE HOUSE",
+   "companies": 50,
+   "postcode": "M2 3WQ"
+  },
+  {
+   "party": "A2E INDUSTRIES LIMITED",
+   "companies": 44,
+   "postcode": "M2 1HW"
+  },
+  {
+   "party": "DWF LAW LLP 1 SCOTT PLACE",
+   "companies": 41,
+   "postcode": "M3 3AA"
+  },
+  {
+   "party": "INTERPATH LTD",
+   "companies": 40,
+   "postcode": "M2 1HW"
+  },
+  {
+   "party": "BRABNERS LLP",
+   "companies": 36,
+   "postcode": "M2 3BD"
+  },
+  {
+   "party": "DUFF & PHELPS LTD",
+   "companies": 35,
+   "postcode": "M2 1EW"
+  },
+  {
+   "party": "SØSTRENE GRENES IMPORT A/S",
+   "companies": 33,
+   "postcode": "M3 2LF"
+  },
+  {
+   "party": "EDGE PROPERTY MANAGEMENT LTD",
+   "companies": 31,
+   "postcode": "M23 9GP"
+  },
+  {
+   "party": "KROLL ADVISORY LTD THE CHANCERY",
+   "companies": 31,
+   "postcode": "M2 1EW"
+  },
+  {
+   "party": "POMEGRANATE",
+   "companies": 31,
+   "postcode": "M3 3EB"
+  },
+  {
+   "party": "BRIERLEY COLEMAN AND COMPANY",
+   "companies": 30,
+   "postcode": "M4 1DW"
+  },
+  {
+   "party": "COOPER PARRY ST JAMES BUILDING",
+   "companies": 29,
+   "postcode": "M1 6HT"
+  },
+  {
+   "party": "MARSHALL PETERS",
+   "companies": 29,
+   "postcode": "M2 3WQ"
+  },
+  {
+   "party": "LAI & CO",
+   "companies": 28,
+   "postcode": "M1 6DN"
+  },
+  {
+   "party": "THE DEBT ADVISOR",
+   "companies": 27,
+   "postcode": "M2 5WA"
+  }
+ ],
+ "unplacedProviders": [
+  {
+   "provider": "TIDE PLATFORM LTD",
+   "supervisoryBodies": [
+    "Financial Conduct Authority (FCA)"
+   ],
+   "companiesInCity": 2547,
+   "companiesNationally": 98138,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "EXPORYA LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 1236,
+   "companiesNationally": 2179,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "TAXREADS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 482,
+   "companiesNationally": 1968,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "MADE SIMPLE GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 388,
+   "companiesNationally": 19835,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ICON OFFICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 353,
+   "companiesNationally": 13592,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "HELPAYMENTS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 350,
+   "companiesNationally": 1451,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ANNA ADMIN LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 210,
+   "companiesNationally": 5990,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "AACSL ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 206,
+   "companiesNationally": 7679,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ABIGAIL HOWSON",
+   "supervisoryBodies": [
+    "Faculty Office of the Archbishop of Canterbury (FO)"
+   ],
+   "companiesInCity": 191,
+   "companiesNationally": 335,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "SMARTLEDGER SOLUTIONS LTD",
+   "supervisoryBodies": [
+    "Institute of Certified Bookkeepers (ICB)"
+   ],
+   "companiesInCity": 168,
+   "companiesNationally": 4918,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ABSOLUTELY NO NONSENSE ADMIN LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 149,
+   "companiesNationally": 6303,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "1ST FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 144,
+   "companiesNationally": 25024,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ELITE ACCOUNTING SOLUTIONS LTD",
+   "supervisoryBodies": [
+    "Association of Chartered Certified Accountants (ACCA)"
+   ],
+   "companiesInCity": 130,
+   "companiesNationally": 810,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SMALL BUSINESS SOFTWARE LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 97,
+   "companiesNationally": 271,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ACTARUS SERVICES LTD",
+   "supervisoryBodies": [
+    "Association of International Accountants (AIA)"
+   ],
+   "companiesInCity": 86,
+   "companiesNationally": 479,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "CRO CORPORATE SERVICES LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 84,
+   "companiesNationally": 3570,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "YOUR COMPANY FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 77,
+   "companiesNationally": 10567,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "ONLINE FILINGS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 67,
+   "companiesNationally": 4184,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "WAYS ACCOUNTING & ADVISORY",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 67,
+   "companiesNationally": 140,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MINT FORMATIONS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 65,
+   "companiesNationally": 5188,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "LUCAS PRESTIGE ACCOUNTANTS LTD.",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 62,
+   "companiesNationally": 336,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "GHOST MAIL LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 61,
+   "companiesNationally": 341,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "HOPETEX LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 59,
+   "companiesNationally": 2396,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "RAPID FORMATIONS LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 53,
+   "companiesNationally": 7157,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "FCLS GROUP LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 45,
+   "companiesNationally": 10633,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "J A PORTER & CO",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 41,
+   "companiesNationally": 44,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "COWGILLS LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 35,
+   "companiesNationally": 414,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "LUIS MACHADO",
+   "supervisoryBodies": [
+    "Institute of Accountants and Bookkeepers (IAB)"
+   ],
+   "companiesInCity": 33,
+   "companiesNationally": 72,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "PAYSTREAM ACCOUNTING SERVICES LIMITED",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 33,
+   "companiesNationally": 2584,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SHENKMAN ACCOUNTANCY SERVICES LLP",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 33,
+   "companiesNationally": 124,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "THE CHOWDURY ACCOUNTANTS LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 30,
+   "companiesNationally": 278,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MURPHY THOMPSON MOORE LLP",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 29,
+   "companiesNationally": 39,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "ORCHESTRATING IDENTITY LIMITED",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 29,
+   "companiesNationally": 414,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "AVINAT LLP",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 28,
+   "companiesNationally": 197,
+   "reason": "not-accountancy"
+  },
+  {
+   "provider": "MBACCOUNTING",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 28,
+   "companiesNationally": 71,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "P.B. SYDDALL & CO",
+   "supervisoryBodies": [
+    "Institute of Chartered Accountants in England and Wales (ICAEW)"
+   ],
+   "companiesInCity": 27,
+   "companiesNationally": 301,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "OMID & CO LTD",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 26,
+   "companiesNationally": 97,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "S MIRTORABI ACCOUNTANTS LIMITED",
+   "supervisoryBodies": [
+    "Association of Accounting Technicians (AAT)"
+   ],
+   "companiesInCity": 26,
+   "companiesNationally": 170,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "SAZ FINANCIAL SOLUTIONS",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 26,
+   "companiesNationally": 1145,
+   "reason": "mostly-elsewhere"
+  },
+  {
+   "provider": "MOTIF ACCOUNTING LEICS LTD",
+   "supervisoryBodies": [
+    "HMRC"
+   ],
+   "companiesInCity": 25,
+   "companiesNationally": 762,
+   "reason": "mostly-elsewhere"
+  }
+ ],
+ "audit": {
+  "passed": true,
+  "checks": [
+   {
+    "name": "Companies exist",
+    "detail": "Every company shown in a practice’s book is on the snapshot under that name, and active.",
+    "checked": 15435,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Companies are in the city",
+    "detail": "Every company shown is registered in one of the city’s postcode districts.",
+    "checked": 15435,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Verified links are on the PSC register",
+    "detail": "Every “verified” company has a current owner whose identity-verification provider is the practice.",
+    "checked": 15435,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named links are in the address",
+    "detail": "Every “care of” company carries the practice’s name in its own registered address.",
+    "checked": 15435,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Sectors follow SIC codes",
+    "detail": "Every company’s sector is the one its first SIC code maps to.",
+    "checked": 15435,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Charges match the register",
+    "detail": "Every company’s outstanding-charge count equals the snapshot’s.",
+    "checked": 15435,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Counts recompute",
+    "detail": "Each practice’s headline counts equal a fresh count over its listed companies.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Practice records exist",
+    "detail": "Every practice with a company record is on the snapshot under that name, and active.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "No record overlooked",
+    "detail": "A practice shown without a company record has a name that no active company on the snapshot holds.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Named people are current owners",
+    "detail": "Everyone listed as a person to ask for is a current person with significant control of that entry.",
+    "checked": 82,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Scores add up",
+    "detail": "Each score is the sum of its components, and no component exceeds its maximum.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Ranking is consistent",
+    "detail": "Ranks run 1, 2, 3 … in score order, and exactly the top of the list is marked as the shortlist.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   },
+   {
+    "name": "Briefs say only what the record says",
+    "detail": "Every figure in every drafted line is a figure from that practice’s record.",
+    "checked": 50,
+    "failures": 0,
+    "examples": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+.chip {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 5px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--mist);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.chip[data-stage='contacted'],
+.chip[data-stage='talking'] {
+  background: var(--tint);
+  color: var(--accent);
+}
+
+.chip[data-stage='partner'] {
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+.chip[data-stage='parked'] {
+  color: var(--text-muted);
+}
+
+.owner {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  opacity: 0.75;
+}

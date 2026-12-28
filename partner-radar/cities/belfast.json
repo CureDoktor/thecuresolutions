@@ -1,0 +1,7 @@
+{
+  "slug": "belfast",
+  "name": "Belfast",
+  "postTown": "BELFAST",
+  "postcodeAreas": ["BT"],
+  "review": { "snapshot": "2026-12-28", "checkedOn": "2026-12-28", "places": 5 }
+}

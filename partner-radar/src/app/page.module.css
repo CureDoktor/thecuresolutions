@@ -1,0 +1,156 @@
+.page {
+  min-height: 100dvh;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  height: var(--bar-height);
+  padding: 0 20px;
+  background: var(--ink);
+  color: var(--text-on-ink);
+  font-size: var(--step-0);
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--step-2);
+  letter-spacing: -0.02em;
+}
+
+.for {
+  margin-left: 6px;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: var(--step-0);
+  letter-spacing: 0;
+  color: var(--text-on-ink-muted);
+}
+
+.bar :focus-visible {
+  outline-color: var(--brand);
+}
+
+.main {
+  display: grid;
+  gap: 28px;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 56px 24px 72px;
+}
+
+.intro {
+  display: grid;
+  gap: 10px;
+}
+
+.intro h1 {
+  font-size: var(--step-4);
+}
+
+.intro p,
+.note {
+  max-width: var(--measure);
+  color: var(--text-muted);
+}
+
+.intro p {
+  font-size: var(--step-2);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: 0 0 0 1px var(--line);
+  overflow: hidden;
+}
+
+.table th,
+.table td {
+  padding: 13px 18px;
+  border-bottom: 1px solid var(--hairline);
+  text-align: left;
+}
+
+.table tbody tr:last-child th,
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.table thead th {
+  background: var(--shell);
+  border-bottom-color: var(--line);
+  font-size: var(--step-0);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.table td {
+  color: var(--text-muted);
+}
+
+.table tbody tr {
+  position: relative;
+  transition: background-color var(--duration-state) ease;
+}
+
+.city {
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+/* The whole row opens the city, while the link stays the one thing a keyboard or screen reader meets. */
+.city::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.city:focus-visible {
+  outline: none;
+}
+
+.table tbody tr:has(.city:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.numeric {
+  text-align: right !important;
+}
+
+.note {
+  font-size: var(--step-0);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .table tbody tr:hover {
+    background: var(--tint);
+  }
+}
+
+@media (max-width: 720px) {
+  .main {
+    padding: 32px 16px 48px;
+  }
+  .table th,
+  .table td {
+    padding: 11px 12px;
+  }
+  .table th:nth-child(3),
+  .table td:nth-child(3),
+  .table th:nth-child(4),
+  .table td:nth-child(4),
+  .table th:nth-child(5),
+  .table td:nth-child(5) {
+    display: none;
+  }
+}
