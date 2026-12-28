@@ -134,3 +134,16 @@
     gap: 2px;
   }
 }
+
+/* What the live register says differently, one practice to a line. */
+.differs {
+  display: grid;
+  gap: 6px;
+  max-width: var(--measure);
+  padding-left: 14px;
+  border-left: 2px solid var(--gold);
+}
+
+.differs a {
+  font-weight: 600;
+}

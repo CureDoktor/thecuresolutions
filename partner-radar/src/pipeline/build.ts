@@ -49,6 +49,7 @@ export function buildRun(result: RadarResult, context: BuildContext): BuiltRun {
         neighbours: result.city.neighbours,
         review: review ? { checkedOn: review.checkedOn, places: review.places } : null,
       },
+      liveCheck: null,
       sources: context.sources,
       model: {
         shortlist: MODEL.shortlist,
@@ -170,6 +171,7 @@ function buildPractice(
       companiesInCity: p.companiesInCity,
       companiesNationally: p.companiesNationally,
     })),
+    live: null,
     careOfNames: practice.careOfNames.slice(0, 5),
     people: people.map(({ firstName: _firstName, ...person }) => person),
     sites: practice.sites

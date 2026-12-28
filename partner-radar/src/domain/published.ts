@@ -123,6 +123,11 @@ export const practiceDetail = practiceSummary.extend({
     }),
   ),
   careOfNames: z.array(z.object({ text: z.string(), count: z.number() })),
+  /** What differs on the live register, for a practice the run compared with it. Null when it was not compared. */
+  live: z
+    .object({ checkedOn: z.string(), differences: z.array(z.string()) })
+    .nullable()
+    .default(null),
   people: z.array(
     z.object({
       name: z.string(),
@@ -218,6 +223,23 @@ export const runSummary = z.object({
     }),
   ),
   audit: z.object({ passed: z.boolean(), checks: z.array(auditCheck) }),
+  /**
+   * What the run found when it compared its shortlist with the live register through the
+   * Companies House API. Null when it did not: no API key, or the comparison could not be finished.
+   */
+  liveCheck: z
+    .object({
+      checkedOn: z.string(),
+      /** Practices on the shortlist when the comparison ran. */
+      places: z.number(),
+      /** Of those, practices with a company record on which nothing differs. */
+      matched: z.number(),
+      /** Practices with no company record, so with nothing to compare. */
+      noRecord: z.number(),
+      differences: z.array(z.object({ slug: z.string(), name: z.string(), what: z.array(z.string()) })),
+    })
+    .nullable()
+    .default(null),
 });
 export type RunSummary = z.infer<typeof runSummary>;
 

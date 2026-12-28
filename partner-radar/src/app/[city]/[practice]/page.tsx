@@ -117,6 +117,17 @@ async function Dossier({ params }: Pick<PageProps<'/[city]/[practice]'>, 'params
               <li key={reason}>{reason}</li>
             ))}
           </ul>
+          {p.live && p.live.differences.length > 0 && (
+            <div className={styles.caveats} role="note">
+              <h3>Changed on the register since this list was made</h3>
+              <ul>
+                {p.live.differences.map((line) => (
+                  <li key={line}>{line}</li>
+                ))}
+              </ul>
+              <p>Checked against the live register on {formatDate(p.live.checkedOn)}.</p>
+            </div>
+          )}
           {brief.caveats.length > 0 && (
             <div className={styles.caveats} role="note">
               <h3>Before you rely on this</h3>
