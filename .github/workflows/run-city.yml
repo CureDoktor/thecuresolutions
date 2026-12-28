@@ -1,0 +1,75 @@
+# Runs Partner Radar for one city and publishes the result.
+#
+# Started from the app's "Run" button (or by hand from the Actions tab). The run reads the
+# two Companies House bulk files, ranks the city, and audits the result against the raw
+# register rows. Only a run that passes every check is committed; the commit is the
+# release, and the site redeploys from it.
+name: Run a city
+
+on:
+  workflow_dispatch:
+    inputs:
+      city:
+        description: City slug, as in partner-radar/cities/<slug>.json
+        required: true
+        type: string
+
+run-name: Run ${{ inputs.city }}
+
+# One at a time: every run ends with a commit to the same files.
+concurrency:
+  group: partner-radar-run
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    name: Rank the city
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: partner-radar
+    env:
+      # Never interpolated into a script: read from the environment and checked first.
+      CITY: ${{ inputs.city }}
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Check the city is on offer
+        run: |
+          case "$CITY" in
+            '' | *[!a-z0-9-]*) echo "Not a city slug: '$CITY'"; exit 1 ;;
+          esac
+          test -f "cities/$CITY.json" || { echo "There is no cities/$CITY.json"; exit 1; }
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: partner-radar/package-lock.json
+
+      - name: Install
+        run: npm ci
+
+      - name: Read the register and rank the city
+        run: npm run radar -- --city "$CITY"
+
+      - name: Publish the run
+        run: |
+          git config user.name "Partner Radar"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/published
+          if git diff --cached --quiet; then
+            echo "The published data is unchanged."
+            exit 0
+          fi
+          name=$(node -p "require('./data/published/$CITY/run.json').city.name")
+          snapshot=$(node -p "require('./data/published/$CITY/run.json').sources.companies.snapshotDate")
+          git commit --quiet -m "Publish $name (register as at $snapshot)"
+          git pull --quiet --rebase origin "$GITHUB_REF_NAME"
+          git push --quiet origin "HEAD:$GITHUB_REF_NAME"
