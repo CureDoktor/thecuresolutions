@@ -55,8 +55,20 @@ const range = (from: number, to: number): number[] => Array.from({ length: to - 
 /** The nine industries Capzy has a page for (capzy.com/industries/…), mapped to SIC divisions. */
 export const INDUSTRIES: readonly Industry[] = [
   { key: 'construction', label: 'Construction', capzyLine: 'Line up the kit before the job starts.', leadProduct: 'asset-finance', divisions: range(41, 43) },
-  { key: 'manufacturing', label: 'Manufacturing', capzyLine: 'Scale the line without stalling the cash.', leadProduct: 'asset-finance', divisions: range(10, 33) },
-  { key: 'transport-logistics', label: 'Transport & logistics', capzyLine: 'Add the truck. Keep the cash moving.', leadProduct: 'asset-finance', divisions: range(49, 53) },
+  {
+    key: 'manufacturing',
+    label: 'Manufacturing',
+    capzyLine: 'Scale the line without stalling the cash.',
+    leadProduct: 'asset-finance',
+    divisions: range(10, 33),
+  },
+  {
+    key: 'transport-logistics',
+    label: 'Transport & logistics',
+    capzyLine: 'Add the truck. Keep the cash moving.',
+    leadProduct: 'asset-finance',
+    divisions: range(49, 53),
+  },
   { key: 'workshops-garages', label: 'Workshops & garages', capzyLine: 'Upgrade the kit. Keep the ramps busy.', leadProduct: 'asset-finance', divisions: [45] },
   { key: 'healthcare', label: 'Healthcare', capzyLine: 'Better kit. Better care.', leadProduct: 'asset-finance', divisions: [75, 86, 87, 88] },
   { key: 'recruitment', label: 'Recruitment agencies', capzyLine: 'Run payroll before the client pays.', leadProduct: 'invoice-finance', divisions: [78] },

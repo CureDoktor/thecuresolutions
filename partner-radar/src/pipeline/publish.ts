@@ -2,7 +2,7 @@ import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { cityIndex, type CityIndex, type PracticeDetail, type RunSummary } from '@/domain/published';
 
-/** Somewhere a finished, audited run can be put for the app to read. */
+/** Somewhere a finished, audited run is put for the app to read. */
 export interface Publisher {
   readonly name: string;
   publish(run: RunSummary, details: readonly PracticeDetail[]): Promise<void>;
@@ -26,7 +26,10 @@ export function filePublisher(dir: string): Publisher {
       await Promise.all(details.map((d) => writeFile(join(cityDir, 'practices', `${d.slug}.json`), `${JSON.stringify(d)}\n`)));
 
       const indexPath = join(dir, 'index.json');
-      const existing: CityIndex = await readFile(indexPath, 'utf8').then((text) => cityIndex.parse(JSON.parse(text)), () => []);
+      const existing: CityIndex = await readFile(indexPath, 'utf8').then(
+        (text) => cityIndex.parse(JSON.parse(text)),
+        () => [],
+      );
       const entry = {
         slug: run.city.slug,
         name: run.city.name,

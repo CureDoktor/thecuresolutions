@@ -74,4 +74,8 @@ export async function extractOwnership(
   return { owners, verifiers: verifiers as Verifier[], records: header && 'records' in header ? header.records : 0 };
 }
 
-const exists = (path: string) => stat(path).then(() => true, () => false);
+const exists = (path: string) =>
+  stat(path).then(
+    () => true,
+    () => false,
+  );

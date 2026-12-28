@@ -15,9 +15,7 @@ export function count(value: number, one: string, other: string): string {
 
 /** Address lines as the register holds them (capitals), in readable case, postcode untouched. */
 export function formatAddress(lines: readonly string[]): string {
-  return lines
-    .map((line, i) => (i === lines.length - 1 && /\d[A-Z]{2}$/.test(line) ? line : titleCase(line)))
-    .join(', ');
+  return lines.map((line, i) => (i === lines.length - 1 && /\d[A-Z]{2}$/.test(line) ? line : titleCase(line))).join(', ');
 }
 
 function titleCase(text: string): string {

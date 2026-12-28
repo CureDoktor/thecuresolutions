@@ -14,7 +14,9 @@
     "radar": "tsx src/pipeline/cli.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"tests/**/*.ts\" \"*.{ts,mjs}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,css}\" \"tests/**/*.ts\" \"*.{ts,mjs}\""
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.121.0",
@@ -33,6 +35,7 @@
     "@types/yauzl": "^3.4.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
+    "prettier": "^3.10.3",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"

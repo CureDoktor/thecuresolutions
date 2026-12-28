@@ -115,9 +115,7 @@ export function buildFootprint(practice: Practice, asOf: string, model = MODEL):
     borrowing: tally(isBorrowing),
     borrowingOutsideProperty: active.filter((e) => isBorrowing(e) && e.sector !== 'property').length,
     newBusinesses: tally(isNew),
-    sectors: [...sectorCounts]
-      .map(([sector, v]) => ({ sector, ...v }))
-      .sort((a, b) => b.count - a.count || a.sector.localeCompare(b.sector)),
+    sectors: [...sectorCounts].map(([sector, v]) => ({ sector, ...v })).sort((a, b) => b.count - a.count || a.sector.localeCompare(b.sector)),
     products: [...productCounts]
       .map(([product, v]) => ({
         product,

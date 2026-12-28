@@ -36,8 +36,8 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
       <header className={styles.header}>
         <h1>How this list was made, and what it cannot see</h1>
         <p className={styles.lede}>
-          Everything here comes from two files Companies House publishes for anyone to download. No website was scraped, no directory was queried, and
-          nobody was contacted.
+          Everything here comes from two files Companies House publishes for anyone to download. No website was scraped, no directory was queried, and nobody
+          was contacted.
         </p>
       </header>
 
@@ -59,7 +59,8 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
             <dt>People with significant control</dt>
             <dd>
               {formatNumber(sources.ownership.records)} ownership records, as at {formatDate(sources.ownership.snapshotDate)}. Where an owner verified their
-              identity through an Authorised Corporate Service Provider, the record names that provider and the body that supervises it. Only names, control and that verification are kept: no dates of birth, no home addresses.{' '}
+              identity through an Authorised Corporate Service Provider, the record names that provider and the body that supervises it. Only names, control and
+              that verification are kept: no dates of birth, no home addresses.{' '}
               <a href={sources.ownership.url} target="_blank" rel="noreferrer">
                 Download page
               </a>
@@ -81,15 +82,10 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
       <section className={styles.section}>
         <h2>Where {city.name} ends</h2>
         <p>
-          A postcode district counts as {city.name} when most companies registered in it give {city.name} as their post town. That keeps{' '}
-          {city.districts.length} districts ({city.districts[0]} to {city.districts.at(-1)})
-          {city.neighbours.length > 0 && (
-            <>
-              {' '}
-              and leaves out {city.neighbours.map((n) => `${n.district} (${titleCase(n.postTown)})`).join(', ')}
-            </>
-          )}
-          . {formatNumber(funnel.cityCompanies)} companies are registered inside that line.
+          A postcode district counts as {city.name} when most companies registered in it give {city.name} as their post town. That keeps {city.districts.length}{' '}
+          districts ({city.districts[0]} to {city.districts.at(-1)})
+          {city.neighbours.length > 0 && <> and leaves out {city.neighbours.map((n) => `${n.district} (${titleCase(n.postTown)})`).join(', ')}</>}.{' '}
+          {formatNumber(funnel.cityCompanies)} companies are registered inside that line.
         </p>
       </section>
 
@@ -106,19 +102,18 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
         </ol>
         <p>
           The second and third find partnerships and sole practitioners, which have no company record at all. Entries that share a name are folded into one
-          practice, giving {formatNumber(funnel.practices)} practices, {formatNumber(funnel.practicesWithBook)} of them with at least one company tied to
-          them.
+          practice, giving {formatNumber(funnel.practices)} practices, {formatNumber(funnel.practicesWithBook)} of them with at least one company tied to them.
         </p>
       </section>
 
       <section className={styles.section}>
         <h2>Tying companies to a practice</h2>
         <p>
-          The register has no “accountant” field. It does state two things outright: who verified an owner’s identity, and whose office a company uses as
-          its “care of” address. {formatNumber(funnel.companiesWithVerifiedOwner)} {city.name} companies (
+          The register has no “accountant” field. It does state two things outright: who verified an owner’s identity, and whose office a company uses as its
+          “care of” address. {formatNumber(funnel.companiesWithVerifiedOwner)} {city.name} companies (
           {formatPercent(funnel.companiesWithVerifiedOwner / funnel.cityCompanies)}) have an owner verified through a provider; for{' '}
-          {formatNumber(funnel.companiesVerifiedByPractices)} of them the provider is an accountancy practice found here. Owners can also verify directly
-          with GOV.UK One Login, which names no provider, so the rest of a practice’s clients are invisible to this link.
+          {formatNumber(funnel.companiesVerifiedByPractices)} of them the provider is an accountancy practice found here. Owners can also verify directly with
+          GOV.UK One Login, which names no provider, so the rest of a practice’s clients are invisible to this link.
         </p>
         <p>
           The third link, sharing an address, is a reading. It is only made when the practice itself is registered at the address or named there, and each
@@ -126,16 +121,16 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
         </p>
         <ul className={styles.bullets}>
           <li>
-            <strong>High</strong> when the practice verified most of the owners verified at that address, when most companies there name it, or when
-            almost all accounts filed from the address are of one type (the mark of one firm preparing them). Counted in full.
+            <strong>High</strong> when the practice verified most of the owners verified at that address, when most companies there name it, or when almost all
+            accounts filed from the address are of one type (the mark of one firm preparing them). Counted in full.
           </li>
           <li>
             <strong>Medium</strong> when the address is a single suite or a numbered street address with no sign of other tenants. Counted at{' '}
             {formatPercent(model.addressWeights.medium)}.
           </li>
           <li>
-            <strong>Low</strong> when the building has several tenants, when the companies there look like a formation or shared-workspace address, or
-            when their owners were verified by other firms. Not counted at all.
+            <strong>Low</strong> when the building has several tenants, when the companies there look like a formation or shared-workspace address, or when
+            their owners were verified by other firms. Not counted at all.
           </li>
         </ul>
         <p>A company whose owner was verified by a different practice, or whose address is care of someone else, is never counted by address.</p>
@@ -172,8 +167,8 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
           incorporated in the last {model.newBusinessMonths} months.
         </p>
         <p>
-          The last looks at the practice’s own record: on the register for five years, and its own accounts not overdue. A partnership has no record to
-          check, so it is scored on the body that supervises it, and a little lower.
+          The last looks at the practice’s own record: on the register for five years, and its own accounts not overdue. A partnership has no record to check,
+          so it is scored on the body that supervises it, and a little lower.
         </p>
         <p>
           <strong>These weights are a judgement, so the list is stress-tested.</strong> Each weight is redrawn at random within ±
@@ -186,16 +181,16 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
         <h2>What it cannot see</h2>
         <ul className={styles.bullets}>
           <li>
-            <strong>Clients it has no link for.</strong> A practice that does not verify identities, and whose clients register at their own addresses,
-            shows a smaller book than it has. The counts are a floor, not a total.
+            <strong>Clients it has no link for.</strong> A practice that does not verify identities, and whose clients register at their own addresses, shows a
+            smaller book than it has. The counts are a floor, not a total.
           </li>
           <li>
-            <strong>Who the owner’s accountant is, exactly.</strong> A provider verifies a person. Usually that is their accountant; it can also be a
-            formation agent or a solicitor, which is why only providers that are accountancy practices are ranked.
+            <strong>Who the owner’s accountant is, exactly.</strong> A provider verifies a person. Usually that is their accountant; it can also be a formation
+            agent or a solicitor, which is why only providers that are accountancy practices are ranked.
           </li>
           <li>
-            <strong>Sole traders’ accountants with no register footprint.</strong> An accountant with no company, no verification activity and no clients
-            at their address does not appear.
+            <strong>Sole traders’ accountants with no register footprint.</strong> An accountant with no company, no verification activity and no clients at
+            their address does not appear.
           </li>
           <li>
             <strong>Whether a practice already has a finance partner.</strong> The register does not say. Ask.
@@ -247,8 +242,8 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
           <h2>Worth a look by hand</h2>
           <p>
             Many companies are “care of” these names, but nothing on the register shows them to be accountants. Some are law firms and fund managers; an
-            accountancy partnership that verifies no identities would also land here. Confirm one in <code>cities/{city.slug}.json</code> and it joins
-            the ranking.
+            accountancy partnership that verifies no identities would also land here. Confirm one in <code>cities/{city.slug}.json</code> and it joins the
+            ranking.
           </p>
           <table className={styles.table}>
             <thead>
@@ -277,8 +272,8 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
         <section className={styles.section}>
           <h2>Verifiers that were not ranked</h2>
           <p>
-            These verified owners of {city.name} companies but are not {city.name} accountancy practices: banks and formation agents, and firms whose work
-            is mostly elsewhere.
+            These verified owners of {city.name} companies but are not {city.name} accountancy practices: banks and formation agents, and firms whose work is
+            mostly elsewhere.
           </p>
           <table className={styles.table}>
             <thead>
@@ -310,8 +305,8 @@ async function Method({ params }: Pick<PageProps<'/[city]/method'>, 'params'>) {
       <section className={styles.section}>
         <h2>Running it for another city</h2>
         <p>
-          A city is four lines of JSON: its name, its post town and the postcode areas to scan. The districts are worked out from the register. One scan
-          serves any number of cities.
+          A city is four lines of JSON: its name, its post town and the postcode areas to scan. The districts are worked out from the register. One scan serves
+          any number of cities.
         </p>
         <pre className={styles.code}>
           <code>{`// cities/leeds.json

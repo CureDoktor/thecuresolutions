@@ -177,7 +177,6 @@ interface Presence {
   verified: Company[];
 }
 
-
 /**
  * Finds the accountancy practices in a city and the companies tied to each.
  *
@@ -356,7 +355,13 @@ function linkProviders(args: {
       const isAccountancy = bodies.length > 0 || nameSaysAccountancy(provider) !== null || national !== undefined;
       if (!local || !isAccountancy) {
         if (numbers.size >= input.hub.min) {
-          unplaced.push({ provider, supervisoryBodies, companiesInCity: numbers.size, companiesNationally, reason: local ? 'not-accountancy' : 'mostly-elsewhere' });
+          unplaced.push({
+            provider,
+            supervisoryBodies,
+            companiesInCity: numbers.size,
+            companiesNationally,
+            reason: local ? 'not-accountancy' : 'mostly-elsewhere',
+          });
         }
         continue;
       }
@@ -407,7 +412,9 @@ function indexSites(companies: readonly Company[]): { sites: Map<string, Site>; 
     }
   }
   for (const [key, site] of sites) {
-    site.lines = commonest(spellings.get(key) ?? []).split('\n').filter(Boolean);
+    site.lines = commonest(spellings.get(key) ?? [])
+      .split('\n')
+      .filter(Boolean);
     site.unitsInBuilding = units.get(key)?.size ?? 0;
   }
   return { sites, siteKeyOf };
@@ -523,7 +530,16 @@ function claimSites(args: {
   return practiceSites;
 }
 
-const FULL_ACCOUNTS = new Set(['TOTAL EXEMPTION FULL', 'UNAUDITED ABRIDGED', 'SMALL', 'MEDIUM', 'FULL', 'GROUP', 'AUDIT EXEMPTION SUBSIDIARY', 'AUDITED ABRIDGED']);
+const FULL_ACCOUNTS = new Set([
+  'TOTAL EXEMPTION FULL',
+  'UNAUDITED ABRIDGED',
+  'SMALL',
+  'MEDIUM',
+  'FULL',
+  'GROUP',
+  'AUDIT EXEMPTION SUBSIDIARY',
+  'AUDITED ABRIDGED',
+]);
 
 /**
  * How much a register entry looks like the practice itself rather than a side company:
@@ -568,7 +584,13 @@ export function indexNationalAccountancy(companies: Iterable<Company>): Map<stri
   const index = new Map<string, Company>();
   for (const company of companies) {
     // Brackets are dropped by coreName; also index the name with their contents kept.
-    for (const key of new Set([coreName(company.name), normalise(company.name).split(' ').filter((w) => !LEGAL_SUFFIX.has(w)).join(' ')])) {
+    for (const key of new Set([
+      coreName(company.name),
+      normalise(company.name)
+        .split(' ')
+        .filter((w) => !LEGAL_SUFFIX.has(w))
+        .join(' '),
+    ])) {
       const existing = index.get(key);
       // Two entries can share a name ("X LTD", "X LLP"); keep the older so the result is stable.
       if (!existing || (company.incorporatedOn ?? '9') < (existing.incorporatedOn ?? '9')) index.set(key, company);

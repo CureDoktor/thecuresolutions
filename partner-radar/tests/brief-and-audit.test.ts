@@ -8,9 +8,22 @@ import { buildRun } from '@/pipeline/build';
 import { company, owner, times, verifiedBy } from './helpers';
 
 function publishedRun() {
-  const firm = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], incorporatedOn: '2009-03-01', address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
-  const verified = times(9, (i) => company({ sicCodes: [i % 2 ? '56101' : '43210'], charges: { outstanding: i % 3 === 0 ? 2 : 0 }, address: { line1: `${i + 1} Elm Road`, postcode: 'L1 3CD' } }));
-  const named = times(4, () => company({ sicCodes: ['68209'], charges: { outstanding: 1 }, address: { line1: 'C/O Harbour Accountants', line2: '5 Castle Street', postcode: 'L1 2AB' } }));
+  const firm = company({
+    name: 'HARBOUR ACCOUNTANTS LIMITED',
+    sicCodes: ['69201'],
+    incorporatedOn: '2009-03-01',
+    address: { line1: '5 Castle Street', postcode: 'L1 2AB' },
+  });
+  const verified = times(9, (i) =>
+    company({
+      sicCodes: [i % 2 ? '56101' : '43210'],
+      charges: { outstanding: i % 3 === 0 ? 2 : 0 },
+      address: { line1: `${i + 1} Elm Road`, postcode: 'L1 3CD' },
+    }),
+  );
+  const named = times(4, () =>
+    company({ sicCodes: ['68209'], charges: { outstanding: 1 }, address: { line1: 'C/O Harbour Accountants', line2: '5 Castle Street', postcode: 'L1 2AB' } }),
+  );
   const background = times(60, (i) => company({ address: { line1: `${i + 100} Dock Road`, postcode: 'L1 9ZZ' } }));
   const companies: Company[] = [firm, ...verified, ...named, ...background];
   const owners = [
@@ -23,7 +36,9 @@ function publishedRun() {
     areaCompanies: companies,
     nationalAccountancy: indexNationalAccountancy([firm]),
     owners,
-    verifiers: [{ provider: 'HARBOUR ACCOUNTANTS LIMITED', supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'], companiesNationally: 10 }],
+    verifiers: [
+      { provider: 'HARBOUR ACCOUNTANTS LIMITED', supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'], companiesNationally: 10 },
+    ],
   });
   const built = buildRun(result, {
     owners,
@@ -114,7 +129,11 @@ describe('reading the PSC snapshot', () => {
       notifiedOn: '2016-04-06',
       ceasedOn: null,
       naturesOfControl: ['ownership-of-shares-75-to-100-percent'],
-      verification: { provider: 'CORBETT & CO ACCOUNTANTS LIMITED', supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'], verifiedOn: '2026-03-27' },
+      verification: {
+        provider: 'CORBETT & CO ACCOUNTANTS LIMITED',
+        supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'],
+        verifiedOn: '2026-03-27',
+      },
     });
     expect(JSON.stringify(parsed)).not.toContain('1971');
   });

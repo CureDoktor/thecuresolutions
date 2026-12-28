@@ -13,7 +13,7 @@
 
 .brand {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 800;
   font-size: var(--step-2);
   letter-spacing: -0.02em;
   text-decoration: none;
@@ -44,7 +44,9 @@
   font-weight: 500;
   color: var(--text-on-ink-muted);
   text-decoration: none;
-  transition: color var(--duration-state) ease, background-color var(--duration-state) ease;
+  transition:
+    color var(--duration-state) ease,
+    background-color var(--duration-state) ease;
 }
 
 .city[aria-current='page'] {
@@ -80,6 +82,7 @@
   border-radius: 999px;
   background: var(--brand);
   color: var(--on-brand);
+  font-family: var(--font-display);
   font-weight: 600;
   text-decoration: none;
   transition: transform var(--duration-press) var(--ease-out);

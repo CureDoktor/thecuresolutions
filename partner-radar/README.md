@@ -32,12 +32,15 @@ charge outstanding, when it was incorporated) and the question "which accountant
   Companies House record.
 - **The method**, with its limits and the audit results, on a page of its own.
 - **A CSV** of the shortlist for a CRM.
+- **Team tracking**: signed-in teammates record a stage for each practice, who has taken
+  it, and notes after a call. Changes appear for everyone as they happen.
 
 ## The three rules
 
 **Don't contact anyone.** The pipeline reads two bulk files that Companies House publishes
 for download, and nothing else. It scrapes no websites and queries no directories. The app
-has no send button: messages are drafts to copy.
+has no send button: messages are drafts to copy, and team tracking only records what
+people on the team did themselves.
 
 **Make sure everything in there is true.**
 
@@ -76,7 +79,7 @@ npm run dev
 ```
 
 The app opens on the published Liverpool run in `data/published`, with no database and
-no keys.
+no keys. Team tracking switches on when the two Supabase variables are set (below).
 
 To rebuild the data from the register:
 
@@ -89,9 +92,10 @@ of the ownership snapshot) and takes a few minutes; later runs reuse it and take
 One scan serves any number of cities.
 
 ```bash
-npm test          # 38 tests over the model, the brief and the audit
+npm test          # 53 tests over the model, the brief, the audit and the team store
 npm run typecheck
 npm run lint
+npm run format
 ```
 
 ## How it decides
@@ -119,11 +123,12 @@ src/config/          the judgement calls, and what Capzy offers
 src/domain/          the model: pure functions over register rows, no I/O
 src/pipeline/        reads the bulk files, runs the model, audits, publishes
 src/server/          where the app reads published runs from
+src/team/            team tracking: a store written against a storage port, and its Supabase adapter
 src/app/             the Next.js app (App Router, server components)
-src/components/      interface pieces; three small client components
+src/components/      interface pieces
 data/published/      the published runs, as JSON
-supabase/migrations/ the two tables, for running on Supabase
-tests/               the model, the brief and the audit
+supabase/migrations/ the team tables and their access rules
+tests/               the model, the brief, the audit and the team store
 ```
 
 The domain layer knows nothing about files, networks or React, which is what makes it
@@ -131,28 +136,57 @@ testable and what lets the audit re-derive a run independently. The pipeline and
 meet at one contract, [`src/domain/published.ts`](src/domain/published.ts), which the
 pipeline writes and the app validates on the way in.
 
-**Stack:** Next.js 16 (cache components), React 19, TypeScript in strict mode, Supabase,
-Zod, Vitest. No UI framework and no CSS framework: CSS Modules over a small set of tokens.
+**Two kinds of data, kept apart.** What the register says lives in the repository as
+audited JSON: every version of the list is a commit, and the pages are prerendered from
+it. What the team writes lives in Supabase, because several people write it at once. The
+list never depends on the database, and the database never holds a fact about a practice.
 
-## Supabase
+**Stack:** Next.js 16 (cache components), React 19, TypeScript in strict mode, Supabase
+(Auth, Postgres with row-level security, Realtime), Zod, Vitest. No UI framework and no
+CSS framework: CSS Modules over a small set of tokens.
 
-The app reads the JSON in `data/published` until Supabase is configured, then reads from
-Supabase instead. Both go through the same repository and the same validation.
+## Team tracking on Supabase
 
-1. Apply `supabase/migrations/20261228000000_partner_radar.sql`. It creates two tables with
-   row-level security on and no policies, so only the service role can read or write.
-2. Set `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` (see `.env.example`) for the pipeline
-   and for the app's server. The key is used on the server only; nothing in the browser
-   talks to the database.
-3. Publish: `npm run radar -- --city liverpool --supabase`.
+Supabase holds three small tables: who is on the team, where each practice has got to,
+and notes. The browser talks to it with the publishable key and the signed-in person's own
+session; what they may read and write is decided in the database, by the row-level
+security policies in [`supabase/migrations`](supabase/migrations).
 
-With Supabase in place the list updates without a deploy: run the pipeline on a schedule
-and call `POST /api/revalidate?city=liverpool` to refresh the app at once.
+- Signing in is not enough. An account sees and writes nothing until it is added to
+  `radar_members`, and nobody can add themselves.
+- Members read everything, change any practice's stage and owner, and write notes under
+  their own name. They can delete only their own notes.
+- Who changed a row, and when, is stamped by the database.
+- Tracking is stored against a practice's company number, so it survives the next run of
+  the pipeline even if the practice changes rank.
+
+Set it up:
+
+1. Create a Supabase project and apply
+   `supabase/migrations/20261228000000_team_tracking.sql`.
+2. Put the project's URL and publishable key in `.env.local` (see `.env.example`):
+   `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. Both are safe in
+   the browser.
+3. Add a teammate. In the Supabase dashboard: Authentication, Users, Add user (email and
+   password, auto-confirm). Then, in the SQL editor:
+
+   ```sql
+   insert into public.radar_members (user_id, display_name)
+   select id, 'Ana Kovač' from auth.users where email = 'ana@capzy.com';
+   ```
+
+   To remove someone, delete their row; their notes stay, shown as from a former teammate.
+
+It is also worth turning off public sign-ups and turning on leaked-password protection in
+the project's Auth settings. Neither is needed for the rules above to hold.
+
+Without the two variables the app shows the list alone and has no sign-in.
 
 ## Deploying
 
-On Vercel, import the repository with **Root Directory** set to `partner-radar`. The pages
-are prerendered, so the app works with or without the Supabase variables.
+On Vercel, import the repository with **Root Directory** set to `partner-radar`, and add
+the two `NEXT_PUBLIC_SUPABASE_*` variables if you want team tracking. The pages are
+prerendered either way.
 
 ## What it cannot see
 
@@ -170,5 +204,6 @@ Stated plainly in the app as well:
 - The Companies House API (free, needs a key) adds directors and the lender behind each
   charge, which would sharpen "lead with" from an industry to a named product.
 - Monthly runs, kept side by side, would show which practices are growing.
+- Filters on the list by stage and by owner, once the team has a few weeks of tracking.
 - The same link works in reverse: a client company's record shows who its accountant
   probably is, which is useful the moment a business applies for funding.

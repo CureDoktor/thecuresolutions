@@ -1,0 +1,42 @@
+.signIn,
+.signOut {
+  color: var(--text-on-ink);
+  text-decoration: none;
+}
+
+.account {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.name {
+  max-width: 12rem;
+  overflow: hidden;
+  color: var(--text-on-ink);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.signOut {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-on-ink-muted);
+  cursor: pointer;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .signIn:hover,
+  .signOut:hover {
+    color: var(--text-on-ink);
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 760px) {
+  .name {
+    display: none;
+  }
+}

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { CityIndex, RunSummary } from '@/domain/published';
 import { formatDate } from '@/app/format';
+import { AccountMenu } from './team/AccountMenu';
 import styles from './TopBar.module.css';
 
 export function TopBar({ run, cities }: { run: RunSummary; cities: CityIndex }) {
@@ -35,6 +36,7 @@ export function TopBar({ run, cities }: { run: RunSummary; cities: CityIndex }) 
         <a href={`/${run.city.slug}/export.csv`} className={styles.export} download>
           Export CSV
         </a>
+        <AccountMenu />
       </div>
     </header>
   );

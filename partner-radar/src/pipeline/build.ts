@@ -7,13 +7,7 @@ import type { Owner } from '@/domain/ownership';
 import { indexOwners, peopleOf } from '@/domain/people';
 import { districtOf } from '@/domain/postcode';
 import type { PracticeEntity } from '@/domain/practices';
-import {
-  SCHEMA_VERSION,
-  type PracticeDetail,
-  type PracticeSummary,
-  type RegisterEntry,
-  type RunSummary,
-} from '@/domain/published';
+import { SCHEMA_VERSION, type PracticeDetail, type PracticeSummary, type RegisterEntry, type RunSummary } from '@/domain/published';
 import { addressOf, type Candidate, type RadarResult } from '@/domain/radar';
 import { SECTOR_LABELS } from '@/domain/sectors';
 import { slugify, tradingName } from '@/domain/text';
@@ -90,17 +84,36 @@ function buildPractice(
 
   const sameAddress = (mainSite?.alsoHere ?? []).filter((e) => !practice.entities.includes(e));
   const relatedEntries = [
-    ...practice.entities.slice(1).map((e) => ({ number: e.company.number, name: e.company.name, relation: 'same-name' as const, url: companiesHouseUrl(e.company.number) })),
-    ...sameAddress.map((e) => ({ number: e.company.number, name: e.company.name, relation: 'same-address' as const, url: companiesHouseUrl(e.company.number) })),
+    ...practice.entities
+      .slice(1)
+      .map((e) => ({ number: e.company.number, name: e.company.name, relation: 'same-name' as const, url: companiesHouseUrl(e.company.number) })),
+    ...sameAddress.map((e) => ({
+      number: e.company.number,
+      name: e.company.name,
+      relation: 'same-address' as const,
+      url: companiesHouseUrl(e.company.number),
+    })),
   ];
 
   const checks = [
     ...(lead ? [{ label: 'Companies House record', url: companiesHouseUrl(lead.company.number) }] : []),
     ...(lead ? [{ label: 'Its owners on the PSC register', url: `${companiesHouseUrl(lead.company.number)}/persons-with-significant-control` }] : []),
-    ...(mainSite ? [{ label: `Active companies registered at ${mainSite.site.postcode}`, url: `${CH}/advanced-search/get-results?registeredOfficeAddress=${encodeURIComponent(mainSite.site.postcode)}&status=active` }] : []),
+    ...(mainSite
+      ? [
+          {
+            label: `Active companies registered at ${mainSite.site.postcode}`,
+            url: `${CH}/advanced-search/get-results?registeredOfficeAddress=${encodeURIComponent(mainSite.site.postcode)}&status=active`,
+          },
+        ]
+      : []),
     ...(standing.supervisedBy.includes('ICAEW') ? [{ label: 'ICAEW firm directory', url: 'https://find.icaew.com/' }] : []),
-    ...(standing.supervisedBy.includes('ACCA') ? [{ label: 'ACCA firm directory', url: 'https://www.accaglobal.com/gb/en/member/find-an-accountant.html' }] : []),
-    { label: 'Search the web for the practice', url: `https://www.google.com/search?q=${encodeURIComponent(`${trading}${nameSaysAccountancy(trading) ? '' : ' accountants'} ${cityName}`)}` },
+    ...(standing.supervisedBy.includes('ACCA')
+      ? [{ label: 'ACCA firm directory', url: 'https://www.accaglobal.com/gb/en/member/find-an-accountant.html' }]
+      : []),
+    {
+      label: 'Search the web for the practice',
+      url: `https://www.google.com/search?q=${encodeURIComponent(`${trading}${nameSaysAccountancy(trading) ? '' : ' accountants'} ${cityName}`)}`,
+    },
   ];
 
   const brief = composeBrief({
@@ -122,6 +135,7 @@ function buildPractice(
 
   return {
     slug,
+    key: lead?.company.number ?? slug,
     rank: candidate.rank,
     shortlisted,
     name: candidate.name,
@@ -171,7 +185,12 @@ function buildPractice(
       borrowingOutsideProperty: f.borrowingOutsideProperty,
       medianAgeYears: f.medianAgeYears === null ? null : round(f.medianAgeYears, 1),
       confidence: round(f.confidence, 3),
-      products: f.products.map((p) => ({ key: p.product, label: PRODUCTS[p.product].label, count: p.count, industries: p.industries.map((k) => SECTOR_LABELS[k]) })),
+      products: f.products.map((p) => ({
+        key: p.product,
+        label: PRODUCTS[p.product].label,
+        count: p.count,
+        industries: p.industries.map((k) => SECTOR_LABELS[k]),
+      })),
       companies: f.entries
         .filter((e) => isActive(e.company))
         .map((e) => ({
@@ -194,7 +213,9 @@ function evidenceFor(candidate: Candidate, sicLabels: Readonly<Record<string, st
   const lead = practice.entities[0];
   if (lead?.evidence.kind === 'sic') {
     const code = lead.evidence.codes[0] as string;
-    lines.push(`Declares SIC ${code} (${sicLabels[code] ?? ACCOUNTANCY_SIC[code]}) as ${lead.evidence.primary ? 'its main activity' : 'one of its activities'} at Companies House.`);
+    lines.push(
+      `Declares SIC ${code} (${sicLabels[code] ?? ACCOUNTANCY_SIC[code]}) as ${lead.evidence.primary ? 'its main activity' : 'one of its activities'} at Companies House.`,
+    );
   } else if (lead?.evidence.kind === 'name') {
     lines.push(`Files no SIC code (limited liability partnerships do not), and its registered name says “${lead.evidence.word.toLowerCase()}”.`);
   }
@@ -226,8 +247,9 @@ function registerEntry(entity: PracticeEntity, sicLabels: Readonly<Record<string
 }
 
 function summarise(detail: PracticeDetail): PracticeSummary {
-  const { slug, rank, shortlisted, name, tradingName, hasCompanyRecord, supervisedBy, address, district, score, stability, book, leadProduct, headline } = detail;
-  return { slug, rank, shortlisted, name, tradingName, hasCompanyRecord, supervisedBy, address, district, score, stability, book, leadProduct, headline };
+  const { slug, key, rank, shortlisted, name, tradingName, hasCompanyRecord, supervisedBy, address, district, score, stability, book, leadProduct, headline } =
+    detail;
+  return { slug, key, rank, shortlisted, name, tradingName, hasCompanyRecord, supervisedBy, address, district, score, stability, book, leadProduct, headline };
 }
 
 function uniqueSlugs(names: string[]): string[] {

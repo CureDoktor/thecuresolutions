@@ -111,16 +111,14 @@ export function runRadar(input: RadarInput, model = MODEL): RadarResult {
     return !network;
   });
 
-  const fullMarksAt = calibrate(unscored.map((c) => c.footprint), model.fullMarksRank);
+  const fullMarksAt = calibrate(
+    unscored.map((c) => c.footprint),
+    model.fullMarksRank,
+  );
   const pool = unscored
     .map((c) => ({ ...c, score: scorePractice(c.footprint, c.standing, fullMarksAt, model.weights, model) }))
     .sort((a, b) => b.score.total - a.score.total || a.name.localeCompare(b.name));
-  const stability = rankStability(
-    pool,
-    (c, weights) => scorePractice(c.footprint, c.standing, fullMarksAt, weights, model).total,
-    model.shortlist,
-    model,
-  );
+  const stability = rankStability(pool, (c, weights) => scorePractice(c.footprint, c.standing, fullMarksAt, weights, model).total, model.shortlist, model);
 
   return {
     city,

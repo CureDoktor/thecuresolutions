@@ -10,20 +10,18 @@ import { runRadar } from '@/domain/radar';
 import { buildRun } from './build';
 import { extractAreas } from './extract';
 import { extractOwnership } from './owners';
-import { filePublisher, type Publisher } from './publish';
+import { filePublisher } from './publish';
 import { bulkBaseUrl, latestCompaniesSnapshot, latestOwnershipSnapshot } from './sources/catalog';
 import { downloadOnce } from './sources/download';
-import { supabasePublisher } from './supabase';
 
 const HELP = `Partner Radar: find the accountancy practices to talk to first, from the public register.
 
   npm run radar -- --city liverpool
-  npm run radar -- --city liverpool --city manchester --supabase
+  npm run radar -- --city liverpool --city manchester
 
   --city <slug>   A city defined in cities/<slug>.json. Repeat for several; one scan serves them all.
   --out <dir>     Where to write the published JSON (default: data/published).
   --cache <dir>   Where downloads and extracts are kept between runs (default: .cache).
-  --supabase      Also publish to Supabase (needs SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY).
 
 The radar only reads Companies House bulk files. It contacts nobody.`;
 
@@ -33,7 +31,6 @@ async function main(): Promise<void> {
       city: { type: 'string', multiple: true },
       out: { type: 'string', default: 'data/published' },
       cache: { type: 'string', default: '.cache' },
-      supabase: { type: 'boolean', default: false },
       help: { type: 'boolean', short: 'h', default: false },
     },
   });
@@ -44,9 +41,7 @@ async function main(): Promise<void> {
   const started = Date.now();
   const step = (message: string) => console.log(`[${((Date.now() - started) / 1000).toFixed(0).padStart(4)}s] ${message}`);
 
-  const cities = await Promise.all(
-    values.city.map(async (slug) => JSON.parse(await readFile(resolve('cities', `${slug}.json`), 'utf8')) as CityDefinition),
-  );
+  const cities = await Promise.all(values.city.map(async (slug) => JSON.parse(await readFile(resolve('cities', `${slug}.json`), 'utf8')) as CityDefinition));
   const areas = [...new Set(cities.flatMap((c) => c.postcodeAreas))].sort();
   const areaKey = areas.join('-');
 
@@ -58,16 +53,20 @@ async function main(): Promise<void> {
   const companiesDir = join(values.cache, `companies-${companiesFile.snapshotDate}`);
   const zip = await downloadOnce(companiesFile.url, join(companiesDir, companiesFile.fileName));
   const extract = await extractAreas(zip, companiesDir, areas);
-  step(`  ${extract.stats.rows.toLocaleString('en-GB')} companies read, ${extract.areaCompanies.length.toLocaleString('en-GB')} in these areas, ${extract.stats.malformed} malformed rows skipped`);
+  step(
+    `  ${extract.stats.rows.toLocaleString('en-GB')} companies read, ${extract.areaCompanies.length.toLocaleString('en-GB')} in these areas, ${extract.stats.malformed} malformed rows skipped`,
+  );
 
   step(`Ownership snapshot ${ownershipDate}: downloading and scanning ${ownershipParts.length} parts`);
   const wanted = new Set([...extract.areaCompanies, ...extract.accountancy].map((c) => c.number));
   const ownership = await extractOwnership(ownershipParts, join(values.cache, `ownership-${ownershipDate}`), areaKey, wanted);
-  step(`  ${ownership.records.toLocaleString('en-GB')} ownership records read, ${ownership.owners.length.toLocaleString('en-GB')} kept, ${ownership.verifiers.length.toLocaleString('en-GB')} identity-verification providers`);
+  step(
+    `  ${ownership.records.toLocaleString('en-GB')} ownership records read, ${ownership.owners.length.toLocaleString('en-GB')} kept, ${ownership.verifiers.length.toLocaleString('en-GB')} identity-verification providers`,
+  );
 
   const nationalAccountancy = indexNationalAccountancy(extract.accountancy);
   const rawCompanies = new Map<string, Company>([...extract.accountancy, ...extract.areaCompanies].map((c) => [c.number, c]));
-  const publishers: Publisher[] = [filePublisher(values.out), ...(values.supabase ? [supabasePublisher()] : [])];
+  const publisher = filePublisher(values.out);
 
   let failed = false;
   for (const city of cities) {
@@ -85,7 +84,12 @@ async function main(): Promise<void> {
       sicLabels: extract.stats.sicLabels,
       generatedAt: new Date().toISOString(),
       sources: {
-        companies: { snapshotDate: companiesFile.snapshotDate, url: `${bulkBaseUrl()}en_output.html`, rows: extract.stats.rows, malformedRows: extract.stats.malformed },
+        companies: {
+          snapshotDate: companiesFile.snapshotDate,
+          url: `${bulkBaseUrl()}en_output.html`,
+          rows: extract.stats.rows,
+          malformedRows: extract.stats.malformed,
+        },
         ownership: { snapshotDate: ownershipDate, url: `${bulkBaseUrl()}en_pscdata.html`, records: ownership.records },
         capzy: { url: CAPZY_SOURCE.partnerPage, readOn: CAPZY_SOURCE.readOn },
       },
@@ -93,7 +97,9 @@ async function main(): Promise<void> {
 
     const verdict = audit({ summary: built.summary, details: built.details, companies: rawCompanies, owners: ownership.owners });
     for (const c of verdict.checks) {
-      console.log(`        ${c.failures === 0 ? 'pass' : 'FAIL'}  ${c.name}: ${c.checked.toLocaleString('en-GB')} checked${c.failures ? `, ${c.failures} failed` : ''}`);
+      console.log(
+        `        ${c.failures === 0 ? 'pass' : 'FAIL'}  ${c.name}: ${c.checked.toLocaleString('en-GB')} checked${c.failures ? `, ${c.failures} failed` : ''}`,
+      );
       for (const example of c.examples) console.log(`              e.g. ${example}`);
     }
     if (!verdict.passed) {
@@ -102,10 +108,8 @@ async function main(): Promise<void> {
       continue;
     }
     const run = { ...built.summary, audit: verdict };
-    for (const publisher of publishers) {
-      await publisher.publish(run, built.details);
-      step(`${city.name}: published to ${publisher.name}`);
-    }
+    await publisher.publish(run, built.details);
+    step(`${city.name}: published to ${publisher.name}`);
     for (const p of run.practices.filter((x) => x.shortlisted)) {
       console.log(`        ${String(p.rank).padStart(2)}  ${p.score.toFixed(1).padStart(5)}  ${p.name}`);
     }

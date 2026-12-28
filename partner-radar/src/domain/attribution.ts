@@ -59,12 +59,7 @@ export function siteAssessor(baseline: FilingBaseline, asOf: string, model = MOD
     const ages = active.map((c) => yearsBetween(c.incorporatedOn, asOf)).filter((a): a is number => a !== null);
     const medianAge = median(ages);
     const unfiled = active.filter((c) => c.accounts.category === 'NO ACCOUNTS FILED').length;
-    if (
-      active.length >= 10 &&
-      medianAge !== null &&
-      medianAge < model.formationMedianAgeYears &&
-      unfiled / active.length >= model.formationUnfiledShare
-    ) {
+    if (active.length >= 10 && medianAge !== null && medianAge < model.formationMedianAgeYears && unfiled / active.length >= model.formationUnfiledShare) {
       return {
         level: 'low',
         reasons: [
@@ -112,7 +107,9 @@ export function siteAssessor(baseline: FilingBaseline, asOf: string, model = MOD
     if (site.unitsInBuilding >= model.multiTenantUnits) {
       return {
         level: 'low',
-        reasons: [`Other companies register at ${site.unitsInBuilding} different suites or units inside this building, so it has several tenants; ${namedOnly}`],
+        reasons: [
+          `Other companies register at ${site.unitsInBuilding} different suites or units inside this building, so it has several tenants; ${namedOnly}`,
+        ],
       };
     }
     if (site.kind === 'unit') return { level: 'medium', reasons: ['The address names a specific suite, floor or unit, which one occupier normally holds'] };

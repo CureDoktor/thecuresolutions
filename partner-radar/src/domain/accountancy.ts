@@ -8,14 +8,10 @@ export const ACCOUNTANCY_SIC: Record<string, string> = {
   '69203': 'Tax consultancy',
 };
 
-const ACCOUNTANCY_WORDS = new Set([
-  'ACCOUNTANT', 'ACCOUNTANTS', 'ACCOUNTANCY', 'ACCOUNTING', 'BOOKKEEPING', 'BOOKKEEPER', 'BOOKKEEPERS',
-]);
+const ACCOUNTANCY_WORDS = new Set(['ACCOUNTANT', 'ACCOUNTANTS', 'ACCOUNTANCY', 'ACCOUNTING', 'BOOKKEEPING', 'BOOKKEEPER', 'BOOKKEEPERS']);
 
 /** Why we believe a register entry is an accountancy practice. */
-export type AccountancyEvidence =
-  | { kind: 'sic'; primary: boolean; codes: string[] }
-  | { kind: 'name'; word: string };
+export type AccountancyEvidence = { kind: 'sic'; primary: boolean; codes: string[] } | { kind: 'name'; word: string };
 
 export function nameSaysAccountancy(name: string): string | null {
   return tokens(name).find((t) => ACCOUNTANCY_WORDS.has(t)) ?? null;
@@ -39,17 +35,81 @@ export function accountancyEvidence(company: Company): AccountancyEvidence | nul
 /** Words that describe what a firm is rather than who it is. A brand ends where these begin. */
 const DESCRIPTORS = new Set([
   ...ACCOUNTANCY_WORDS,
-  'CO', 'COMPANY', 'LTD', 'LIMITED', 'LLP', 'PLC', 'CIC', 'CHARTERED', 'CERTIFIED', 'ACCOUNTS', 'BOOK', 'KEEPING',
-  'TAX', 'TAXATION', 'AUDIT', 'AUDITORS', 'PAYROLL', 'SERVICES', 'SERVICE', 'SOLUTIONS', 'GROUP', 'HOLDINGS',
-  'ASSOCIATES', 'PARTNERS', 'PARTNERSHIP', 'CONSULTING', 'CONSULTANTS', 'CONSULTANCY', 'ADVISERS', 'ADVISORS',
-  'ADVISORY', 'BUSINESS', 'PROFESSIONAL', 'FINANCIAL', 'FINANCE', 'MANAGEMENT', 'TRUSTEES', 'NOMINEES',
-  'SECRETARIES', 'WEALTH', 'UK', 'NW', 'NORTH', 'WEST', 'SOUTH', 'EAST', 'THE', 'AND', 'REGISTERED', 'OFFICE',
+  'CO',
+  'COMPANY',
+  'LTD',
+  'LIMITED',
+  'LLP',
+  'PLC',
+  'CIC',
+  'CHARTERED',
+  'CERTIFIED',
+  'ACCOUNTS',
+  'BOOK',
+  'KEEPING',
+  'TAX',
+  'TAXATION',
+  'AUDIT',
+  'AUDITORS',
+  'PAYROLL',
+  'SERVICES',
+  'SERVICE',
+  'SOLUTIONS',
+  'GROUP',
+  'HOLDINGS',
+  'ASSOCIATES',
+  'PARTNERS',
+  'PARTNERSHIP',
+  'CONSULTING',
+  'CONSULTANTS',
+  'CONSULTANCY',
+  'ADVISERS',
+  'ADVISORS',
+  'ADVISORY',
+  'BUSINESS',
+  'PROFESSIONAL',
+  'FINANCIAL',
+  'FINANCE',
+  'MANAGEMENT',
+  'TRUSTEES',
+  'NOMINEES',
+  'SECRETARIES',
+  'WEALTH',
+  'UK',
+  'NW',
+  'NORTH',
+  'WEST',
+  'SOUTH',
+  'EAST',
+  'THE',
+  'AND',
+  'REGISTERED',
+  'OFFICE',
 ]);
 
 /** Words that start an address inside a "c/o" line, where the firm's name has ended. */
 const PLACE_WORDS = new Set([
-  'SUITE', 'SUITES', 'UNIT', 'UNITS', 'FLOOR', 'OFFICE', 'OFFICES', 'HOUSE', 'CHAMBERS', 'BUILDING', 'BUILDINGS',
-  'COURT', 'EXCHANGE', 'STREET', 'ROAD', 'LANE', 'PLAZA', 'CENTRE', 'PARK', 'SQUARE', 'PO',
+  'SUITE',
+  'SUITES',
+  'UNIT',
+  'UNITS',
+  'FLOOR',
+  'OFFICE',
+  'OFFICES',
+  'HOUSE',
+  'CHAMBERS',
+  'BUILDING',
+  'BUILDINGS',
+  'COURT',
+  'EXCHANGE',
+  'STREET',
+  'ROAD',
+  'LANE',
+  'PLAZA',
+  'CENTRE',
+  'PARK',
+  'SQUARE',
+  'PO',
 ]);
 const NUMBER_LIKE = /^\d+(ST|ND|RD|TH)?[A-Z]?$/;
 const LEGAL_SUFFIX = new Set(['LTD', 'LIMITED', 'LLP', 'PLC']);

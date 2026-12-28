@@ -67,9 +67,29 @@ export const MODEL = {
    * listed separately rather than ranked. Matched on the first words of the name.
    */
   nationalNetworks: [
-    'BDO', 'RSM', 'KPMG', 'DELOITTE', 'PRICEWATERHOUSECOOPERS', 'PWC', 'ERNST YOUNG', 'EY', 'GRANT THORNTON',
-    'AZETS', 'CROWE', 'MAZARS', 'FORVIS MAZARS', 'MHA', 'HAINES WATTS', 'UHY', 'PKF', 'MOORE KINGSTON SMITH',
-    'BEGBIES TRAYNOR', 'BTG BEGBIES TRAYNOR', 'XEINADIN', 'EVELYN PARTNERS', 'SMITH WILLIAMSON',
+    'BDO',
+    'RSM',
+    'KPMG',
+    'DELOITTE',
+    'PRICEWATERHOUSECOOPERS',
+    'PWC',
+    'ERNST YOUNG',
+    'EY',
+    'GRANT THORNTON',
+    'AZETS',
+    'CROWE',
+    'MAZARS',
+    'FORVIS MAZARS',
+    'MHA',
+    'HAINES WATTS',
+    'UHY',
+    'PKF',
+    'MOORE KINGSTON SMITH',
+    'BEGBIES TRAYNOR',
+    'BTG BEGBIES TRAYNOR',
+    'XEINADIN',
+    'EVELYN PARTNERS',
+    'SMITH WILLIAMSON',
   ],
 } as const;
 

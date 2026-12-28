@@ -45,7 +45,10 @@ export async function latestCompaniesSnapshot(): Promise<BulkFile> {
 /** The parts of the persons-with-significant-control snapshot, in order. */
 export async function latestOwnershipSnapshot(): Promise<BulkFile[]> {
   const files = filesMatching(await indexPage('en_pscdata.html'), /psc-snapshot-(\d{4}-\d{2}-\d{2})_\d+of\d+\.zip/g);
-  const latestDate = files.map((f) => f.snapshotDate).sort().at(-1);
+  const latestDate = files
+    .map((f) => f.snapshotDate)
+    .sort()
+    .at(-1);
   if (!latestDate) throw new Error('No ownership snapshot listed on the Companies House download page');
   const part = (f: BulkFile) => Number(/_(\d+)of/.exec(f.fileName)?.[1] ?? 0);
   return files.filter((f) => f.snapshotDate === latestDate).sort((a, b) => part(a) - part(b));

@@ -54,5 +54,4 @@ export function yearsBetween(fromIso: string | null, toIso: string): number | nu
   return Number.isFinite(ms) ? ms / (365.25 * 24 * 3600 * 1000) : null;
 }
 
-export const companiesHouseUrl = (number: string): string =>
-  `https://find-and-update.company-information.service.gov.uk/company/${number}`;
+export const companiesHouseUrl = (number: string): string => `https://find-and-update.company-information.service.gov.uk/company/${number}`;

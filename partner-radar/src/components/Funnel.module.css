@@ -39,7 +39,7 @@
 
 .value {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 800;
   font-size: var(--step-3);
   letter-spacing: -0.02em;
   line-height: 1.15;

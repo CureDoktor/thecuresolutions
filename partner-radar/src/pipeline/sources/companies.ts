@@ -50,9 +50,7 @@ const sicEntry = (text: string): [string, string] | null => {
  * the caller decides what to keep.
  */
 export async function* readCompanies(zipPath: string, stats: SnapshotStats = emptyStats()): AsyncGenerator<Company> {
-  const rows = (await openFirstEntry(zipPath)).pipe(
-    parse({ bom: true, relax_quotes: true, relax_column_count: true, skip_empty_lines: true }),
-  );
+  const rows = (await openFirstEntry(zipPath)).pipe(parse({ bom: true, relax_quotes: true, relax_column_count: true, skip_empty_lines: true }));
   let index: Record<string, number> | null = null;
   let width = 0;
   for await (const row of rows as AsyncIterable<string[]>) {

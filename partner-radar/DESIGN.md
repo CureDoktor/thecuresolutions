@@ -6,11 +6,13 @@ disappear into it. Familiar structure, high density, one distinctive idea.
 ## Whose it is
 
 It is a tool for Capzy's team, so it inherits Capzy's identity rather than inventing one.
-The three typefaces and the palette were read from capzy.com.
+The typefaces, palette, heading weight and the shapes of buttons and fields were measured
+on capzy.com (home, partners and sign-in pages) on 28 December 2026.
 
 | Role | Face | Used for |
 | --- | --- | --- |
-| Display | Sora 600 | Page and section headings, scores |
+| Display | Sora 800, tracking -0.03em | Page and section headings, scores |
+| Display | Sora 600 | Buttons, as on Capzy's site |
 | Text | Instrument Sans | Everything else |
 | Record | IBM Plex Mono | Company numbers and registered names: data from the register, set as a record |
 
@@ -24,8 +26,8 @@ Restrained, with the colour doing jobs:
 - **Ink** `#012c1c` is the shell (top bar) and the primary text.
 - **Lime** `#a1f400` marks the one thing selected or the one primary action. It is only
   ever a fill behind ink text, never text on a light ground.
-- **Neutrals** are tinted with the brand's green (`#f5f8f7`, `#eff2f0`, `#dde3e0`), never
-  plain grey and never cream.
+- **Paper** `#f7f5f0` is the ground, with white surfaces on it, exactly as on Capzy's
+  site. Lines and quiet fills are Capzy's green-tinted neutrals (`#dde3e0`, `#eaeeec`).
 - **Gold** `#e7a93b` means one thing: a company that already borrows.
 - Three greens of falling strength stand for the three kinds of link: verified, care of,
   same address.
@@ -40,6 +42,12 @@ visible, and each mark opens the company's record, so the picture is also the ev
 Highlighting (in Capzy's industries, already borrowing, verified) dims the rest.
 
 Everything else is deliberately standard: a top bar, a ranked list, a detail pane.
+
+## Shapes
+
+Primary buttons are lime pills with ink text. Fields are white with a 1px line and an
+11px radius. Cards are white with a 16px radius and a 1px line; the sign-in card follows
+Capzy's own (22px, soft shadow, no line).
 
 ## Layout
 
@@ -58,6 +66,7 @@ practices is instant because it is done dozens of times.
 | Hover | Background colour, 150ms, behind `@media (hover: hover) and (pointer: fine)` |
 | "Copied" | The two labels cross-fade with 2px of blur and 4px of travel, 150ms |
 | Highlighting the book | Opacity, 150ms |
+| Team changes | Applied at once and undone if the database refuses; no animation |
 | Loading | Skeleton blocks shaped like the content; a slow pulse, off under reduced motion |
 
 Transitions name their properties (never `all`), and movement is removed under
@@ -75,5 +84,6 @@ Transitions name their properties (never `all`), and movement is removed under
 ## Checking
 
 `npx impeccable detect http://localhost:3000/liverpool` runs clean on the overview, a
-dossier and the method page at desktop and phone widths. The one recorded exception is
-the typeface, which is Capzy's own (`.impeccable/config.json`).
+dossier, the method page and sign-in, at desktop and phone widths. Two exceptions are
+recorded in `.impeccable/config.json`, both because the brand is the client's: the text
+face (Instrument Sans) and the paper ground, which the detector reads as a default cream.

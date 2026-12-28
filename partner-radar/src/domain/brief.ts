@@ -59,8 +59,10 @@ export function composeBrief(facts: BriefFacts): Brief {
         : `${n(f.links.address)} ${cityName} ${agree(f.links.address, 'company is', 'companies are')} registered at your office address`;
 
   const reasons: string[] = [];
-  if (f.links.verified > 0) reasons.push(`Companies House names it as the identity-verification provider for the owners of ${n(f.links.verified)} active ${cityName} companies.`);
-  if (f.links.named > 0) reasons.push(`${n(f.links.named)} active ${agree(f.links.named, 'company gives it as its', 'companies give it as their')} “care of” address.`);
+  if (f.links.verified > 0)
+    reasons.push(`Companies House names it as the identity-verification provider for the owners of ${n(f.links.verified)} active ${cityName} companies.`);
+  if (f.links.named > 0)
+    reasons.push(`${n(f.links.named)} active ${agree(f.links.named, 'company gives it as its', 'companies give it as their')} “care of” address.`);
   if (f.links.address > 0) reasons.push(`${n(f.links.address)} more ${agree(f.links.address, 'is', 'are')} registered at its address.`);
   if (f.fitBook.count > 0) {
     const led = topIndustries.length > 0 ? `, led by ${list.format(topIndustries.map((i) => `${i.label} (${n(i.count)})`))}` : '';
@@ -68,9 +70,12 @@ export function composeBrief(facts: BriefFacts): Brief {
   }
   if (f.borrowing.count > 0) {
     const outside = f.borrowingOutsideProperty < f.borrowing.count ? ` (${n(f.borrowingOutsideProperty)} outside property)` : '';
-    reasons.push(`${n(f.borrowing.count)} ${agree(f.borrowing.count, 'has', 'have')} a charge outstanding at Companies House${outside}, so ${agree(f.borrowing.count, 'it already borrows', 'they already borrow')}.`);
+    reasons.push(
+      `${n(f.borrowing.count)} ${agree(f.borrowing.count, 'has', 'have')} a charge outstanding at Companies House${outside}, so ${agree(f.borrowing.count, 'it already borrows', 'they already borrow')}.`,
+    );
   }
-  if (f.newBusinesses.count > 0) reasons.push(`${n(f.newBusinesses.count)} ${agree(f.newBusinesses.count, 'was', 'were')} incorporated in the last ${facts.newBusinessMonths} months.`);
+  if (f.newBusinesses.count > 0)
+    reasons.push(`${n(f.newBusinesses.count)} ${agree(f.newBusinesses.count, 'was', 'were')} incorporated in the last ${facts.newBusinessMonths} months.`);
 
   // Charges on property companies are mortgages: a different product, and one Capzy also arranges.
   const property = f.sectors.find((s) => s.sector === 'property');
@@ -108,7 +113,8 @@ export function composeBrief(facts: BriefFacts): Brief {
   const greeting = firstPerson?.firstName ? `Hi ${firstPerson.firstName}` : 'Hello';
   const opener = `${greeting}, it’s [your name] from Capzy. We arrange business finance, and we partner with accountants because clients usually ask you about funding first. I’m calling ${tradingName} in particular because ${hook}. Could I take two minutes to explain how you could offer that under your own brand?`;
 
-  const borrowingClause = f.borrowing.count > 0 ? `, and ${n(f.borrowing.count)} of the ${n(f.active)} companies tied to you this way already have a lender’s charge on file` : '';
+  const borrowingClause =
+    f.borrowing.count > 0 ? `, and ${n(f.borrowing.count)} of the ${n(f.active)} companies tied to you this way already have a lender’s charge on file` : '';
   const industryLine =
     topIndustries.length > 0
       ? ` ${n(f.fitBook.count)} of them are in industries we arrange finance for, led by ${list.format(topIndustries.slice(0, 2).map((i) => i.label))}.`
@@ -157,7 +163,10 @@ function questionsFor(product: ProductKey | null): string[] {
 
 /** Each answer restates something Capzy says on its partner page; see `config/capzy.ts`. */
 const OBJECTIONS: Brief['objections'] = [
-  { objection: 'We are accountants, not finance brokers.', answer: `You stay that way. You make the introduction; Capzy ${lower(OFFER.whatCapzyDoes[0])} and ${lower(OFFER.whatCapzyDoes[1])}.` },
+  {
+    objection: 'We are accountants, not finance brokers.',
+    answer: `You stay that way. You make the introduction; Capzy ${lower(OFFER.whatCapzyDoes[0])} and ${lower(OFFER.whatCapzyDoes[1])}.`,
+  },
   { objection: 'What does it cost us?', answer: `${OFFER.costToJoin}. ${OFFER.noStrings.join('. ')}.` },
   { objection: 'How do we get paid?', answer: `${OFFER.earnings} ${OFFER.status}` },
   { objection: 'We already send clients to the bank.', answer: `${OFFER.whatCapzyDoes[2]}.` },
@@ -173,15 +182,22 @@ function caveatsFor(facts: BriefFacts): string[] {
   const { footprint: f } = facts;
   const caveats: string[] = [];
   if (f.links.address > f.links.verified + f.links.named) {
-    caveats.push('Most of this book is read from a shared address, which the register does not state is a client relationship. Open two or three of the companies before you quote a number.');
+    caveats.push(
+      'Most of this book is read from a shared address, which the register does not state is a client relationship. Open two or three of the companies before you quote a number.',
+    );
   }
   if (!facts.hasCompanyRecord) {
     const where = facts.supervisedBy.length > 0 ? ` Check the firm on the ${facts.supervisedBy[0]} directory.` : '';
-    caveats.push(`It has no company record, so the register names no partners, and the address shown is where the companies tied to it are registered.${where}`);
+    caveats.push(
+      `It has no company record, so the register names no partners, and the address shown is where the companies tied to it are registered.${where}`,
+    );
   }
-  if (facts.registeredOutside) caveats.push(`Its registered office is outside ${facts.cityName} (${facts.registeredOutside}); its ${facts.cityName} presence is the address shown here.`);
+  if (facts.registeredOutside)
+    caveats.push(`Its registered office is outside ${facts.cityName} (${facts.registeredOutside}); its ${facts.cityName} presence is the address shown here.`);
   if (facts.sharesAddressWith.length > 0) {
-    caveats.push(`Other accountancy companies are registered at its address: ${list.format(facts.sharesAddressWith.slice(0, 4))}. Confirm which name the practice trades under.`);
+    caveats.push(
+      `Other accountancy companies are registered at its address: ${list.format(facts.sharesAddressWith.slice(0, 4))}. Confirm which name the practice trades under.`,
+    );
   }
   if (facts.shortlisted && facts.stability < 0.75) {
     caveats.push(`A close call: it makes the top ${facts.shortlist} in ${Math.round(facts.stability * 100)}% of the runs that re-weigh the evidence.`);

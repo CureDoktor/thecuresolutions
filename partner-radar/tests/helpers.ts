@@ -4,11 +4,13 @@ import type { Owner } from '@/domain/ownership';
 let sequence = 0;
 
 /** A register row with sensible defaults; tests state only what they are about. */
-export function company(overrides: Partial<Omit<Company, 'address' | 'accounts' | 'charges'>> & {
-  address?: Partial<Company['address']>;
-  accounts?: Partial<Company['accounts']>;
-  charges?: Partial<Company['charges']>;
-} = {}): Company {
+export function company(
+  overrides: Partial<Omit<Company, 'address' | 'accounts' | 'charges'>> & {
+    address?: Partial<Company['address']>;
+    accounts?: Partial<Company['accounts']>;
+    charges?: Partial<Company['charges']>;
+  } = {},
+): Company {
   sequence++;
   const { address, accounts, charges, ...rest } = overrides;
   return {

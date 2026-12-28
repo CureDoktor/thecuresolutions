@@ -19,4 +19,8 @@ export async function downloadOnce(url: string, destination: string): Promise<st
   return destination;
 }
 
-const exists = (path: string) => stat(path).then(() => true, () => false);
+const exists = (path: string) =>
+  stat(path).then(
+    () => true,
+    () => false,
+  );

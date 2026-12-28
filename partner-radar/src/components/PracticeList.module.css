@@ -73,16 +73,25 @@
   white-space: nowrap;
 }
 
+/* The facts give way to the markers: a stage chip is never the thing that gets cut off. */
 .meta {
-  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
   font-size: var(--step--1);
   color: var(--text-muted);
-  text-overflow: ellipsis;
   white-space: nowrap;
 }
 
+.metaText {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .close {
-  margin-left: 8px;
+  flex: none;
   padding: 1px 6px;
   border-radius: 999px;
   background: var(--gold-surface);
@@ -98,7 +107,7 @@
 .score {
   text-align: right;
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 800;
   font-size: var(--step-1);
 }
 

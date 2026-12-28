@@ -1,17 +1,18 @@
 /*
- * Design tokens. The palette and the three type families are Capzy's own (read from
- * capzy.com), because this is a tool for Capzy's team: it should feel like theirs.
+ * Design tokens. The palette, the three type families, the heading weight and the
+ * shapes of buttons and fields are Capzy's own, measured on capzy.com, because this is
+ * a tool for Capzy's team: it should feel like theirs.
  */
 :root {
-  /* Surfaces: neutrals tinted with the brand's green, never plain grey or cream. */
+  /* Surfaces: Capzy's paper ground with white on top of it, as on their site. */
   --ink: #012c1c;
   --ink-raised: #0c3a28;
-  --paper: #f5f8f7;
+  --paper: #f7f5f0;
   --surface: #ffffff;
-  --shell: #eff2f0;
-  --mist: #e6ebe8;
+  --shell: #f2f1ec;
+  --mist: #eaeeec;
   --line: #dde3e0;
-  --hairline: #e8ecea;
+  --hairline: #ebeeec;
   --tint: #eff9e4;
 
   /* Text */
@@ -43,8 +44,8 @@
   --link-address: #9bb0a4;
 
   --radius-s: 6px;
-  --radius-m: 10px;
-  --radius-l: 14px;
+  --radius-m: 11px;
+  --radius-l: 16px;
 
   /* Type scale: fixed, 1.2 ratio. A working tool is read at one size, so nothing is fluid. */
   --step--1: 0.75rem;
@@ -118,8 +119,8 @@ h1,
 h2,
 h3 {
   font-family: var(--font-display);
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-weight: 800;
+  letter-spacing: -0.03em;
   line-height: 1.2;
   text-wrap: balance;
 }
@@ -132,7 +133,8 @@ a {
 
 button,
 input,
-select {
+select,
+textarea {
   font: inherit;
   color: inherit;
 }

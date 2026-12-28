@@ -52,7 +52,11 @@ export async function extractAreas(zipPath: string, cacheDir: string, areas: rea
   return { areaCompanies, accountancy, stats: stats[0] ?? emptyStats() };
 }
 
-const exists = (path: string) => stat(path).then(() => true, () => false);
+const exists = (path: string) =>
+  stat(path).then(
+    () => true,
+    () => false,
+  );
 
 function close(stream: NodeJS.WritableStream): Promise<void> {
   return new Promise((resolve, reject) => {

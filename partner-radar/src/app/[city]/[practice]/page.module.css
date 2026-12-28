@@ -15,9 +15,11 @@
 .header {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 19rem;
+  /* The name's row takes only what it needs; the reasons take the rest beside the taller column. */
+  grid-template-rows: auto 1fr;
   grid-template-areas:
-    'identity score'
-    'why score';
+    'identity aside'
+    'why aside';
   gap: 24px 32px;
   align-items: start;
 }
@@ -30,8 +32,11 @@
   grid-area: why;
 }
 
-.score {
-  grid-area: score;
+/* The score, and under it what the team has recorded. */
+.aside {
+  grid-area: aside;
+  display: grid;
+  gap: 16px;
 }
 
 .identity {
@@ -79,7 +84,7 @@
 
 .total {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 800;
   font-size: 2.25rem;
   letter-spacing: -0.03em;
   line-height: 1;
@@ -202,7 +207,7 @@
 
 .product {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 800;
   font-size: var(--step-3);
   letter-spacing: -0.02em;
   line-height: 1.2;
@@ -429,9 +434,10 @@
 @media (max-width: 1240px) {
   .header {
     grid-template-columns: 1fr;
-    grid-template-areas: 'identity' 'score' 'why';
+    grid-template-rows: none;
+    grid-template-areas: 'identity' 'aside' 'why';
   }
-  .score {
+  .aside {
     max-width: 26rem;
   }
   .kit {

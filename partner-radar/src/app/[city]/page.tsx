@@ -33,8 +33,8 @@ async function CityOverview({ params }: Pick<PageProps<'/[city]'>, 'params'>) {
         <p className={styles.lede}>
           Ranked from the public register alone. When a company owner verifies their identity through a firm, Companies House now publishes which firm. In{' '}
           {run.city.name} that is an accountancy practice for {formatNumber(run.funnel.companiesVerifiedByPractices)} of the{' '}
-          {formatNumber(run.funnel.companiesWithVerifiedOwner)} companies verified this way. So the register shows, practice by practice, whose clients
-          trade in the industries Capzy funds and which of them already borrow.
+          {formatNumber(run.funnel.companiesWithVerifiedOwner)} companies verified this way. So the register shows, practice by practice, whose clients trade in
+          the industries Capzy funds and which of them already borrow.
         </p>
       </header>
 
@@ -70,8 +70,8 @@ async function CityOverview({ params }: Pick<PageProps<'/[city]'>, 'params'>) {
           </div>
         </dl>
         <p className={styles.note}>
-          Practices are then scored out of 100 on how many of those companies are in Capzy’s nine industries, how many already have a charge outstanding,
-          how many are new, and the standing of the practice itself. <Link href={`/${run.city.slug}/method`}>Read the method and its limits</Link>.
+          Practices are then scored out of 100 on how many of those companies are in Capzy’s nine industries, how many already have a charge outstanding, how
+          many are new, and the standing of the practice itself. <Link href={`/${run.city.slug}/method`}>Read the method and its limits</Link>.
         </p>
       </section>
 
@@ -87,8 +87,8 @@ async function CityOverview({ params }: Pick<PageProps<'/[city]'>, 'params'>) {
           {closeCalls.length > 0 && (
             <p className={styles.note}>
               {count(closeCalls.length, 'place', 'places')} on the list {closeCalls.length === 1 ? 'is a close call' : 'are close calls'}:{' '}
-              {closeCalls.map((p) => p.tradingName).join(', ')}. Re-weigh the evidence and {closeCalls.length === 1 ? 'it' : 'they'} can swap with the
-              first names on the bench. Each is marked in the list.
+              {closeCalls.map((p) => p.tradingName).join(', ')}. Re-weigh the evidence and {closeCalls.length === 1 ? 'it' : 'they'} can swap with the first
+              names on the bench. Each is marked in the list.
             </p>
           )}
         </section>

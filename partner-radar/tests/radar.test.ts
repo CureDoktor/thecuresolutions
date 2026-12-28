@@ -36,7 +36,9 @@ describe('linking companies to a practice', () => {
     const firm = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
     const clients = times(12, (i) => company({ address: { line1: `${i + 1} Elm Road`, postcode: 'L1 3CD' } }));
     const owners = clients.map((c) => owner(c.number, { verification: verifiedBy('HARBOUR ACCOUNTANTS LIMITED') }));
-    const result = radar([firm, ...clients], owners, [{ provider: 'HARBOUR ACCOUNTANTS LIMITED', supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'], companiesNationally: 14 }]);
+    const result = radar([firm, ...clients], owners, [
+      { provider: 'HARBOUR ACCOUNTANTS LIMITED', supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'], companiesNationally: 14 },
+    ]);
 
     const harbour = practiceNamed(result, 'HARBOUR ACCOUNTANTS LIMITED');
     expect(harbour.footprint.links).toEqual({ verified: 12, named: 0, address: 0 });
@@ -133,15 +135,32 @@ describe('who gets ranked', () => {
   it('reports a provider that works mostly elsewhere rather than ranking it', () => {
     const clients = times(6, (i) => company({ address: { line1: `${i + 1} Elm Road`, postcode: 'L1 3CD' } }));
     const owners = clients.map((c) => owner(c.number, { verification: verifiedBy('FARAWAY ACCOUNTANTS LIMITED') }));
-    const result = radar(clients, owners, [{ provider: 'FARAWAY ACCOUNTANTS LIMITED', supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'], companiesNationally: 900 }]);
+    const result = radar(clients, owners, [
+      { provider: 'FARAWAY ACCOUNTANTS LIMITED', supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'], companiesNationally: 900 },
+    ]);
     expect(result.ranked).toHaveLength(0);
     expect(result.unplacedProviders[0]).toMatchObject({ provider: 'FARAWAY ACCOUNTANTS LIMITED', reason: 'mostly-elsewhere' });
   });
 
   it('gives the same ranking and the same stability every time', () => {
     const make = () => {
-      const firms = times(4, (i) => company({ number: `9000000${i}`, name: `FIRM ${i} ACCOUNTANTS LIMITED`, sicCodes: ['69201'], address: { line1: `${i + 1} Castle Street`, postcode: 'L1 2AB' } }));
-      const clients = firms.flatMap((f, i) => times(5 + i * 4, (j) => company({ number: `8${i}${String(j).padStart(6, '0')}`, address: { line1: f.address.line1, postcode: 'L1 2AB' }, charges: { outstanding: j % 3 === 0 ? 1 : 0 } })));
+      const firms = times(4, (i) =>
+        company({
+          number: `9000000${i}`,
+          name: `FIRM ${i} ACCOUNTANTS LIMITED`,
+          sicCodes: ['69201'],
+          address: { line1: `${i + 1} Castle Street`, postcode: 'L1 2AB' },
+        }),
+      );
+      const clients = firms.flatMap((f, i) =>
+        times(5 + i * 4, (j) =>
+          company({
+            number: `8${i}${String(j).padStart(6, '0')}`,
+            address: { line1: f.address.line1, postcode: 'L1 2AB' },
+            charges: { outstanding: j % 3 === 0 ? 1 : 0 },
+          }),
+        ),
+      );
       return radar([...firms, ...clients]).ranked.map((c) => [c.name, c.score.total, c.stability]);
     };
     expect(make()).toEqual(make());

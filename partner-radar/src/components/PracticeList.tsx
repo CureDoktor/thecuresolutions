@@ -1,6 +1,7 @@
 import type { PracticeSummary, RunSummary } from '@/domain/published';
 import { count } from '@/app/format';
 import { RowLink } from './RowLink';
+import { StageChip } from './team/StageChip';
 import styles from './PracticeList.module.css';
 
 export function PracticeList({ run }: { run: RunSummary }) {
@@ -49,8 +50,9 @@ function Row({ city, practice: p }: { city: string; practice: PracticeSummary })
         <span className={styles.who}>
           <span className={styles.name}>{p.tradingName}</span>
           <span className={styles.meta}>
-            {meta}
+            <span className={styles.metaText}>{meta}</span>
             {p.shortlisted && p.stability < 0.75 && <span className={styles.close}>Close call</span>}
+            <StageChip city={city} practiceKey={p.key} />
           </span>
         </span>
         <span className={styles.num}>

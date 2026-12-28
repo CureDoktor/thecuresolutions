@@ -54,85 +54,131 @@ export function audit(input: AuditInput): RunSummary['audit'] {
   };
   const each = (test: (practice: PracticeDetail, index: number) => boolean): Verdict[] => details.map((p, i) => [test(p, i), p.name]);
 
-  check('Companies exist', 'Every company shown in a practice’s book is on the snapshot under that name, and active.', book((c) => {
-    const raw = companies.get(c.number);
-    return raw !== undefined && isActive(raw) && raw.name === c.name;
-  }));
+  check(
+    'Companies exist',
+    'Every company shown in a practice’s book is on the snapshot under that name, and active.',
+    book((c) => {
+      const raw = companies.get(c.number);
+      return raw !== undefined && isActive(raw) && raw.name === c.name;
+    }),
+  );
 
-  check('Companies are in the city', 'Every company shown is registered in one of the city’s postcode districts.', book((c) =>
-    districts.has(districtOf(companies.get(c.number)?.address.postcode ?? '')),
-  ));
+  check(
+    'Companies are in the city',
+    'Every company shown is registered in one of the city’s postcode districts.',
+    book((c) => districts.has(districtOf(companies.get(c.number)?.address.postcode ?? ''))),
+  );
 
-  check('Verified links are on the PSC register', 'Every “verified” company has a current owner whose identity-verification provider is the practice.', book((c, p) => {
-    if (c.link !== 'verified') return true;
-    const names = new Set(p.providers.map((provider) => provider.name));
-    return (ownersByCompany.get(c.number) ?? []).some((o) => isCurrent(o) && o.verification !== null && names.has(o.verification.provider));
-  }));
+  check(
+    'Verified links are on the PSC register',
+    'Every “verified” company has a current owner whose identity-verification provider is the practice.',
+    book((c, p) => {
+      if (c.link !== 'verified') return true;
+      const names = new Set(p.providers.map((provider) => provider.name));
+      return (ownersByCompany.get(c.number) ?? []).some((o) => isCurrent(o) && o.verification !== null && names.has(o.verification.provider));
+    }),
+  );
 
-  check('Named links are in the address', 'Every “care of” company carries the practice’s name in its own registered address.', book((c, p) => {
-    if (c.link !== 'named') return true;
-    const raw = companies.get(c.number);
-    const party = raw ? careOfParty(raw.address) : null;
-    if (!party) return false;
-    // The practice's distinguishing words must appear, in order, in what the company wrote.
-    // In order rather than adjacent, so "Williamson and Croft" still names "Williamson Croft".
-    const written = normalise(party.party).split(' ');
-    const brands = [p.name, ...p.careOfNames.map((n) => n.text)].map((text) => brandOf(text, { cityName: summary.city.name, party: true }));
-    return brands.some((brand) => brand !== '' && inOrder(brand.split(' '), written));
-  }));
+  check(
+    'Named links are in the address',
+    'Every “care of” company carries the practice’s name in its own registered address.',
+    book((c, p) => {
+      if (c.link !== 'named') return true;
+      const raw = companies.get(c.number);
+      const party = raw ? careOfParty(raw.address) : null;
+      if (!party) return false;
+      // The practice's distinguishing words must appear, in order, in what the company wrote.
+      // In order rather than adjacent, so "Williamson and Croft" still names "Williamson Croft".
+      const written = normalise(party.party).split(' ');
+      const brands = [p.name, ...p.careOfNames.map((n) => n.text)].map((text) => brandOf(text, { cityName: summary.city.name, party: true }));
+      return brands.some((brand) => brand !== '' && inOrder(brand.split(' '), written));
+    }),
+  );
 
-  check('Sectors follow SIC codes', 'Every company’s sector is the one its first SIC code maps to.', book((c) => {
-    const raw = companies.get(c.number);
-    return raw !== undefined && sectorOf(raw) === c.sector;
-  }));
+  check(
+    'Sectors follow SIC codes',
+    'Every company’s sector is the one its first SIC code maps to.',
+    book((c) => {
+      const raw = companies.get(c.number);
+      return raw !== undefined && sectorOf(raw) === c.sector;
+    }),
+  );
 
-  check('Charges match the register', 'Every company’s outstanding-charge count equals the snapshot’s.', book((c) => companies.get(c.number)?.charges.outstanding === c.charges));
+  check(
+    'Charges match the register',
+    'Every company’s outstanding-charge count equals the snapshot’s.',
+    book((c) => companies.get(c.number)?.charges.outstanding === c.charges),
+  );
 
-  check('Counts recompute', 'Each practice’s headline counts equal a fresh count over its listed companies.', each((p) => {
-    const list = p.bookDetail.companies;
-    const count = (test: (c: (typeof list)[number]) => boolean) => list.filter(test).length;
-    const isNew = (c: (typeof list)[number]) => {
-      const age = yearsBetween(c.incorporatedOn, asOf);
-      return age !== null && age * 12 <= MODEL.newBusinessMonths && c.sector !== 'non-trading';
-    };
-    return (
-      p.book.active === list.length &&
-      p.book.links.verified === count((c) => c.link === 'verified') &&
-      p.book.links.named === count((c) => c.link === 'named') &&
-      p.book.links.address === count((c) => c.link === 'address') &&
-      p.book.fit === count((c) => isCapzyIndustry(c.sector as never)) &&
-      p.book.borrowing === count((c) => c.charges > 0) &&
-      p.bookDetail.borrowingOutsideProperty === count((c) => c.charges > 0 && c.sector !== 'property') &&
-      p.book.newBusinesses === count(isNew) &&
-      p.book.sectors.every((s) => s.count === count((c) => c.sector === s.key) && s.borrowing === count((c) => c.sector === s.key && c.charges > 0)) &&
-      p.book.sectors.reduce((sum, s) => sum + s.count, 0) === list.length
-    );
-  }));
+  check(
+    'Counts recompute',
+    'Each practice’s headline counts equal a fresh count over its listed companies.',
+    each((p) => {
+      const list = p.bookDetail.companies;
+      const count = (test: (c: (typeof list)[number]) => boolean) => list.filter(test).length;
+      const isNew = (c: (typeof list)[number]) => {
+        const age = yearsBetween(c.incorporatedOn, asOf);
+        return age !== null && age * 12 <= MODEL.newBusinessMonths && c.sector !== 'non-trading';
+      };
+      return (
+        p.book.active === list.length &&
+        p.book.links.verified === count((c) => c.link === 'verified') &&
+        p.book.links.named === count((c) => c.link === 'named') &&
+        p.book.links.address === count((c) => c.link === 'address') &&
+        p.book.fit === count((c) => isCapzyIndustry(c.sector as never)) &&
+        p.book.borrowing === count((c) => c.charges > 0) &&
+        p.bookDetail.borrowingOutsideProperty === count((c) => c.charges > 0 && c.sector !== 'property') &&
+        p.book.newBusinesses === count(isNew) &&
+        p.book.sectors.every((s) => s.count === count((c) => c.sector === s.key) && s.borrowing === count((c) => c.sector === s.key && c.charges > 0)) &&
+        p.book.sectors.reduce((sum, s) => sum + s.count, 0) === list.length
+      );
+    }),
+  );
 
-  check('Practice records exist', 'Every practice with a company record is on the snapshot under that name, and active.', each((p) => {
-    if (!p.entity) return true;
-    const raw = companies.get(p.entity.number);
-    return raw !== undefined && isActive(raw) && raw.name === p.entity.name && raw.name === p.name;
-  }));
+  check(
+    'Practice records exist',
+    'Every practice with a company record is on the snapshot under that name, and active.',
+    each((p) => {
+      if (!p.entity) return true;
+      const raw = companies.get(p.entity.number);
+      return raw !== undefined && isActive(raw) && raw.name === p.entity.name && raw.name === p.name;
+    }),
+  );
 
-  check('Named people are current owners', 'Everyone listed as a person to ask for is a current person with significant control of that entry.', details.flatMap((p) =>
-    p.people.map((person): Verdict => [
-      (ownersByCompany.get(person.entryNumber) ?? []).some((o) => isCurrent(o) && normalise(readableName(o.name)).endsWith(normalise(person.name))),
-      `${person.name} at ${person.entryName}`,
-    ]),
-  ));
+  check(
+    'Named people are current owners',
+    'Everyone listed as a person to ask for is a current person with significant control of that entry.',
+    details.flatMap((p) =>
+      p.people.map((person): Verdict => [
+        (ownersByCompany.get(person.entryNumber) ?? []).some((o) => isCurrent(o) && normalise(readableName(o.name)).endsWith(normalise(person.name))),
+        `${person.name} at ${person.entryName}`,
+      ]),
+    ),
+  );
 
-  check('Scores add up', 'Each score is the sum of its components, and no component exceeds its maximum.', each((p) => {
-    const sum = p.scoreComponents.reduce((total, c) => total + c.points, 0);
-    return Math.abs(sum - p.score) <= 0.25 && p.scoreComponents.every((c) => c.points >= 0 && c.points <= c.max + 0.05);
-  }));
+  check(
+    'Scores add up',
+    'Each score is the sum of its components, and no component exceeds its maximum.',
+    each((p) => {
+      const sum = p.scoreComponents.reduce((total, c) => total + c.points, 0);
+      return Math.abs(sum - p.score) <= 0.25 && p.scoreComponents.every((c) => c.points >= 0 && c.points <= c.max + 0.05);
+    }),
+  );
 
-  check('Ranking is consistent', 'Ranks run 1, 2, 3 … in score order, and exactly the top of the list is marked as the shortlist.', each((p, i) => {
-    const previous = details[i - 1];
-    return p.rank === i + 1 && (!previous || previous.score >= p.score) && p.shortlisted === p.rank <= summary.model.shortlist;
-  }));
+  check(
+    'Ranking is consistent',
+    'Ranks run 1, 2, 3 … in score order, and exactly the top of the list is marked as the shortlist.',
+    each((p, i) => {
+      const previous = details[i - 1];
+      return p.rank === i + 1 && (!previous || previous.score >= p.score) && p.shortlisted === p.rank <= summary.model.shortlist;
+    }),
+  );
 
-  check('Briefs say only what the record says', 'Every figure in every drafted line is a figure from that practice’s record.', each((p) => unsupportedFigures(p).length === 0));
+  check(
+    'Briefs say only what the record says',
+    'Every figure in every drafted line is a figure from that practice’s record.',
+    each((p) => unsupportedFigures(p).length === 0),
+  );
 
   return { passed: checks.every((c) => c.failures === 0), checks };
 }
@@ -169,7 +215,16 @@ export function unsupportedFigures(p: PracticeDetail): string[] {
     .filter(Boolean)
     .sort((a, b) => b.length - a.length);
   const { brief } = p;
-  const lines = [brief.headline, ...brief.reasons, brief.leadWith?.why ?? '', brief.askFor, brief.opener, brief.email.subject, brief.email.body, ...brief.caveats];
+  const lines = [
+    brief.headline,
+    ...brief.reasons,
+    brief.leadWith?.why ?? '',
+    brief.askFor,
+    brief.opener,
+    brief.email.subject,
+    brief.email.body,
+    ...brief.caveats,
+  ];
   const unsupported: string[] = [];
   for (let line of lines) {
     for (const name of names) line = line.split(name).join(' ');

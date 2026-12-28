@@ -17,6 +17,8 @@
 2. Give the team what they need to start each conversation.
 3. Say only what is true, and show where each thing comes from.
 4. Never contact anyone.
+5. Let the team see who is working which practice and what was said, so two people do
+   not call the same accountant.
 
 ## Voice
 

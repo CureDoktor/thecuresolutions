@@ -7,6 +7,7 @@ import { BookField } from '@/components/BookField';
 import { CopyButton } from '@/components/CopyButton';
 import { BackIcon, ExternalIcon } from '@/components/Icons';
 import { PaneSkeleton } from '@/components/Skeleton';
+import { TrackingPanel } from '@/components/team/TrackingPanel';
 import { getPractice, getRun, listCities } from '@/server/repository';
 import { CONFIDENCE_LABEL, count, formatAddress, formatDate, formatMonth, formatNumber, formatPercent } from '../../format';
 import styles from './page.module.css';
@@ -80,48 +81,51 @@ async function Dossier({ params }: Pick<PageProps<'/[city]/[practice]'>, 'params
           </p>
         </header>
 
-        <div className={styles.score} role="group" aria-label={`Score ${p.score.toFixed(1)} out of 100`}>
-          <p className={styles.total}>
-            {p.score.toFixed(1)}
-            <span className={styles.outOf}> / 100</span>
-          </p>
-          <ul className={styles.components}>
-            {p.scoreComponents.map((c) => (
-              <li key={c.key} title={c.basis}>
-                <span className={styles.componentLabel}>{c.label}</span>
-                <span className={styles.componentValue}>
-                  {c.points.toFixed(0)}
-                  <span className={styles.outOf}>/{c.max}</span>
-                </span>
-                <span className={styles.track}>
-                  <span className={styles.fill} style={{ width: formatPercent(c.points / c.max) }} />
-                </span>
-              </li>
-            ))}
-          </ul>
-          <p className={styles.stability}>
-            In the top {run.model.shortlist} in {formatPercent(p.stability)} of {formatNumber(run.model.stability.runs)} re-weighted runs
-          </p>
-        </div>
-
-      <section className={`${styles.section} ${styles.why}`} aria-labelledby="why">
-        <h2 id="why">Why this practice</h2>
-        <ul className={styles.reasons}>
-          {brief.reasons.map((reason) => (
-            <li key={reason}>{reason}</li>
-          ))}
-        </ul>
-        {brief.caveats.length > 0 && (
-          <div className={styles.caveats} role="note">
-            <h3>Before you rely on this</h3>
-            <ul>
-              {brief.caveats.map((caveat) => (
-                <li key={caveat}>{caveat}</li>
+        <div className={styles.aside}>
+          <div className={styles.score} role="group" aria-label={`Score ${p.score.toFixed(1)} out of 100`}>
+            <p className={styles.total}>
+              {p.score.toFixed(1)}
+              <span className={styles.outOf}> / 100</span>
+            </p>
+            <ul className={styles.components}>
+              {p.scoreComponents.map((c) => (
+                <li key={c.key} title={c.basis}>
+                  <span className={styles.componentLabel}>{c.label}</span>
+                  <span className={styles.componentValue}>
+                    {c.points.toFixed(0)}
+                    <span className={styles.outOf}>/{c.max}</span>
+                  </span>
+                  <span className={styles.track}>
+                    <span className={styles.fill} style={{ width: formatPercent(c.points / c.max) }} />
+                  </span>
+                </li>
               ))}
             </ul>
+            <p className={styles.stability}>
+              In the top {run.model.shortlist} in {formatPercent(p.stability)} of {formatNumber(run.model.stability.runs)} re-weighted runs
+            </p>
           </div>
-        )}
-      </section>
+          <TrackingPanel city={city} practiceKey={p.key} practiceName={p.tradingName} />
+        </div>
+
+        <section className={`${styles.section} ${styles.why}`} aria-labelledby="why">
+          <h2 id="why">Why this practice</h2>
+          <ul className={styles.reasons}>
+            {brief.reasons.map((reason) => (
+              <li key={reason}>{reason}</li>
+            ))}
+          </ul>
+          {brief.caveats.length > 0 && (
+            <div className={styles.caveats} role="note">
+              <h3>Before you rely on this</h3>
+              <ul>
+                {brief.caveats.map((caveat) => (
+                  <li key={caveat}>{caveat}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </section>
       </div>
 
       <section className={styles.section} aria-labelledby="start">
@@ -196,7 +200,11 @@ async function Dossier({ params }: Pick<PageProps<'/[city]/[practice]'>, 'params
         <h2 id="book">The book: {count(book.active, 'active company', 'active companies')} tied to it</h2>
 
         <div className={styles.links}>
-          <div className={styles.linkBar} role="img" aria-label={`${book.links.verified} verified, ${book.links.named} care of, ${book.links.address} at the same address`}>
+          <div
+            className={styles.linkBar}
+            role="img"
+            aria-label={`${book.links.verified} verified, ${book.links.named} care of, ${book.links.address} at the same address`}
+          >
             {(['verified', 'named', 'address'] as const).map((link) =>
               book.links[link] > 0 ? <span key={link} data-link={link} style={{ flexGrow: book.links[link] }} /> : null,
             )}
@@ -272,9 +280,7 @@ async function Dossier({ params }: Pick<PageProps<'/[city]/[practice]'>, 'params
                 {formatAddress(p.entity.registeredOffice)}
                 {!p.entity.inCity && ` (outside ${run.city.name})`}
               </Fact>
-              <Fact label="Declared activity">
-                {p.entity.sic.length > 0 ? p.entity.sic.map((s) => `${s.code} ${s.label}`).join('; ') : 'None filed'}
-              </Fact>
+              <Fact label="Declared activity">{p.entity.sic.length > 0 ? p.entity.sic.map((s) => `${s.code} ${s.label}`).join('; ') : 'None filed'}</Fact>
               <Fact label="Its own accounts">
                 {p.entity.accountsCategory.toLowerCase()}
                 {p.entity.accountsNextDue && `; next due ${formatDate(p.entity.accountsNextDue)}`}

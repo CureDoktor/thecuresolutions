@@ -42,7 +42,9 @@ export function BookField({ companies, sectors }: { companies: BookCompany[]; se
         .map((sector) => ({
           sector,
           // Borrowers first, so each row reads as "this many borrow, out of this many".
-          companies: companies.filter((c) => c.sector === sector.key).sort((a, b) => Number(b.charges > 0) - Number(a.charges > 0) || a.name.localeCompare(b.name)),
+          companies: companies
+            .filter((c) => c.sector === sector.key)
+            .sort((a, b) => Number(b.charges > 0) - Number(a.charges > 0) || a.name.localeCompare(b.name)),
         }))
         .filter((g) => g.companies.length > 0),
     [companies, sectors],
@@ -50,7 +52,10 @@ export function BookField({ companies, sectors }: { companies: BookCompany[]; se
   const byNumber = useMemo(() => new Map(companies.map((c) => [c.number, c])), [companies]);
 
   const matches = (c: BookCompany) =>
-    highlight === 'all' || (highlight === 'fit' && fitSectors.has(c.sector)) || (highlight === 'borrowing' && c.charges > 0) || (highlight === 'verified' && c.link === 'verified');
+    highlight === 'all' ||
+    (highlight === 'fit' && fitSectors.has(c.sector)) ||
+    (highlight === 'borrowing' && c.charges > 0) ||
+    (highlight === 'verified' && c.link === 'verified');
   const matching = highlight === 'all' ? companies.length : companies.filter(matches).length;
 
   function onPointerOver(event: PointerEvent<HTMLDivElement>) {
@@ -139,7 +144,9 @@ export function BookField({ companies, sectors }: { companies: BookCompany[]; se
       {showTable && (
         <div className={styles.tableWrap}>
           <table className={styles.table}>
-            <caption className="visually-hidden">Companies tied to this practice{highlight === 'all' ? '' : `, filtered: ${HIGHLIGHTS.find((h) => h.key === highlight)?.label}`}</caption>
+            <caption className="visually-hidden">
+              Companies tied to this practice{highlight === 'all' ? '' : `, filtered: ${HIGHLIGHTS.find((h) => h.key === highlight)?.label}`}
+            </caption>
             <thead>
               <tr>
                 <th scope="col">Company</th>

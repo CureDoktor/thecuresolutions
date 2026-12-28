@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T08:22:00.455Z",
+ "generatedAt": "2026-12-28T08:49:02.079Z",
  "city": {
   "slug": "liverpool",
   "name": "Liverpool",
@@ -121,6 +121,7 @@
  "practices": [
   {
    "slug": "bibby-co-north-west",
+   "key": "06048075",
    "rank": 1,
    "shortlisted": true,
    "name": "BIBBY & CO (NORTH WEST) LTD",
@@ -229,6 +230,7 @@
   },
   {
    "slug": "douglas-fairless-partnership",
+   "key": "03852275",
    "rank": 2,
    "shortlisted": true,
    "name": "DOUGLAS FAIRLESS PARTNERSHIP LIMITED",
@@ -345,6 +347,7 @@
   },
   {
    "slug": "matthews-sutton-co",
+   "key": "08925372",
    "rank": 3,
    "shortlisted": true,
    "name": "MATTHEWS SUTTON & CO LIMITED",
@@ -461,6 +464,7 @@
   },
   {
    "slug": "sinclair-accounting-co",
+   "key": "05544137",
    "rank": 4,
    "shortlisted": true,
    "name": "SINCLAIR ACCOUNTING CO. LTD",
@@ -569,6 +573,7 @@
   },
   {
    "slug": "stuart-mcbain",
+   "key": "05068799",
    "rank": 5,
    "shortlisted": true,
    "name": "STUART MCBAIN LTD",
@@ -684,6 +689,7 @@
   },
   {
    "slug": "jks-accountants",
+   "key": "08323639",
    "rank": 6,
    "shortlisted": true,
    "name": "JKS ACCOUNTANTS LTD",
@@ -794,6 +800,7 @@
   },
   {
    "slug": "bwm-accountants",
+   "key": "04039000",
    "rank": 7,
    "shortlisted": true,
    "name": "BWM ACCOUNTANTS LIMITED",
@@ -908,6 +915,7 @@
   },
   {
    "slug": "erc-accountants-business-advisers",
+   "key": "06815821",
    "rank": 8,
    "shortlisted": true,
    "name": "ERC ACCOUNTANTS & BUSINESS ADVISERS LIMITED",
@@ -1022,6 +1030,7 @@
   },
   {
    "slug": "mcparland-williams",
+   "key": "04805020",
    "rank": 9,
    "shortlisted": true,
    "name": "MCPARLAND WILLIAMS LIMITED",
@@ -1137,6 +1146,7 @@
   },
   {
    "slug": "corbett-co-accountants",
+   "key": "08299867",
    "rank": 10,
    "shortlisted": true,
    "name": "CORBETT & CO ACCOUNTANTS LIMITED",
@@ -1246,6 +1256,7 @@
   },
   {
    "slug": "ljs-accounting-services-uk",
+   "key": "06957061",
    "rank": 11,
    "shortlisted": true,
    "name": "LJS ACCOUNTING SERVICES (UK) LTD",
@@ -1356,6 +1367,7 @@
   },
   {
    "slug": "sue-matthews-co",
+   "key": "08159059",
    "rank": 12,
    "shortlisted": true,
    "name": "SUE MATTHEWS & CO LTD",
@@ -1466,6 +1478,7 @@
   },
   {
    "slug": "cobhams",
+   "key": "04582055",
    "rank": 13,
    "shortlisted": true,
    "name": "COBHAMS LTD",
@@ -1574,6 +1587,7 @@
   },
   {
    "slug": "dsg-accountancy-and-professional-services",
+   "key": "15724528",
    "rank": 14,
    "shortlisted": true,
    "name": "DSG ACCOUNTANCY AND PROFESSIONAL SERVICES LIMITED",
@@ -1689,6 +1703,7 @@
   },
   {
    "slug": "islam-co",
+   "key": "08476252",
    "rank": 15,
    "shortlisted": true,
    "name": "ISLAM & CO LTD",
@@ -1792,6 +1807,7 @@
   },
   {
    "slug": "french-co-accountancy-services",
+   "key": "11029630",
    "rank": 16,
    "shortlisted": true,
    "name": "FRENCH & CO ACCOUNTANCY SERVICES LIMITED",
@@ -1901,6 +1917,7 @@
   },
   {
    "slug": "v-r-accountancy-services",
+   "key": "12298432",
    "rank": 17,
    "shortlisted": true,
    "name": "V & R ACCOUNTANCY SERVICES LIMITED",
@@ -2004,6 +2021,7 @@
   },
   {
    "slug": "langtons-professional-services",
+   "key": "09054204",
    "rank": 18,
    "shortlisted": true,
    "name": "LANGTONS PROFESSIONAL SERVICES LIMITED",
@@ -2117,6 +2135,7 @@
   },
   {
    "slug": "hq-accountancy",
+   "key": "10812937",
    "rank": 19,
    "shortlisted": true,
    "name": "HQ ACCOUNTANCY LTD",
@@ -2221,6 +2240,7 @@
   },
   {
    "slug": "jbrs-accountants",
+   "key": "08423111",
    "rank": 20,
    "shortlisted": true,
    "name": "JBRS ACCOUNTANTS LIMITED",
@@ -2330,6 +2350,7 @@
   },
   {
    "slug": "ebs-accountants",
+   "key": "03748728",
    "rank": 21,
    "shortlisted": false,
    "name": "EBS ACCOUNTANTS LIMITED",
@@ -2439,6 +2460,7 @@
   },
   {
    "slug": "ips-associates",
+   "key": "10663587",
    "rank": 22,
    "shortlisted": false,
    "name": "IP'S ASSOCIATES LIMITED",
@@ -2548,6 +2570,7 @@
   },
   {
    "slug": "batten-hughes-co",
+   "key": "03998124",
    "rank": 23,
    "shortlisted": false,
    "name": "BATTEN HUGHES & CO LIMITED",
@@ -2651,6 +2674,7 @@
   },
   {
    "slug": "axia-sports-media-group",
+   "key": "07773043",
    "rank": 24,
    "shortlisted": false,
    "name": "AXIA SPORTS & MEDIA GROUP LTD",
@@ -2759,6 +2783,7 @@
   },
   {
    "slug": "aigburth-accounting-services",
+   "key": "12155293",
    "rank": 25,
    "shortlisted": false,
    "name": "AIGBURTH ACCOUNTING SERVICES LTD",
@@ -2860,6 +2885,7 @@
   },
   {
    "slug": "prime-accountancy-merseyside",
+   "key": "06840819",
    "rank": 26,
    "shortlisted": false,
    "name": "PRIME ACCOUNTANCY (MERSEYSIDE) LIMITED",
@@ -2958,6 +2984,7 @@
   },
   {
    "slug": "kingham-liverpool",
+   "key": "08038379",
    "rank": 27,
    "shortlisted": false,
    "name": "KINGHAM LIVERPOOL LIMITED",
@@ -3062,6 +3089,7 @@
   },
   {
    "slug": "fischer-crowne-fiscal-services",
+   "key": "06967815",
    "rank": 28,
    "shortlisted": false,
    "name": "FISCHER CROWNE (FISCAL SERVICES) LIMITED",
@@ -3169,6 +3197,7 @@
   },
   {
    "slug": "valleyfield-accounting",
+   "key": "08395322",
    "rank": 29,
    "shortlisted": false,
    "name": "VALLEYFIELD ACCOUNTING LTD",
@@ -3285,6 +3314,7 @@
   },
   {
    "slug": "dbs-corporate-accountants",
+   "key": "09443495",
    "rank": 30,
    "shortlisted": false,
    "name": "DBS CORPORATE ACCOUNTANTS LIMITED",
@@ -3393,6 +3423,7 @@
   },
   {
    "slug": "venture-finance-management",
+   "key": "13197430",
    "rank": 31,
    "shortlisted": false,
    "name": "VENTURE FINANCE MANAGEMENT LTD",
@@ -3490,6 +3521,7 @@
   },
   {
    "slug": "rcc-accountants",
+   "key": "11629507",
    "rank": 32,
    "shortlisted": false,
    "name": "RCC ACCOUNTANTS LIMITED",
@@ -3600,6 +3632,7 @@
   },
   {
    "slug": "plm-co",
+   "key": "07120322",
    "rank": 33,
    "shortlisted": false,
    "name": "PLM & CO LTD",
@@ -3704,6 +3737,7 @@
   },
   {
    "slug": "murphy-co-nw",
+   "key": "09916052",
    "rank": 34,
    "shortlisted": false,
    "name": "MURPHY & CO NW LIMITED",
@@ -3805,6 +3839,7 @@
   },
   {
    "slug": "alexander-myerson-co",
+   "key": "08536651",
    "rank": 35,
    "shortlisted": false,
    "name": "ALEXANDER MYERSON & CO LIMITED",
@@ -3906,6 +3941,7 @@
   },
   {
    "slug": "dh-accountants-tax-advisors",
+   "key": "06835190",
    "rank": 36,
    "shortlisted": false,
    "name": "DH ACCOUNTANTS & TAX ADVISORS LTD",
@@ -4010,6 +4046,7 @@
   },
   {
    "slug": "williamson-croft-liverpool",
+   "key": "04461831",
    "rank": 37,
    "shortlisted": false,
    "name": "WILLIAMSON CROFT (LIVERPOOL) LIMITED",
@@ -4113,6 +4150,7 @@
   },
   {
    "slug": "lonsdale-marsh",
+   "key": "lonsdale-marsh",
    "rank": 38,
    "shortlisted": false,
    "name": "LONSDALE & MARSH",
@@ -4216,6 +4254,7 @@
   },
   {
    "slug": "monetta",
+   "key": "monetta",
    "rank": 39,
    "shortlisted": false,
    "name": "MONETTA LLP",
@@ -4331,6 +4370,7 @@
   },
   {
    "slug": "sedulo-accountants",
+   "key": "06877348",
    "rank": 40,
    "shortlisted": false,
    "name": "SEDULO ACCOUNTANTS LIMITED",
@@ -4440,6 +4480,7 @@
   },
   {
    "slug": "andrew-alexander-consultants",
+   "key": "13365133",
    "rank": 41,
    "shortlisted": false,
    "name": "ANDREW ALEXANDER CONSULTANTS LIMITED",
@@ -4535,6 +4576,7 @@
   },
   {
    "slug": "r-m-burke-co",
+   "key": "05637911",
    "rank": 42,
    "shortlisted": false,
    "name": "R.M. BURKE & CO. LIMITED",
@@ -4639,6 +4681,7 @@
   },
   {
    "slug": "business-ology-uk",
+   "key": "13033141",
    "rank": 43,
    "shortlisted": false,
    "name": "BUSINESS-OLOGY UK LTD",
@@ -4743,6 +4786,7 @@
   },
   {
    "slug": "mjf-accountancy",
+   "key": "06234569",
    "rank": 44,
    "shortlisted": false,
    "name": "MJF ACCOUNTANCY LIMITED",
@@ -4852,6 +4896,7 @@
   },
   {
    "slug": "coburn-mckenna",
+   "key": "10161184",
    "rank": 45,
    "shortlisted": false,
    "name": "COBURN MCKENNA LIMITED",
@@ -4962,6 +5007,7 @@
   },
   {
    "slug": "bcg-financial",
+   "key": "07838979",
    "rank": 46,
    "shortlisted": false,
    "name": "BCG FINANCIAL LTD",
@@ -5066,6 +5112,7 @@
   },
   {
    "slug": "mckenzie-philips-accountants",
+   "key": "08193565",
    "rank": 47,
    "shortlisted": false,
    "name": "MCKENZIE PHILIPS ACCOUNTANTS LIMITED",
@@ -5170,6 +5217,7 @@
   },
   {
    "slug": "heriot-hughes",
+   "key": "05939676",
    "rank": 48,
    "shortlisted": false,
    "name": "HERIOT HUGHES LIMITED",
@@ -5273,6 +5321,7 @@
   },
   {
    "slug": "sinclair-accounting",
+   "key": "07932746",
    "rank": 49,
    "shortlisted": false,
    "name": "SINCLAIR ACCOUNTING LIMITED",
@@ -5374,6 +5423,7 @@
   },
   {
    "slug": "tax-call",
+   "key": "08157972",
    "rank": 50,
    "shortlisted": false,
    "name": "TAX CALL LIMITED",

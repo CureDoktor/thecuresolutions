@@ -1,0 +1,121 @@
+import { createClient } from '@supabase/supabase-js';
+import { z } from 'zod';
+import type { TeamBackend } from './backend';
+import { STAGES, type Note, type Tracking } from './types';
+
+const stage = z.enum(STAGES.map((s) => s.key) as [Tracking['stage'], ...Tracking['stage'][]]);
+
+const trackingRow = z
+  .object({
+    city_slug: z.string(),
+    practice_key: z.string(),
+    stage,
+    owner_id: z.string().nullable(),
+    updated_by: z.string().nullable(),
+    updated_at: z.string(),
+  })
+  .transform((r): Tracking => ({
+    city: r.city_slug,
+    practiceKey: r.practice_key,
+    stage: r.stage,
+    ownerId: r.owner_id,
+    updatedBy: r.updated_by,
+    updatedAt: r.updated_at,
+  }));
+
+const noteRow = z
+  .object({ id: z.number(), city_slug: z.string(), practice_key: z.string(), body: z.string(), author_id: z.string().nullable(), created_at: z.string() })
+  .transform((r): Note => ({ id: r.id, city: r.city_slug, practiceKey: r.practice_key, body: r.body, authorId: r.author_id, createdAt: r.created_at }));
+
+const memberRow = z.object({ user_id: z.string(), display_name: z.string() }).transform((r) => ({ userId: r.user_id, name: r.display_name }));
+
+const TRACKING_COLUMNS = 'city_slug, practice_key, stage, owner_id, updated_by, updated_at';
+const NOTE_COLUMNS = 'id, city_slug, practice_key, body, author_id, created_at';
+
+const UNREACHABLE = 'Could not reach the team database. Check your connection and try again.';
+const NOT_ALLOWED = 'The team database refused that. Your account may have been taken off the team list.';
+
+/** Words a database failure for a person, without leaking table names or codes. */
+function failure(error: { message?: string; code?: string } | null): Error {
+  if (error?.code === '42501' || error?.code === 'PGRST301') return new Error(NOT_ALLOWED);
+  return new Error(UNREACHABLE);
+}
+
+/**
+ * The team layer on Supabase. It runs in the browser with the publishable key and the
+ * signed-in person's own session; what they may read and write is decided by the
+ * row-level security policies in `supabase/migrations`, not by this code.
+ */
+export function supabaseBackend(url: string, publishableKey: string): TeamBackend {
+  const db = createClient(url, publishableKey);
+
+  return {
+    watchSession(onChange) {
+      const { data } = db.auth.onAuthStateChange((_event, session) => {
+        // Supabase holds a lock while this callback runs; hand off before anything queries the database.
+        setTimeout(() => onChange(session ? { userId: session.user.id, email: session.user.email ?? '' } : null), 0);
+      });
+      return () => data.subscription.unsubscribe();
+    },
+
+    async signIn(email, password) {
+      const { error } = await db.auth.signInWithPassword({ email, password });
+      if (!error) return;
+      throw new Error(error.status === 400 ? 'That email and password do not match an account.' : UNREACHABLE);
+    },
+
+    async signOut() {
+      await db.auth.signOut();
+    },
+
+    async members() {
+      const { data, error } = await db.from('radar_members').select('user_id, display_name');
+      if (error) throw failure(error);
+      return z.array(memberRow).parse(data);
+    },
+
+    async city(city) {
+      const [tracking, notes] = await Promise.all([
+        db.from('radar_tracking').select(TRACKING_COLUMNS).eq('city_slug', city),
+        db.from('radar_notes').select(NOTE_COLUMNS).eq('city_slug', city).order('created_at', { ascending: false }),
+      ]);
+      if (tracking.error || notes.error) throw failure(tracking.error ?? notes.error);
+      return { tracking: z.array(trackingRow).parse(tracking.data), notes: z.array(noteRow).parse(notes.data) };
+    },
+
+    async saveTracking(change) {
+      const { data, error } = await db
+        .from('radar_tracking')
+        .upsert({ city_slug: change.city, practice_key: change.practiceKey, stage: change.stage, owner_id: change.ownerId })
+        .select(TRACKING_COLUMNS)
+        .single();
+      if (error) throw failure(error);
+      return trackingRow.parse(data);
+    },
+
+    async addNote(note) {
+      const { data, error } = await db
+        .from('radar_notes')
+        .insert({ city_slug: note.city, practice_key: note.practiceKey, body: note.body, author_id: note.authorId })
+        .select(NOTE_COLUMNS)
+        .single();
+      if (error) throw failure(error);
+      return noteRow.parse(data);
+    },
+
+    async deleteNote(id) {
+      const { error } = await db.from('radar_notes').delete().eq('id', id);
+      if (error) throw failure(error);
+    },
+
+    watchCity(city, onChange) {
+      const channel = db
+        .channel(`radar:${city}`)
+        .on('postgres_changes', { event: '*', schema: 'public', table: 'radar_tracking', filter: `city_slug=eq.${city}` }, onChange)
+        // Not filtered by city: a deleted row arrives with its id alone, so a filter would hide deletions.
+        .on('postgres_changes', { event: '*', schema: 'public', table: 'radar_notes' }, onChange)
+        .subscribe();
+      return () => void db.removeChannel(channel);
+    },
+  };
+}

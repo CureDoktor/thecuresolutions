@@ -24,6 +24,11 @@ const sectorCount = z.object({ key: z.string(), label: z.string(), count: z.numb
 /** What the ranked list needs for one practice. */
 export const practiceSummary = z.object({
   slug: z.string(),
+  /**
+   * What identifies the practice from one run to the next: its company number, or its
+   * slug when it has no company record. Team tracking is stored against this.
+   */
+  key: z.string(),
   rank: z.number().int().positive(),
   shortlisted: z.boolean(),
   /** As registered, or as companies write it after "c/o". */
@@ -214,7 +219,5 @@ export const runSummary = z.object({
 });
 export type RunSummary = z.infer<typeof runSummary>;
 
-export const cityIndex = z.array(
-  z.object({ slug: z.string(), name: z.string(), snapshotDate: z.string(), generatedAt: z.string(), shortlisted: z.number() }),
-);
+export const cityIndex = z.array(z.object({ slug: z.string(), name: z.string(), snapshotDate: z.string(), generatedAt: z.string(), shortlisted: z.number() }));
 export type CityIndex = z.infer<typeof cityIndex>;

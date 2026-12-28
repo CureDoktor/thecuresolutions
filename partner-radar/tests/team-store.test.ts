@@ -1,0 +1,234 @@
+import { describe, expect, it } from 'vitest';
+import type { TeamBackend } from '@/team/backend';
+import { TeamStore } from '@/team/store';
+import { initials, type Member, type Note, type Session, type Tracking } from '@/team/types';
+
+const ana: Member = { userId: 'user-ana', name: 'Ana Kovač' };
+const ben: Member = { userId: 'user-ben', name: 'Ben Hart' };
+
+/** A team database in memory, with switches to make it refuse things. */
+function fakeBackend(options: { members?: Member[] } = {}) {
+  const tracking = new Map<string, Tracking>();
+  const notes: Note[] = [];
+  let report: (session: Session | null) => void = () => {};
+  const feeds = new Map<string, () => void>();
+  const state = { failWrites: false, nextNoteId: 1 };
+
+  const backend: TeamBackend = {
+    watchSession(onChange) {
+      report = onChange;
+      onChange(null);
+      return () => {};
+    },
+    async signIn() {},
+    async signOut() {
+      report(null);
+    },
+    async members() {
+      return options.members ?? [ana, ben];
+    },
+    async city(city) {
+      return { tracking: [...tracking.values()].filter((t) => t.city === city), notes: notes.filter((n) => n.city === city) };
+    },
+    async saveTracking(change) {
+      if (state.failWrites) throw new Error('The team database refused that.');
+      const saved: Tracking = { ...change, updatedBy: 'user-ana', updatedAt: '2026-12-28T10:00:00.000Z' };
+      tracking.set(`${change.city}|${change.practiceKey}`, saved);
+      return saved;
+    },
+    async addNote(note) {
+      if (state.failWrites) throw new Error('The team database refused that.');
+      const saved: Note = {
+        id: state.nextNoteId++,
+        city: note.city,
+        practiceKey: note.practiceKey,
+        body: note.body,
+        authorId: note.authorId,
+        createdAt: `2026-12-28T10:0${state.nextNoteId}:00.000Z`,
+      };
+      notes.push(saved);
+      return saved;
+    },
+    async deleteNote(id) {
+      if (state.failWrites) throw new Error('The team database refused that.');
+      notes.splice(
+        notes.findIndex((n) => n.id === id),
+        1,
+      );
+    },
+    watchCity(city, onChange) {
+      feeds.set(city, onChange);
+      return () => feeds.delete(city);
+    },
+  };
+
+  return {
+    backend,
+    state,
+    tracking,
+    notes,
+    signInAs: (member: Member) => report({ userId: member.userId, email: `${member.name.split(' ')[0]?.toLowerCase()}@example.test` }),
+    /** A teammate changed something: the live feed fires. */
+    teammateChanged: (city: string) => feeds.get(city)?.(),
+    feeds,
+  };
+}
+
+/** Lets every promise already queued run. */
+const settle = () => new Promise((resolve) => setTimeout(resolve, 0));
+
+async function readyStore(fake = fakeBackend()) {
+  const store = new TeamStore(() => fake.backend);
+  store.subscribe(() => {});
+  store.watch('liverpool');
+  fake.signInAs(ana);
+  await settle();
+  return { store, fake };
+}
+
+describe('who can use the team layer', () => {
+  it('is off, and never connects, when no team database is configured', () => {
+    const store = new TeamStore(null);
+    store.subscribe(() => {});
+    expect(store.getSnapshot().status).toBe('off');
+    expect(store.getServerSnapshot().status).toBe('off');
+  });
+
+  it('starts by not knowing, then learns that nobody is signed in', async () => {
+    const fake = fakeBackend();
+    const store = new TeamStore(() => fake.backend);
+    expect(store.getSnapshot().status).toBe('loading');
+    store.subscribe(() => {});
+    await settle();
+    expect(store.getSnapshot().status).toBe('signed-out');
+  });
+
+  it('lets a team member in, and loads the city they are looking at', async () => {
+    const { store, fake } = await readyStore();
+    const state = store.getSnapshot();
+    expect(state.status).toBe('ready');
+    expect(state.me).toEqual(ana);
+    expect(state.cities.liverpool?.loaded).toBe(true);
+    expect(fake.feeds.has('liverpool')).toBe(true);
+  });
+
+  it('keeps out an account that is not on the team list', async () => {
+    const fake = fakeBackend({ members: [] });
+    const store = new TeamStore(() => fake.backend);
+    store.subscribe(() => {});
+    store.watch('liverpool');
+    fake.signInAs(ana);
+    await settle();
+    expect(store.getSnapshot().status).toBe('not-member');
+    expect(store.getSnapshot().cities.liverpool).toBeUndefined();
+    await store.setStage('liverpool', '08299867', 'contacted');
+    expect(fake.tracking.size).toBe(0);
+  });
+
+  it('forgets everything on sign-out', async () => {
+    const { store } = await readyStore();
+    await store.setStage('liverpool', '08299867', 'contacted');
+    await store.signOut();
+    await settle();
+    const state = store.getSnapshot();
+    expect(state.status).toBe('signed-out');
+    expect(state.cities).toEqual({});
+    expect(state.me).toBeNull();
+  });
+});
+
+describe('recording a stage and an owner', () => {
+  it('shows the change at once, then keeps what the database stored', async () => {
+    const { store } = await readyStore();
+    const saving = store.setStage('liverpool', '08299867', 'contacted');
+    expect(store.getSnapshot().cities.liverpool?.tracking['08299867']?.stage).toBe('contacted');
+    await saving;
+    expect(store.getSnapshot().cities.liverpool?.tracking['08299867']).toMatchObject({
+      stage: 'contacted',
+      ownerId: null,
+      updatedAt: '2026-12-28T10:00:00.000Z',
+    });
+  });
+
+  it('changes the owner without touching the stage', async () => {
+    const { store } = await readyStore();
+    await store.setStage('liverpool', '08299867', 'talking');
+    await store.setOwner('liverpool', '08299867', ana.userId);
+    expect(store.getSnapshot().cities.liverpool?.tracking['08299867']).toMatchObject({ stage: 'talking', ownerId: ana.userId });
+  });
+
+  it('puts things back and says why when the database refuses', async () => {
+    const { store, fake } = await readyStore();
+    await store.setStage('liverpool', '08299867', 'contacted');
+    fake.state.failWrites = true;
+    await store.setStage('liverpool', '08299867', 'partner');
+    const state = store.getSnapshot();
+    expect(state.cities.liverpool?.tracking['08299867']?.stage).toBe('contacted');
+    expect(state.problem).toBe('The team database refused that.');
+  });
+
+  it('leaves no trace of a first change that was refused', async () => {
+    const { store, fake } = await readyStore();
+    fake.state.failWrites = true;
+    await store.setOwner('liverpool', '08299867', ana.userId);
+    expect(store.getSnapshot().cities.liverpool?.tracking['08299867']).toBeUndefined();
+  });
+
+  it('picks up a teammate’s change from the live feed', async () => {
+    const { store, fake } = await readyStore();
+    fake.tracking.set('liverpool|05068799', {
+      city: 'liverpool',
+      practiceKey: '05068799',
+      stage: 'partner',
+      ownerId: ben.userId,
+      updatedBy: ben.userId,
+      updatedAt: '2026-12-28T11:00:00.000Z',
+    });
+    fake.teammateChanged('liverpool');
+    await settle();
+    expect(store.getSnapshot().cities.liverpool?.tracking['05068799']).toMatchObject({ stage: 'partner', ownerId: ben.userId });
+  });
+});
+
+describe('notes', () => {
+  it('saves a trimmed note and lists the newest first', async () => {
+    const { store } = await readyStore();
+    expect(await store.addNote('liverpool', '08299867', '  Called. Asked for an email.  ')).toBe(true);
+    expect(await store.addNote('liverpool', '08299867', 'Emailed the details.')).toBe(true);
+    expect(store.getSnapshot().cities.liverpool?.notes['08299867']?.map((n) => n.body)).toEqual(['Emailed the details.', 'Called. Asked for an email.']);
+  });
+
+  it('refuses an empty note without asking the database', async () => {
+    const { store, fake } = await readyStore();
+    expect(await store.addNote('liverpool', '08299867', '   ')).toBe(false);
+    expect(fake.notes).toHaveLength(0);
+  });
+
+  it('tells the form when a note was not saved, so the text is not lost', async () => {
+    const { store, fake } = await readyStore();
+    fake.state.failWrites = true;
+    expect(await store.addNote('liverpool', '08299867', 'Called.')).toBe(false);
+    expect(store.getSnapshot().problem).toBe('The team database refused that.');
+  });
+
+  it('brings a note back if deleting it fails', async () => {
+    const { store, fake } = await readyStore();
+    await store.addNote('liverpool', '08299867', 'Called.');
+    const note = store.getSnapshot().cities.liverpool?.notes['08299867']?.[0];
+    if (!note) throw new Error('note missing');
+    fake.state.failWrites = true;
+    await store.deleteNote(note);
+    expect(store.getSnapshot().cities.liverpool?.notes['08299867']).toHaveLength(1);
+    fake.state.failWrites = false;
+    await store.deleteNote(note);
+    expect(store.getSnapshot().cities.liverpool?.notes['08299867']).toHaveLength(0);
+  });
+});
+
+describe('initials', () => {
+  it('takes the first and last name', () => {
+    expect(initials('Ana Kovač')).toBe('AK');
+    expect(initials('Mary Jane Hart')).toBe('MH');
+    expect(initials('Cher')).toBe('C');
+  });
+});
