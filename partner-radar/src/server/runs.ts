@@ -44,8 +44,19 @@ async function github(path: string, init: { method?: string; body?: unknown } = 
     cache: 'no-store',
   }).catch(() => null);
   if (!response) throw new RunnerError('GitHub could not be reached. Try again in a moment.');
-  if (response.status === 401 || response.status === 403)
-    throw new RunnerError('GitHub refused the request. The token this site uses may have expired or lack permission to run workflows.');
+  // The two refusals need different fixes, so they are told apart, with what GitHub itself said.
+  if (response.status === 401) {
+    throw new RunnerError(
+      'GitHub does not recognise the token this site uses. It may have been mistyped, revoked or have expired. Replace RADAR_GITHUB_TOKEN and redeploy.',
+    );
+  }
+  if (response.status === 403) {
+    const said = ((await response.json().catch(() => null)) as { message?: unknown } | null)?.message;
+    const detail = typeof said === 'string' && said.length < 200 ? ` GitHub said: “${said}”.` : '';
+    throw new RunnerError(
+      `GitHub accepted the token but will not let it ${init.method === 'POST' ? 'start' : 'read'} workflows on ${c.repository}. Give it “Actions: Read and write” on that repository; nothing has to change on this site.${detail}`,
+    );
+  }
   if (response.status === 404) throw new RunnerError('GitHub cannot find the workflow that runs a city. It has to be on the main branch.');
   if (!response.ok) throw new RunnerError(`GitHub answered with an error (${response.status}). Try again in a moment.`);
   return response;

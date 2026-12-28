@@ -27,7 +27,7 @@ charge outstanding, when it was incorporated) and the question "which accountant
 
 - **A choice of cities.** The front page lists every city that has been run; pick one,
   or switch from the menu in the top bar.
-- **A button that runs another city.** Fifty-three more are described and ready. A team
+- **A button that runs another city.** Fifty-two more are described and ready. A team
   member presses Run, the real pipeline runs on a GitHub machine for a few minutes, and
   the city appears once it has passed the audit.
 - **The 20**, ranked, with a bench of 30 behind them and a marker on the close calls.
@@ -84,8 +84,10 @@ calibrates itself to the city.
 npm run radar -- --city leeds
 ```
 
-`cities/` holds every city the app offers: 65 of them. Twelve have been run and are
-published; the rest wait on the front page with a Run button. Each of the 65 was checked
+`cities/` holds every city the app offers: 65 of them. Thirteen have been run and are
+published; the rest wait on the front page with a Run button. Leicester was the first
+run from the button, on 28 December 2026: 4 minutes 45 seconds on the GitHub machine,
+and the result was identical, place for place, to a run that had been read by hand. Each of the 65 was checked
 against the register before it was added: its post town is spelt the way companies there
 write it, and it resolves to at least two districts. Add a file to offer another city.
 

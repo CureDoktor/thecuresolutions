@@ -2,5 +2,6 @@
   "slug": "leicester",
   "name": "Leicester",
   "postTown": "LEICESTER",
-  "postcodeAreas": ["LE"]
+  "postcodeAreas": ["LE"],
+  "review": { "snapshot": "2026-12-28", "checkedOn": "2026-12-28", "places": 20 }
 }
