@@ -1,0 +1,58 @@
+.app {
+  display: grid;
+  grid-template-rows: var(--bar-height) minmax(0, 1fr);
+  height: 100dvh;
+}
+
+.barPlaceholder {
+  background: var(--ink);
+}
+
+.body {
+  display: grid;
+  grid-template-columns: minmax(360px, 440px) minmax(0, 1fr);
+  min-height: 0;
+}
+
+.side {
+  overflow-y: auto;
+  border-right: 1px solid var(--line);
+  background: var(--shell);
+}
+
+.pane {
+  overflow-y: auto;
+  scroll-padding-top: 16px;
+}
+
+/* One column on small screens: the list on the city page, the open practice on its own. */
+@media (max-width: 900px) {
+  .app {
+    display: block;
+    height: auto;
+  }
+  .body {
+    display: block;
+  }
+  .side {
+    border-right: 0;
+    overflow: visible;
+  }
+  .body:has([data-view='detail']) .side {
+    display: none;
+  }
+}
+
+@media print {
+  .app,
+  .body {
+    display: block;
+    height: auto;
+  }
+  .side {
+    display: none;
+  }
+  .pane {
+    overflow: visible;
+  }
+}

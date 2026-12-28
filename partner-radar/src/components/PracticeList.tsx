@@ -1,0 +1,71 @@
+import type { PracticeSummary, RunSummary } from '@/domain/published';
+import { count } from '@/app/format';
+import { RowLink } from './RowLink';
+import styles from './PracticeList.module.css';
+
+export function PracticeList({ run }: { run: RunSummary }) {
+  const shortlist = run.practices.filter((p) => p.shortlisted);
+  const bench = run.practices.filter((p) => !p.shortlisted);
+  return (
+    <nav className={styles.list} aria-label={`Practices in ${run.city.name}`}>
+      <div className={styles.head} aria-hidden="true">
+        <span>#</span>
+        <span>Practice</span>
+        <span className={styles.num} title="Active companies in an industry Capzy publishes">
+          Fit
+        </span>
+        <span className={styles.num} title="Active companies with a charge outstanding">
+          Borrowing
+        </span>
+        <span className={styles.num}>Score</span>
+      </div>
+
+      <ol className={styles.rows}>
+        {shortlist.map((p) => (
+          <Row key={p.slug} city={run.city.slug} practice={p} />
+        ))}
+      </ol>
+
+      {bench.length > 0 && (
+        <>
+          <h2 className={styles.divider}>On the bench: next {bench.length}</h2>
+          <ol className={styles.rows} start={shortlist.length + 1}>
+            {bench.map((p) => (
+              <Row key={p.slug} city={run.city.slug} practice={p} />
+            ))}
+          </ol>
+        </>
+      )}
+    </nav>
+  );
+}
+
+function Row({ city, practice: p }: { city: string; practice: PracticeSummary }) {
+  const meta = [p.district, p.supervisedBy.join(' and ') || null, count(p.book.active, 'company', 'companies')].filter(Boolean).join(' · ');
+  return (
+    <li>
+      <RowLink href={`/${city}/${p.slug}`} slug={p.slug} className={styles.row}>
+        <span className={styles.rank}>{p.rank}</span>
+        <span className={styles.who}>
+          <span className={styles.name}>{p.tradingName}</span>
+          <span className={styles.meta}>
+            {meta}
+            {p.shortlisted && p.stability < 0.75 && <span className={styles.close}>Close call</span>}
+          </span>
+        </span>
+        <span className={styles.num}>
+          <span className="visually-hidden">Fit: </span>
+          {p.book.fit}
+        </span>
+        <span className={styles.num}>
+          <span className="visually-hidden">Borrowing: </span>
+          {p.book.borrowing}
+        </span>
+        <span className={styles.score}>
+          <span className="visually-hidden">Score: </span>
+          {p.score.toFixed(1)}
+        </span>
+      </RowLink>
+    </li>
+  );
+}

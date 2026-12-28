@@ -8,6 +8,10 @@ Static, animated portfolio site (no build step).
 
 Deploy: import this repo on Vercel with framework preset **Other**; no build command, output directory `.`.
 
+## Partner Radar (`partner-radar/`)
+
+A separate Next.js app, not part of the static site: it finds the accountancy practices a finance broker should talk to first, from the public Companies House register. It has its own [README](partner-radar/README.md) and deploys as its own Vercel project with Root Directory `partner-radar`. `.vercelignore` keeps it out of this site's deployment.
+
 ## Google Tag Manager
 
 `assets/consent.js` shows the cookie banner on every public page and loads container `GTM-KQ86NRK9` only after the visitor accepts. Buttons with `data-cookie-settings` reopen the banner. Tags that load from or send to a host other than Google Tag Manager / Google Analytics also need that host in the page's Content-Security-Policy in `vercel.json`.

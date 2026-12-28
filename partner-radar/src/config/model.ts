@@ -1,0 +1,76 @@
+/**
+ * Every judgement call the radar makes, in one place. Nothing in here is a fact about a
+ * firm: these are the rules we chose, written down so the team can read and change them.
+ */
+export const MODEL = {
+  /** How many practices make the shortlist, and how many more are kept as a bench. */
+  shortlist: 20,
+  bench: 30,
+
+  /** Points available per component. They sum to 100. */
+  weights: {
+    fitBook: 35,
+    borrowing: 30,
+    newBusinesses: 15,
+    practice: 20,
+  },
+
+  /**
+   * A book-based component earns full marks at the level of the city's Nth-strongest
+   * practice on that measure, so the scale fits Leeds as well as it fits Liverpool.
+   * Below that, points rise with the logarithm of the count: going from 5 to 20
+   * companies matters more than going from 205 to 220.
+   */
+  fullMarksRank: 3,
+
+  /** A company counts as a new business for this many months after incorporation. */
+  newBusinessMonths: 24,
+
+  /** How far we trust "registered at the same address" as a sign of a client relationship. */
+  attribution: {
+    /** Share of book-derived points kept at each confidence level. */
+    factor: { high: 1, medium: 0.75, low: 0 },
+    /**
+     * Identity verification: with at least `verifiedMin` verified owners at an address,
+     * the practice having verified `verifiedShare` of them ties the address to it, and
+     * under `verifiedElsewhereShare` shows the address is someone else's or shared.
+     */
+    verifiedMin: 5,
+    verifiedShare: 0.5,
+    verifiedElsewhereShare: 0.2,
+    /** A provider with no company record in the city is local when this share of the companies it verified is in the city. */
+    localProviderShare: 0.5,
+    /** A "c/o" naming this many companies, and this share of the address, makes the link explicit. */
+    namedMin: 5,
+    namedShare: 0.2,
+    /** One filing type this dominant among filed accounts suggests one preparer for the address. */
+    houseStyleShare: 0.8,
+    houseStyleMinFilers: 25,
+    houseStyleLiftOverCity: 0.15,
+    /** This many distinct suites or units registered inside a building marks it as multi-tenant. */
+    multiTenantUnits: 3,
+    /** Mostly new, mostly never-filed companies: a formation or virtual-office address. */
+    formationMedianAgeYears: 3,
+    formationUnfiledShare: 0.4,
+  },
+
+  practice: {
+    establishedYears: 5,
+  },
+
+  /** How rankings are stress-tested: each weight is redrawn within ±this share, this many times. */
+  stability: { runs: 400, wobble: 0.5, seed: 20261228 },
+
+  /**
+   * Firms with their own corporate-finance teams. They are real accountants, but the
+   * conversation is with a national partnerships desk, not a local owner, so they are
+   * listed separately rather than ranked. Matched on the first words of the name.
+   */
+  nationalNetworks: [
+    'BDO', 'RSM', 'KPMG', 'DELOITTE', 'PRICEWATERHOUSECOOPERS', 'PWC', 'ERNST YOUNG', 'EY', 'GRANT THORNTON',
+    'AZETS', 'CROWE', 'MAZARS', 'FORVIS MAZARS', 'MHA', 'HAINES WATTS', 'UHY', 'PKF', 'MOORE KINGSTON SMITH',
+    'BEGBIES TRAYNOR', 'BTG BEGBIES TRAYNOR', 'XEINADIN', 'EVELYN PARTNERS', 'SMITH WILLIAMSON',
+  ],
+} as const;
+
+export type ModelConfig = typeof MODEL;

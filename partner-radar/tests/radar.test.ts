@@ -1,0 +1,162 @@
+import { describe, expect, it } from 'vitest';
+import { MODEL } from '@/config/model';
+import type { CityDefinition } from '@/domain/city';
+import type { Company } from '@/domain/company';
+import type { Owner, Verifier } from '@/domain/ownership';
+import { indexNationalAccountancy } from '@/domain/practices';
+import { runRadar } from '@/domain/radar';
+import { calibrate, logPoints, nationalNetwork } from '@/domain/scoring';
+import { company, owner, times, verifiedBy } from './helpers';
+
+const liverpool: CityDefinition = { slug: 'liverpool', name: 'Liverpool', postTown: 'LIVERPOOL', postcodeAreas: ['L'] };
+const asOf = '2026-12-28';
+
+/** Enough ordinary companies for the district to count as part of the city. */
+const background = () => times(60, (i) => company({ address: { line1: `${i + 100} Dock Road`, postcode: 'L1 9ZZ' } }));
+
+function radar(companies: Company[], owners: Owner[] = [], verifiers: Verifier[] = [], national: Company[] = []) {
+  return runRadar({
+    city: liverpool,
+    asOf,
+    areaCompanies: [...background(), ...companies],
+    nationalAccountancy: indexNationalAccountancy([...companies, ...national]),
+    owners,
+    verifiers,
+  });
+}
+
+const practiceNamed = (result: ReturnType<typeof radar>, name: string) => {
+  const found = result.ranked.find((c) => c.name === name);
+  if (!found) throw new Error(`${name} not ranked; got ${result.ranked.map((c) => c.name).join(', ')}`);
+  return found;
+};
+
+describe('linking companies to a practice', () => {
+  it('counts a company whose owner the practice verified, wherever it is registered', () => {
+    const firm = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
+    const clients = times(12, (i) => company({ address: { line1: `${i + 1} Elm Road`, postcode: 'L1 3CD' } }));
+    const owners = clients.map((c) => owner(c.number, { verification: verifiedBy('HARBOUR ACCOUNTANTS LIMITED') }));
+    const result = radar([firm, ...clients], owners, [{ provider: 'HARBOUR ACCOUNTANTS LIMITED', supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'], companiesNationally: 14 }]);
+
+    const harbour = practiceNamed(result, 'HARBOUR ACCOUNTANTS LIMITED');
+    expect(harbour.footprint.links).toEqual({ verified: 12, named: 0, address: 0 });
+    expect(harbour.standing.supervisedBy).toEqual(['ACCA']);
+  });
+
+  it('ignores an owner who has ceased', () => {
+    const firm = company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
+    const client = company({ address: { line1: '9 Elm Road', postcode: 'L1 3CD' } });
+    const result = radar([firm, client], [owner(client.number, { ceasedOn: '2026-01-01', verification: verifiedBy('HARBOUR ACCOUNTANTS LIMITED') })]);
+    expect(result.ranked.find((c) => c.name === 'HARBOUR ACCOUNTANTS LIMITED')?.footprint.active ?? 0).toBe(0);
+  });
+
+  it('counts companies that write the practice into their address, and finds a partnership that way', () => {
+    const clients = times(8, () => company({ address: { line1: 'C/O Quay & Marsh Chartered Accountants', line2: '12 Water Street', postcode: 'L1 4EF' } }));
+    const result = radar(clients);
+    const quay = practiceNamed(result, 'QUAY & MARSH CHARTERED ACCOUNTANTS');
+    expect(quay.footprint.links.named).toBe(8);
+    expect(quay.practice.entities).toHaveLength(0);
+  });
+
+  it('does not count a "c/o" party the register cannot show to be an accountant', () => {
+    const clients = times(8, () => company({ address: { line1: 'C/O Stellar Asset Management', line2: '20 Chapel Street', postcode: 'L1 4EF' } }));
+    const result = radar(clients);
+    expect(result.ranked).toHaveLength(0);
+    expect(result.unconfirmedHubs).toEqual([{ party: 'Stellar Asset Management', companies: 8, postcode: 'L1 4EF' }]);
+  });
+
+  it('matches "c/o" text to an accountancy company registered in another town', () => {
+    const outside = company({ name: 'WILLIAMSON CROFT (LIVERPOOL) LIMITED', sicCodes: ['69201'], address: { postcode: 'M2 3HZ', town: 'MANCHESTER' } });
+    const clients = times(6, () => company({ address: { line1: 'C/O Williamson Croft (Liverpool) Limited', line2: '1 Old Hall Street', postcode: 'L1 5GH' } }));
+    const result = radar(clients, [], [], [outside]);
+    const croft = practiceNamed(result, 'WILLIAMSON CROFT (LIVERPOOL) LIMITED');
+    expect(croft.practice.entities[0]?.inCity).toBe(false);
+    expect(croft.footprint.links.named).toBe(6);
+  });
+});
+
+describe('reading an address as a client list', () => {
+  const firmAt = (line1: string, line2 = '') =>
+    company({ name: 'HARBOUR ACCOUNTANTS LIMITED', sicCodes: ['69201'], address: { line1, line2, postcode: 'L1 2AB' } });
+
+  it('gives medium confidence to a street address with one practice and no sign of other tenants', () => {
+    const neighbours = times(10, () => company({ address: { line1: '5 Castle Street', postcode: 'L1 2AB' } }));
+    const harbour = practiceNamed(radar([firmAt('5 Castle Street'), ...neighbours]), 'HARBOUR ACCOUNTANTS LIMITED');
+    expect(harbour.practice.sites[0]?.assessment.level).toBe('medium');
+    expect(harbour.footprint.links.address).toBe(10);
+    expect(harbour.footprint.confidence).toBe(MODEL.attribution.factor.medium);
+  });
+
+  it('refuses to attribute a building where the register shows several units', () => {
+    const neighbours = times(10, () => company({ address: { line1: '5 Castle Street', postcode: 'L1 2AB' } }));
+    const tenants = times(3, (i) => company({ address: { line1: `Suite ${i + 1}`, line2: '5 Castle Street', postcode: 'L1 2AB' } }));
+    const harbour = radar([firmAt('5 Castle Street'), ...neighbours, ...tenants]).ranked.find((c) => c.name === 'HARBOUR ACCOUNTANTS LIMITED');
+    expect(harbour?.practice.sites[0]?.assessment.level).toBe('low');
+    expect(harbour?.footprint.active).toBe(0);
+  });
+
+  it('raises confidence to high when the practice verified most owners at the address', () => {
+    const neighbours = times(20, () => company({ address: { line1: '5 Castle Street', postcode: 'L1 2AB' } }));
+    const owners = neighbours.slice(0, 8).map((c) => owner(c.number, { verification: verifiedBy('HARBOUR ACCOUNTANTS LIMITED') }));
+    const harbour = practiceNamed(radar([firmAt('5 Castle Street'), ...neighbours], owners), 'HARBOUR ACCOUNTANTS LIMITED');
+    expect(harbour.practice.sites[0]?.assessment.level).toBe('high');
+    expect(harbour.footprint.links).toEqual({ verified: 8, named: 0, address: 12 });
+    expect(harbour.footprint.confidence).toBe(1);
+  });
+
+  it('leaves companies verified by another practice out of the book', () => {
+    const neighbours = times(10, () => company({ address: { line1: '5 Castle Street', postcode: 'L1 2AB' } }));
+    const rival = company({ name: 'TIDE ROW ACCOUNTANCY LIMITED', sicCodes: ['69201'], address: { line1: '80 Bold Street', postcode: 'L1 6JK' } });
+    const owners = neighbours.slice(0, 2).map((c) => owner(c.number, { verification: verifiedBy('TIDE ROW ACCOUNTANCY LIMITED') }));
+    const result = radar([firmAt('5 Castle Street'), rival, ...neighbours], owners);
+    expect(practiceNamed(result, 'HARBOUR ACCOUNTANTS LIMITED').footprint.links.address).toBe(8);
+    expect(practiceNamed(result, 'TIDE ROW ACCOUNTANCY LIMITED').footprint.links.verified).toBe(2);
+  });
+
+  it('does not attribute neighbours to a company with accountancy as a side line', () => {
+    const consultant = company({ name: 'HARBOUR DIGITAL LIMITED', sicCodes: ['62090', '69201'], address: { line1: '5 Castle Street', postcode: 'L1 2AB' } });
+    const neighbours = times(10, () => company({ address: { line1: '5 Castle Street', postcode: 'L1 2AB' } }));
+    const result = radar([consultant, ...neighbours]);
+    expect(result.ranked.find((c) => c.name === 'HARBOUR DIGITAL LIMITED')?.footprint.active ?? 0).toBe(0);
+  });
+});
+
+describe('who gets ranked', () => {
+  it('sets national networks aside instead of ranking them', () => {
+    const office = company({ name: 'BDO SERVICES LIMITED', sicCodes: ['69201'], address: { line1: '5 Temple Square', postcode: 'L1 2AB' } });
+    const result = radar([office]);
+    expect(result.ranked).toHaveLength(0);
+    expect(result.setAside[0]).toMatchObject({ name: 'BDO SERVICES LIMITED', network: 'BDO' });
+    expect(nationalNetwork('BDOXY ACCOUNTANTS')).toBeNull();
+  });
+
+  it('reports a provider that works mostly elsewhere rather than ranking it', () => {
+    const clients = times(6, (i) => company({ address: { line1: `${i + 1} Elm Road`, postcode: 'L1 3CD' } }));
+    const owners = clients.map((c) => owner(c.number, { verification: verifiedBy('FARAWAY ACCOUNTANTS LIMITED') }));
+    const result = radar(clients, owners, [{ provider: 'FARAWAY ACCOUNTANTS LIMITED', supervisoryBodies: ['Association of Chartered Certified Accountants (ACCA)'], companiesNationally: 900 }]);
+    expect(result.ranked).toHaveLength(0);
+    expect(result.unplacedProviders[0]).toMatchObject({ provider: 'FARAWAY ACCOUNTANTS LIMITED', reason: 'mostly-elsewhere' });
+  });
+
+  it('gives the same ranking and the same stability every time', () => {
+    const make = () => {
+      const firms = times(4, (i) => company({ number: `9000000${i}`, name: `FIRM ${i} ACCOUNTANTS LIMITED`, sicCodes: ['69201'], address: { line1: `${i + 1} Castle Street`, postcode: 'L1 2AB' } }));
+      const clients = firms.flatMap((f, i) => times(5 + i * 4, (j) => company({ number: `8${i}${String(j).padStart(6, '0')}`, address: { line1: f.address.line1, postcode: 'L1 2AB' }, charges: { outstanding: j % 3 === 0 ? 1 : 0 } })));
+      return radar([...firms, ...clients]).ranked.map((c) => [c.name, c.score.total, c.stability]);
+    };
+    expect(make()).toEqual(make());
+  });
+});
+
+describe('scoring', () => {
+  it('rises with the logarithm of the count and stops at full marks', () => {
+    expect(logPoints(0, 100, 30)).toBe(0);
+    expect(logPoints(100, 100, 30)).toBe(30);
+    expect(logPoints(500, 100, 30)).toBe(30);
+    expect(logPoints(10, 100, 30)).toBeGreaterThan(logPoints(5, 100, 30) + (logPoints(100, 100, 30) - logPoints(95, 100, 30)));
+  });
+  it('sets full marks at the level of the third-strongest practice', () => {
+    const footprint = (fit: number) => ({ fitBook: { weighted: fit }, borrowing: { weighted: fit / 2 }, newBusinesses: { weighted: 1 } }) as never;
+    expect(calibrate([footprint(500), footprint(300), footprint(120), footprint(40)], 3)).toEqual({ fitBook: 120, borrowing: 60, newBusinesses: 1 });
+  });
+});

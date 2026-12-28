@@ -1,0 +1,79 @@
+# Design
+
+A working tool (an "operate" surface): the team is in a task, so the interface should
+disappear into it. Familiar structure, high density, one distinctive idea.
+
+## Whose it is
+
+It is a tool for Capzy's team, so it inherits Capzy's identity rather than inventing one.
+The three typefaces and the palette were read from capzy.com.
+
+| Role | Face | Used for |
+| --- | --- | --- |
+| Display | Sora 600 | Page and section headings, scores |
+| Text | Instrument Sans | Everything else |
+| Record | IBM Plex Mono | Company numbers and registered names: data from the register, set as a record |
+
+The type scale is fixed (0.75 / 0.8125 / 0.9375 / 1.125 / 1.375 / 1.75 rem), not fluid: a
+tool is read at one size. Numbers are tabular everywhere. Prose is capped at `--measure`.
+
+## Colour
+
+Restrained, with the colour doing jobs:
+
+- **Ink** `#012c1c` is the shell (top bar) and the primary text.
+- **Lime** `#a1f400` marks the one thing selected or the one primary action. It is only
+  ever a fill behind ink text, never text on a light ground.
+- **Neutrals** are tinted with the brand's green (`#f5f8f7`, `#eff2f0`, `#dde3e0`), never
+  plain grey and never cream.
+- **Gold** `#e7a93b` means one thing: a company that already borrows.
+- Three greens of falling strength stand for the three kinds of link: verified, care of,
+  same address.
+
+Tokens live in `src/app/globals.css`.
+
+## The one distinctive idea
+
+**The book, one mark per company.** A practice's clients are drawn as a field of small
+plates grouped by sector, gold where the company already borrows. It is the model made
+visible, and each mark opens the company's record, so the picture is also the evidence.
+Highlighting (in Capzy's industries, already borrowing, verified) dims the rest.
+
+Everything else is deliberately standard: a top bar, a ranked list, a detail pane.
+
+## Layout
+
+Master and detail, like a mail client: the list stays put and scrolls on its own while
+the pane changes. Under 900px it becomes one column, the list on the city page and the
+dossier on its own.
+
+## Motion
+
+Motion shows state and nothing else. Nothing animates on page load, and moving between
+practices is instant because it is done dozens of times.
+
+| What | How |
+| --- | --- |
+| Buttons | `scale(0.97)` on press, 160ms, `--ease-out` |
+| Hover | Background colour, 150ms, behind `@media (hover: hover) and (pointer: fine)` |
+| "Copied" | The two labels cross-fade with 2px of blur and 4px of travel, 150ms |
+| Highlighting the book | Opacity, 150ms |
+| Loading | Skeleton blocks shaped like the content; a slow pulse, off under reduced motion |
+
+Transitions name their properties (never `all`), and movement is removed under
+`prefers-reduced-motion`.
+
+## Rules worth keeping
+
+- A selected row is a full tint, not a stripe down one side.
+- Icons are authored SVG in one stroke weight, not text glyphs.
+- No modal anywhere. No card inside a card.
+- Registered names appear exactly as registered wherever they are shown as a fact; the
+  readable form is for prose and drafts.
+- Dates are absolute. Counts agree with their nouns.
+
+## Checking
+
+`npx impeccable detect http://localhost:3000/liverpool` runs clean on the overview, a
+dossier and the method page at desktop and phone widths. The one recorded exception is
+the typeface, which is Capzy's own (`.impeccable/config.json`).

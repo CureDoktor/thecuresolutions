@@ -1,0 +1,20 @@
+.page {
+  display: grid;
+  gap: 12px;
+  max-width: 40rem;
+  padding: 80px 24px;
+  margin: 0 auto;
+}
+
+.page h1 {
+  font-size: var(--step-4);
+}
+
+.page p {
+  color: var(--text-muted);
+}
+
+.page a {
+  justify-self: start;
+  font-weight: 600;
+}
